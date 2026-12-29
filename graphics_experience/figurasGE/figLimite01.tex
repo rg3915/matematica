@@ -1,0 +1,35 @@
+%\documentclass[10pt]{article}
+%\usepackage[utf8]{inputenc}
+%\usepackage{pstricks,pstricks-add,pst-math,pst-xkey,pst-eps}
+%\pagestyle{empty}
+%\begin{document}
+%\begin{TeXtoEPS}
+\psset{xunit=1.0cm,yunit=1.0cm,algebraic,dotstyle=*,dotsize=4pt 0,linewidth=0.8pt,arrowsize=3pt 2,arrowinset=0.25}
+\begin{pspicture*}(-1,-1)(2.5,2)
+\footnotesize%
+\psaxes[ticks=none]{->}(0,0)(-1,-1.5)(2.5,2)[$x$,-135][$y$,-45]
+\psplot[plotpoints=200]{-0.3}{2.0}{1.3*sin(x-0.5)}
+\psline[linestyle=dashed](0.72,0)(0.72,0.28)(0,0.28)
+\psline[linestyle=dashed](1.2,0)(1.2,0.84)(0,0.84)
+\psline[linestyle=dashed](1.64,0)(1.64,1.18)(0,1.18)
+\psset{linewidth=0.5pt,arrowsize=2pt 1,arrowinset=0.2}
+\psline{->}(-0.1,0.45)(-0.1,0.7)
+\psline{->}(-0.1,1.2)(-0.1,1)
+\psline{->}(0.8,-0.15)(1.05,-0.15)
+\psline{->}(1.58,-0.15)(1.3,-0.15)
+\psdots[dotstyle=o](1.2,0.84)
+%\psdots(0.72,0)
+\uput[-90](0.72,0){$x_1$}
+%\psdots(1.2,0)
+\uput[-90](1.2,0){$x_0$}
+%\psdots(1.64,0)
+\uput[-90](1.64,0){$x_2$}
+%\psdots(0,0.28)
+\uput[180](0,0.28){$f(x_1)$}
+%\psdots(0,0.84)
+\uput[180](0,0.84){$L$}
+%\psdots(0,1.18)
+\uput[180](0,1.18){$f(x_2)$}
+\end{pspicture*}
+%\end{TeXtoEPS}
+%\end{document} 

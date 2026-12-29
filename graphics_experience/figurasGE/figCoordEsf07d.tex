@@ -1,0 +1,23 @@
+%\documentclass[10pt]{article}
+%\usepackage[utf8]{inputenc}
+%\usepackage{pst-solides3d,pst-eps}
+%\pagestyle{empty}
+%\begin{document}
+%\begin{TeXtoEPS}
+\psset{unit=0.75,algebraic,dotstyle=*,dotsize=3pt 0,linewidth=0.8pt,arrowsize=3pt 2,arrowinset=0.25}
+\begin{pspicture*}(-2,-3)(2,1.5)
+\psset{viewpoint=80 30 15 rtp2xyz,Decran=50}
+%Eixo 3D
+\psSolid[object=conecreux,
+h=3,r=2,
+fillcolor=yellow,mode=4](0,0,-3)
+\axesIIID(0,0,-5)(5,3,2)
+\defFunction[algebraic]{arco}(t){0}{cos(t)}{sin(t)}
+\psSolid[object=courbe,r=0.01,range=-1 1.57,
+    linewidth=0.5\pslinewidth,
+    function=arco]
+\psPoint(0,1,0.5){C} % ponto em R^3.
+    \uput[45](C){$c$}
+\end{pspicture*}
+%\end{TeXtoEPS}
+%\end{document} 

@@ -1,0 +1,68 @@
+%\documentclass{article}
+%\usepackage[latin1]{inputenc}
+%\usepackage[brazil]{babel}
+%\usepackage[T1]{fontenc}
+%\usepackage{tikz}
+%\usepackage[active,tightpage]{preview}
+%\PreviewEnvironment{tikzpicture}
+%\setlength\PreviewBorder{5pt}%
+%\usetikzlibrary{arrows,positioning,decorations.pathreplacing}
+%%%minifração
+%\newcommand{\mfrac}[2]{%
+%{\raise0.5ex\hbox{$\scriptstyle #1$}
+%\kern-0.1em/\kern-0.15em
+%\lower0.25ex\hbox{$\scriptstyle #2$}}
+%}
+%\tikzset{>=stealth',inner sep=0pt,outer sep=2pt}
+%\begin{document}
+
+\begin{tikzpicture}
+%%definição de valores
+\def\C{6} %numero de colunas da tabela
+\def\L{6} %numero de linhas da tabela
+\def\A{.75} %fator de ampliação
+%%colunas
+\foreach \x in {1,2,...,\C}{
+    \node at (\A*\x,0) {$\x$};
+    \node[blue] at (\A*\x,.5) {\scriptsize $x_{\x}$};
+    %%distribuição marginal X
+    \node[blue] at (\A*\x,-\A*\C-\A) {$\mfrac{1}{6}$};
+}
+%%linhas
+\foreach \y in {1,2,...,\L}{
+    \node at (0,-\A*\y) {$\y$};
+    \node[blue] at (-.5,-\A*\y) {\scriptsize $y_{\y}$};
+    %%distribuição marginal Y
+    \node[blue] at (\A*\L+\A,-\A*\y) {$\mfrac{1}{6}$};
+}
+%%distribuição conjunta
+\foreach \x in {1,2,...,\C}{
+  \foreach \y in {1,2,...,\L} {
+    \node at (\A*\x,-\A*\y) {$\mfrac{1}{36}$};
+  }
+}
+%%
+\coordinate (O) at (0,0);
+\node[above right = 0mm of O] {$X$};
+\node[below left = 0mm of O] {$Y$};
+\node at (\A*\C+\A,-\A*\L-\A) {$1$};
+\draw (-.25,.25) -- (.25,-.25);
+%%Chaves
+\coordinate (A) at (\A*\C,-\A*{\L-1});
+\coordinate (B) at (\A,-\A*{\L-1});
+\coordinate (C) at (\A*\C+1,-\A);
+\coordinate (D) at (\A*\C+1,-\A*\L);
+\draw[decorate,decoration=brace]
+  (A) -- node[below=2pt] {\scriptsize distribuição marginal de $X$} (B);
+\draw[decorate,decoration=brace]
+  (C) -- node[rotate=90,below=2pt] {\scriptsize distribuição marginal de $Y$} (D);
+%%linhas
+\draw (-\A*.5,-\A*.5) -- (\A*\L+\A*1.25,-\A*.5);
+\draw (-\A*.5,-\A*\C-\A*.5) -- (\A*\L+\A*1.25,-\A*\C-\A*.5);
+\draw (\A*.5,-\A*.5+\A*1.25) -- (\A*.5,-\A*\C-\A*1.25);
+\draw (\A*\C+\A*.5,-\A*.5+\A*1.25) -- (\A*\C+\A*.5,-\A*\C-\A*1.25);
+
+
+\end{tikzpicture}
+
+%\end{document} 

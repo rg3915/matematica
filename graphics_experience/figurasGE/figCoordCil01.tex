@@ -1,0 +1,30 @@
+%\documentclass{article}
+%\usepackage{pstricks,pst-node,pst-eucl,pst-eps}
+%\usepackage{pst-solides3d}
+%\pagestyle{empty}
+%\begin{document}
+%\begin{TeXtoEPS}
+\psset{viewpoint=50 20 20,Decran=50}
+\psset{dotstyle=*,dotsize=3pt 0,arrowsize=3pt 2,arrowinset=0.25}
+\begin{pspicture}(-4,-2)(4,3)
+\psSolid[object=grille,ngrid=1,base=-2 2 -3 3](0,0,0)
+\psPoint(1,2,0){Q}
+\psPoint(1,2,3){P}
+\psPoint(4,0,0){A}
+\psdots(Q)(P)
+\psline{->}(O)(A)
+\psline(O)(Q)
+\psline(Q)(P)
+\pstMarkAngle[arrows=->,LabelSep=0.6]{A}{O}{Q}{$\theta$}
+\uput[-90](A){eixo polar}
+\uput[90](O){$O$}
+\uput[-45](Q){$Q$}
+\uput[90](P){$P$}
+\pcline[linestyle=none](O)(Q) %linha de conexão.
+%\lput{:U}{$|r|$} %texto alinhado com a linha de conexão
+\lput{:U}{\rput[r]{N}(0,.4){$|r|$}}
+\pcline[linestyle=none](P)(Q)
+\lput{:U}{\rput[r]{N}(0,.4){$|z|$}}
+\end{pspicture}
+%\end{TeXtoEPS}
+%\end{document} 

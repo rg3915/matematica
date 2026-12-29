@@ -1,0 +1,26 @@
+%\documentclass{article}
+%\usepackage[utf8]{inputenc}
+%\usepackage{pst-eps}
+%\usepackage{pst-solides3d}
+%\pagestyle{empty}
+%\begin{document}
+%\begin{TeXtoEPS}
+\psset{unit=0.5,algebraic,dotstyle=*,dotsize=3pt 0,linewidth=0.8pt,arrowsize=3pt 2,arrowinset=0.25}
+\begin{pspicture*}(-3.2,-4)(7.5,6)
+\psset{viewpoint=40 20 15 rtp2xyz,Decran=50}
+%Plano definido a partir da equação geral: ax + by + cz + d = 0.
+%Plano: z - 1 = 0.
+\psSolid[object=plan,definition=equation,
+    args={[0 0 1 -1]},base=-2 2 -1 4,
+    linewidth=0.5\pslinewidth,
+    fillstyle=solid,fillcolor=blue!50,plangrid,opacity=0.9]
+%Pontos
+\psPoint(0,0,1){Z} % ponto em R^3.
+    \psdot(Z)
+    \uput{10pt}[45](Z){$(0,0,z_0)$}
+\psPoint(0,4,1){A}
+    \uput[0](A){$z = z_0$}
+\axesIIID(0,0,0)(5,5,4)
+\end{pspicture*}
+%\end{TeXtoEPS}
+%\end{document} 

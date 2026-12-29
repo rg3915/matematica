@@ -1,0 +1,31 @@
+%\documentclass[10pt]{article}
+%\usepackage[utf8]{inputenc}
+%\usepackage{pgf,tikz}
+%\usetikzlibrary{arrows}
+%\usepackage[active,tightpage]{preview}
+%\PreviewEnvironment{tikzpicture}
+%\setlength\PreviewBorder{5pt}%
+%\begin{document}
+\tikzset{%
+  >=stealth',inner sep=0pt,outer sep=2pt,
+  marca/.style={outer sep=0pt,minimum size=3pt,fill=blue,circle}
+}
+\begin{tikzpicture}[line cap=round,line join=round,x=1.0cm,y=1.0cm]
+%%Intervalo1
+\draw (-7.68,0.18) -- (-5.48,1.84);
+\draw[|-|] (-7.16,0.57) node[below right] {$0$} -- (-5.97,1.47) node[below right] {$2\pi$};
+\draw (-7.14,-1.86) -- (-5.4,-0.34);
+\draw[|-|] (-6.7,-1.48) node[below right] {$0$} -- (-5.86,-0.74) node[below right] {$\pi$};
+%%draw arc
+\draw[->] (-4,1) to[bend left=20] node[above] {$\gamma(t) = \cos t + i \sin t$} (-2,1);
+\draw[<-] (-2,-1) to[bend left=20] node[below] {$\gamma_1(u) = \cos 2u +  i \sin 2u$} (-4,-1);
+\draw[->] (-7.72,-1.48) to[bend left=20] node[left] {$\varphi$} (-8.12,-0.4);
+%%Eixo
+\draw[->] (-2.5,0) -- (3,0);
+\draw[->] (0,-1.5) -- (0,2);
+\draw (3,0) node[below] {\footnotesize $Re$};
+\draw (0,2) node[left] {\footnotesize $Im$};
+%%Circle
+\draw (0,0) circle (1);
+\end{tikzpicture}
+%\end{document} 

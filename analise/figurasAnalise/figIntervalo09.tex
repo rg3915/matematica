@@ -1,0 +1,25 @@
+%\documentclass[10pt]{article}
+%\usepackage[utf8]{inputenc}
+%\usepackage{amsfonts}
+%\usepackage{pstricks,pstricks-add,pst-math,pst-xkey,pst-eps,pst-coil}
+%\pagestyle{empty}
+%\begin{document}
+%\begin{TeXtoEPS}
+\psset{xunit=1.0cm,yunit=1.0cm,algebraic=true,dotstyle=*,dotsize=3pt 0,linewidth=0.8pt,arrowsize=3pt 2,arrowinset=0.25}
+\begin{pspicture*}(0,-0.5)(6,1)
+\psline{->}(0,0)(6,0)
+\psline{[-]}(2.5,0)(4,0)
+\psdots(1,0)
+\uput[-90](1,0){$p$}
+\psdots[dotstyle=|](2,0)
+\uput[90](2,0){$\frac{p+1}{2}$}
+%\psdots(3,0)
+\uput[-90](2.5,0){$1$}
+%\psdots(4,0)
+\uput[-90](4,0){$2$}
+%\psdots(6,0)
+\uput[-135](6,0){$\mathbb{R}$}
+\pszigzag[coilheight=0.3,coilwidth=0.3,coilarm=0.1,linearc=0.005,linewidth=0.5pt](2.5,0)(4,0)
+\end{pspicture*}
+%\end{TeXtoEPS}
+%\end{document} 

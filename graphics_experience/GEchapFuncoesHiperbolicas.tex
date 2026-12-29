@@ -1,0 +1,118 @@
+\chapter{Funções Hiperbólicas}
+\label{chap_Funções Hiperbólicas}
+
+%%LIVRO - STEWART
+
+%VER TODOS OS DOMÍNIOS EM pst-math-doc.pdf.
+
+\cite{stewart}Certas combinações de funções exponenciais, que estão relacionadas com uma hipérbole aproximadamente da mesma maneira com que as funções trigonométricas estão relacionadas com o círculo, provaram ser importantes em matemática aplicada. Essas funções são chamadas \textbf{\textit{funções hiperbólicas}} \index{Função(ões)!hiperbólica(s)}, e suas semelhanças com as funções trigonométricas são enfatizadas chamando-as de \textit{seno hiperbólico, cosseno hiperbólico, tangente hiperbólico}, e assim por diante. Elas são definidas da seguinte maneira:
+
+\begin{defn}\label{defn51}\cite{stewart}
+
+\begin{enumerate}[i)]
+  \item Seno hiperbólico $\sinh (x) = \frac{{e^x  - e^{ - x} }}{2}$
+
+  \item Cosseno hiperbólico $\cosh (x) = \frac{{e^x  + e^{ - x} }}{2}$
+
+  \item Tangente hiperbólico $\tanh (x) = \frac{{\sinh (x)}}{{\cosh (x)}} = \frac{{e^x  - e^{ - x} }}{{e^x  + e^{ - x} }},\cosh (x) \ne 0$
+
+  \item Cotangente hiperbólico $\coth (x) = \frac{{\cosh (x)}}{{\sinh (x)}} = \frac{{e^x  + e^{ - x} }}{{e^x  - e^{ - x} }},\sinh (x) \ne 0$
+
+  \item Secante hiperbólico $\textrm{sech}(x) = \frac{1}{{\cosh (x)}} = \frac{2}{{e^x  + e^{ - x} }},\cosh (x) \ne 0$
+
+  \item Cossecante hiperbólico $\textrm{csch}(x) = \frac{1}{{\sinh (x)}} = \frac{2}{{e^x  - e^{ - x} }},\sinh (x) \ne 0$
+\end{enumerate}
+\end{defn}
+
+\newpage
+
+Segue os gráficos das funções hiperbólicas.
+
+%NÃO MEXER
+%REQUER os pacotes pst-math e pst-xkey.
+\begin{figure}[!htb]
+  \begin{minipage}[t]{0.45\textwidth}
+  \centering
+  \VText{\input{figurasGE/figHipSinh}}{figHipSinh}
+  \caption{Seno hiperbólico.}\label{figHipSinh}
+  $D:\R;\operatorname{Im} :\R$
+  \end{minipage}
+  \begin{minipage}[t]{0.45\textwidth}
+  \centering
+  \VText{\input{figurasGE/figHipCosh}}{figHipCosh}
+  \caption{Cosseno hiperbólico.}\label{figHipCosh}
+  $D:\R;\operatorname{Im} :[1, + \infty )$
+  \end{minipage}
+\end{figure}
+
+%NÃO MEXER
+\begin{figure}[!htb]
+  \begin{minipage}[t]{0.45\textwidth}
+  \centering
+  \VText{\input{figurasGE/figHipTanh}}{figHipTanh}
+  \caption{Tangente hiperbólico.}\label{figHipTanh}
+  $D: \R;\operatorname{Im} : |y| < 1$
+  \end{minipage}
+  \begin{minipage}[t]{0.45\textwidth}
+  \centering
+  \VText{\input{figurasGE/figHipCoth}}{figHipCoth}
+  \caption{Cotangente hiperbólico.}\label{figHipCoth}
+  $D: \R^{*};\operatorname{Im} : |y| > 1$
+  \end{minipage}
+\end{figure}
+
+
+%NÃO MEXER
+\begin{figure}[!htb]
+  \begin{minipage}[t]{0.45\textwidth}
+  \centering
+  \VText{\input{figurasGE/figHipSech}}{figHipSech}
+  \caption{Secante hiperbólico.}\label{figHipSech}
+  $D: \R;\operatorname{Im} : 0 < y \mei 1$
+  \end{minipage}
+  \begin{minipage}[t]{0.45\textwidth}
+  \centering
+  \VText{\input{figurasGE/figHipCsch}}{figHipCsch}
+  \caption{Cossecante hiperbólico.}\label{figHipCsch}
+  $D: \R^{*};\operatorname{Im} : \R^{*}$
+  \end{minipage}
+\end{figure}
+
+
+As relações entre funções hiperbólicas encontram-se no formulário (Apêndice \ref{appPropTrigHiper}).
+
+
+As funções \textbf{inversas} das hiperbólicas são: \index{Função(ões)!hiperbólica(s)!inversas}
+
+Nota: Nos restringimos aos valores principais para os quais elas podem ser consideradas como valores singulares.
+
+\begin{enumerate}[i)]
+  \item $\textrm{arcsenh}(x) = \ln \left( {x + \sqrt {x^2  + 1} } \right),\forall x \in \R$
+
+  \item $\textrm{arccosh}(x) = \ln \left( {x + \sqrt {x^2  - 1} } \right),x \mai 1$ ($\textrm{arccosh}(x) > 0$ é o valor principal).
+
+  \item $\textrm{arctanh}(x) = \frac{1}{2}\ln \left( {\frac{{1 + x}}{{1 - x}}} \right), - 1 < x < 1$
+
+  \item $\textrm{arccoth}(x) = \frac{1}{2}\ln \left( {\frac{{x + 1}}{{x - 1}}} \right),x > 1{\text{ ou }}x <  - 1$
+
+  \item $\textrm{arcsech}(x) = \ln \left( {\frac{1}{x} + \sqrt {\frac{1}{{x^2 }} - 1} } \right),0 < x \mei 1$ ($\textrm{arcsech}(x) > 0$ é o valor principal).
+
+  \item $\textrm{arccsch}(x) = \ln \left( {\frac{1}{x} + \sqrt {\frac{1}{{x^2 }} + 1} } \right),x \ne 0$
+\end{enumerate}
+
+Segue os gráficos das funções hiperbólicas inversas.
+
+
+
+\mpageGE{figHipASinh}{Arcosseno hiperbólico.}
+        {figHipACosh}{ArcoCosseno hiperbólico.}
+
+
+
+\mpageGE{figHipATanh}{ArcoTangente hiperbólico.}
+        {figHipACoth}{ArcoCotangente hiperbólico.}
+
+
+
+\mpageGE{figHipASech}{ArcoSsecante hiperbólico.}
+        {figHipACsch}{ArcoCossecante hiperbólico.} 

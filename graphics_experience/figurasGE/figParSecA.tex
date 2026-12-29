@@ -1,0 +1,26 @@
+%\documentclass[10pt]{article}
+%\usepackage[utf8]{inputenc}
+%\usepackage{pst-eps}
+%\usepackage{pst-solides3d}
+%\pagestyle{empty}
+%\begin{document}
+%\begin{TeXtoEPS}
+\psset{xunit=1.0cm,yunit=1.0cm,algebraic,dotstyle=*,dotsize=3pt 0,linewidth=0.8pt,arrowsize=3pt 2,arrowinset=0.25}
+\begin{pspicture*}(-2,-2)(2.3,2.5)
+\psset{viewpoint=70 25 20 rtp2xyz,Decran=50}
+%Plano definido a partir da equação geral: ax + by + cz + d = 0.
+%Plano: y = 0.
+\psSolid[object=plan,definition=equation,
+    args={[0 1 0 0]},base=-2 2 -2 2,
+    linewidth=0.5\pslinewidth,fillcolor=yellow,
+    fillstyle=solid,opacity=0.9]
+%Curva: parabola
+\defFunction{parabola}(t){t}{0}{t^2}
+\psSolid[object=courbe,r=0.01,range=-1.4 1.4,
+    linewidth=0.5\pslinewidth,linecolor=blue,
+    function=parabola]
+\defFunction{hiper02}(t){1/cos(t)}{0}{tan(t)}
+\axesIIID(-3,-3,-3)(3,3,3)
+\end{pspicture*}
+%\end{TeXtoEPS}
+%\end{document} 

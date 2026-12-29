@@ -1,0 +1,17 @@
+%\documentclass[10pt]{article}
+%\usepackage{pstricks,pstricks-add,pst-math,pst-xkey,pst-func,pst-eps}
+%\pagestyle{empty}
+%\begin{document}
+%\begin{TeXtoEPS}
+%REQUER o pacote pst-func
+%Fólio de Descartes.
+\psset{xunit=1.0cm,yunit=1.0cm,algebraic,dotstyle=*,dotsize=3pt 0,linewidth=0.8pt,arrowsize=3pt 2,arrowinset=0.25}
+\begin{pspicture*}(-2,-2)(2,2)
+\psaxes[ticks=none]{->}(0,0)(-2,-2)(2,2)[$x$,-135][$y$,-45]
+\psplot[linestyle=dashed]{-2}{2}{(-1-1*x)/1}
+%\parametricplot[linecolor=blue,linewidth=1.5pt,plotstyle=curve]
+%    {-10}{10}{3*t/(1+t^3)|3*t^2/(1+t^3)}
+\psplotImp[linewidth=1.5pt](-6,-6)(4,2.4){x^3 + y^3 - 3*x*y}
+\end{pspicture*}
+%\end{TeXtoEPS}
+%\end{document} 

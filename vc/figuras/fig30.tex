@@ -1,0 +1,42 @@
+%\documentclass[10pt]{article}
+%\usepackage[utf8]{inputenc}
+%\usepackage{pgf,tikz}
+%\usetikzlibrary{arrows,calc}
+%\usepackage{amsfonts}
+%\newcommand{\R}{\mathbb{R}}
+%\newcommand{\C}{\mathbb{C}}
+%\usepackage[active,tightpage]{preview}
+%\PreviewEnvironment{tikzpicture}
+%\setlength\PreviewBorder{5pt}%
+%\begin{document}
+\tikzset{%
+  >=stealth',inner sep=0pt,outer sep=2pt,
+  marca/.style={outer sep=0pt,minimum size=3pt,fill=blue,circle}
+}
+\begin{tikzpicture}
+%%Eixos
+\draw[->] (-1,0) -- (3,0);
+\draw[->] (0,-1) -- (0,3);
+%%Coordenadas
+\coordinate (A) at (2,0);
+\coordinate (B) at (0,2);
+\coordinate[marca] (C) at (2,2);
+%%Pontos médios
+\coordinate (D) at ($(0,0)!.5!(C)$);
+%%Pontos
+\draw (0,0) node[below left] {$0$};
+\draw (A) node[below right] {$A=(1,0)$};
+\draw (C) node[right] {$C=(1,m)$};
+%%Vetores
+\draw[->] (0,0) -- (D) node[above left] {$C_1$};
+\draw (D) -- (C);
+\draw[->] (A) -- (2,1) node[right] {$C_3$};
+\draw (2,1) -- (C);
+\draw[->] (0,0) -- (1,0) node[below] {$C_2$};
+\draw[->] (0,0) -- (0,1) node[left] {$C_4$};
+\draw[->] (B) node[left] {$(0,m)=B$} -- (1,2) node[above] {$C_5$};
+\draw (1,2) -- (C);
+\fill[blue] (0,0) circle (1.5pt);
+\draw (3,1) node[right] {\parbox{12mm}{$m > 0$ \\ $m \in \R$}};
+\end{tikzpicture}
+%\end{document} 

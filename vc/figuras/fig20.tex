@@ -1,0 +1,31 @@
+%\documentclass[10pt]{article}
+%\usepackage[utf8]{inputenc}
+%\usepackage{pgf,tikz}
+%\usetikzlibrary{arrows}
+%\usepackage{amsfonts}
+%\usepackage[active,tightpage]{preview}
+%\PreviewEnvironment{tikzpicture}
+%\setlength\PreviewBorder{5pt}%
+%\newcommand{\R}{\mathbb{R}}
+%\newcommand{\C}{\mathbb{C}}
+%\pagestyle{empty}
+%\begin{document}
+\tikzset{%
+  >=stealth',inner sep=0pt,outer sep=2pt,
+}
+\begin{tikzpicture}[line cap=round,line join=round,>=triangle 45,x=1.0cm,y=1.0cm]
+\draw[->] (-1,0) -- (6,0);
+\draw[->] (0,-1) -- (0,3);
+\draw (6,0) node[below] {$\C$};
+\draw (-4.9,-1.64)-- (-2.7,1.7);
+\draw (-2.7,1.7) node[above] {$\R$};
+\draw[|-|] (-4.3,-0.72) node[right] {$a$} -- (-3.28,0.82) node[right] {$b$};
+\fill (-1.24,-0.86) circle (1.5pt);
+\draw (-1.08,-0.58) node[left] {$z(a)$};
+\draw[smooth,tension=1] plot coordinates {(-1.24,-0.86) (.5,-.5) (1.78,1.5)  (4.46,1.66) (5.08,2.44) };
+\fill (5.08,2.44) circle (1.5pt);
+\draw (5.24,2.72) node {$z(b)$};
+%%draw arc
+\draw[->] (-2,1.5) to[bend left=20] node[above] {$z$} (-.5,1.5);
+\end{tikzpicture}
+%\end{document} 

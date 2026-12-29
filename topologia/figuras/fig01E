@@ -1,0 +1,16 @@
+\usetikzlibrary{patterns}
+\begin{tikzpicture}[>=latex,font=\tiny,inner sep=1pt]
+	\draw[very thin,dashed,lightgray] (-2,0) grid (2,3);
+	\draw[->] (-2,0) -- (2,0) node[below] {$x$};
+	\draw[->] (0,-.5) -- (0,3) node[right] {$y$};
+	\node[below left] {0};
+	\node[below] at (1,0) {1};
+	\node[left] at (0,1) {1};
+	\node[left] at (0,2) {2};
+	% quadrado
+	\draw[thick,pattern=north east lines,pattern color=blue] (0,1) rectangle ++(1,1);
+	% bola
+	\fill (.3,.6) circle (1pt) node[above right] {$P$} coordinate (P);
+	\draw[dashed] (.3,.6) circle (.25) coordinate (P);
+	\draw[dashed] (P |- 0,0) node[below] {$x_0$} -- (P) -- (0,0 |- P) node[left] {$y_0$};
+\end{tikzpicture}

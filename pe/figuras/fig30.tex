@@ -1,0 +1,86 @@
+%\documentclass{article}
+%\usepackage[latin1]{inputenc}
+%\usepackage{tikz}
+%\usetikzlibrary{trees}
+%\usepackage[active,tightpage]{preview}
+%\PreviewEnvironment{tikzpicture}
+%\setlength\PreviewBorder{5pt}%
+%%minifração
+%\newcommand{\mfrac}[2]{%
+%{\raise0.5ex\hbox{$\scriptstyle #1$}
+%\kern-0.1em/\kern-0.15em
+%\lower0.25ex\hbox{$\scriptstyle #2$}}
+%}
+%\begin{document}
+
+% Set the overall layout of the tree
+\tikzstyle{level 1}=[level distance=4cm, sibling distance=4cm]
+\tikzstyle{level 2}=[level distance=4cm, sibling distance=1.5cm]
+% Define styles for bags and leafs
+\tikzstyle{bag} = [text width=2em, text centered]
+\tikzstyle{end} = [circle, minimum width=3pt,fill, inner sep=0pt]
+
+\begin{tikzpicture}[grow=right,sloped,scale=.6]
+\node {}
+    child {
+        node[bag] {dg}
+            child {
+                node {dg}
+                edge from parent
+                node[below]  {$\mfrac{1}{15}$}
+            }
+            child {
+                node {pd}
+                edge from parent
+                node[above] {$\mfrac{4}{15}$}
+            }
+            child {
+                node {P}
+                edge from parent
+                node[above] {$\mfrac{10}{15}$}
+            }
+        edge from parent
+        node[below]  {$\mfrac{2}{16}$}
+    }
+    child {
+        node[bag] {pd}
+        child {
+                node {dg}
+                edge from parent
+                node[below]  {$\mfrac{2}{15}$}
+            }
+            child {
+                node {pd}
+                edge from parent
+                node[above] {$\mfrac{3}{15}$}
+            }
+            child {
+                node {P}
+                edge from parent
+                node[above] {$\mfrac{10}{15}$}
+            }
+        edge from parent
+        node[above]  {$\mfrac{4}{16}$}
+    }
+    child {
+        node[bag] {P}
+        child {
+                node {dg}
+                edge from parent
+                node[below]  {$\mfrac{2}{15}$}
+            }
+            child {
+                node {pd}
+                edge from parent
+                node[above] {$\mfrac{4}{15}$}
+            }
+            child {
+                node {P}
+                edge from parent
+                node[above] {$\mfrac{9}{15}$}
+            }
+        edge from parent
+        node[above]  {$\mfrac{10}{16}$}
+    };
+\end{tikzpicture}
+%\end{document} 

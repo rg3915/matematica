@@ -1,0 +1,20 @@
+%\documentclass[10pt]{article}
+%\usepackage[utf8]{inputenc}
+%\usepackage{pstricks-add,amsfonts}
+%\usepackage{pst-eps}
+%\pagestyle{empty}
+%\newcommand{\C}{\mathbb{C}}
+%\begin{document}
+%\begin{TeXtoEPS}
+\psset{xunit=1.0cm,yunit=1.0cm,algebraic,dotstyle=o,dotsize=3pt 0,linewidth=0.8pt,arrowsize=3pt 2,arrowinset=0.25}
+\begin{pspicture*}(-2,-1)(2,1)
+\psaxes[ticks=none]{->}(0,0)(-2,-1)(2,1)
+\uput[0](.5,.5){$\C$}
+\pnode(-1,0){A}
+\pnode(1,0){B}
+\psline{(-)}(A)(B)
+\uput[-90](A){\footnotesize $-z$}
+\uput[-90](B){\footnotesize $z$}
+\end{pspicture*}
+%\end{TeXtoEPS}
+%\end{document} 

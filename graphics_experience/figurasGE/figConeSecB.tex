@@ -1,0 +1,86 @@
+%\documentclass[10pt]{article}
+%\usepackage[utf8]{inputenc}
+%\usepackage{pst-eps}
+%\usepackage{pst-solides3d}
+%\pagestyle{empty}
+%\begin{document}
+%\begin{TeXtoEPS}
+\psset{xunit=1.0cm,yunit=1.0cm,algebraic,dotstyle=*,dotsize=3pt 0,linewidth=0.8pt,arrowsize=3pt 2,arrowinset=0.25}
+\begin{pspicture*}(-2,-2.5)(2.3,3)
+\psset{viewpoint=70 25 20 rtp2xyz,Decran=30}
+%Curva: retas
+\defFunction{reta01}(t){0}{t}{2*t}
+\psSolid[object=courbe,r=0.01,range=-2 2,
+    linewidth=0.5\pslinewidth,linecolor=darkgray,
+    function=reta01]
+\defFunction{reta02}(t){0}{t}{-2*t}
+\psSolid[object=courbe,r=0.01,range=-2 2,
+    linewidth=0.5\pslinewidth,linecolor=darkgray,
+    function=reta02]
+%Plano definido a partir da equação geral: ax + by + cz + d = 0.
+%Plano: z + 4 = 0.
+\psSolid[object=plan,definition=equation,
+    args={[0 0 1 4]},base=-2 2 -2 2,
+    linewidth=0.5\pslinewidth,fillcolor=yellow,
+    fillstyle=solid,opacity=0.5]
+%Curva: circunferencia
+\defFunction{circulo01}(t){2*cos(t)}{2*sin(t)}{-4}
+\psSolid[object=courbe,r=0.01,range=0 6.28,
+    linewidth=0.5\pslinewidth,linecolor=blue,
+    function=circulo01]
+%Plano: z + 2 = 0.
+\psSolid[object=plan,definition=equation,
+    args={[0 0 1 2]},base=-2 2 -2 2,
+    linewidth=0.5\pslinewidth,fillcolor=yellow,
+    fillstyle=solid,opacity=0.5]
+%Curva: circunferencia
+\defFunction{circulo02}(t){cos(t)}{sin(t)}{-2}
+\psSolid[object=courbe,r=0.01,range=0 6.28,
+    linewidth=0.5\pslinewidth,linecolor=blue,
+    function=circulo02]
+%Plano: z + 1 = 0.
+\psSolid[object=plan,definition=equation,
+    args={[0 0 1 1]},base=-2 2 -2 2,
+    linewidth=0.5\pslinewidth,fillcolor=yellow,
+    fillstyle=solid,opacity=0.5]
+%Curva: circunferencia
+\defFunction{circulo03}(t){0.5*cos(t)}{0.5*sin(t)}{-1}
+\psSolid[object=courbe,r=0.01,range=0 6.28,
+    linewidth=0.5\pslinewidth,linecolor=blue,
+    function=circulo03]
+
+\axesIIID(-2,-2,-6)(8,5,6)
+
+%Plano: z - 1 = 0.
+\psSolid[object=plan,definition=equation,
+    args={[0 0 1 -1]},base=-2 2 -2 2,
+    linewidth=0.5\pslinewidth,fillcolor=yellow,
+    fillstyle=solid,opacity=0.5]
+%Curva: circunferencia
+\defFunction{circulo04}(t){0.5*cos(t)}{0.5*sin(t)}{1}
+\psSolid[object=courbe,r=0.01,range=0 6.28,
+    linewidth=0.5\pslinewidth,linecolor=blue,
+    function=circulo04]
+%Plano: z - 2 = 0.
+\psSolid[object=plan,definition=equation,
+    args={[0 0 1 -2]},base=-2 2 -2 2,
+    linewidth=0.5\pslinewidth,fillcolor=yellow,
+    fillstyle=solid,opacity=0.5]
+%Curva: circunferencia
+\defFunction{circulo05}(t){cos(t)}{sin(t)}{2}
+\psSolid[object=courbe,r=0.01,range=0 6.28,
+    linewidth=0.5\pslinewidth,linecolor=blue,
+    function=circulo05]
+%Plano: z - 4 = 0.
+\psSolid[object=plan,definition=equation,
+    args={[0 0 1 -4]},base=-2 2 -2 2,
+    linewidth=0.5\pslinewidth,fillcolor=yellow,
+    fillstyle=solid,opacity=0.5]
+%Curva: circunferencia
+\defFunction{circulo06}(t){2*cos(t)}{2*sin(t)}{4}
+\psSolid[object=courbe,r=0.01,range=0 6.28,
+    linewidth=0.5\pslinewidth,linecolor=blue,
+    function=circulo06]
+\end{pspicture*}
+%\end{TeXtoEPS}
+%\end{document} 

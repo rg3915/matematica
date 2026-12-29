@@ -1,0 +1,631 @@
+\chapter{Operações e Propriedades das Funções Reais}
+\label{chap_Operações e Propriedades das Funções Reais}
+
+
+
+\section{Operações com funções}
+\label{sec_Operações com funções}
+
+
+Sejam $f$ e $g$ duas funções tais que $D_f \cap D_g$ seja não-vazio. Definimos:
+
+\begin{enumerate}[a)]
+  \item A função $f+g$ dada por
+
+\[
+( {f + g} )(x) = f(x) + g(x)
+\]
+
+denomina-se \textbf{soma} \index{Função(ões)!soma de} de $f$ e $g$. O domínio de $f+g$ é $D_f \cap D_g$. Observe que $f+g$ é uma notação para indicar a função dada por $y=f(x)+g(x)$.
+
+  \item A função $f \cdot g$ dada por
+
+\[
+( {f \cdot g} )(x) = f(x) \cdot g(x)
+\]
+
+denomina-se \textbf{produto} \index{Função(ões)!produto de} de $f$ e $g$. O domínio de $f \cdot g$ é $D_f \cap D_g$.
+
+  \item A função $\dfrac{f}{g}$ dada por
+
+\[
+\left({\frac{f}{g}}\right)(x) = \frac{{f(x)}}{{g(x)}}
+\]
+
+denomina-se \textbf{quociente} \index{Função(ões)!quociente de} de $f$ e $g$. O domínio de $\dfrac{f}{g}$ é $\left\{ {x \in D_f  \cap D_g /g(x) \ne 0} \right\}$.
+
+  \item A função $\alpha f$, $\alpha$ constante dada por
+
+\[
+( {\alpha f} )(x) = \alpha f(x)
+\]
+
+é o \textbf{produto de $f$ pela constante $\alpha$} ou também chamado de produto $f$ pelo escalar $\alpha$; $D_{\alpha f}=D_f$.
+\end{enumerate}
+
+Estas operações são muito importantes, pois, a partir delas podemos ``criar'' novas funções expressas da seguinte forma. Sejam $\alpha,\beta \in \R$ e $f(x)$ com domínio real.
+
+\[
+g(x) = \alpha f(x) + \beta
+\]
+
+Nesta nova função o escalar $\alpha$ \textbf{amplia} a imagem de $f(x)$ e o escalar $\beta$ \textbf{desloca verticalmente} a imagem de $f(x)$ (ou o gráfico de $f(x)$). No capítulo \ref{chap_Transformações de Funções} veremos que através da translação de eixos podemos deslocar o gráfico nas duas direções ortogonais em relação ao eixo cartesiano.
+
+\newpage
+
+
+\begin{ex}\exN{ex58}\label{ex58}
+Sejam $f,g:\R \to \R$ tais que $f(x) = 1$ e $g(x) = 3$. A função $h(x) = f(x) + g(x) = 1 + 3 = 4$. Significa que a cada valor de $x$ somamos a imagem $f(x)$ mais a imagem $g(x)$, obtendo assim $h(x)$. (Fig. \ref{figGraf25})
+
+
+\figGE{figGraf25}{Soma de funções constantes.}
+
+\end{ex}
+
+\begin{ex}\exN{ex59}\label{ex59}
+Sejam $f,g:\R \to \R$ tais que $f(x) = x$ e $g(x) = 3$. A função $h(x) = f(x) + g(x) = x + 3$. Veja o gráfico na Fig. \ref{figGraf26}.
+
+\figGE{figGraf26}{Soma de funções.}
+
+\end{ex}
+
+\begin{ex}\exN{ex60}\label{ex60}
+Seja $f:\R \to \R$ tal que $f(x)=x^2+x$. Podemos fazer $f(x) = g(x) + h(x)$, onde $g(x)=x^2$ e $h(x)=x$. Somando as imagens ponto a ponto temos
+
+
+\subfigGE{figGraf14a}{$g(x) = x^2$.}
+        {figGraf14b}{$h(x) = x$.}
+        {figGraf14}{}
+
+
+
+\[
+\begin{array}{c|c|c}
+   x & {g(x) + h(x)} & {f(x) = x^2  + x}  \\
+\hline
+   { - 2} & {4 + ( - 2)} & 2  \\
+   { - 1} & {1 + ( - 1)} & 0  \\
+   { - {\raise0.5ex\hbox{$\scriptstyle 1$}
+\kern-0.1em/\kern-0.15em
+\lower0.25ex\hbox{$\scriptstyle 2$}}} & {{\raise0.5ex\hbox{$\scriptstyle 1$}
+\kern-0.1em/\kern-0.15em
+\lower0.25ex\hbox{$\scriptstyle 4$}} + \left( { - {\raise0.5ex\hbox{$\scriptstyle 1$}
+\kern-0.1em/\kern-0.15em
+\lower0.25ex\hbox{$\scriptstyle 2$}}} \right)} & { - {\raise0.5ex\hbox{$\scriptstyle 1$}
+\kern-0.1em/\kern-0.15em
+\lower0.25ex\hbox{$\scriptstyle 4$}}}  \\
+   0 & {0 + 0} & 0  \\
+   1 & {1 + 1} & 2  \\
+ \end{array}
+\]
+
+\figGE{figGraf15}{$f(x) = x^2 + x$.}
+
+
+
+\end{ex}
+
+\newpage
+
+Em geral $(f + g)(x) = f(x) + g(x)$ pode ser representado pela soma das imagens de $f(x)$ e $g(x)$, veja Fig. \ref{figGraf16}.
+
+\figGE{figGraf16}{Soma das imagens das funções.}
+
+
+
+\begin{ex}\exN{ex61}\label{ex61}
+Seja $f(x)=x$ e $g(x)=x^2$. Esboce o gráfico de $(f.g)(x)$.
+\end{ex}
+
+\begin{sol}
+\[
+(f.g)(x) = f(x).g(x) = x.x^2  = x^3
+\]
+
+O gráfico está na Fig. \ref{figGraf17}.
+
+\figGE{figGraf17}{$(f.g)(x) = x^3$.}
+
+
+
+\end{sol}
+
+
+\newpage
+
+\begin{ex}\exN{ex62}\label{ex62}
+Seja $f(x)=\dfrac{1}{x}$ e $g(x)=x$. Esboce o gráfico de $(f+g)(x)$.
+\end{ex}
+
+\begin{sol}
+O gráfico está na Fig. \ref{figGraf18}.
+
+%\figGE{figGraf18}{}
+
+\end{sol}
+
+%**********************
+%DEIXAR COMO COMENTÁRIO: SE FOR USAR WINPLOT FAÇA
+%
+%\[
+%f(x) = ax + g(x) = x^2 {\text{ e }}h(x) = x^3
+%\]
+%
+%e varie $a$.
+%*********************
+
+
+\begin{ex}\exN{ex63}\label{ex63}
+Seja $f(x) = \dfrac{{1 + x}}{x}$. Esboce seu gráfico.
+\end{ex}
+
+\begin{sol}
+Como $x \ne 0 $, temos
+
+\[
+\frac{{1 + x}}
+{x} = \frac{1}
+{x} + \frac{x}
+{x} = \frac{1}
+{x} + 1
+\]
+
+então, o gráfico de $f(x)$ é um hipérbole equilátera deslocada uma unidade ``para cima'' (Fig. \ref{figGraf19}).
+
+%\figGE{figGraf19}{}
+
+\mpageGE{figGraf18}{$(f + g)(x) = \frac{1}{x} + x$.}
+        {figGraf19}{$f(x) = \frac{1}{x} + 1$.}
+
+\end{sol}
+
+
+
+\begin{ex}\exN{ex64}\label{ex64}
+Seja $g(x) = 2x^2 - 2$. Vamos esboçar seu gráfico usando uma sequência de funções.
+\end{ex}
+
+\begin{sol}
+Seja $f(x)=x^2$ e $h(x)=2x^2$.
+
+
+\subfigGEc{figGraf20a}{$f(x)=x^2$}
+        {figGraf20b}{$h(x)=2x^2$}
+        {figGraf20c}{$g(x)=2x^2-2$}
+        {figGraf20}{}
+
+
+
+\end{sol}
+
+
+
+
+
+\begin{ex}\exN{ex65}\label{ex65}
+Dê os domínios e esboce o gráfico de $f+g$.
+
+\begin{enumerate}[a)]
+  \item $f(x) = x$ e $g(x) = x^2  - 1$
+  \item $f(x) = x$ e $g(x) = \dfrac{1}{{x^2}}$
+\end{enumerate}
+\end{ex}
+
+\begin{sol}
+\begin{enumerate}[(a)]
+  \item A partir da tabela a seguir, temos
+
+\begin{table}[!htb]
+\centering
+% Table generated by Excel2LaTeX from sheet 'Plan1'
+\begin{tabular}{c|c|c}
+      $x$ & $f(x)+g(x)$ & $(f+g)(x)=x+x^2-1$ \\
+\hline
+        -2 & $-2+(-2)^2-1$ &   1 \\
+        -1 & $-1+(-1)^2-1$ &  -1 \\
+         0 & $0+0-1$       &  -1 \\
+         1 & $1+1^2-1$     &   1 \\
+\end{tabular}
+\caption{}\label{tab01}
+\end{table}
+
+Os gráficos estão na Fig. \ref{figGraf22}.
+
+
+\subfigGEc{figGraf22a}{$f(x)$}
+        {figGraf22b}{$g(x)=x^2-1$}
+        {figGraf22c}{$(f+g)(x)=x+x^2-1$}
+        {figGraf22}{Soma de funções.}
+
+
+
+  \item Os gráficos estão na Fig. \ref{figGraf23}.
+
+
+\subfigGEc{figGraf23a}{$f(x)=x$}
+        {figGraf23b}{$g(x)=\frac{1}{x^2}$}
+        {figGraf23c}{$f+g)(x)=x+\frac{1}{x^2}$}
+        {figGraf23}{Soma de funções.}
+
+\end{enumerate}
+\end{sol}
+
+
+
+\section{Propriedades das Funções}
+\label{sec_Propriedades das Funções}
+
+\subsection*{Função crescente e decrescente}
+\label{subsec21}
+
+
+\begin{defn}\label{defn22}\cite{guidorizzi},\cite{stewart}
+Dizemos que uma função é \textbf{crescente} \index{Função(ões)!crescente} \index{Crescente} se
+
+\[
+x_1  < x_2  \Rightarrow f( {x_1 } ) < f( {x_2 } )
+\]
+
+Dizemos que uma função é \textbf{decrescente} \index{Função(ões)!decrescente} \index{Decrescente} se
+
+\[
+x_1  < x_2  \Rightarrow f( {x_1 } ) > f( {x_2 } )
+\]
+
+\end{defn}
+
+
+\begin{ex}\exN{ex66}\label{ex66}
+Seja a função $f:\R \to \R$ tal que $f(x)=ax+b$ com $a>0$. $f(x)$ é crescente?
+\end{ex}
+
+\begin{sol}
+Sejam $x_1 < x_2 \in f$. Devemos mostrar que $f( {x_1 } ) < f( {x_2 } )$, ou seja, $f( {x_2 } ) - f( {x_1 } ) > 0$.
+
+\begin{eqnarray*}
+  f( {x_2 } ) - f( {x_1 } ) &=& ( {ax_2  + b} ) - ( {ax_1  + b} ) \hfill \\
+   &=& ax_2  + b - ax_1  - b \hfill \\
+   &=& a( {x_2  - x_1 } ) \hfill \\
+\end{eqnarray*}
+
+Como $a>0$ e $x_2 - x_1 > 0$, então, $f( {x_2 } ) - f( {x_1 } ) > 0$.
+
+Portanto, $f(x)$ é crescente.
+
+\end{sol}
+
+
+\begin{ex}\exN{ex67}\label{ex67}
+Seja a função $f:\R \to \R$ tal que $f(x)=x^2+5x+6$. Mostre que $f(x)$ é crescente para todo $x>1$.
+\end{ex}
+
+\begin{sol}
+Sejam $x_1 < x_2 \in f$. Devemos mostrar que $f( {x_2 } ) - f( {x_1 } ) > 0$.
+
+\[
+f( {x_1 } ) = x_1^2  + 5x_1  + 6{\textrm{ e }}f( {x_2 } ) = x_2^2  + 5x_2  + 6
+\]
+
+Então,
+
+\begin{eqnarray*}
+  f( {x_2 } ) - f( {x_1 } ) &=& ( {x_2^2  + 5x_2  + 6} ) - ( {x_1^2  + 5x_1  + 6} ) \hfill \\
+   &=& x_2^2  - x_1^2  + 5( {x_2  - x_1 } ) \hfill \\
+   &=& \underbrace {( {x_2  + x_1 } )}_{ > 1}\underbrace {( {x_2  - x_1 } )}_{ > 0} + 5\underbrace {( {x_2  - x_1 } )}_{ > 0} \hfill \\
+\end{eqnarray*}
+
+Logo, $f( {x_2 } ) - f( {x_1 } ) > 0$.
+
+Portanto, $f(x)$ é crescente para todo $x>1$.
+\end{sol}
+
+
+\begin{ex}\exN{ex68}\label{ex68}
+Esboce o gráfico de $f(x)=2x^3+3x^2$ e diga onde ela é crescente ou decrescente.
+\end{ex}
+
+\begin{sol}
+
+\figGE{figGraf09}{$f(x)=2x^3+3x^2$.}
+
+
+
+A partir da Fig. \ref{figGraf09} temos que $f(x)$ é crescente para $x<-1$ e $x>0$ e é decrescente para $-1<x<0$.
+\end{sol}
+
+
+\begin{ex}\exN{ex69}\label{ex69}
+A função dada por $f(x)=\dfrac{1}{x}$ é crescente ou decrescente?
+\end{ex}
+
+\begin{sol}
+
+\figGE{figGraf10}{$f(x)$ é decrescente.}
+
+Olhando para a Fig. \ref{figGraf10} podemos observar que conforme o valor de $x$ aumenta o valor de $f(x)$ sempre diminui. Portanto, $f(x)$ é sempre decrescente.
+\end{sol}
+
+
+
+
+
+\subsection*{Função par e ímpar}
+\label{subsec22}
+
+\begin{defn}\label{defn23}
+Dizemos que uma função é \textbf{par} \index{Função(ões)!par} \index{Par|see{Função(ões)!par}} se
+
+\[
+f(x) = f( { - x} ),\forall x \in f
+\]
+
+\end{defn}
+
+\begin{defn}\label{defn24}
+Dizemos que uma função é \textbf{ímpar} \index{Função(ões)!impar} \index{Impar|see{Função(ões)!impar}} se
+
+\[
+f( { - x} ) =  - f(x),\forall x \in f
+\]
+
+\end{defn}
+
+\textbf{Obs}: Se uma função não for par não significa que ela é ímpar, ou seja, pode ter função que não é par e nem ímpar.
+
+\subsection*{Simetrias}
+\label{subsec23}
+\index{Simetria(s)}
+
+Se uma função $f$ for \textit{par}, então o seu gráfico será \textit{simétrico} em relação ao eixo $y$ (veja Fig. \ref{figPar}). Isso significa que se fizermos o gráfico de $f$ para $x \mai 0$, então para obter o gráfico inteiro, basta refletir o que temos em torno do eixo $y$.
+
+\figGE{figPar}{Uma função par.}
+
+
+
+Se $f$ for \textit{ímpar}, então o seu gráfico será \textit{simétrico} em relação à origem, (veja Fig. \ref{figImpar}). Se tivermos o gráfico de $f$ para $x \mai 0$, poderemos obter o restante do gráfico girando $180^\circ$ em torno da origem.
+
+\figGE{figImpar}{Uma função ímpar.}
+
+
+
+
+\subfigGEc{figPar01a}{$f(x)=x^5-2x,f$ é ímpar.}
+        {figPar01b}{$g(x)=1-x^4,f$ é par.}
+        {figPar01c}{$h(x)=2x-x^2,h$ não é par e nem ímpar.}
+        {figPar01}{}
+
+\begin{ex}\exN{ex70}\label{ex70}
+Esboce o gráfico de $f(x)=\dfrac{1}{x^2}$.
+\end{ex}
+
+\begin{sol}
+O domínio de $f$ é $D_f  = \left\{ {x \in \R:x \ne 0} \right\}$.
+
+$f$ é uma função par, de fato,
+
+\[
+f( - x_0 ) = \frac{1}
+{{( - x_0 )^2 }} = \frac{1}
+{{x_0^2 }} = f(x_0 )
+\]
+
+então, a Fig. \ref{figGraf24} mostra que o gráfico de $f$ possui uma simetria em relação ao eixo $y$.
+
+\figGE{figGraf24}{}
+
+
+
+\end{sol}
+
+
+
+\begin{ex}\exN{ex71}\label{ex71}
+Mostre que $f(x)=x^3$ é uma função ímpar.
+\end{ex}
+
+\begin{sol}
+Uma forma equivalente a da definição \ref{defn24} é
+
+\[
+ - f( - x) = f(x),\forall x \in f
+\]
+
+então, vamos mostrar que isto é verdade para $f(x)=x^3$.
+
+\[
+ - f( - x_0 ) =  - ( - x_0 )^3  =  - ( - x_0^3 ) = x_0^3  = f(x_0 )
+\]
+
+Portanto, $f(x)=x^3$ é uma função ímpar.
+\end{sol}
+
+\begin{ex}\exN{ex72}\label{ex72}
+Mostre uma função real que seja par e ímpar ao mesmo tempo.
+\end{ex}
+
+\begin{sol}
+Seja $F_p$ o conjunto das funções pares e $F_i$ o conjunto das funções ímpares.
+
+Para que uma função $f$ seja par e ímpar ao mesmo tempo devemos ter $f \in F_p \cap F_i$.
+
+Se $f \in F_p$, então $f(x) = f(-x),\forall x \in \R$.
+
+Se $f \in F_i$, então $f(x) = - f(-x),\forall x \in \R$.
+
+Logo, $f(x) + f(x) = f(-x) - f(-x)$, isto implica que $2 f(x) = 0$.
+
+Como $f(x) \in \R$, temos $f(x) = 0,\forall x \in \R$.
+
+Portanto, $F_p \cap F_i = \{ 0 \}$. Ou seja, a função que é par e ímpar ao mesmo tempo é a \textit{função nula}. \index{Função(ões)!nula}
+\end{sol}
+
+\subsection*{Interceptos}
+\label{subsec24}
+\index{Intercepto(s)}
+
+Os \textit{interceptos} $x$ de um gráfico são as coordenadas $(x,0)$ dos pontos onde ele intercepta o eixo das \textit{abcissas}, ou seja, o eixo $x$. Esses pontos são encontrados fazendo-se $y=0$ na equação da função.
+
+Os \textit{interceptos} $y$ de um gráfico são as coordenadas $(0,y)$ dos pontos onde ele intercepta o eixo das \textit{ordenadas}, ou seja, o eixo $y$. Esses pontos são encontrados fazendo-se $x=0$ na equação da função, ou seja, $f(0) = y$.
+
+
+\begin{ex}\exN{ex73}\label{ex73}
+Encontre os interceptos $x$ e $y$ de $f(x)=x^2-x-2$.
+\end{ex}
+
+\begin{sol}
+Fazendo $x=0$, temos
+
+\[
+\begin{gathered}
+  f(0) = y \hfill \\
+  y = 0^2  - 0 - 2 \hfill \\
+  y = - 2 \hfill \\
+\end{gathered}
+\]
+
+Fazendo $y=0$, temos (Fig. \ref{figGraf11})
+
+\[
+\begin{gathered}
+  x^2  - x - 2 = 0 \hfill \\
+  (x + 1)(x - 2) = 0 \hfill \\
+  x + 1 = 0{\text{ ou }}x - 2 = 0 \hfill \\
+  \boxed{x =  - 1}{\text{ ou }}\boxed{x = 2} \hfill \\
+\end{gathered}
+\]
+
+\figGE{figGraf11}{Interceptos $x$ e $y$.}
+
+
+
+\end{sol}
+
+\newpage
+
+\subsection*{Assíntotas}
+\label{subsec25}
+\index{Assíntota(s)}
+
+Numa linguagem mais simples\footnote{Para uma definição mais precisa devemos estudar a noção de limite.} uma \textbf{assíntota vertical} é uma reta paralela ao eixo $y$ onde algum valor de $x$ não está definido para a função $y=f(x)$, ou seja, se $y=f(x)$ não estiver definido em $a$, então a reta $x=a$ é a assíntota vertical. Além disso, é comum que o gráfico de $f$ se aproxime da assíntota, mas não ``encoste'' na mesma, muito menos a intercepte.
+
+E uma \textbf{assíntota horizontal} é uma reta $y=a$ onde o gráfico de $f$ se aproxima sem ``encostar'' nesta reta.
+
+\begin{ex}\exN{ex74}\label{ex74}
+Seja $f(x)=\dfrac{1}{x}$. As assíntotas são (Fig. \ref{figGraf21})
+
+\figGE{figGraf21}{Assíntotas.}
+
+Assíntota vertical: $x=0$.
+
+Assíntota horizontal: $y=0$.
+\end{ex}
+
+
+
+\section{Função Composta}
+\label{sec_Função Composta}
+
+
+\begin{defn}\label{defn25}
+Sejam $f$ e $g$ duas funções tais que $\operatorname{Im} f \subset D_g$. A função dada por
+
+\[
+y = ( {g \circ f} )(x) = g( {f(x)} ),x \in D_f
+\]
+
+denomina-se \textbf{função composta} \index{Função(ões)!composta} de $g$ e $f$. Lembre-se que $g \circ f$ é uma notação para função composta.
+\end{defn}
+
+\figGE{figComposta}{}
+
+
+Observe que $g \circ f$ tem o mesmo domínio que $f$.
+
+A partir da definição podemos concluir que $f \circ g$ é dada por $f( {g(x)} ),x \in D_g$.
+
+
+\newpage
+
+\begin{ex}\exN{ex75}\label{ex75}
+Dadas as funções $f(x)=x^2$ e $g(x)=2x-5$, determine a $(f \circ g)(x)$ e $(g \circ f)(x)$.
+\end{ex}
+
+\begin{sol}
+Temos:
+
+\begin{eqnarray*}
+  ( {f \circ g} )(x) &=& f( {g(x)} ) \hfill \\
+   &=& f( {2x - 5} ) \hfill \\
+  ( {f \circ g} )(x) &=& ( {2x - 5} )^2  \hfill \\
+\end{eqnarray*}
+
+\begin{eqnarray*}
+  ( {g \circ f} )(x) &=& g( {f(x)} ) \hfill \\
+   &=& g( {x^2 } ) \hfill \\
+  ( {g \circ f} )(x) &=& 2x^2  - 5 \hfill \\
+\end{eqnarray*}
+
+\end{sol}
+
+
+
+
+\section{Exercícios Propostos}
+\label{sec_ExProp04}
+
+\begin{exerc}\label{exerc11}
+Determine a composta $h(x) = g\left( {f(x)} \right)$.
+
+\begin{enumerate}[a)]
+  \item $g(x) = 3x + 1$ e $f(x) = x + 2$
+  \item $g(x) = \sqrt x$ e $f(x) = 2 + x^2$
+  \item $g(x) = \dfrac{{x + 1}}{{x - 2}}$ e $f(x) = x^2  + 3$
+  \item $g(x) = \sqrt x$ e $f(x) = x^2  - x$, $x \mei 0$ ou $x \mai 1$
+\end{enumerate}
+\end{exerc}
+
+
+\newpage
+
+
+\section{Função Máximo Inteiro}
+\label{sec_Função Máximo Inteiro}
+
+\begin{defn}\label{defn26}
+Uma função $f$ de $\R$ em $\R$ recebe o nome de \textit{função máximo inteiro} \index{Função(ões)!máximo inteiro} quando associa a cada elemento $x \in \R$ o elemento $[x]$, que é o maior inteiro que não supera $x$.\footnote{Em programas \verb"CAS" é comum encontrar o comando \verb"floor(x)" para a função máximo inteiro.}
+
+\[
+f(x) = [x]
+\]
+
+\end{defn}
+
+Note que $D(f) = \R$ e $\im (f) = \Z$.
+
+Assim, por exemplo:
+
+$[3,9]=3$
+
+$[-0,7]=1$
+
+$[4]=4$
+
+$[-2,9]=-3$
+
+Para construirmos o gráfico, notemos que:
+
+\[
+\begin{gathered}
+   \vdots  \hfill \\
+   - 3 \mei x <  - 2 \Rightarrow y = [x] =  - 3 \hfill \\
+   - 2 \mei x <  - 1 \Rightarrow y = [x] =  - 2 \hfill \\
+   - 1 \mei x < 0 \Rightarrow y = [x] =  - 1 \hfill \\
+  0 \mei x < 1 \Rightarrow y = [x] = 0 \hfill \\
+  1 \mei x < 2 \Rightarrow y = [x] = 1 \hfill \\
+  2 \mei x < 3 \Rightarrow y = [x] = 2 \hfill \\
+  3 \mei x < 4 \Rightarrow y = [x] = 3 \hfill \\
+   \vdots  \hfill \\
+\end{gathered}
+\]
+
+\figGE{figMaximoInteiro}{Máximo inteiro.}

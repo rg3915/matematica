@@ -1,0 +1,29 @@
+%\documentclass[10pt]{article}
+%\usepackage[utf8]{inputenc}
+%\usepackage{pstricks,pstricks-add,pst-math,pst-xkey,pst-node,pst-eps}
+%\pagestyle{empty}
+%\begin{document}
+%\begin{TeXtoEPS}
+\psset{xunit=1.0cm,yunit=1.0cm,algebraic,dotstyle=*,dotsize=3pt 0,linewidth=0.8pt,arrowsize=3pt 2,arrowinset=0.25}
+%Requer o pacote pst-node.
+\begin{pspicture*}(-0.5,-0.5)(4,2.5)
+\psset{arrows=->, nodesep=4pt}
+\rput(0,2){\rnode{A}{$a^2$}}
+\rput(1,2){\rnode{B}{$\blue{-2}$$\red{ab}$}}
+\rput(2,2){\rnode{C}{$+b^2=$}}
+\rput(3.2,2){\rnode{D}{$(a-b)^2$}}
+\rput(0,1){\rnode{E}{$\sqrt{a^2}$}}
+\rput(2,1){\rnode{F}{$\sqrt{b^2}$}}
+\rput(0,0){\circlenode{G}{\red{$a$}}}
+\rput(1,0){\rnode{H}{$\blue{-2}$$\red{ab}$}}
+\rput(2,0){\circlenode{I}{\red{$b$}}}
+\ncline{A}{E}
+\ncline{E}{G}
+\ncline{G}{H}
+\ncline{I}{H}
+\ncline{H}{B}
+\ncline{C}{F}
+\ncline{F}{I}
+\end{pspicture*}
+%\end{TeXtoEPS}
+%\end{document} 

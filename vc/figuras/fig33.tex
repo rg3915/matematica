@@ -1,0 +1,34 @@
+%\documentclass[10pt]{article}
+%\usepackage[utf8]{inputenc}
+%\usepackage{pgf,tikz}
+%\usetikzlibrary{arrows,calc}
+%\usepackage[active,tightpage]{preview}
+%\PreviewEnvironment{tikzpicture}
+%\setlength\PreviewBorder{5pt}%
+%\begin{document}
+\tikzset{%
+  >=stealth',inner sep=0pt,outer sep=2pt,
+  marca/.style={outer sep=0pt,minimum size=3pt,fill=blue,circle}
+}
+\begin{tikzpicture}
+%%Eixos
+\draw[->] (-0.5,0) -- (4,0);
+\draw[->] (0,-0.5) -- (0,4);
+%%Coordenadas
+\coordinate[marca] (A) at (0.75,0.7);
+\coordinate (B) at (2.12,1.66);
+\coordinate[marca] (C) at (2.46,3.42);
+\coordinate (D) at (1.18,2.34);
+%%Curvas
+\draw (A) to[out=0,in=225] (B);
+\draw[<-] (B) to[out=45,in=270] (C);
+\draw[->] (C) to[out=180,in=45] (D);
+\draw (D) to[out=225,in=90] (A);
+%%Texto
+\tiny
+\draw (A) node[below] {$B$};
+\draw (B) node[right] {$C_2$};
+\draw (C) node[above] {$\gamma (a) = \gamma (b)$};
+\draw (D) node[left] {$C_1$};
+\end{tikzpicture}
+%\end{document} 

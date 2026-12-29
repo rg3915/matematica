@@ -1,0 +1,23 @@
+%\documentclass{article}
+%\usepackage{pgf,tikz}
+%\usetikzlibrary{arrows,automata}
+%\usepackage[latin1]{inputenc}
+%\usepackage{verbatim}
+%
+%\begin{document}
+
+\begin{tikzpicture}[shorten >=1pt,auto,node distance=1.5cm]
+  \tikzstyle{every state}=[draw=none]
+
+  \node[state] (A)              {$\R$};
+  \node[state] (B) [below of=A] {$\Q[\sqrt 2]$};
+  \node[state] (C) [below of=B] {$\Q$};
+
+  \path (A) edge (B)
+        (B) edge (C)
+        (C) edge [bend left] node {$\infty$} (A)
+        (A) edge [bend left] node {$\infty$} (B)
+        (B) edge [bend left] node {$2$} (C);
+\end{tikzpicture}
+
+%\end{document} 

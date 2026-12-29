@@ -1,0 +1,25 @@
+%\documentclass{article}
+%\usepackage{pst-solides3d,pst-eps}
+%\pagestyle{empty}
+%\begin{document}
+%\begin{TeXtoEPS}
+%Catenoide
+\begin{pspicture*}(-3,-3)(3,3)
+\psset{unit=0.5}
+\psset{algebraic,viewpoint=50 35 20 rtp2xyz,Decran=50}
+\psset{ngrid=.25 .25,linewidth=0.5\pslinewidth}
+%Parametric Surface
+\defFunction{Catenoide}(u,v)
+%    {2*cosh(u)*sin(v)}
+%    {2*cosh(u)*cos(v)}
+    {(e^(0.5*u)+e^(-0.5*u))*sin(v)}
+    {(e^(0.5*u)+e^(-0.5*u))*cos(v)}
+    {u}
+\psSolid[object=surfaceparametree,
+    base=pi neg pi pi neg pi,hue=0 .3,incolor=yellow,
+    linewidth=0.1\pslinewidth,
+    function=Catenoide]
+\axesIIID(3,3,2)(8,5,5)
+\end{pspicture*}
+%\end{TeXtoEPS}
+%\end{document} 

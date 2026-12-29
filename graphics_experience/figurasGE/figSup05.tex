@@ -1,0 +1,15 @@
+%\documentclass{article}
+%\usepackage{pst-solides3d,pst-eps}
+%\pagestyle{empty}
+%\begin{document}
+%\begin{TeXtoEPS}
+\psset{unit=0.5}
+\psset{viewpoint=50 40 40 rtp2xyz,Decran=30}
+\begin{pspicture*}(-4,-2)(4,6.5)
+\psSurface[algebraic,ngrid=.25 .25,hue=0 0.5,
+    linewidth=0.1\pslinewidth](-4,-4)(4,4){%
+    abs(x)+abs(y)}
+\axesIIID(0,0,4)(4,4,11)
+\end{pspicture*}
+%\end{TeXtoEPS}
+%\end{document} 

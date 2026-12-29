@@ -1,0 +1,831 @@
+\chapter{Funções}
+\label{chap_Funções}
+
+\section{Funções Reais}
+\label{sec_Funções Reais}
+\index{Função(ões)!reais}
+
+\begin{defn}\label{defn18}\cite{iezzi}
+Dados dois conjuntos $A$ e $B$, não vazios, uma relação $f$ de $A$ em $B$ recebe o nome de \textit{\textbf{função} definida em $A$ com imagens em $B$} se, e somente se, para todo $x \in A$ existe \textbf{um único} $y \in B$ tal que $(x,y) \in f$.
+
+Em notações matemáticas, temos
+
+\begin{center}
+    $f$ é função de $A$ em $B$ $\Leftrightarrow ( {\forall x \in A,\exists !y \in B/( {x,y} ) \in f} )$
+\end{center}
+
+A partir da definição podemos dizer ainda que $y=f(x)$ é uma sentença aberta que expressa a lei de correspondência ou lei de formação da função. Então,
+
+\[
+f = \left\{ {( {x,y} )/x \in A,y \in B{\textrm{ e }}y = f(x)} \right\}
+\]
+
+Podemos ainda escrever o par ordenado de $f$ como, $(x,f(x)) \in f$.
+\end{defn}
+
+\textbf{Notação das funções}
+
+Para indicarmos uma função $f$, definida em $A$ com imagens em $B$ segundo a lei de formação $y=f(x)$, usaremos uma das seguintes notações:
+
+\begin{multicols}{2}
+\myfunc{f}{A}{B}{x}{f(x)}
+
+ou $f:A \to B$ tal que $y=f(x)$
+\end{multicols}
+
+\begin{defn}[Domínio]\label{defn19}
+Chamamos de \textit{domínio} \index{Domínio} o conjunto $D$ dos elementos $x \in A$ para os quais existe $y \in B$ tal que $(x,y) \in f$. Como, pela definição de função, todo elemento de $A$ tem essa propriedade, temos nas funções:
+
+\begin{center}
+\textbf{domínio = conjunto de partida}
+\end{center}
+
+isto é,
+
+\[
+D=A
+\]
+
+\end{defn}
+
+\begin{defn}[Imagem]\label{defn20}
+Chamamos de \textit{imagem} \index{Imagem} o conjunto \textit{Im} dos elementos $y \in B$ para os quais existe $x \in A$ tal que $(x,y) \in f$; portanto:
+
+\begin{center}
+\textbf{imagem é subconjunto do contradomínio}
+\end{center}
+
+isto é, $\operatorname{Im}  \subset B$.
+
+%LIVRO - IEZZI
+%figura pg 88 - iezzi
+
+\end{defn}
+
+\figGE{figDiagram01}{}
+
+
+
+Notemos, que, feita a representação cartesiana da função $f$, temos:
+
+\textit{Domínio}
+
+$(D)$ é o conjunto das abscissas dos pontos tais que as retas \textit{verticais} conduzidas por esses pontos interceptam o gráfico de $f$, isto é, é o conjunto formado por todas as abscissas dos pontos do gráfico de $f$.
+
+\newpage
+
+\textit{Imagem}
+
+$(Im)$ é o conjunto das ordenadas dos pontos tais que as retas \textit{horizontais} conduzidas por esses pontos interceptam o gráfico de $f$, isto é, é o conjunto formado por todas as ordenadas dos pontos do gráfico de $f$.
+
+
+
+\subfigGE{figIm01}{Domínio de $f$.}
+        {figIm03}{Imagem de $f$.}
+        {figIm}{Domínio e imagem.}
+
+
+\[
+D = \left\{ {x \in \R: - 2 \mei x \mei 2} \right\}
+\]
+
+\[
+\operatorname{Im}  = \left\{ {y \in \R: - 1 \mei y \mei 1} \right\}
+\]
+
+
+\begin{ex}\exN{ex40}\label{ex40}
+Seja a função
+
+\myfunc{f}{A}{B}{x}{f(x)}
+
+%\figGE{figDiagram02}{}
+
+\mpageGE{figDiagram02}{}
+        {figIm02}{Gráfico de $f$.}
+
+
+A Fig. \ref{figDiagram02} mostra um diagrama que representa a função $f:A \to B$.
+\end{ex}
+
+\begin{defn}[Gráfico]\label{defn21}
+Seja $f:A \to B$ uma função. O conjunto
+
+\[
+G_f  = \left\{ {( {x,f(x)} )/x \in A} \right\}
+\]
+
+denomina-se \textbf{gráfico} \index{Gráfico} de $f$; assim, o gráfico de $f$ é um subconjunto do conjunto de todos os pares ordenados $(x,y)$ de números reais. Veja Fig. \ref{figIm02}.
+\end{defn}
+
+%\figGE{figIm02}{Gráfico de $f$.}
+
+\
+
+\textbf{Nota}: Uma função $f:A \to B$ só está \textit{bem definida} se estiver definida em todo seu domínio, ou seja, $f:A \to B$ só é válida se para todo $x \in A$ tivermos $f(x) = y$.
+
+\
+
+\textbf{Obs}: A menos que se faça menção em contrário, estudaremos funções de variáveis reais, ou seja, $f:\R \to \R$.
+
+\newpage
+
+\begin{ex}\exN{ex41}\label{ex41}
+Seja $f(x) = \dfrac{1}{x}$ uma função real. Esta função está bem definida? Determine seu domínio.
+\end{ex}
+
+\begin{sol}
+Não está bem definida, pois não existe divisão por zero. Logo,
+
+\[
+D(f) = \left\{ {x \in \R:x \ne 0} \right\}.
+\]
+
+então, definimos $f:\R^{*} \to \R$.
+\end{sol}
+
+\begin{ex}\exN{ex42}\label{ex42}
+Seja $f(x) = \sqrt x$ uma função real. Determine seu domínio.
+\end{ex}
+
+\begin{sol}
+Pela definição de raiz quadrada devemos ter $x \mai 0$, portanto,
+
+\[
+D(f) = \left\{ {x \in \R:x \mai 0} \right\}.
+\]
+
+\end{sol}
+
+\begin{ex}\exN{ex43}\label{ex43}
+Seja $f(x) = \dfrac{1}{\sqrt x}$. Determine seu domínio.
+\end{ex}
+
+\begin{sol}
+Na raiz quadrada devemos ter $x \mai 0$, mas como o denominador não pode ser zero o domínio de $f$ é
+
+\[
+D(f) = \left\{ {x \in \R:x > 0} \right\}.
+\]
+
+\end{sol}
+
+
+\section{Funções Elementares}
+\label{sec_Funções Elementares}
+
+\subsection*{Função constante}
+\label{subsec16}
+
+Uma função $y=f(x),x \in A$, dada por $f(x)=k,k$ constante, denomina-se \textbf{função constante} \index{Função(ões)!constante}.
+
+
+\begin{ex}\exN{ex44}\label{ex44}
+Seja $f:\R \to \R$ tal que $f(x)=3$. (Fig. \ref{figConstante01})
+
+%\figGE{figConstante01}{}
+
+\end{ex}
+
+\mpageGE{figConstante01}{}
+        {figConstante02}{}
+
+\begin{ex}\exN{ex45}\label{ex45}
+Seja $f:\R \to \R$ tal que $f(x)=-2$. (Fig. \ref{figConstante02})
+
+%\figGE{figConstante02}{}
+
+\end{ex}
+
+
+
+\subsection*{Função linear}
+\label{subsec17}
+
+Uma função $f:\R \to \R$ dada por $f(x)=ax,a$ constante, denomina-se \textbf{função linear} \index{Função(ões)!linear}; seu gráfico é a reta que passa pelos pontos $(0,0)$ e $(1,a)$.
+
+
+\begin{ex}\exN{ex46}\label{ex46}
+Seja $f:\R \to \R$ tal que $f(x) = x$, denomina-se \textbf{função identidade} \index{Função(ões)!identidade}. Esta é uma das funções mais importantes pois ela está em muitas propriedades que veremos mais adiante.
+
+A maneira mais simples de esboçar o gráfico de uma função é marcando alguns pontos no plano cartesiano. Como o gráfico de uma função linear é uma reta, basta que tomemos dois pontos (Fig. \ref{figIdent}).
+
+\[
+\begin{array}{c|c}
+   x & y  \\
+\hline
+   0 & 0  \\
+   1 & 1  \\
+ \end{array}
+\]
+
+\figGE{figIdent}{Gráfico da função identidade.}
+
+
+
+\end{ex}
+
+
+\begin{ex}\exN{ex47}\label{ex47}
+Sejam
+
+\begin{minipage}[t]{0.45\textwidth}
+  \myfunc{f}{\R}{\R}{x}{f(x)=2x}
+\end{minipage}
+\begin{minipage}[t]{0.45\textwidth}
+  \myfunc{g}{\R}{\R}{x}{g(x)=-2x}
+\end{minipage}
+
+As tabelas a seguir mostram os pontos dos gráficos de $f$ e $g$, respectivamente.
+
+\begin{minipage}[t]{0.45\textwidth}
+\[
+\begin{array}{c|c}
+   x & {y = 2x}  \\
+\hline
+   0 & 0  \\
+   1 & 2  \\
+ \end{array}
+\]
+\end{minipage}
+\begin{minipage}[t]{0.45\textwidth}
+\[
+\begin{array}{c|c}
+   x & {y = -2x}  \\
+\hline
+   0 & 0  \\
+   1 & -2  \\
+ \end{array}
+\]
+\end{minipage}
+
+As figuras \ref{figAfim01} e \ref{figAfim02} mostram os gráficos das respectivas funções.
+
+
+
+\mpageGE{figAfim01}{}
+        {figAfim02}{}
+
+\end{ex}
+
+\newpage
+
+Numa função linear $f(x)=ax$, a constante $a$ é chamada de \textit{coeficiente angular} \index{Coeficiente angular} o qual determina a inclinação da reta. Então se $a>0$ teremos o gráfico da Fig. \ref{figAfim03} e se $a<0$ teremos o gráfico da Fig. \ref{figAfim04}.
+
+
+
+
+\mpageGE{figAfim03}{$a>0$}
+        {figAfim04}{$a<0$}
+
+
+
+\subsection*{Função afim}
+\label{subsec18}
+
+Uma função $f:\R \to \R$ dada por $y=ax+b$, $a$ e $b$ constantes e $a \ne 0$, denomina-se \textbf{função afim} \index{Função(ões)!afim}. Seu gráfico é a reta que passa pelo ponto $(0,b)$ e é paralela à reta $y=ax.$
+
+
+\begin{ex}\exN{ex48}\label{ex48}
+Seja $f: \R \to \R$ tal que $f(x)=\dfrac{1}{2}x+2$.
+
+Calculando alguns pontos, temos
+
+\[
+\begin{array}{c|l}
+   x & {y = \frac{1}{2}x + 2}  \\
+\hline
+   0 & 2  \\
+   2 & 3  \\
+ \end{array}
+\]
+
+O gráfico encontra-se na Fig. \ref{figAfim05}.
+
+%\figGE{figAfim05}{}
+
+
+
+\end{ex}
+
+\mpageGE{figAfim05}{}
+        {figAfim06}{}
+
+\begin{ex}\exN{ex49}\label{ex49}
+Seja $f: \R \to \R$ tal que $f(x)=-2x-3$.
+
+Alguns pontos são
+
+\[
+\begin{array}{c|l}
+   x & {y = - 2x - 3}  \\
+\hline
+   0 & -3  \\
+   1 & -5  \\
+   -1 & -1  \\
+ \end{array}
+\]
+
+O gráfico encontra-se na Fig. \ref{figAfim06}.
+
+%\figGE{figAfim06}{}
+
+
+\end{ex}
+
+Numa função afim $f(x) = ax + b$, a constante $a$ é chamada de \textbf{coeficiente angular} \index{Coeficiente angular} o qual determina a inclinação da reta e a constante $b$ é chamada de \textbf{coeficiente linear} \index{Coeficiente linear} o qual determina onde o gráfico intercepta o eixo $y$. Note que a constante $b$ independe do valor de $x$, por isso ela também é chamada de \textbf{termo independente} e observe ainda que ao variar a constante $b$ o gráfico se \textbf{desloca verticalmente} paralelo ao eixo $y$ (Fig. \ref{figAfim07}).
+
+\figGE{figAfim07}{A constante $b$ movimenta o gráfico na direção vertical.}
+
+
+
+
+
+
+
+\subsection*{Função polinomial}
+\label{subsec19}
+
+Uma função $f:\R \to \R$ dada por \hspace{1cm} $f(x) = a_n x^n  + a_{n - 1} x^{n - 1}  + ... + a_1 x + a_0$
+
+%temporario, quando tiver mais espaço na folha deixar separado.
+%\[
+%f(x) = a_n x^n  + a_{n - 1} x^{n - 1}  + ... + a_1 x + a_0
+%\]
+
+onde $a_n  \ne 0,a_1 ,...,a_n$ são números reais fixos (são os coeficientes de $x_i$), denomina-se \textbf{função polinomial de grau $n(n \in \mathbb{N})$}. \index{Função(ões)!polinomial}
+
+
+
+\begin{ex}\exN{ex50}\label{ex50}
+Seja $f:\R \to \R$ tal que  $f(x)=x^2$, tal função denomina-se \textbf{função quadrática} \index{Função(ões)!quadrática} ou \textbf{função polinomial do $2^\circ$ grau} \index{Função(ões)!polinomial do $2^\circ$ grau} e seu gráfico encontra-se na Fig. \ref{figGraf01}.
+
+%\[
+%\begin{array}{r|l}
+%   x & {y = x^2 }  \\
+%   \hline
+%   { - 2} & 4  \\
+%   { - 1} & 1  \\
+%   0 & 0  \\
+%   1 & 1  \\
+%   2 & 4  \\
+% \end{array}
+%\]
+%
+%\figGE{figGraf01}{Gráfico da função quadrática.}
+
+\begin{figure}[!htb]
+  \begin{minipage}[b][][t]{0.45\textwidth}
+\[
+\begin{array}{r|l}
+   x & {y = x^2 }  \\
+   \hline
+   { - 2} & 4  \\
+   { - 1} & 1  \\
+   0 & 0  \\
+   1 & 1  \\
+   2 & 4  \\
+ \end{array}
+\]
+  \end{minipage}
+  \begin{minipage}[b]{0.45\textwidth}
+  \centering
+  \VText{\input{figurasGE/figGraf01}}{figGraf01}
+  \caption{Gráfico da função quadrática.}\label{figGraf01}
+  \end{minipage}
+\end{figure}
+
+%\figGE{figGraf01}{Gráfico da função quadrática.}
+
+\end{ex}
+
+Em geral uma \textbf{função quadrática} é dada por
+
+\[
+\boxed{%
+f(x) = ax^2  + bx + c
+}
+\]
+
+com $a \ne 0$ e $b \ne 0$. E seu gráfico é uma \textit{parábola} \index{Parábola}.
+
+\begin{ex}\exN{ex51}\label{ex51}
+Seja $f:\R \to \R$ tal que  $f(x)=x^3$. Seu gráfico é dado por (Fig. \ref{figGraf02}).
+
+\begin{figure}[!htb]
+  \begin{minipage}[b][][t]{0.45\textwidth}
+  \[
+\begin{array}{r|l}
+   x & {y = x^3 }  \\
+\hline
+   { - 2} & { - 8}  \\
+   { - 1} & { - 1}  \\
+   0 & 0  \\
+   1 & 1  \\
+   2 & 8  \\
+ \end{array}
+\]
+  \end{minipage}
+  \begin{minipage}[b]{0.45\textwidth}
+  \centering
+  \VText{\input{figurasGE/figGraf02}}{figGraf02}
+  \caption{Função cúbica.}\label{figGraf02}
+  \end{minipage}
+\end{figure}
+
+
+\end{ex}
+
+Vamos comparar os gráficos das funções $f(x)=x^2$ e $g(x)=x^3$. Fazendo $f(x)=g(x)$, temos
+
+\[
+\begin{gathered}
+  x^2  = x^3  \hfill \\
+  x^3  - x^2  = 0 \hfill \\
+  x^2 \left( {x - 1} \right) = 0 \hfill \\
+  \boxed{x = 0}{\text{ ou }}x - 1 = 0 \Rightarrow \boxed{x = 1} \hfill \\
+\end{gathered}
+\]
+
+
+
+Fazendo um estudo de sinais, temos (Fig. \ref{figGraf03})
+
+\figGE{figGraf03}{}
+
+
+
+Então
+
+\[
+\begin{gathered}
+  x^2 \left( {x - 1} \right) < 0 \hfill \\
+  x^3  - x^2  < 0 \hfill \\
+   \Rightarrow x^3  < x^2  \hfill \\
+\end{gathered}
+\]
+
+quando $x<1$, conforme a Fig. \ref{figGraf04}.
+
+\figGE{figGraf04}{}
+
+
+
+
+Agora, vamos comparar $f(x)=x^2$ com $g(x)=x^4$.
+
+Fazendo $f(x)=g(x)$, temos
+
+\[
+\begin{gathered}
+  x^2  = x^4  \hfill \\
+  x^4  - x^2  = 0 \hfill \\
+  x^2 (x^2  - 1) = 0 \hfill \\
+  x = 0{\text{ ou }}x =  \pm 1 \hfill \\
+\end{gathered}
+\]
+
+A partir da Fig. \ref{figGraf05}, fazemos um estudo dos sinais
+
+\figGE{figGraf05}{}
+
+
+
+então
+
+\[
+\begin{gathered}
+  x^2 (x^2  - 1) \mei 0 \hfill \\
+   \Rightarrow x^4  - x^2  \mei 0 \hfill \\
+\end{gathered}
+\]
+
+implica que $x^4  \mei x^2$ entre $-1 \mei x \mei 1$.
+
+Então, o gráfico de $f(x)$ e $g(x)$ estão na Fig. \ref{figGraf06}.
+
+\figGE{figGraf06}{$x^4  \mei x^2,-1 \mei x \mei 1$.}
+
+
+\newpage
+
+
+A forma geral do gráfico de $f(x)=x^n$ (também chamada de \textbf{função potência}) \index{Função(ões)!potência} depende de $n$ par ou ímpar. Se $n$ for par, então $f(x)=x^n$ será uma \textit{função par} (veremos isso mais adiante) e seu gráfico é similar ao da parábola $y=x^2$. Se $n$ for ímpar, então $f(x)=x^n$ será uma \textit{função ímpar} e seu gráfico é similar ao de $y=x^3$ (Fig. \ref{figGraf07e08}).
+
+\subfigGE{figGraf07}{$n$ ímpar.}
+        {figGraf08}{$n$ par.}
+        {figGraf07e08}{Famílias de funções potências.}
+
+
+
+
+
+
+
+\subsection*{Função racional}
+\label{subsec20}
+
+Uma \textbf{função racional} \index{Função(ões)!racional} $f$ é uma função dada por
+
+\[
+f(x) = \frac{{p(x)}}{{q(x)}}
+\]
+
+onde $p$ e $q$ são duas funções polinomiais; o domínio de $f$ é o conjunto $\left\{ {x \in \R/q(x) \ne 0} \right\}$.
+
+\textbf{Observação:} Sejam $H$ um conjunto de pares ordenados e $A = \left\{ {x \in \R/\exists y \in \R,( {x,y} ) \in H} \right\}$. Então $H$ é gráfico de função se, e somente se, para cada $x$ em $A$, existe um único $y$, com $(x,y) \in H$.
+
+
+\subfigGE{figGraf00a}{É gráfico de função.}
+        {figGraf00b}{Não é gráfico de função.}
+        {figGraf00}{}
+
+
+\begin{ex}\exN{ex52}\label{ex52}
+Seja $f(x)=\dfrac{1}{x}$. Determine o domínio e esboce o gráfico de $f(x)$.
+\end{ex}
+
+\begin{sol}
+O domínio de $f(x)$ é $D_f  = \left\{ {x \in \R:x \ne 0} \right\}$ ou $D_f  = \R^*$ e seu gráfico está na Fig. \ref{figGraf12}.
+
+\begin{figure}[!htb]
+  \begin{minipage}[b][][t]{0.45\textwidth}
+\[
+\begin{array}{c|c}
+   x & {y = \frac{1}{x}}  \\
+\hline
+   { - 2} & { - {\raise0.5ex\hbox{$\scriptstyle 1$}
+\kern-0.1em/\kern-0.15em
+\lower0.25ex\hbox{$\scriptstyle 2$}}}  \\
+   { - 1} & { - 1}  \\
+   { - {\raise0.5ex\hbox{$\scriptstyle 1$}
+\kern-0.1em/\kern-0.15em
+\lower0.25ex\hbox{$\scriptstyle 2$}}} & { - 2}  \\
+   { - {\raise0.5ex\hbox{$\scriptstyle 1$}
+\kern-0.1em/\kern-0.15em
+\lower0.25ex\hbox{$\scriptstyle 4$}}} & { - 4}  \\
+   0 & \nexists   \\
+   {{\raise0.5ex\hbox{$\scriptstyle 1$}
+\kern-0.1em/\kern-0.15em
+\lower0.25ex\hbox{$\scriptstyle 4$}}} & 4  \\
+   {{\raise0.5ex\hbox{$\scriptstyle 1$}
+\kern-0.1em/\kern-0.15em
+\lower0.25ex\hbox{$\scriptstyle 2$}}} & 2  \\
+   1 & 1  \\
+   2 & {{\raise0.5ex\hbox{$\scriptstyle 1$}
+\kern-0.1em/\kern-0.15em
+\lower0.25ex\hbox{$\scriptstyle 2$}}}  \\
+ \end{array}
+\]
+\end{minipage}
+  \begin{minipage}[b]{0.45\textwidth}
+  \centering
+  \VText{\input{figurasGE/figGraf12}}{figGraf12}
+  \caption{O gráfico de $f(x)=\frac{1}{x}$ é chamada de hipérbole equilátera. \index{Hipérbole!equilátera}}
+  \label{figGraf12}
+  \end{minipage}
+\end{figure}
+
+
+%\figGE{figGraf12}{O gráfico de $f(x)=\frac{1}{x}$ é chamada de hipérbole equilátera. \index{Hipérbole!equilátera}}
+
+
+\textbf{Obs}: Note que quando $x$ tende a $0$, o valor $y$ tende a infinito e quando $x$ tende a infinito, $y$ tende a $0$.
+\end{sol}
+
+\newpage
+
+
+\begin{ex}\exN{ex53}\label{ex53}
+Qual o gráfico de $f(x)=-x^{-1}$?
+\end{ex}
+
+\begin{sol}
+\[
+f(x) =  - x^{ - 1}  =  - \frac{1}{x}
+\]
+
+Então, primeiro esboce o gráfico de $y=\frac{1}{x}$ e depois faça uma reflexão\footnote{No Cap. \ref{chap_Transformações de Funções} veremos mais detalhes sobre como é feita a reflexão em torno de um eixo.} em torno do eixo $x$.
+
+
+\subfigGE{figGraf13a}{Gráfico de $\frac{1}{x}$.}
+        {figGraf13b}{Gráfico de $-\frac{1}{x}$.}
+        {figGraf13}{}
+
+
+\end{sol}
+
+\newpage
+
+\section{Inequações}
+\label{sec_InequaçõesF}
+\index{Inequação(ões)}
+
+Na Seção \ref{sec_Inequações} vimos uma introdução a inequações do ponto de vista algébrico. Agora veremos inequações através do estudo do gráfico das funções, incluindo uma interpretação geométrica.
+
+
+
+\begin{ex}\exN{ex54}\label{ex54}
+Calcule $x+2<5$.
+\end{ex}
+
+\begin{sol}
+Façamos $f(x) = x+2$ e $g(x) = 5$. Para analisar uma inequação devemos fazer a seguinte pergunta: ``Para quais valores de $x$ temos $f(x) < g(x)$?''
+
+Primeiro calculemos o ponto de intersecção, ou seja, $f(x) = g(x)$.
+
+\begin{eqnarray*}
+  x + 2 &=& 5 \hfill \\
+  x &=& 3 \hfill \\
+\end{eqnarray*}
+
+Desenhando os gráficos de $f(x)$ e $g(x)$, temos (Fig. \ref{figIneq01})
+
+\figGE{figIneq01}{}
+
+
+
+Portanto, para termos $f(x) < g(x)$ consideremos a parte do gráfico onde $f$ está abaixo de $g$, isso se dá a partir de $x<3$.
+
+\[
+S = \left\{ {x \in \R:x < 3} \right\}
+\]
+
+\end{sol}
+
+
+
+\begin{ex}\exN{ex55}\label{ex55}
+\textbf{Invertendo o sinal da desigualdade}
+
+Vamos ver agora porque invertemos o sinal da desigualdade quando multiplicamos ambos os lados por $(-1)$.
+
+Seja $-x>5$, multiplicando ambos os lados por $(-1)$ inverte o sinal da inequação e temos:
+
+\[
+x<-5
+\]
+
+\figGE{figIneq02}{}
+
+
+
+Portanto, $-x>5$ para todo $x<-5$.
+
+\end{ex}
+
+\newpage
+
+\begin{ex}\exN{ex56}\label{ex56}
+\textbf{Inequações simultâneas} \index{Inequação(ões)!simultânea(s)}
+
+Seja $\underbrace { - 3}_{f(x)} < \underbrace {x + 2}_{g(x)} < \underbrace 4_{h(x)}$.
+
+Então, teremos $f(x)<g(x)<h(x)$.
+
+Iremos calcular de três modos diferentes.
+
+\textbf{$1^\circ$ modo}: Calculando duas inequações separadamente.
+
+\[
+\begin{array}{*{20}c}
+   \begin{gathered}
+  f(x) < g(x) \hfill \\
+   - 3 < x + 2 \hfill \\
+   - 5 < x \hfill \\
+  \boxed{x >  - 5}(I) \hfill \\
+\end{gathered}  & \begin{gathered}
+  g(x) < h(x) \hfill \\
+  x + 2 < 4 \hfill \\
+  \boxed{x < 2}(II) \hfill \\
+\end{gathered}   \\
+ \end{array}
+\]
+
+Sempre que tivermos duas \textit{inequações simultâneas} devemos fazer a \textbf{intersecção} das soluções (Fig. \ref{figIneq03}).
+
+\figGE{figIneq03}{}
+
+
+
+\[
+S = \left\{ {x \in \R: - 5 < x < 2} \right\}
+\]
+
+\textbf{$2^\circ$ modo}: Calculando as inequações simultâneamente.
+
+\[
+ - 3 < x + 2 < 4
+\]
+
+subtraindo $2$ em todos os membros, temos
+
+\[
+\begin{gathered}
+   - 5 < x < 2 \hfill \\
+   \therefore S = \left] { - 5,2} \right[ \hfill \\
+\end{gathered}
+\]
+
+\textbf{$3^\circ$ modo}: Analisando graficamente as inequações. Desenhando os gráficos de $f(x), g(x)$ e $h(x)$, temos (Fig. \ref{figIneq04}):
+
+\figGE{figIneq04}{}
+
+
+
+Graficamente significa que $g(x)$ está entre $f(x)$ e $h(x)$, ou seja, os valores de $x$ que satisfazem as duas inequações simultaneamente estão entre os dois pontos de intersecção, então $x$ está entre $-5$ e $2$.
+
+\[
+\therefore S = \left] { - 5,2} \right[
+\]
+
+\end{ex}
+
+
+
+\begin{ex}\exN{ex57}\label{ex57}
+\textbf{Inequação-produto} \index{Inequação(ões)!produto}
+
+Chama-se \textit{inequação-produto} todo produto de uma inequação na forma fatorada.
+
+Seja $\underbrace {\left( {x + 2} \right)}_{f(x)}\underbrace {\left( {x - 3} \right)}_{g(x)} \mei 0$.
+
+Devemos calcular $f(x)$ e $g(x)$ separadamente.
+
+\[
+\begin{array}{*{20}c}
+   \begin{gathered}
+  f(x) \mei 0 \hfill \\
+  x + 2 \mei 0 \hfill \\
+  \boxed{x \mei  - 2}(I) \hfill \\
+\end{gathered}  & \begin{gathered}
+  g(x) \mei 0 \hfill \\
+  x - 3 \mei 0 \hfill \\
+  \boxed{x \mei 3}(II) \hfill \\
+\end{gathered}   \\
+ \end{array}
+\]
+
+Sempre que tivermos uma \textit{inequação-produto} devemos fazer o \textbf{estudo dos sinais} de $f(x).g(x)$.
+
+%\figGE{figIneq05}{}
+
+\mpageGE{figIneq05}{}
+        {figIneq06}{}
+
+
+Então, se perguntarmos: ``Para quais valores de $x$ temos $f(x).g(x) \mei 0$?''
+
+Resposta: quando $x$ estiver entre $-2$ e $3$, incluindo $-2$ e $3$.
+
+\[
+S = \left\{ {x \in \R: - 2 \mei x \mei 3} \right\}
+\]
+
+\textbf{Nota}: Se desenvolvermos $f(x).g(x)$ teremos $h(x)$:
+
+\[
+\begin{gathered}
+  h(x) = f(x).g(x) \hfill \\
+  h(x) = \left( {x + 2} \right)\left( {x - 3} \right) \hfill \\
+  h(x) = x^2  - x - 6 \hfill \\
+\end{gathered}
+\]
+
+onde, de fato, as raizes são $-2$ e $3$, e graficamente teremos $h(x) \mei 0$ (Fig. \ref{figIneq06}).
+
+%\figGE{figIneq06}{}
+
+
+
+\[
+S = \left[ { - 2,3} \right]
+\]
+
+\end{ex}
+
+
+
+\section{Exercícios Propostos}
+\label{sec_ExProp03}
+
+\begin{multicols}{2}
+
+\begin{exerc}\label{exerc10}
+Esboce o gráfico de
+
+\begin{enumerate}[a)]
+  \item $f(x) = 3x$
+  \item $f(x) =  - 2x$
+  \item $f(x) = x + 3$
+  \item $f(x) =  - \frac{1}{2}x + 1$
+  \item $f(x) = x^5$
+  \item $f(x) = x^6$
+  \item $f(x) = \frac{2}{x}$
+  \item $f(x) =  - \frac{2}{x}$
+  \item $f(x) =  - x^2$
+  \item $f(x) =  - x^3$
+\end{enumerate}
+\end{exerc}
+
+\end{multicols}

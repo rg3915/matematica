@@ -1,0 +1,19 @@
+%\documentclass{article}
+%\usepackage[utf8]{inputenc}
+%\usepackage{pst-solides3d,pst-eps}
+%\pagestyle{empty}
+%\begin{document}
+%\begin{TeXtoEPS}
+%elliptic paraboloid
+\psset{unit=0.5}
+\begin{pspicture}(-6,-2.5)(6,8)
+\psset[pst-solides3d]{viewpoint=50 40 30 rtp2xyz,Decran=50}
+\psset{ngrid=.25 .25,linewidth=0.5\pslinewidth}
+\psSurface[algebraic,
+    hue=.3 0,incolor=orange]
+    (-4,-4)(4,4){%
+    (2*y^2+x^2)/8}
+\axesIIID(0,0,0)(5,5,8)
+\end{pspicture}
+%\end{TeXtoEPS}
+%\end{document} 

@@ -1,0 +1,91 @@
+%\documentclass{article}
+%\usepackage[latin1]{inputenc}
+%\usepackage{tikz}
+%\usetikzlibrary{trees}
+%\everymath{\displaystyle}
+%\usepackage[active,tightpage]{preview}
+%\PreviewEnvironment{tikzpicture}
+%\setlength\PreviewBorder{5pt}%
+%%minifração
+%\newcommand{\mfrac}[2]{%
+%{\raise0.5ex\hbox{$\scriptstyle #1$}
+%\kern-0.1em/\kern-0.15em
+%\lower0.25ex\hbox{$\scriptstyle #2$}}
+%}
+%\begin{document}
+
+% Set the overall layout of the tree
+\tikzstyle{level 1}=[level distance=3.5cm, sibling distance=3.5cm]
+\tikzstyle{level 2}=[level distance=3.5cm, sibling distance=2cm]
+\tikzstyle{level 3}=[level distance=3.5cm, sibling distance=1cm]
+
+% Define styles for bags and leafs
+\tikzstyle{bag} = [text width=4em, text centered]
+\tikzstyle{end} = [circle, minimum width=3pt,fill, inner sep=0pt]
+
+\begin{tikzpicture}[grow=right, sloped]
+\node[bag] {}
+    child {
+        node {V}
+            child {
+                node {V}
+                    child {node {V}
+                    edge from parent
+                    node[below] {$\mfrac{1}{6}$}
+                    }
+                    child {node {P}
+                    edge from parent
+                    node[above] {$\mfrac{5}{6}$}
+                    }
+                edge from parent
+                node[below]  {$\mfrac{2}{7}$}
+            }
+            child {
+                node {P}
+                child {node {V}
+                edge from parent
+                node[below] {$\mfrac{2}{6}$}
+                }
+                child {node {P}
+                edge from parent
+                node[above] {$\mfrac{4}{6}$}
+                }
+                edge from parent
+                node[above]  {$\mfrac{5}{7}$}
+            }
+            edge from parent
+            node[below]  {$\mfrac{3}{8}$}
+    }
+    child {
+        node {P}
+        child {
+                node {V}
+                child {node {V}
+                edge from parent
+                node[below] {$\mfrac{2}{6}$}
+                }
+                child {node {P}
+                edge from parent
+                node[above] {$\mfrac{4}{6}$}
+                }
+                edge from parent
+                node[below]  {$\mfrac{3}{7}$}
+            }
+            child {
+                node {P}
+                child {node {V}
+                edge from parent
+                node[below] {$\mfrac{3}{6}$}
+                }
+                child {node {P}
+                edge from parent
+                node[above] {$\mfrac{3}{6}$}
+                }
+                edge from parent
+                node[above]  {$\mfrac{4}{7}$}
+            }
+        edge from parent
+        node[above]  {$\mfrac{5}{8}$}
+    };
+\end{tikzpicture}
+%\end{document} 

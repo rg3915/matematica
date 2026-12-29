@@ -1,0 +1,4 @@
+rubber -d analise_2ed_final12_print
+pdflatex analise_2ed_final12_print
+rubber --clean analise_2ed_final12_print
+acroread analise_2ed_final12_print.pdf

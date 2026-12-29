@@ -1,0 +1,22 @@
+%\documentclass[10pt]{article}
+%\usepackage[utf8]{inputenc}
+%\usepackage{pstricks,pstricks-add,pst-math,pst-xkey,pst-eps}
+%\usepackage[centertags]{amsmath}
+%\pagestyle{empty}
+%\begin{document}
+%\begin{TeXtoEPS}
+\psset{xunit=0.5cm,yunit=0.5cm,algebraic=true,dotstyle=*,dotsize=3pt 0,linewidth=0.8pt,arrowsize=3pt 2,arrowinset=0.25}
+\begin{pspicture*}(-0.75,-0.75)(5,3)
+\psaxes[ticks=none]{->}(0,0)(-0.75,-0.75)(3,3)[$\operatorname{Re}$,-135][$\operatorname{Im}$,-45]
+\psline[linestyle=dashed](1,0)(1,2)(0,2)
+\psdots(1,2)
+\uput[0](1,2){$a+bi$}
+\psdots(0,1)
+\uput[180](0,1){$i$}
+%\psdots(1,0)
+\uput[-90](1,0){$a$}
+%\psdots(0,2)
+\uput[180](0,2){$b$}
+\end{pspicture*}
+%\end{TeXtoEPS}
+%\end{document} 

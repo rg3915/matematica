@@ -1,0 +1,62 @@
+%\documentclass[10pt]{article}
+%\usepackage[utf8]{inputenc}
+%\usepackage{amssymb,amsmath}
+%\usepackage{pgf,tikz}
+%\usetikzlibrary{shapes,arrows}
+%\usepackage[active,tightpage]{preview}
+%\PreviewEnvironment{tikzpicture}
+%\setlength\PreviewBorder{5pt}%
+%\tikzset{>=stealth',inner sep=0pt,outer sep=2pt}
+%\begin{document}
+
+\begin{tikzpicture}[
+    grow=right,xscale=1.2,scale=.7,
+    level 1/.style={->,sibling distance=5cm,level distance=5cm},
+    level 2/.style={sibling distance=2.5cm, level distance=7cm},
+    edge from parent/.style={very thick,draw,shorten >=5pt, shorten <=5pt},
+    edge from parent path={(\tikzparentnode.east) -- (\tikzchildnode.west)},
+    kant/.style={text width=2cm, text centered, sloped},
+    every node/.style={text ragged, inner sep=2mm},
+    ]
+
+\node {$X$ v.a.}
+    %Lower part lv1
+    child {
+        node {continua}
+        %child 1
+        child {
+            node[rectangle split,rectangle split parts=3,text ragged] {
+              \nodepart{second}
+                f.d. $F(x) = \int_{ - \infty }^x  {f(x)dx}$
+              \nodepart{third}
+                $P(a < X \leqslant b) = \int_a^b {f(x)dx}  = F(b) - F(a)$
+            }
+        }
+        %child 2
+        child {
+            node[yshift=-.5cm] {
+              f.d.p: $f(x) > 0$ e $\int_{ - \infty }^\infty  {f(x)dx}  = 1$
+            }
+        }
+    }
+    %Upper part, lv1
+    child {
+        node {discreta}
+        %child 1
+    child {
+        node[rectangle split,rectangle split parts=4,text ragged] {
+                  \nodepart{second}
+            f.d. $F(x_i) = \sum p_i (x_i)$
+                  \nodepart{third}
+            $E(X) = \sum x_i p_i$
+                  \nodepart{fourth}
+            $\operatorname{var} (X) = E(X^2) - [E(X)]^2$
+        }
+    }
+        %child 2
+        child {
+            node {f.p. $ = p_i$}
+        }
+    };
+\end{tikzpicture}
+%\end{document} 

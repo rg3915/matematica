@@ -1,0 +1,23 @@
+%\documentclass[10pt]{article}
+%\usepackage[utf8]{inputenc}
+%\usepackage{pgf,tikz}
+%\usepackage[active,tightpage]{preview}
+%\PreviewEnvironment{tikzpicture}
+%\setlength\PreviewBorder{5pt}%
+%\usetikzlibrary{arrows}
+%\tikzset{>=stealth',inner sep=0pt,outer sep=2pt}
+%\begin{document}
+\begin{tikzpicture}
+\draw[-*] (1,1)-- (0,1) node[left] {$L$};
+\draw[-|] (1,0)-- (1.8,0) node[below=3pt,xshift=1mm] {$3$};
+\draw (1,0)-- (1,2);
+\draw[-|] (1,2)-- (1.8,2) node[above=3pt,xshift=1mm] {$1$};
+\draw[|-|] (2,2)-- (3,2);
+\draw[-|] (4,2)-- (3.2,2) node[above=3pt,xshift=-1mm] {$2$};
+\draw (4,2)-- (4,1);
+\draw (4,1)-- (4,0);
+\draw[-|] (4,0)-- (3.2,0) node[below=3pt,xshift=-1mm] {$4$};;
+\draw[|-|] (3,0)-- (2,0);
+\draw[-*] (4,1)-- (5,1) node[right] {$R$};
+\end{tikzpicture}
+%\end{document} 

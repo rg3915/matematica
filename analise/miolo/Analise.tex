@@ -1,0 +1,4869 @@
+%Analise Matematica 2012 - 2ed.
+%miolo
+\chapter*{Pref\'acio da Segunda Edi\c{c}\~ao}
+
+Esta apostila foi criada a partir de notas de aula do curso regular de An\'alise Matem\'atica em 2009.
+
+\'E permitida a reprodu\c{c}\~ao total ou parcial desta apostila desde que indicada a autoria.
+
+Esta apostila foi criada para uso pessoal, portanto, adaptada para tal fim, podendo posteriormente ser adaptada para uso coletivo. E est\'a sujeito a conter erros, portanto, s\~ao aceitas sugest\~oes e cr\'{\i}ticas construtivas para melhoria do mesmo.
+
+\
+
+Nota: Esta \'e a segunda edi\c{c}\~ao onde foram feitas algumas corre\c{c}\~oes e atualiza\c{c}\~oes.
+
+Refer\^encias: Geraldo \'Avila\cite{de2006analise} e Elon Lima\cite{lima2006curso}.
+
+\vfill
+
+\begin{flushright}
+\textit{R\'egis da Silva Santos}
+
+Universidade Federal de Mato Grosso, 2009.
+\end{flushright}
+%*******************************************************
+\tableofcontents
+\mainmatter
+
+\chapter{Conjuntos Finitos e Enumer\'aveis}
+\label{chap01}
+
+O conjunto dos n\'umeros naturais \'e
+
+\[
+\N = \left\{ {1,2,3,\ldots} \right\}
+\]
+
+O conjunto dos n\'umeros inteiros \'e
+
+\[
+\Z = \left\{ {\ldots,-2,-1,0,1,2,\ldots} \right\}
+\]
+
+e o conjunto dos n\'umeros racionais \'e
+
+\[
+\Q = \left\{ {\frac{a}{b},a,b \in \Z,b \ne 0} \right\}
+\]
+
+Temos que $\N \subset \Z \subset \Q$.
+
+\begin{fato}\label{fato01}
+Se $x^2 = 2$, ent\~ao $x \notin \Q$.
+\end{fato}
+
+\begin{dem}
+Suponha que $x^2 = 2$ e que $x \in \Q$. Ent\~ao $x = \dfrac{a}{b}$ e podemos supor $a$ e $b$ primos entre si.
+
+Assim $\dfrac{a^2}{b^2} = 2 \imp a^2 = 2 b^2$.
+
+Isto implica que $a^2$ \'e par, ent\~ao $a$ \'e par.
+
+Seja $a = 2t$. Assim
+
+\[
+(2t)^2 = 2b^2 \imp 4t^2 = 2b^2 \imp 2t^2 = b^2
+\]
+
+implica que $b^2$ \'e par, ent\~ao $b$ \'e par.
+
+Absurdo, pois supomos que $\frac{a}{b}$ \'e irredutivel. Logo $x \notin \Q$
+\end{dem}
+
+\begin{defn}\label{defn01}
+Dois conjuntos $A$ e $B$ t\^em a mesma \textbf{cardinalidade} \index{Cardinalidade}, ou a mesma pot\^encia, se existe uma fun\c{c}\~ao $\varphi: A \to B$ \textit{bijetora}.
+\end{defn}
+
+\section{Conjuntos Finitos e Infinitos}
+\label{sec01}
+\index{Conjunto(s)!finitos}
+% Elon
+Denotando por $F_n$ o conjunto $F_n = \{ 1,2,\ldots,n \}$, um conjunto $A$ possui $n$ elementos se existir $\varphi: A \to F_n$ bijetora. Neste caso, ou quando $A = \varnothing$, dizemos que $A$ \'e finito.
+
+Se $A$ n\~ao \'e finito, $A$ \'e dito infinito.
+
+
+\section{Conjuntos Enumer\'aveis}
+\label{sec02}
+\index{Conjunto(s)!enumer\'aveis}
+
+Um conjunto $A$ \'e dito \textit{enumer\'avel} se tem a mesma cardinalidade de $\N$. Isto \'e, existe $\varphi: \N \to A$ bijetora.
+
+\begin{ex}
+$\N$ \'e enumer\'avel.
+
+De fato, definindo $\varphi: \N \to \N$ tal que $\varphi(n) = n$.
+\end{ex}
+
+\begin{ex}
+$\Z$ \'e enumer\'avel.
+
+De fato, definindo $\varphi: \N \to \Z$ tal que
+
+\myfuncS{\varphi(n)}{-\frac{n}{2}}{n\text{ \'e par}}{\frac{n-1}{2}}{n\text{ \'e \'{\i}mpar}}
+
+Al\'em disso,
+
+\begin{enumerate}
+ \item $\varphi$ \'e injetora.
+
+De fato, se $n_1$ \'e par e $n_2$ \'e \'{\i}mpar, ent\~ao $\varphi(n_1) < 0$ e $\varphi(n_2) \mai 0$, logo $\varphi(n_1) \ne \varphi(n_2)$.
+
+Se $n_1$ e $n_2$ s\~ao pares e $\varphi(n_1) = \varphi(n_2)$, ent\~ao
+
+\[
+\frac{-n_1}{2} = \frac{-n_2}{2} \imp n_1 = n_2
+\]
+
+Se $n_1$ e $n_2$ s\~ao \'{\i}mpares e $\varphi(n_1) = \varphi(n_2)$, ent\~ao
+
+\[
+\frac{n_1 - 1}{2} = \frac{n_2 - 1}{2} \imp n_1 = n_2
+\]
+
+Portanto, $\varphi$ \'e injetora.
+
+ \item $\varphi$ \'e sobrejetora.
+
+De fato, seja $y \in z$.
+
+Se $y < 0$, seja $n = -2y$ ($n$ \'e par), ent\~ao
+
+\[
+\varphi(n) = \varphi(-2y) = \frac{-(-2y)}{2} = y.
+\]
+
+Se $y \mai 0$, seja $n = 2y + 1$ ($n$ \'e \'{\i}mpar), ent\~ao
+
+\[
+\varphi(n) = \varphi(2y + 1) = \frac{2y + 1 - 1}{2} = y
+\]
+
+Portanto, $\varphi$ \'e bijetora.
+\end{enumerate}
+
+\end{ex}
+
+\begin{ex}
+Seja $A = \left\{ {n \in \N: n = 2k} \right\}$. O conjunto $A$ \'e enumer\'avel.
+
+Basta definir $\varphi: \N \to A$ por $\varphi(n) = 2n$.
+
+\begin{enumerate}
+ \item $\varphi$  \'e injetora. Se $\varphi(n_1) = \varphi(n_2)$, ent\~ao
+
+\[
+2n_1 = 2n_2 \imp n_1 = n_2
+\]
+
+ \item Seja $y \in A$, ent\~ao $y$ \'e par. Logo, $\dfrac{y}{2} \in \N$ e $\varphi \left(  \dfrac{y}{2}\right) = 2.\dfrac{y}{2} = y$.
+\end{enumerate}
+
+\end{ex}
+
+\begin{prop}\label{prop01}
+Qualquer subconjunto de $\N$ \'e finito ou enumer\'avel.
+\end{prop}
+
+\begin{dem}
+Seja $A \subseteq \N$ e suponha $A$ infinito.
+
+Sejam $n_1$ o menor elemento de $A$ e $n_2$ o menor elemento de $A$, maior que $n_1$.
+
+Vamos admitir que escolhemos $n_1 < n_2 < \ldots < n_k$.
+
+Agora escolhemos $n_{k+1}$ como sendo o menor elemento de $A$, maior que $n_k$.
+
+Afirma\c{c}\~ao: $\varphi: \N \to A$ definida por $\varphi(i) = n_i$ \'e uma bije\c{c}\~ao.
+
+\begin{enumerate}
+ \item $\varphi$ \'e sobrejetora.
+
+Seja $y \in A$. $y$ \'e um n\'umero natural fixo.
+
+Se $y$ \'e o menor elemento de $A$, ok.
+
+Se n\~ao for, escolha $\seq[k]{n} \in A$ tais que $y$ seja o menor elemento de $A$, maior que $n_k$. Ent\~ao, $\varphi(k+1) = y = n_{k+1}$.
+
+ \item $\varphi$ \'e injetora.
+
+Sejam $i,j \in \N$. Se $i \ne j$ vamos mostrar que $\varphi(i) \ne \varphi(j)$.
+
+Se $i \ne j$, podemos supor $i < j$.
+
+Temos que $j \mai i+1$. Ent\~ao, $\varphi(i) = n_i$ e $\varphi(i+1) = n_{i+1}$ e $n_{i+1}$ \'e o menor elemento de $A$, maior que $n_i$.
+
+Se $j = i + k$, ent\~ao
+
+\[
+\varphi(j) = \varphi(i+k) = n_{i+k}
+\]
+
+e $n_{i+k}$ \'e o menor elemento de $A$, maior que $n_{i+k-1}$.
+
+Portanto, $\varphi$ \'e bijetora.
+\end{enumerate}
+
+\end{dem}
+
+\begin{prop}\label{prop02}
+Se $\varphi: A \to B$ \'e injetora e $B$ \'e enumer\'avel, ent\~ao $A$ \'e enumer\'avel (ou finito).
+\end{prop}
+
+\begin{dem}
+Por hip\'otese $B$ \'e enumer\'avel, logo $\exists \psi: B \to \N$ bijetora.
+
+\textbf{Obs}: \textit{Toda fun\c{c}\~ao injetora \'e bijetora sobre sua imagem.}
+
+Dessa forma $\varphi: A \to \varphi(A)$ \'e uma bije\c{c}\~ao. $\varphi(A)$ \'e o conjunto imagem da fun\c{c}\~ao $\varphi$.
+
+Podemos agora considerar a composi\c{c}\~ao
+
+\[
+A\xrightarrow{\varphi }\varphi (A)\xrightarrow{\psi }\psi \left( {\varphi (A)} \right)
+\]
+
+Ent\~ao, $\psi  \circ \varphi :A \to \psi \left( {\varphi (A)} \right)$ \'e uma bije\c{c}\~ao. $\psi \left( {\varphi (A)} \right) \subset \N$. Como todo subconjunto de $\N$ \'e finito ou enumer\'avel, segue que $A$ \'e finito ou enumer\'avel.
+\end{dem}
+
+\begin{cor}\label{cor01}
+Todo subconjunto de um conjunto enumer\'avel \'e finito ou enumer\'avel.
+\end{cor}
+
+\begin{dem}
+Seja $B$ enumer\'avel e $A \subset B$. Defina $i:A \to B$ por $i(x)=x$. Assim, $i$ \'e injetora.
+
+Pela Prop. \ref{prop02}, $A$ \'e enumer\'avel ou finito.
+\end{dem}
+
+\begin{ex}
+Mostre que $\N \times \N$ \'e enumer\'avel.
+\end{ex}
+
+\begin{sol}
+Defina $\varphi: \N \times \N \to \N$ por $\varphi(n,m) = 5^n . 7^m$.
+
+$\varphi$ \'e injetora, pois se
+
+\[
+\varphi(n_1,m_1) = \varphi(n_2,m_2) \imp 5^{n_1}.7^{m_1} = 5^{n_2}.7^{m_2} \imp n_1 = n_2 \text{ e } m_1 = m_2
+\]
+
+(exemplo de decomposi\c{c}\~ao em fatores primos)
+
+Logo, pela Prop. \ref{prop02}, $\N \times \N$ \'e enumer\'avel.
+\end{sol}
+
+\begin{cor}\label{cor02}
+Se $\varphi: A \to B$ \'e sobrejetora e $A$ \'e enumer\'avel, ent\~ao $B$ \'e enumer\'avel ou finito.
+\end{cor}
+
+\begin{dem}
+Como $\varphi$ \'e sobrejetora. Dado $y \in B, \exists x \in A$ tal que $\varphi(x)=y$.
+
+Para cada $y \in B$, escolha um \'unico $x \in A$ tal que  $\varphi(x)=y$. Seja $g:B \to A$ definida como acima, isto \'e, $g(y)=x$, onde $\varphi(x)=y$.
+
+Assim, $g$ \'e injetora. Pela Prop. \ref{prop02}, $B$ \'e enumer\'avel ou finito.
+\end{dem}
+
+\begin{cor}\label{cor03}
+Se $A$ e $B$ s\~ao enumer\'aveis, ent\~ao $A \times B$ \'e enumer\'avel.
+\end{cor}
+
+\begin{dem}
+Existem $\varphi_1: \N \to A$ e $\varphi_2: \N \to B$ bijetoras.
+
+Agora, seja $\varphi: \N \times \N \to A \times B$ tal que $\varphi(n,m) = \left( {\varphi_1(n),\varphi_2(m)} \right)$.
+
+Note que $\varphi$ \'e sobrejetora. Pois, dado $(a,b) \in A \times B$, obtemos $a = \varphi_1(n)$ e $b=\varphi_2(m)$.
+
+Logo, $\varphi(n,m) = \left( {\varphi_1(n),\varphi_2(m)} \right) = (a,b)$.
+
+Portanto, pelo Cor. \ref{cor02}, $A \times B$ \'e enumer\'avel.
+\end{dem}
+
+\begin{ex}
+Mostre que $\Q$ \'e enumer\'avel.
+\end{ex}
+
+\begin{sol}
+Defina $\varphi: \Z \times \Z^* \to \Q$ por $\varphi(n,m)=\dfrac{n}{m}$.
+
+$\varphi$ \'e sobrejetora. Pelo Cor. \ref{cor02}, temos que $\Q$ \'e enumer\'avel.
+\end{sol}
+
+\begin{prop}\label{prop03}
+Se $A$ \'e finito e $B$ enumer\'avel, ent\~ao $A \cup B$ \'e enumer\'avel.
+\end{prop}
+
+\begin{dem}
+Suponha $A = \{ \seq{a} \}$ e $B = \{ b_1,b_2,\ldots \}$. Defina $\varphi: \N \to A \cup B$ por
+
+\myfuncS{\varphi(i)}{a_i}{1 \mei i \mei n}{b_{i-n}}{i > n}
+
+Assim, $\varphi$ \'e sobrejetora. Dado $x \in A \cup B, x \in A$ ou $x \in B$.
+
+Se $x \in A$, ent\~ao $x = a_i$, para algum $1 \mei i \mei n$. Portanto, $\varphi(i) = a_i = x$.
+
+Se $x \in B$, ent\~ao $x = b_j$. Tome $i = n + j$. Ent\~ao,
+
+\[
+\varphi(i) = \varphi(n+j) = b_{n+j-n} = b_j = x
+\]
+
+$\varphi$ \'e injetora. De fato, suponha $\varphi(i) = \varphi(j)$.
+
+Se $i,j \mei n$, ent\~ao $a_i = a_j \imp i = j$.
+
+Se $i,j > n$, ent\~ao $b_{i-n} = b_{j-n} \imp i=j$.
+
+Se $i \mei n$ e $j > n$, ent\~ao $\varphi(i) = a_i$ e $\varphi(j) = b_{j-n}$.
+
+Portanto, $\varphi$ \'e injetora.
+\end{dem}
+
+\begin{prop}\label{prop04}
+Se $A$ e $B$ s\~ao enumer\'aveis, ent\~ao $A \cup B$ \'e enumer\'avel.
+\end{prop}
+
+\begin{dem}
+Suponha $A = \{ a_1,a_2,\ldots \}$ e $B = \{ b_1,b_2,\ldots \}$. Defina $\varphi: \N \to A \cup B$ por
+
+\myfuncS{\varphi(n)}{a_{\frac{n}{2}}}{n\text{ \'e par}}{b_{\frac{n+1}{2}}}{n\text{ \'e impar}}
+
+Mostre que $\varphi$ \'e bijetora. (Exerc\'{\i}cio)
+\end{dem}
+
+
+
+\begin{teo}\label{teo01}
+$\R$ n\~ao \'e enumer\'avel.
+\end{teo}
+
+\begin{dem}
+Vamos mostrar que o intervalo $(0,1) \subset \R$ n\~ao \'e enumer\'avel (vamos usar a representa\c{c}ao decimal dos elementos desse intervalo).
+
+Suponha o contr\'ario (que $(0,1) \subset \R$ \'e enumer\'avel) e seja
+
+\[
+\begin{gathered}
+  x_1  = 0,a_{11} a_{12} a_{13}  \ldots  \hfill \\
+  x_2  = 0,a_{21} a_{22} a_{23}  \ldots  \hfill \\
+  x_3  = 0,a_{31} a_{32} a_{33}  \ldots  \hfill \\
+   \vdots  \hfill \\
+\end{gathered}
+\]
+
+uma enumera\c{c}\~ao do intervalo $(0,1)$.
+
+Vamos exibir $x \in (0,1)$ tal que $x \ne x_i,\forall i$.
+
+Seja $x = 0,a_1 a_2 a_3 \ldots$, onde
+
+\[
+\left\{ \begin{gathered}
+  a_i  = 7,{\text{ se }}a_{ii}  \ne 7 \hfill \\
+  a_i  = 3,{\text{ se }}a_{ii}  = 7 \hfill \\
+\end{gathered}  \right.
+\]
+
+Note que
+
+\[
+\begin{gathered}
+  x \ne x_1 {\text{ em }}a_{11} , \hfill \\
+  x \ne x_2 {\text{ em }}a_{22} , \hfill \\
+   \vdots  \hfill \\
+  x \ne x_i {\text{ em }}a_{ii}  \hfill \\
+\end{gathered}
+\]
+
+Portanto, $x \ne x_i, \forall i$.
+\end{dem}
+
+\newpage 
+
+\section{Exerc\'{\i}cios Propostos}
+\label{exP01}
+
+\begin{exerc}\label{exp01}
+Mostre que $\N$ \'e infinito.
+\end{exerc}
+
+\begin{exerc}\label{exp02}
+Mostre que $\Z \times \Z$ \'e enumer\'avel.
+\end{exerc}
+
+\begin{exerc}\label{exerc1.01}
+Mostre que o conjunto dos n\'umeros primos \'e enumer\'avel.
+\end{exerc}
+
+
+\begin{exerc}\label{exerc1.02}
+Mostre que o conjunto dos polin\^omios de grau menor ou igual a cinco e coeficientes racionais forma um conjunto enumer\'avel.
+\end{exerc}
+
+
+\begin{exerc}\label{exerc1.03}
+Mostre que o conjunto das matrizes $n \times m$ com entradas racionais forma um conjunto enumer\'avel, $\forall n \in \N$.
+\end{exerc}
+
+
+\begin{exerc}\label{exerc1.04}
+Seja $A$ um conjunto infinito n\~ao enumer\'avel tal que $A = B \cup C$. Mostre que $B$ ou $C$ \'e infinito e n\~ao \'e enumer\'avel.
+\end{exerc}
+
+
+\begin{exerc}\label{exerc1.05}
+Mostre que o conjunto dos n\'umeros irracionais n\~ao \'e enumer\'avel.
+\end{exerc}
+
+
+\chapter{N\'umeros Reais}
+\label{chap02}
+\index{N\'umero(s)!reais}
+
+\section{Segmentos Incomensur\'aveis}
+\label{sec03}
+
+\begin{defn}
+Dois segmentos de reta $\overline{AB}$ e $\overline{CD}$ s\~ao ditos \textbf{comensur\'aveis} \index{Segmento(s)!comensur\'aveis} se existe um segmento $u$ tal que $\overline{AB} = m.u$ e $\overline{CD} = n.u,m,n \in \N$.
+\end{defn}
+
+\begin{ex}
+Na Fig. \ref{fig01}, temos $\overline{AB} = 5u$ e $\overline{CD} = 3u$, ent\~ao $\overline{AB}$ e $\overline{CD}$ s\~ao comensur\'aveis.
+
+\Afig{fig01}{Segmentos comensur\'aveis.}
+
+\end{ex}
+
+Quando n\~ao existe tal $u$, $\overline{AB}$ e $\overline{CD}$ s\~ao ditos \textit{incomensur\'aveis} \index{Segmento(s)!incomensur\'aveis}.
+
+Afirma\c{c}\~ao: Existem segmentos incomensur\'aveis.
+
+\begin{ex}
+Considere o quadrado $ABDC$ da Fig. \ref{fig02}. $\overline{AB}$ e $\overline{BC}$ s\~ao incomensur\'aveis.
+
+\Afig{fig02}{Quadrado $ABDC$.}
+
+\end{ex}
+
+\begin{sol}
+Suponha $\overline{AB} = m.u$ e $\overline{BC} = n.u,m,n \in \N$.
+
+A partir da Fig. \ref{fig02}, construimos a tangente $\overline{EF}$ ao arco $\widehat{ABE}$. Ent\~ao,
+
+\[
+\begin{gathered}
+  \overline {AF}  = \overline {EF}  = \overline {EC} {\text{ e }}\overline {AB}  = \overline {BE}  \hfill \\
+  \overline {BC}  = \overline {BE}  + \overline {EC}  \hfill \\
+   \imp n.u = m.u + \overline {EC}  \imp \overline {EC}  = n'.u \hfill \\
+  \overline {AC}  = \overline {AF}  + \overline {FC}  \hfill \\
+  m.u = n'.u + \overline {FC}  \imp \overline {FC}  = n''.u \hfill \\
+\end{gathered}
+\]
+
+Absurdo.
+\end{sol}
+
+\textbf{Eudoxo (Elementos de Euclides. Vol. $V$)}
+
+Dados quatro segmentos $A,B,C$ e $D$ dizemos que ``$A$ est\'a para $B$'' assim como ``$C$ est\'a para $D$'' se quaisquer que sejam $m,n \in \N$, tivermos
+
+\[
+\begin{gathered}
+  mA < nB \sse mC < nD, \hfill \\
+  mA = nB \sse mC = nD{\text{ ou}} \hfill \\
+  mA > nB \sse mC > nD. \hfill \\
+\end{gathered}
+\]
+
+
+
+
+\section{Cortes de Dedekind}
+\label{sec04}
+\index{Corte(s)!Dedekind}
+
+\begin{defn}
+Um corte \'e um par $(E,D)$ de subconjuntos n\~ao vazios de n\'umeros racionais satisfazendo
+
+\begin{enumerate}[i)]
+  \item $E \cup D = \Q$;
+  \item Se $x \in E$ e $y \in D$, ent\~ao $x < y$.
+\end{enumerate}
+\end{defn}
+
+\begin{ex}
+Sejam $E = \left\{ {x \in \Q:x < 1} \right\}$ e $D = \left\{ {x \in \Q:x \mai 1} \right\}$.
+
+Note que $E \ne \emptyset, D \ne \emptyset$.
+
+\begin{enumerate}[i)]
+  \item $E \cup D = \Q$;
+  \item Se $x \in E$, temos $x < 1$ e se $y \in D$, temos $y \mai 1$, ent\~ao $x < y$.
+\end{enumerate}
+\end{ex}
+
+\begin{ex}
+Sejam $E = \left\{ x \in \Q: x \mei 0 \right\} \cup \left\{ x \in \Q: x > 0 \text{ e } x^2 < 2 \right\}$ e \\
+$D=\left\{ x \in \Q: x > 0 \text{ e } x^2 > 2 \right\}$. $(E,D)$ \'e um corte.
+\end{ex}
+
+\begin{sol}
+Note que $E \ne \emptyset$, pois $0 \in E, D \ne \emptyset$, pois $10 \in D$.
+
+\begin{enumerate}[i)]
+  \item $E \cup D \subset \Q$;
+
+Seja $x \in \Q$. Se $x \mei 0$, ent\~ao $x \in E$.
+
+Se $x > 0$, calcule $x^2$ e decida.
+
+Isto implica que $\Q \subset E \cup D$. Portanto, $E \cup D = \Q$.
+
+  \item Se $x \in E$ e $y \in D$.
+
+Se $x \mei 0$, ent\~ao $x < y$, pois $y \mai 0$.
+
+Se $x > 0$, ent\~ao $x^2 < 2 < y^2 \imp x^2 < y^2 \imp x < y$.
+\end{enumerate}
+
+Portanto, $(E,D)$ \'e um corte.
+
+\
+
+\textbf{Obs}: $(i)$ $E$ n\~ao possui elemento m\'aximo e $(ii)$ $D$ n\~ao possui elemento m\'inimo.
+
+\begin{enumerate}[i)]
+  \item Seja $x \in E$. Vamos mostrar que existe $y \in E$ tal que $x < y$.
+
+Se $x \in E$, com $x > 0$ e $x^2 < 2$. Vamos resolver a inequa\c{c}\~ao $\left( {x + \dfrac{1}{n}} \right)^2  < 2$.
+
+\[
+x^2  + \frac{{2x}}
+{n} + \frac{1}
+{{n^2 }} < 2 \imp \frac{1}
+{n}\left( {2x + \frac{1}
+{n}} \right) < 2 - x^2
+\]
+
+Note que $\dfrac{1}{n}\left( {2x + \dfrac{1}{n}} \right) \mei \dfrac{1}{n}(2x + 1)$.
+
+Basta resolver $\dfrac{1}{n}(2x + 1) < 2 - x^2$.
+
+\[
+\frac{1}{n}(2x + 1) < 2 - x^2 \sse n > \frac{{2x + 1}}{{2 - x^2 }}
+\]
+
+  \item $D = \left\{ {x \in \Q:x > 0{\text{ e }}x^2  > 2} \right\}$
+
+Seja $x \in D$. Vamos resolver $\left( {x - \dfrac{1}{n}} \right)^2  > 2$.
+
+Ent\~ao, $x^2  - \dfrac{{2x}}{n} + \dfrac{1}{{n^2 }} > 2$.
+
+Note que $x^2 - \dfrac{2x}{n} + \dfrac{1}{n^2} > x^2 - \dfrac{2x}{n}$.
+
+Basta resolver
+
+\[
+x^2 - \dfrac{2x}{n} > 2 \sse x^2 - 2 > \dfrac{2x}{n} \sse x > \dfrac{2x}{x^2 - 2}
+\]
+
+\end{enumerate}
+
+\end{sol}
+
+
+
+
+\section{Defini\c{c}\~ao de N\'umeros Reais}
+\label{sec05}
+\index{N\'umero(s)!reais}
+
+\begin{defn}
+Defina $\R = \left\{ {\alpha = (E,D), \alpha \text{ corte}} \right\}$.
+\end{defn}
+
+Sejam $\alpha = (E_1,D_1)$ e $\beta = (E_2,D_2)$ cortes.
+
+\[
+\alpha = \beta \sse E_1 = E_2
+\]
+
+\subsection*{Adi\c{c}\~ao em $\R$}
+
+Dados $\alpha = (E_1,D_1)$ e $\beta = (E_2,D_2)$, definimos a adi\c{c}\~ao em $\R$ como
+
+\[
+\alpha + \beta = (E,D)
+\]
+
+onde $E= \left\{ {x + y, x \in E_1 \text{ e } y \in E_2} \right\}$ e $D = \Q \backslash E$.
+
+\
+
+Afirma\c{c}\~ao: $\alpha + \beta$ \'e um corte.
+
+De fato, $E \ne \emptyset$, pois $E_1 \ne \emptyset$ e $E_2 \ne \emptyset$.
+
+Logo, $D \ne \emptyset$, pois se $x \in D_1$ e $y \in D_2$, ent\~ao $x + y$ \'e maior que qualquer elemento de $E$.
+
+\begin{enumerate}[i)]
+  \item $E \cup D = E \cup \Q \backslash E = \Q$;
+
+  \item Seja $x \in E$ e $y \in D$. Vamos mostrar que $x < y$.
+
+Se $x > y \imp x = y + r$, para algum $r > 0$.
+
+Como $x \in E$, temos $x = x_1 + x_2$, com $x_1 \in E_1$ e $x_2 \in E_2$.
+
+Assim, $x_1  + x_2  = y + r \imp \underbrace {x_1  - r}_{ \in E_1 } + \underbrace {x_2 }_{ \in E_2 } = y$.
+
+Isto implica que $y \in E$. Absurdo.
+\end{enumerate}
+
+
+
+
+\section{Defini\c{c}\~ao de Corpo}
+\label{sec06}
+
+\begin{defn}
+Um conjunto $K$ \'e dito um \textbf{corpo} \index{Corpo} se \'e fechado para as opera\c{c}\~oes de \textit{soma} e \textit{multiplica\c{c}\~ao} satisfazendo $\forall x,y,z \in K$
+
+\begin{enumerate}
+  \item Associatividade
+
+$\begin{gathered}
+  (x + y) + z = x + (y + z) \hfill \\
+  (xy)z = x(yz) \hfill \\
+\end{gathered}$
+
+
+  \item Comutatividade
+
+$\begin{gathered}
+  x + y = y + x \hfill \\
+  xy = yx \hfill \\
+\end{gathered}$
+
+
+  \item Elemento neutro
+
+$\begin{gathered}
+  \exists 0 \in K;x + 0 = x \hfill \\
+  \exists 1 \in K;x.1 = x \hfill \\
+\end{gathered}$
+
+
+  \item Elemento sim\'etrico ou inverso
+
+$\begin{gathered}
+  \forall x \in K,\exists  - x \in K;x + ( - x) = 0 \hfill \\
+  \forall x \in K,x \ne 0,\exists x^{ - 1}  \in K;x.x^{ - 1}  = 1 \hfill \\
+\end{gathered}$
+
+
+  \item Distributividade
+
+$x(y + z) = xy + xz$
+
+\end{enumerate}
+\end{defn}
+
+\begin{ex}
+$(\R,+,\cdot)$ \'e um corpo.
+\end{ex}
+
+\subsection*{Consequ\^encias da defini\c{c}\~ao de corpo}
+
+\begin{enumerate}[a)]
+%a
+  \item $x.0 = 0, \forall x \in K$.
+
+De fato,
+
+\[
+\begin{gathered}
+  x.0 = x(0 + 0) \hfill \\
+   \imp x.0 = x.0 + x.0 \hfill \\
+   \imp x.0 + ( - x.0) = x.0 + x.0 + ( - x.0) \hfill \\
+   \imp 0 = x.0 \hfill \\
+\end{gathered}
+\]
+
+
+%b
+  \item O sim\'etrico aditivo de $x$ \'e \'unico, $\forall x \in K$.
+
+De fato, suponha que $x'$ e $x''$ s\~ao sim\'etricos aditivos de $x$, isto \'e,
+
+\[
+x + x' = 0{\text{ e }}x + x'' = 0
+\]
+
+agora
+
+\[
+x' = x' + 0 = x' + x + x'' = (x' + x) + x'' = x''
+\]
+
+%c
+  \item Em todo corpo, $(-1)(-1)=1$.
+
+De fato, como $-1+1=0$, por $(a)$
+
+\[
+\begin{gathered}
+  ( - 1 + 1)( - 1) = 0 \hfill \\
+   \imp ( - 1)( - 1) + 1( - 1) = 0 \hfill \\
+   \imp ( - 1)( - 1) + ( - 1) = 0,{\text{ por }}(b){\text{ o sim\'etrico \'e \'unico}} \hfill \\
+   \imp ( - 1)( - 1) + ( - 1) + 1 = 0 + 1 \hfill \\
+   \imp ( - 1)( - 1) = 1 \hfill \\
+\end{gathered}
+\]
+
+\end{enumerate}
+
+\subsection*{Corpo ordenado}
+
+\begin{defn}
+Um corpo $K$ \'e dito \textit{ordenado} se existe $P \subset K$ satisfazendo
+
+\begin{enumerate}[i)]
+  \item Dados $x,y \in P, x + y \in P$ e $xy \in P$;
+  \item Dado $x \in K;$ ou $x \in P$, ou $x = 0$, ou $-x \in P$.
+\end{enumerate}
+\end{defn}
+
+Nota\c{c}\~ao: $x \in P$ ou $x > 0$.
+
+\begin{prop}\label{prop05}
+Em todo corpo ordenado, $1 > 0$.
+\end{prop}
+
+\begin{dem}
+$1 = 1.1 = (-1).(-1) \in P$.
+\end{dem}
+
+\begin{ex}
+$\C$ \'e um corpo n\~ao ordenado.
+
+Pois em todo corpo ordenado se $x \ne 0$, ent\~ao $x^2 \in P, x^2 > 0$.
+
+Veja que $x^2 = x.x = (-x).(-x) \in P$.
+
+Note que em $\C, i \ne 0$ mas $i^2 = -1$.
+\end{ex}
+
+\begin{ex}
+$(\R,+,\cdot)$ \'e um corpo ordenado.
+\end{ex}
+
+\begin{defn}
+Num corpo ordenado, $x < y$ se $y - x \in P$, ou seja, se $y - x > 0$.
+\end{defn}
+
+\textbf{Propriedades}:
+
+Num corpo ordenado $K$
+
+\begin{enumerate}[i)]
+  \item se $x < y$ e $z \in K$, ent\~ao $x + z < y + z$;
+  \item se $x < y$ e $z > 0$, ent\~ao $xz < yz$;
+  \item se $x < y$ e $z < 0$, ent\~ao $xz > yz$.
+\end{enumerate}
+
+\begin{dem}
+\begin{enumerate}[i)]
+  \item $(y + z) - (x + z) = y + z - x - z = y - x > 0; \therefore x + z < y + z$.
+  \item $yz - xz = (y - x) z > 0; \therefore xz < yz$.
+  \item $xz - yz = (x - y) z$, como vimos anteriormente $x.x = (-x).(-x)$, ent\~ao $(y - x)(-z) > 0; \therefore xz > yz$.
+\end{enumerate}
+\end{dem}
+
+
+
+\section{Conjuntos Limitados}
+\label{sec07}
+\index{Conjunto(s)!limitados}
+
+\begin{defn}
+Um subconjunto $A \subset \R$ \'e dito \textit{limitado superiormente} se existe $c \in \R$ tal que $x \mei c,\forall x \in A$.
+\end{defn}
+
+\begin{ex}
+O conjunto $A = \left\{ {x \in \R; x = \dfrac{1}{n},n \in \N} \right\}$ \'e limitado superiormente. Exemplo, $2 > x,\forall x \in A$.
+\end{ex}
+
+\begin{defn}
+Num conjunto $A$ limitado superiomente, qualquer $c$ tal que \\
+$c \mai x, \forall x \in A$, \'e chamado de \textit{cota superior} de $A$.
+\end{defn}
+
+A no\c{c}\~ao de conjunto limitado inferiormente e cota inferior \'e an\'aloga.
+
+\begin{ex}
+No conjunto $A = \left\{ {x \in \R:x > 0} \right\}$. $0$ \'e cota inferior de $A$.
+\end{ex}
+
+\begin{defn}
+Um conjunto \'e dito \textbf{limitado} se for limitado superior e inferiormente.
+\end{defn}
+
+\begin{ex}
+O conjunto $A = \left\{ {x \in R:x = ( - 1)^n } \right\}$ \'e limitado.
+\end{ex}
+
+\begin{defn}[Supremo]
+Se $A \subset \R$ \'e limitado superiormente chamamos \textbf{supremo} \index{Supremo} de $A (\sup (A))$ a menor de suas cotas superiores.
+
+Dito de outra forma, se $A$ \'e limitado superiormente e $c = \sup(A)$, ent\~ao
+
+\begin{enumerate}[i)]
+  \item $c \mai x, \forall x \in A$.
+  \item $\forall \varepsilon > 0, \exists x \in A: c - \varepsilon < x$.
+\end{enumerate}
+\end{defn}
+
+\begin{defn}
+Um corpo ordenado \'e dito completo se todo conjunto limitado superiormente possui supremo.
+\end{defn}
+
+\begin{teo}[Dedekind]\label{teo02}
+$\R$ \'e um corpo, ordenado e completo.
+\end{teo}
+
+\begin{prop}\label{prop06}
+O conjunto $\N \subset \R$ n\~ao \'e limitado superiormente.
+\end{prop}
+
+\begin{dem}
+Suponha que $\N$ \'e limitado superiormente e seja $c = \sup(\N)$. Tomando $\varepsilon = 1$, existe $n \in \N$ tal que $c - 1 < n$, ou seja, $c < n + 1$.
+
+Ent\~ao, $c$ n\~ao \'e cota superior.
+
+Absurdo, pois por hip\'otese $c$ \'e cota superior.
+
+Portanto, $\N$ n\~ao \'e limitado superiormente.
+\end{dem}
+
+\begin{defn}[\'Infimo]
+Se $A \subset \R$ \'e limitado inferiormente chamamos \textbf{\'{\i}nfimo} \index{Infimo} de $A (\inf (A))$ a maior das cotas inferiores.
+
+Ou seja, se $A$ \'e limitado inferiormente e $c = \inf(A)$, ent\~ao
+
+\begin{enumerate}[i)]
+  \item $c \mei x, \forall x \in A$.
+  \item $\forall \varepsilon > 0, \exists x \in A: c \mei x < c + \varepsilon$.
+\end{enumerate}
+\end{defn}
+
+\begin{prop}\label{prop07}
+O \'{\i}nfimo do conjunto $A = \left\{ {x \in \R:x = \dfrac{1}{n},n \in \N} \right\}$ \'e igual a zero.
+\end{prop}
+
+\begin{dem}
+\begin{enumerate}[i)]
+  \item $0$ \'e cota inferior.
+  \item Dado $\varepsilon > 0,\dfrac{1}{\varepsilon} \in \R$. Pela Prop. \ref{prop06} $\exists n \in \N$ tal que $n > \dfrac{1}{\varepsilon} \imp n \varepsilon > 1 \imp \dfrac{1}{n} < \varepsilon$.
+
+Mas $\dfrac{1}{n} \in A \imp \varepsilon$ n\~ao \'e cota inferior.
+
+Portanto, $0 = \inf(A)$.
+\end{enumerate}
+\end{dem}
+
+\begin{prop}\label{prop08}
+Dados $a,b \in \R$, positivos. Existe $n \in \N$ tal que $n a > b$.
+\end{prop}
+
+\begin{dem}
+Dados $a,b \in \R$, positivos. Temos, que $\dfrac{b}{a} \in \R$ e \'e positivo.
+
+Pela Prop. \ref{prop06}, $\exists n \in \N: n > \dfrac{b}{a}$.
+
+Portanto, $n a > b$.
+\end{dem}
+
+\newpage
+
+\begin{prop}\label{prop09}
+Todo conjunto limitado inferiormente possui \'{\i}nfimo.
+\end{prop}
+
+\begin{dem}
+Se $A$ \'e limitado inferiormente, existe $c$ cota inferior de $A$.
+
+Seja $ - A = \left\{ { - x;x \in A} \right\}$.
+
+\[
+\begin{gathered}
+  c \mei x,\forall x \in A \hfill \\
+  -c \mai - x,\forall - x \in - A \hfill \\
+\end{gathered}
+\]
+
+Isto implica que $- c$ \'e cota superior de $- A$. Ent\~ao, $- A$ \'e limitado superiormente.
+
+Seja $d = \sup (- A)$. Isto \'e,
+
+\begin{enumerate}[i)]
+  \item $d \mai - x, \forall - x \in - A$.
+  \item $\forall \varepsilon > 0, \exists - x \in - A; d - \varepsilon < - x$.
+\end{enumerate}
+
+Por $(i), - d \mei x, \forall x \in A$. Ent\~ao, $-d$ \'e cota inferior de $A$.
+
+Por $(ii), \forall \varepsilon > 0, \exists x \in A; -d + \varepsilon > x$.
+
+Portanto, $-d = \inf (A)$.
+
+\Afig{fig03}{}
+
+\end{dem}
+
+
+\section{Exerc\'{\i}cios Propostos}
+\label{secEx01}
+
+
+
+
+
+\begin{exerc}\label{exerc1.06}
+Seja $r$ um n\'umero racional qualquer. Mostre que o conjunto $E$ dos n\'umeros racionais menores que $r$ n\~ao tem m\'aximo e que o conjunto $D$ dos n\'umeros racionais maiores que $r$ n\~ao tem m\'inimo.
+\end{exerc}
+
+
+\begin{exerc}\label{exerc1.07}
+Mostre que existem infinitos n\'umeros racionais em qualquer intervalo $(a,b)$ da reta real.
+\end{exerc}
+
+
+\begin{exerc}\label{exerc1.08}
+Mostre que existem infinitos n\'umeros irracionais em qualquer intervalo $(a,b)$ da reta real.
+\end{exerc}
+
+
+\begin{exerc}\label{exerc1.09}
+Prove que se $p$ \'e um n\'umero primo qualquer, ent\~ao $\sqrt{p}$ \'e irracional.
+\end{exerc}
+
+
+\begin{exerc}\label{exerc1.10}
+Se $a$ e $b$ s\~ao n\'umeros irracionais, \'e verdade que $\frac{a + b}{2}$ \'e irracional?
+\end{exerc}
+
+
+\begin{exerc}\label{exerc1.11}
+Prove que se $x$ e $y$ s\~ao n\'umeros irracionais tais que $x^2 - y^2$ \'e racional n\~ao-nulo, ent\~ao $x+ y$ e $x - y$ s\~ao ambos irracionais. Conclua que $\sqrt{3} + \sqrt{2}$ e $\sqrt{3} - \sqrt{2}$ s\~ao ambos irracionais.
+\end{exerc}
+
+
+\begin{exerc}\label{exerc1.12}
+Uma expans\~ao de Cantor para um n\'umero inteiro positivo $n$ \'e uma soma do tipo
+
+\[
+n = a_m . m! + a_{m-1}.(m - 1)! + \ldots + a_2 . 2! + a_1 . 1!,
+\]
+
+sendo $a_j$ inteiro e $0 \mei a_j \mei j$.
+
+\begin{enumerate}[a)]
+  \item Encontre a expans\~ao de Cantor para os inteiros $14,56$ e $384$.
+  \item Mostre que qualquer inteiro positivo tem uma expans\~ao de Cantor.
+\end{enumerate}
+
+Sugest\~ao: Divida $n$, inicialmente, por $2$, obtendo quociente $q_1$ e resto $r_1$. Divida em seguida $q_1$ por $3$.
+\end{exerc}
+
+
+\begin{exerc}\label{exerc1.13}
+Mostre que qualquer n\'umero racional positivo pode ser escrito, de um \'unico modo, na forma
+
+\[
+a_1 + \frac{a_2}{2!} + \frac{a_3}{2!} + \ldots + \frac{a_k}{k!},
+\]
+
+onde $a_i \in \Z$ e $0 \mei a_1,0 \mei a_2 < 2,\ldots, 0 \mei a_k < k$.
+\end{exerc}
+
+
+
+
+\begin{exerc}\label{exerc2.01}
+Em $\R$ defina o valor absoluto de $x$ por
+
+\begin{equation*}
+|x| = \left\{ \begin{array}{cl}
+x & \textrm{, se } x \mai 0\\
+-x & \textrm{, se } x < 0 \end{array}\right.
+\end{equation*}
+
+Mostre que:
+
+\begin{enumerate}[a)]
+  \item $|x| = 0 \sse x = 0$
+  \item $|xy| = |x||y|$
+  \item $|x+y| \mei |x| + |y|$
+\end{enumerate}
+
+\end{exerc}
+
+
+
+\begin{exerc}\label{exerc2.02}
+Mostre que para quaisquer n\'umeros reais $x$ e $y$ vale a desigualdade
+
+\[
+xy \mei \frac{x^2 + y^2}{2}
+\]
+\end{exerc}
+
+
+\begin{exerc}\label{exerc2.03}
+Para quaisquer n\'umeros reais positivos $x$ e $y$ mostre que
+
+\[
+\sqrt{xy} \mei \frac{x + y}{2}
+\]
+\end{exerc}
+
+
+\begin{exerc}\label{exerc2.04}
+Para quaisquer n\'umeros reais positivos $\seq{x}$ mostre que
+
+\[
+\sqrt[n]{x_1 x_2 \ldots x_n} \mei \frac{x_1 + x_2 + \ldots + x_n}{n}
+\]
+\end{exerc}
+
+
+\begin{exerc}\label{exerc2.05}
+Para quaisquer n\'umeros reais $x,y,z$ mostre que
+
+\[
+x^2 + y^2 + z^2 \mai xy + xz + yz
+\]
+\end{exerc}
+
+
+\begin{exerc}\label{exerc2.06}
+(Desigualdade de Cauchy-Schwarz). Sejam $\seq{x}$ e $\seq{y}$ n\'umeros reais quaisquer. Mostre que
+
+\[
+|x_1 y_1 + \ldots + x_n y_n| \mei \sqrt{x_1^2 + \ldots + x_n^2}\sqrt{y_1^2 + \ldots + y_n^2}
+\]
+\end{exerc}
+
+
+\begin{exerc}\label{exerc2.07}
+Duas torres de alturas $h_1$ e $h_2$, respectivamente, localizadas numa regi\~ao plana, s\~ao amarradas por uma corda $APB$ que vai do topo $A$ da primeira torre para um ponto $P$ no ch\~ao entre as duas torres, e ent\~ao at\'e o topo $B$ da segunda torre. Qual a posi\c{c}\~ao do ponto $P$ que nos d\'a o comprimento m\'inimo da corda a ser utilizada?
+\end{exerc}
+
+
+\begin{exerc}\label{exerc2.08}
+Mostre que num tri\^angulo ret\^angulo a altura relativa \`a hipotenusa \'e sempre menor ou igual a metade da hipotenusa. Prove ainda, que a igualdade s\'o ocorre quando o tri\^angulo \'e is\'osceles.
+\end{exerc}
+
+
+\begin{exerc}\label{exerc2.09}
+Prove que, entre todos os tri\^angulos ret\^angulos de catetos $a$ e $b$ e hipotenusa $c$ fixada, o que tem maior soma dos catetos $s = a + b$ \'e o tri\^angulo is\'osceles.
+\end{exerc}
+
+
+\begin{exerc}\label{exerc2.10}
+Mostre que $a^4 + b^4 + c^4 \mai abc(a + b + c),\forall a,b,c \in \R$.
+\end{exerc}
+
+
+\begin{exerc}\label{exerc2.11}
+Mostre que se $a \mai 0,b \mai 0$ e $c \mai 0$, ent\~ao
+
+\[
+(a + b)(a + c)(b + c) \mai 8abc
+\]
+\end{exerc}
+
+
+\begin{exerc}\label{exerc2.12}
+Mostre a desigualdade de Bernoulli
+
+\[
+(1 + x)^n \mai 1 + nx
+\]
+
+para todo $x$ positivo e $n$ inteiro positivo.
+\end{exerc}
+
+
+\begin{exerc}\label{exerc2.13}
+Se $a,b,c,d$ s\~ao n\'umeros reais positivos, mostre que
+
+\[
+(a + b + c + d)\left( {\frac{1}{a} + \frac{1}{b} + \frac{1}{c} + \frac{1}{d}} \right) \mai 16
+\]
+\end{exerc}
+
+
+\begin{exerc}\label{exerc2.14}
+Mostre que se $a \mai 0,b \mai 0$ e $c \mai 0$, ent\~ao
+
+\[
+(ab + bc + ca) \mai a\sqrt {bc}  + b\sqrt {ac}  + c\sqrt {ab}
+\]
+
+\end{exerc}
+
+
+\begin{exerc}\label{exerc2.15}
+Mostre que se $x \mai 0$, ent\~ao $3x^3 - 6x^2 + 4 \mai 0$.
+\end{exerc}
+
+
+\begin{exerc}\label{exerc2.16}
+Mostre que se $x \mai 0$, ent\~ao $2x + \frac{3}{8} \mai 4 \sqrt x$.
+\end{exerc}
+
+
+\begin{exerc}\label{exerc2.17}
+A soma de tr\^es n\'umeros reais positivos \'e $6$. Mostre que a soma de seus quadrados n\~ao \'e menor que $12$.
+\end{exerc}
+
+
+\begin{exerc}\label{exerc2.18}
+Os centros de tr\^es c\'{\i}rculos que n\~ao se interceptam est\~ao sobre uma reta. Prove que se um quarto c\'{\i}rculo toca de forma tangente os tr\^es c\'{\i}rculos, ent\~ao o raio deste \'e maior que pelo menos um dos raios dos tr\^es c\'{\i}rculos dados.
+\end{exerc}
+
+
+\begin{exerc}\label{exerc2.19}
+Mostre que em todo tri\^angulo a soma dos coprimentos das medianas \'e menor que o per\'{\i}metro do tri\^angulo e maior que o semi-per\'{\i}metro deste.
+\end{exerc}
+
+
+\begin{exerc}\label{exerc2.20}
+Sejam $A$ e $B$ subconjuntos n\~ao vazios e limitados de n\'umeros reais. Mostre que se $A \subset B$, ent\~ao $\inf(A) \mai \inf(B)$ e $\sup(A) \mei \sup(B)$.
+\end{exerc}
+
+
+\begin{exerc}\label{exerc2.21}
+Sejam $A$ e $B$ dois subconjuntos de $\R$ n\~ao vazios, limitados inferiormente e $r$ um n\'umero real tal que $r \mei a + b$ para todo $a \in A$ e para todo $b \in B$. Mostre que $r \mei \inf(A) + \inf(B)$. Enuncie o an\'alogo para supremos.
+\end{exerc}
+
+
+\begin{exerc}\label{exerc2.22}
+Dados dois subconjuntos $A$ e $B$ de $\R$ limitados, definimos o conjunto
+
+\[
+A + B = \{ a + b, a \in A, b \in B \}.
+\]
+
+Mostre que $\sup(A + B) = \sup(A) + \sup(B)$ e $\inf(A + B) = \inf(A) + \inf(B)$.
+\end{exerc}
+
+
+
+
+\chapter{Sequ\^encias de N\'umeros Reais}
+\label{chap03}
+
+\begin{defn}
+Uma \textit{sequ\^encia} \index{Sequ\^encia} de n\'umeros reais \'e uma fun\c{c}\~ao
+
+\myfunc{\varphi}{\N}{\R}{n}{\varphi(n) = a_n}
+\end{defn}
+
+Nota\c{c}\~ao: $(a_n )_{\{ n \in \N\} }$ ou $(a_n)$ ou $(\seq{x}, \ldots)$.
+
+\begin{ex}
+Seja $\varphi: \N \to \R$ tal que $\varphi(n) = \dfrac{1}{n}$.
+\end{ex}
+
+
+
+
+\section{Sequ\^encias Convergentes}
+\label{sec08}
+\index{Sequ\^encia!convergente}
+
+\begin{defn}
+Um sequ\^encia $(a_n)$ \textit{converge} para um n\'umero real $L$, se dado $\varepsilon > 0, \exists N \in \N$ tal que se $n > N$, ent\~ao $|a_n - L| < \varepsilon$.
+\end{defn}
+
+Nota\c{c}\~ao: $\limiteI{a_n} = L$ ou $a_n \to L$.
+
+\begin{ex}
+Mostre que $\limiteI{\dfrac{1}{n}} = 0$.
+\end{ex}
+
+\newpage
+
+\begin{sol}
+Dado $\varepsilon > 0, \dfrac{1}{\varepsilon} \in \R$. Pela Prop. \ref{prop06}, $\exists N \in \N: N > \dfrac{1}{\varepsilon}$. Ent\~ao
+
+\[
+n \varepsilon > 1 \imp \dfrac{1}{n} < \varepsilon.
+\]
+
+Se $n > N$, ent\~ao $\dfrac{1}{n} < \dfrac{1}{N}$. (Verifique).
+
+Assim, como $\dfrac{1}{N} < \varepsilon$ e pela afirma\c{c}\~ao anterior segue que $\dfrac{1}{n} < \varepsilon$.
+
+Portanto, $\left| {\dfrac{1}{n} - 0} \right| < \varepsilon$.
+
+Portanto, $\limiteI{\dfrac{1}{n}} = 0$.
+
+\end{sol}
+
+
+
+\begin{prop}\label{prop10}
+O limite $L$ de uma sequ\^encia, quando existe, \'e \'unico.
+\end{prop}
+
+\begin{dem}
+Suponha que o $\limiteI{a_n} = L_1$ e $\limiteI{a_n} = L_2$, e suponha $L_1 \ne L_2$.
+
+Escolha $\varepsilon > 0$ tal que $(L_1 - \varepsilon, L_2 + \varepsilon) \cap (L_2 - \varepsilon, L_2 + \varepsilon) = \emptyset$ (Fig. 04).
+
+\Afig{fig04}{}
+
+Como $\limiteI{a_n} = L_1$, para esse $\varepsilon, \exists N \in \N$ tal que se $n > N$, ent\~ao\\
+$L_1 - \varepsilon < a_n < L_1 + \varepsilon$. Absurdo.
+
+Portanto, $L_1 = L_2$.
+\end{dem}
+
+\begin{defn}
+Uma sequ\^encia $(a_n)$ \'e dita \textbf{limitada} \index{Sequ\^encia!limitada} se existem $A,B \in \R$ tais que $A \mei a_n \mei B, \forall n \in \N$.
+\end{defn}
+
+\begin{prop}\label{prop11}
+Toda sequ\^encia convergente \'e limitada.
+\end{prop}
+
+\begin{dem}
+Se $(a_n)$ \'e convergente para $L$, ent\~ao dado $\varepsilon > 0, \exists N \in \N$ tal que se $n > N$, ent\~ao $L - \varepsilon < a_n < L + \varepsilon$.
+
+Note que s\'o podem ficar de fora do intervalo $(L - \varepsilon, L + \varepsilon)$ os termos $\seq{a}$. Ent\~ao, seja $A$ o menor entre $\seq{a}, L - \varepsilon$ e seja $B$ o maior entre $\seq{a}, L + \varepsilon$.
+
+Com isso $A \mei a_n \mei B, \forall n \in \N$.
+\end{dem}
+
+\textbf{Obs}: Nem toda sequ\^encia limitada \'e convergente. Ex., $a_n = (-1)^n, n \in N$.
+
+\begin{prop}\label{prop12}
+Se $\limiteI{a_n} = L$ e $A < L < B$, ent\~ao $\exists N \in \N$ tal que se $n > N$, ent\~ao $A < a_n < B$.
+\end{prop}
+
+\begin{dem}
+Dado $\varepsilon > 0, \exists N \in \N$ tal que se $n > N$, ent\~ao $L - \varepsilon < a_n < L + \varepsilon$.
+
+\Afig{fig05}{}
+
+Basta tomar $\varepsilon$ tal que $A < L - \varepsilon$ e $L + \varepsilon < B$. Conforme a Fig. \ref{fig05}.
+\end{dem}
+
+\begin{prop}\label{prop13}
+Se $\limiteI{a_n} = L$, com $L \ne 0$, ent\~ao $\exists N \in \N$ tal que se $n > N$, ent\~ao $|a_n| > \dfrac{|L|}{2}$.
+\end{prop}
+
+\begin{dem}
+
+\begin{enumerate}
+  \item Se $L > 0$, seja $A = \dfrac{L}{2}$ e $B = 2L$.
+
+Como $\dfrac{L}{2} < L < 2L$, pela Prop. \ref{prop12}, $\exists N \in \N$ tal que se $n > N$, ent\~ao $\dfrac{L}{2} < a_n$, ou seja, $|a_n| > \dfrac{|L|}{2}$.
+
+  \item Se $L < 0$, ent\~ao $\dfrac{L}{2} > L$ e $2L < L$, ou seja, $2L < L < \dfrac{L}{2}$.
+
+Seja $A = 2L$ e $B = \dfrac{L}{2}$, pela Prop. \ref{prop12}, $\exists N \in \N$ tal que se $n > N$, ent\~ao $2L < a_n < \dfrac{L}{2}$. Isto implica que
+
+\[
+\begin{gathered}
+   - \frac{L}{2} <  - a_n  <  - 2L \hfill \\
+  \therefore \frac{{|L|}}{2} < |a_n | \hfill \\
+\end{gathered}
+\]
+
+\end{enumerate}
+
+\end{dem}
+
+\begin{teo}\label{teo02a}
+Se $\limiteI{a_n} = 0$ e $(b_n)$ \'e limitada, ent\~ao $\limiteI{a_n b_n} = 0$.
+\end{teo}
+
+\begin{dem}
+Vide Elon, 115.
+\end{dem}
+
+\begin{teo}\label{teo03}
+Sejam $(a_n)$ e $(b_n)$ sequ\^encias convergentes, respectivamente, para $a$ e $b$, ou seja, $\limiteI{a_n} = a$ e $\limiteI{b_n} = b$.
+
+Ent\~ao,
+
+\begin{enumerate}
+  \item $\limiteI{(a_n + b_n)} = a + b$
+  \item $\limiteI{(a_n . b_n)} = ab$
+  \item $\limiteI{(k.a_n)} = k.a, \forall k \in \R$
+  \item Se $b \ne 0$, ent\~ao $\limiteI{\dfrac{a_n}{b_n}} = \dfrac{a}{b}$
+\end{enumerate}
+\end{teo}
+
+\begin{dem}
+\begin{enumerate}[(i)]
+  \item Dado $\varepsilon > 0, \exists N_1 \in \N$ tal que se $n > N_1$, ent\~ao $|a_n - a| < \dfrac{\varepsilon}{2}$. Da mesma forma, para este $\varepsilon, \exists N_2 \in \N$ tal que $n > N_2$, ent\~ao $|b_n - b| < \dfrac{\varepsilon}{2}$.
+
+\[
+|a_n + b_n - (a + b)| = |(a_n - a) + (b_n - b)| \mei |a_n - a| + |b_n - b|
+\]
+
+Se $N = \max \{ N_1,N_2 \}$ e se $n > N$, ent\~ao
+
+\[
+|a_n - a| + |b_n - b| < \frac{\varepsilon}{2} + \frac{\varepsilon}{2} = \varepsilon.
+\]
+
+  \item Dado $\varepsilon > 0, \exists N_1 \in \N$ tal que se $n > N_1$, ent\~ao $|a_n - a| < \dfrac{\varepsilon}{2M}$. Da mesma forma, para este $\varepsilon, \exists N_2 \in \N$ tal que $n > N_2$, ent\~ao $|b_n - b| < \dfrac{\varepsilon}{2M}$.
+
+\begin{eqnarray*}
+  |a_n b_n  - ab| &=& |a_n b_n  - ab_n  + ab_n  - ab| \hfill \\
+   &=& |b_n (a_n  - a) + a(b_n  - b)| \hfill \\
+  &\mei& |b_n (a_n  - a)| + |a(b_n  - b)| \hfill \\
+  &\mei& |b_n ||a_n  - a| + |a||b_n  - b| \hfill \\
+\end{eqnarray*}
+
+Note que $|b-n|$ \'e limitada, ou seja, $\exists M > 0; |b_n| < M$, ent\~ao
+
+  \[
+\begin{gathered}
+  |a_n b_n  - ab| < M.\frac{\varepsilon }
+{{2M}} + |a|\frac{\varepsilon }
+{{2|a|}} \hfill \\
+  |a_n b_n  - ab| < \varepsilon  \hfill \\
+\end{gathered}
+\]
+
+  \item Dado $\varepsilon > 0, \exists N \in \N$ tal que se $n > N$, ent\~ao $|a_n - a| < \dfrac{\varepsilon}{|k|}$.
+
+\[
+|ka_n  - ka| = |k||a_n  - a| < |k|\frac{\varepsilon }
+{{|k|}} = \varepsilon
+\]
+
+  \item Pela Prop. \ref{prop13}, se $\limiteI{b_n} = L$ e $L \ne 0$, ent\~ao $\exists N \in \N$ tal que se $n > N$, ent\~ao $|b_n| > \dfrac{|b|}{2}$. Logo,
+
+\[
+\left| {\frac{1}
+{{b_n }} - \frac{1}
+{b}} \right| = \left| {\frac{{b - b_n }}
+{{b.b_n }}} \right| = \frac{{\left| {b_n  - b} \right|}}
+{{\left| {b_n } \right|\left| b \right|}}
+\]
+
+$\exists N_1 \in \N$; se $n > N_1$; $|b_n - b| < \varepsilon \dfrac{|b|^2}{2}$;
+
+$\exists N_2 \in \N$; se $n > N_2$; $|b_n| > \dfrac{|b|}{2}$;
+
+Ent\~ao,
+
+\[
+\frac{{|b_n  - b|}}
+{{|b_n ||b|}} < \frac{{\varepsilon \frac{{|b|^2 }}
+{2}}}
+{{\frac{{|b|}}
+{2}|b|}}
+\]
+
+Assim, se $N = \max \{ N_1,N_2 \}$ e se $n > N$, ent\~ao
+
+\[
+\frac{{|b_n  - b|}}
+{{|b_n ||b|}} < \varepsilon
+\]
+
+\end{enumerate}
+\end{dem}
+
+\section{Sequ\^encias Mon\'otonas}
+\label{sec09}
+\index{Sequ\^encia!mon\'otona}
+
+\begin{defn}
+Uma sequ\^encia $(a_n)$ \'e dita ($\forall n \in \N$)
+
+\begin{enumerate}[i)]
+  \item crescente, se $a_n < a_{n+1}$;
+  \item n\~ao-decrescente, se $a_n \mei a_{n+1}$;
+  \item decrescente, se $a_n \mai a_{n+1}$;
+  \item n\~ao-crescente, se $a_n \mai a_{n+1}$.
+\end{enumerate}
+\end{defn}
+
+\newpage 
+
+\begin{ex}
+Verifique se $a_n = \dfrac{1}{n}$ \'e um dos itens descritos anteriormente.
+\end{ex}
+
+\begin{sol}
+Temos que
+
+\[
+a_n  - a_{n + 1}  = \frac{1}
+{n} - \frac{1}
+{{n + 1}} = \frac{{n + 1 - n}}
+{{n(n + 1)}} = \frac{1}
+{{n(n + 1)}} > 0
+\]
+
+Portanto, $a_n  > a_{n + 1} ,\forall n \in N$; logo $a_n$ \'e decrescente.
+\end{sol}
+
+\begin{defn}
+Uma sequ\^encia $(a_n)$ \'e dita \textbf{mon\'otona} se \'e um dos quatro itens anteriores.
+\end{defn}
+
+\begin{ex}
+Verifique se $a_n = n^2$ \'e mon\'otona.
+\end{ex}
+
+\begin{sol}
+Temos que
+
+\[
+a_{n + 1}  - a_n  = (n + 1)^2  - n^2  = n^2  + 2n + 1 - n^2  > 0
+\]
+
+Portanto, $a_n < a_{n+1}$; logo $a_n$ \'e crescente.
+\end{sol}
+
+\begin{teo}\label{teo03a}
+Toda sequ\^encia mon\'otona e limitada \'e convergente.
+\end{teo}
+
+\begin{dem}
+$1^\circ$ caso: $a_n$ crescente.
+
+$a_n < a_{n+1}, \forall n \in \N$.
+
+Como $a_n$ \'e limitada, em particular, \'e limitada superiormente; logo existe $S$ o supremo de $a_n$. Assim, dado $\varepsilon > 0, \exists N \in N$ tal que
+
+\[
+\begin{gathered}
+   S - \varepsilon < a_n \mei S < S + \varepsilon \text{ e } \forall n > N, a_n > a_N \hfill \\
+   \imp S - \varepsilon  < a_n  < S + \varepsilon  \hfill \\
+\end{gathered}
+\]
+
+Portanto, $|a_n - S| < \varepsilon$, ou seja, $\limiteI{a_n} = S$.
+\end{dem}
+
+\begin{ex}
+Verifique se $a_n  = \left( {1 + \dfrac{1}{n}} \right)^n$ \'e mon\'otona.
+\end{ex}
+
+\newpage 
+
+\begin{sol}
+\begin{enumerate}[i)]
+  \item Note que
+
+\begin{eqnarray*}
+  a_n  &=& \left( {1 + \frac{1}
+{n}} \right)^n  = \left( {\begin{array}{*{20}c}
+   n  \\
+   0  \\
+ \end{array} } \right)\left( {\frac{1}
+{n}} \right)^0  + \left( {\begin{array}{*{20}c}
+   n  \\
+   1  \\
+ \end{array} } \right)\left( {\frac{1}
+{n}} \right)^1  +  \ldots  + \left( {\begin{array}{*{20}c}
+   n  \\
+   n  \\
+ \end{array} } \right)\left( {\frac{1}
+{n}} \right)^n  > 0 \hfill \\
+   &=& \sum\limits_{i = 0}^n {\left( {\begin{array}{*{20}c}
+   n  \\
+   i  \\
+ \end{array} } \right)\left( {\frac{1}
+{n}} \right)^i }  \hfill \\
+   &=& 1 + \sum\limits_{i = 1}^n {\left( {\begin{array}{*{20}c}
+   n  \\
+   i  \\
+ \end{array} } \right)\left( {\frac{1}
+{n}} \right)^i }  \hfill \\
+   &=& 1 + \sum\limits_{i = 1}^n {\frac{1}
+{{n^i }}\frac{{n!}}
+{{i!(n - i)!}}}  \hfill \\
+   &=& 1 + \sum\limits_{i = 1}^n {\frac{1}
+{{n^i }}\frac{{n(n - 1) \ldots \left( {n - (i - 1)} \right)}}
+{{i!}}}  \hfill \\
+   &=& 1 + \sum\limits_{i = 1}^n {\frac{1}
+{{i!}}\frac{n}
+{n}\frac{{(n - 1)}}
+{n}\frac{{(n - 2)}}
+{n} \ldots \frac{{\left( {n - (i - 1)} \right)}}
+{n}}  \hfill \\
+  a_n  &=& 1 + \sum\limits_{i = 1}^n {\frac{1}
+{{i!}}\left( {1 - \frac{1}
+{n}} \right)\left( {1 - \frac{2}
+{n}} \right) \ldots \left( {1 - \frac{{(i - 1)}}
+{n}} \right)}  \hfill \\
+  a_{n + 1}  &=& 1 + \sum\limits_{i = 1}^{n + 1} {\frac{1}
+{{i!}}\left( {1 - \frac{1}
+{{n + 1}}} \right)\left( {1 - \frac{2}
+{{n + 1}}} \right) \ldots \left( {1 - \frac{{(i - 1)}}
+{{n + 1}}} \right)}  \hfill \\
+\end{eqnarray*}
+
+Ent\~ao, $a_n < a_{n+1}$. Portanto, $a_n$ \'e mon\'otona.
+
+  \item Temos que $1 < a_n$ e
+
+\begin{eqnarray*}
+  a_n  &=& 1 + \sum\limits_{i = 1}^n {\frac{1}
+{{i!}}\left( {1 - \frac{1}
+{n}} \right)\left( {1 - \frac{2}
+{n}} \right) \ldots \left( {1 - \frac{{(i - 1)}}
+{n}} \right)}  \hfill \\
+   &<& 1 + \sum\limits_{i = 1}^n {\frac{1}
+{{i!}} = 1 + \left( {1 + \frac{1}
+{{2!}} + \frac{1}
+{{3!}} +  \ldots  + \frac{1}
+{{n!}}} \right)}  \hfill \\
+   &<& 1 + \left( {1 + \frac{1}
+{2} + \frac{1}
+{{2^2 }} + \frac{1}
+{{2^3 }} +  \ldots  + \frac{1}
+{{2^n }}} \right) \hfill \\
+   &<& 3 \hfill \\
+\end{eqnarray*}
+
+Ent\~ao, $1 < a_n < 3$.
+
+Portanto, $a_n$ \'e limitada; e por ser mon\'otona ela \'e convergente.
+
+\[
+\limiteI{\left( {1 + \frac{1}{n}} \right)^n}  = e \simeq 2,718
+\]
+
+\end{enumerate}
+\end{sol}
+
+\begin{ex}
+Seja $x_{n+1} = x_n + x_{n-1}$ e $x_1 = x_2 = 1$. Ent\~ao $(x_n) = (1,1,2,3,5,8,13,\ldots)$. $(x_n)$ \'e a \textit{sequ\^encia de Fibonacci}. \index{Sequ\^encia!de Fibonacci}
+\end{ex}
+
+\begin{teo}[dos intervalos encaixados]\label{teo04}\index{Teorema!dos intervalos encaixados}
+Se $I_n = [a_n,b_n]$ \'e uma cole\c{c}\~ao de intervalos fechados satisfazendo,$\forall n \in \N, I_1  \supset I_2  \supset  \ldots  \supset I_n  \supset  \ldots$, ent\~ao existe pelo menos um n\'umero real $c \in I_n, \forall n$.
+\end{teo}
+
+\begin{dem}
+Como $I_1  \supset I_2  \supset  \ldots  \supset I_n  \supset  \ldots$, ent\~ao $a_1 \mei a_2 \mei \ldots$ e $b_1 \mai b_2 \mai \ldots$.
+
+Assim, a sequ\^encia $a_1,a_2,\ldots$ \'e n\~ao-decrescente e a sequ\^encia $b_1,b_2,\ldots$ \'e n\~ao-crescente.
+
+Logo, s\~ao mon\'otonas.
+
+Al\'em disso, $a_1 \mei a_n \mei b_1$ e $a_1 \mei b_n \mei b_1$. Logo, s\~ao limitadas e portanto s\~ao, ambas, convergentes.
+
+Ent\~ao, fazendo $\limiteI{a_n} = A$ e $\limiteI{b_n} = B$, temos
+
+\[
+a_1 \mei a_2 \mei \ldots \mei A \mei B \mei \ldots \mei b_2 \mei b_1.
+\]
+
+Se $A \ne B, [A,B] \subset I_n, \forall n$;
+
+Se $A = B, c = A = B \in I_n, \forall n$.
+\end{dem}
+
+\begin{ex}
+Os intervalos $I_n  = \left( {0,\frac{1}{n}} \right)$ s\~ao encaixados e limitados, mas n\~ao s\~ao fechados.
+\end{ex}
+
+\begin{sol}
+De fato,
+
+\[
+\begin{gathered}
+  I_1  \supset I_2  \supset  \ldots  \supset I_n  \supset  I_{n+1}, \forall n \in \N \hfill \\
+  \forall \varepsilon > 0, \exists n \in \N; n > \frac{1}{\varepsilon} \imp \frac{1}{n} < \varepsilon \hfill \\
+\end{gathered}
+\]
+
+Portanto, sua intersec\c{c}\~ao \'e vazia.
+\end{sol}
+
+
+
+\subsection*{Subsequ\^encias}
+\index{Subsequ\^encia}
+
+\begin{defn}
+Seja $(a_n)$ uma sequ\^encia e $(n_j)$ uma sequ\^encia crescente de n\'umeros naturais, isto \'e, $n_1 < n_2 < \ldots$. Uma sequ\^encia do tipo $b_j  = a_{n_j}$ \'e chamada \textit{subsequ\^encia} de $(a_n)$.
+\end{defn}
+
+\begin{ex}
+Seja $a_n = (-1)^n$ e $b_j = a_{2_j}$. $b_j$ \'e uma subsequ\^encia de $(a_n)$. E $b_k = a_{2k-1}$ \'e uma outra subsequ\^encia de $(a_n)$.
+\end{ex}
+
+\begin{defn}
+Um n\'umero real $c$ \'e dito \textit{valor de ader\^encia} de uma sequ\^encia $(a_n)$ se $c$ \'e o limite de alguma subsequ\^encia de $(a_n)$.
+\end{defn}
+
+\begin{teo}[Bolzano-Weierstrass]\label{teo05} \index{Teorema!Bolzano-Weierstrass}
+Toda sequ\^encia limitada possui uma subsequ\^encia convergente.
+\end{teo}
+
+\begin{dem}
+Se $(a_n)$ \'e limitada, existem $A$ e $B$ tais que $A \mei a_n \mei B, \forall n \in \N$.
+
+Seja $c$ o comprimento do intervalo $[A,B]$. Dividindo $[A,B]$ ao meio obtemos dois intervalos de comprimento $\dfrac{c}{2}$. Seja $I_1$ um desses intervalos que cont\'em infinitos termos de $(a_n)$.
+
+Dividindo $I_1$ ao meio obtemos dois intervalos de comprimento $\dfrac{c}{2^2}$. Seja $I_2$ um desses intervalos que cont\'em infinitos termos de $(a_n)$. Repetindo esse processo obtemos uma cole\c{c}\~ao de intervalos $I_n$, cada um de comprimento $\dfrac{c}{2^n}$ todos encaixados.
+
+Logo, pelo Teo. \ref{teo04}, existe $L \in I_n, \forall n$.
+
+Para cada intervalo $I_j$, escolha $a_{n_j} \in (a_n)$.
+
+Afirma\c{c}\~ao: $\limiteI{a_{n_j}} = L$.
+
+Note que $\forall \varepsilon > 0, \exists N \in \N: \dfrac{c}{2^n} < \varepsilon$. Ent\~ao, se $n > N$, ent\~ao $\dfrac{c}{2^n} < \dfrac{c}{2^N} < \varepsilon$.
+
+$I_n \subset (L - \varepsilon, L + \varepsilon)$. Se $n > N, I_n \subset I_N$. Assim, se $j > N, a_{n_j} \in I_j \subset I_N \subset (L - \varepsilon, L + \varepsilon)$.
+
+Portanto, se $j > N, L - \varepsilon < a_{n_j} < L + \varepsilon$.
+\end{dem}
+
+
+\subsection*{Limites infinitos}
+\index{Limite(s)!infinitos}
+
+\begin{defn}
+Uma sequ\^encia $(a_n)$ tende para infinito
+
+\[
+\limiteI{a_n} = + \infty
+\]
+
+se dado $k \in \R, \exists N \in \N$ tal que se $n > N$, ent\~ao $a_n > k$.
+\end{defn}
+
+\begin{ex}
+Seja a sequ\^encia $a_n = n^2$. O limite desta sequ\^encia \'e \\ $\limiteI{n^2} = + \infty$.
+\end{ex}
+
+\begin{sol}
+De fato, dado $k \in \R, \exists N \in \N$ tal que $N > k$.
+
+Agora, $N^2 > N$, ent\~ao $N^2 > k$.
+
+Se $n > N \imp n^2 > N^2$ pois $n^2 - N^2 = (n - N)(n + N) > 0$, logo $n^2 > k$.
+\end{sol}
+
+\begin{ex}
+Seja a sequ\^encia $a_n = \sqrt{n}$. O limite desta sequ\^encia \'e
+
+$\limiteI{\sqrt{n}} = + \infty$.
+\end{ex}
+
+\begin{sol}
+Dado $k \in \R, \exists N \in \N$ tal que $N > k^2$. Ent\~ao, $\sqrt{N} > k$. Pois se $a < b$, ent\~ao $\sqrt{a} < \sqrt{b}$. Assim, se $n > N$, ent\~ao $\sqrt{n} > \sqrt{N} > k$.
+\end{sol}
+
+
+
+
+
+
+\section{Sequ\^encias de Cauchy}
+\label{sec10}
+\index{Sequ\^encia(s)!Cauchy}
+
+\begin{defn}
+$(a_n)$ \'e dita sequ\^encia de Cauchy se dado $\varepsilon > 0, \exists n_0 \in \N$ tal que $\forall n,m > n_0, |a_n - a_m| < \varepsilon$.
+\end{defn}
+
+\begin{teo}[Crit\'erio de converg\^encia de Cauchy]\label{teo06}\index{Crit\'erio!de converg\^encia de Cauchy}
+Uma sequ\^encia $(a_n)$ \'e convergente se, e somente se, \'e de Cauchy.
+\end{teo}
+
+\begin{dem}
+$(\imp)$ Se $a_n \to L$, dado $\varepsilon > 0, \exists N \in \N$ tal que se $n > N$, ent\~ao $|a_n - L| < \frac{\varepsilon}{2}$.
+
+Assim, $|a_n - a_m| = |a_n - L + L - a_m| \mei |a_n - L| + |L - a_m| = |a_n - L| + |a_m - L| < \frac{\varepsilon}{2} + \frac{\varepsilon}{2} = \varepsilon$.
+
+Portanto, $(a_n)$ \'e de Cauchy.
+
+$(\volta)$ Se $(a_n)$ \'e de Cauchy, dado $\varepsilon > 0, \exists N \in \N$ tal que $\forall n,m > N, |a_n - a_m| < \varepsilon$.
+
+Afirma\c{c}\~ao: $(a_n)$ \'e limitada.
+
+De fato, tomando $m = N + 1, m > N. \forall n > N, |a_n - a_{N + 1}| < \varepsilon \imp -\varepsilon < a_n - a_{N + 1} < \varepsilon$
+
+$\imp a_{N + 1} - \varepsilon < a_n < a_{N + 1} + \varepsilon$.
+
+Portanto, $(a_n)$ \'e limitada.
+
+Pelo Teorema \ref{teo05} de Bolzano-Weierstrass, existe $a_{n_j}$, subsequ\^encia de $(a_n)$, convergente, digamos $a_{n_j} \to L$.
+
+Vamos provar que $(a_n)$ converge pra $L$.
+
+Como $a_{n_j} \to L$, dado $\varepsilon > 0, \exists N_1 \in \N$ tal que se $n > N_1$, ent\~ao $|a_{n_j} - L| < \frac{\varepsilon}{2} (i)$.
+
+Por $(a_n)$ ser de Cauchy, mantendo esse $\varepsilon > 0, \exists N_2 \in \N; \forall n,m > N_2$ ent\~ao $ |a_n - a_m| < \frac{\varepsilon}{2} (ii)$
+
+Se $N = \max \{ N_1,N_2 \}$, ent\~ao vale $(i)$ e $(ii)$, logo, se $n$ e $n_j > N$
+
+\[
+|a_n - L| = |a_n - a_{n_j} + a_{n_j} - L| \mei |a_n - a_{n_j}| + |a_{n_j} - L| < \frac{\varepsilon}{2} + \frac{\varepsilon}{2}= \varepsilon
+\]
+
+Portanto, $(a_n)$ \'e convergente.
+\end{dem}
+
+
+\section{Exerc\'{\i}cios Propostos}
+\label{secEx02}
+
+
+\begin{exerc}\label{exerc3.01}
+Usando a defini\c{c}\~ao, mostre que:
+
+\begin{enumerate}[a)]
+  \item $\limiteI{\frac{n}{{n^2  + 1}}} = 0$
+  \item $\limiteI{\frac{{2n^2 }}{{n^2  + 7}}} = 2$
+  \item $\limiteI{\frac{{3n\sqrt n }}{{n\sqrt n  + 5}}} = 3$
+\end{enumerate}
+\end{exerc}
+
+
+\begin{exerc}\label{exerc3.02}
+Mostre que uma sequ\^encia s\'o pode convergir para um \'unico limite.
+\end{exerc}
+
+
+\begin{exerc}\label{exerc3.03}
+Mostre que se uma sequ\^encia $(a_n)$ tem limite $L$, ent\~ao $(|a_n|)$ tem limite $|L|$. D\^e exemplo de uma sequ\^encia $(a_n)$ tal que $(a_n)$ n\~ao converge mas $(|a_n|)$ converge.
+\end{exerc}
+
+
+\begin{exerc}\label{exerc3.04}
+Seja $(a_n)$ e $(b_n)$ sequ\^encias tais que $|a_n - a| < C|b_n|$, onde $a$ \'e um n\'umero real e $C$ uma constante positiva. Usando a defini\c{c}\~ao de limite mostre que se $(b_n)$ converge para zero, ent\~ao $(a_n)$ converge para $a$.
+\end{exerc}
+
+
+\begin{exerc}\label{exerc3.05}
+Mostre que se $(a_n)$ \'e uma sequ\^encia que converge para zero e $(b_n)$ \'e uma sequ\^encia limitada, ent\~ao $(a_n b_n)$ converge para zero.
+\end{exerc}
+
+
+\begin{exerc}\label{exerc3.06}
+Mostre que a sequ\^encia $a_n = \sqrt{n + h} - \sqrt{n}$ converge para zero.
+\end{exerc}
+
+
+\begin{exerc}\label{exerc3.07}
+Se $0 < a < 1$, mostre que a sequ\^encia $a_n = a^n$ \'e convergente e que converge para zero.
+\end{exerc}
+
+
+\begin{exerc}\label{exerc3.08}
+Se $a_n$ converge para $L$ e $L > 0$, mostre que $a_n > 0$ a partir de um certo $N$.
+\end{exerc}
+
+\begin{exerc}\label{exerc3.09}
+Seja $(a_n)$ uma sequ\^encia mon\'otona que possui uma subsequ\^encia convergindo para $L$. Mostre que $(a_n)$ tamb\'em converge para $L$.
+\end{exerc}
+
+\begin{exerc}\label{exerc3.10}
+Construa uma subsequ\^encia que possua uma subsequ\^encia convergindo para $12$ e outra convergindo para $-30$.
+\end{exerc}
+
+\begin{exerc}\label{exerc3.11}
+Construa uma subsequ\^encia que tenha subsequ\^encias convergindo, cada uma, para cada um dos n\'umeros inteiros positivos.
+\end{exerc}
+
+\begin{exerc}\label{exerc3.12}
+Seja $(a_n)$ uma sequ\^encia tal que $a_n > 0, \forall n$ e $\frac{a_n + 1}{a_n} \mei c$, com $0 < c < 1$. Mostre que $(a_n)$ converge para zero.
+\end{exerc}
+
+\begin{exerc}\label{exerc3.13}
+Se $a > 1$ e $k$ \'e um inteiro positivo, mostre que $\limiteI{\frac{n^k}{a^n}} = 0$.
+\end{exerc}
+
+\begin{exerc}\label{exerc3.14}
+Se $a > 1$, mostre que $\limiteI{\frac{a^n}{n!}} = 0$.
+\end{exerc}
+
+\begin{exerc}\label{exerc3.15}
+Mostre que $\limiteI{\frac{n!}{n^n}} = 0$.
+\end{exerc}
+
+\begin{exerc}\label{exerc3.16}
+Se $a > 0$, mostre que $\limiteI{\sqrt[n]{a}} = 1$.
+\end{exerc}
+
+\begin{exerc}\label{exerc3.17}
+Mostre que $\limiteI{\sqrt[n]{n}} = 1$.
+\end{exerc}
+
+\begin{exerc}\label{exerc3.18}
+Mostre que $\limiteI{\sqrt[n]{\sqrt[n]{n}}} = 1$.
+\end{exerc}
+
+\begin{exerc}\label{exerc3.19}
+Mostre que $\limiteI{\sqrt[n]{n!}} = 1$.
+\end{exerc}
+
+\begin{exerc}\label{exerc3.20}
+Mostre que $a_n = 5n^3 - 4n^2 + 7$ tende para infinito.
+\end{exerc}
+
+\begin{exerc}\label{exerc3.21}
+Defina a sequ\^encia $(a_n)$ pondo $a_{n + 1} = (a_n)^3 + 6$, para $n \mai 1$.
+
+\begin{enumerate}[a)]
+  \item Se $a_1 = \frac{1}{2}$, mostre que $(a_n)$ converge.
+  \item Analise a converg\^encia para o caso em que $a_1 = \frac{3}{2}$.
+\end{enumerate}
+\end{exerc}
+
+\begin{exerc}\label{exerc3.22}
+Considere a sequ\^encia dada por $a_1 = \sqrt 2$ e $a_n = \sqrt{2 + a_{n-1}}$, para $n > 1$. Escreva os cinco primeiros termos dessa sequ\^encia, mostre que a mesma converge e calcule seu limite.
+\end{exerc}
+
+\begin{exerc}\label{exerc3.23}
+Dado um n\'umero positivo $N$ e fixado um n\'umero qualquer $a_0 = a$, n\~ao nulo, seja $\left[ {\frac{{a_{n - 1}  + \frac{N}{{a_{n - 1} }}}}{2}} \right]$, para $n > 1$. Mostre que $(a_n)$ \'e decrescente a partir do segundo termo e limitada, portanto convergente. Calcule o limite de $a_n$.
+\end{exerc}
+
+
+
+\chapter{S\'eries de N\'umeros Reais}
+\label{chap04}
+
+\section{S\'eries}
+\label{sec11}
+\index{S\'erie(s)}
+
+Digamos que $S = 1 - 1 + 1 - 1 + 1 - 1 + \ldots$
+
+\begin{enumerate}[(i)]
+  \item $S = (1 - 1) + (1 - 1) + (1 - 1) + \ldots \imp S = 0$.
+  \item $S = 1 - (1 + 1 - 1 + 1 - 1 + \ldots) \imp S = 1 - S \imp 2 S = 1 \imp S = \dfrac{1}{2}$.
+\end{enumerate}
+
+N\~ao vale, pois, usa-se a propriedade associativa para um n\'umero finito de parcelas.
+
+\begin{defn}
+Seja $(a_n)$ uma sequ\^encia e $a_1 + a_2 + \ldots$ a soma de todos os termos de $(a_n)$.
+
+Fa\c{c}amos
+
+\[
+\begin{gathered}
+  S_1  = a_1  \hfill \\
+  S_2  = a_1  + a_2  \hfill \\
+  S_3  = a_1  + a_2  + a_3  \hfill \\
+   \vdots  \hfill \\
+  S_n  = a_1  + a_2  +  \ldots a_n  \hfill \\
+\end{gathered}
+\]
+
+Chamamos de $S_n$ a sequ\^encia das somas reduzidas de $(a_n)$. Se $\limiteI{S_n}$ existe, chamamos de $S = \limiteI{S_n} = \limiteI{\sum\limits_{i = 1}^n {a_i }}$ a soma dos elementos de $(a_n)$.
+\end{defn}
+
+\begin{ex}
+$0,3333 \ldots = \dfrac{1}{3}$ e $0,9999 \ldots = 1$.
+
+\[
+\begin{gathered}
+  0,3333 \ldots  = 0,3 + 0,03 + 0,003 + 0,0003 +  \ldots  = \frac{3}
+{{10}} + \frac{3}
+{{100}} + \frac{3}
+{{1000}} +  \ldots  \hfill \\
+  S_1  = \frac{3}
+{{10}} \hfill \\
+  S_2  = \frac{3}
+{{10}} + \frac{3}
+{{100}} \hfill \\
+  S_3  = \frac{3}
+{{10}} + \frac{3}
+{{100}} + \frac{3}
+{{1000}} \hfill \\
+   \vdots  \hfill \\
+  S_n  = \frac{3}
+{{10^1 }} + \frac{3}
+{{10^2 }} + \frac{3}
+{{10^3 }} +  \ldots  + \frac{3}
+{{10^n }} \hfill \\
+\end{gathered}
+\]
+
+Neste caso,
+
+\[
+\begin{gathered}
+  S_n  = \dfrac{3}{{10^1 }} + \dfrac{3}{{10^2 }} +  \ldots  + \dfrac{3}{{10^n }} \hfill \\
+  \frac{1}
+{{10}}S_n  = \frac{3}
+{{10^2 }} + \frac{3}
+{{10^3 }} +  \ldots  + \frac{3}
+{{10^{n + 1} }} \hfill \\
+  S_n  - \frac{1}
+{{10}}S_n  = \frac{3}
+{{10}} - \frac{3}
+{{10^{n + 1} }} \hfill \\
+   \imp S_n \left( {1 - \frac{1}
+{{10}}} \right) = 3\left( {\frac{1}
+{{10}} - \frac{1}
+{{10^{n + 1} }}} \right) \hfill \\
+   \imp \frac{9}
+{{10}}S_n  = 3\left( {\frac{{10^n  - 1}}
+{{10^{n + 1} }}} \right) \hfill \\
+   \imp S_n  = \frac{1}
+{3}\left( {\frac{{10^n  - 1}}
+{{10^n }}} \right) \hfill \\
+   \imp S_n  = \frac{1}
+{3} - \frac{1}
+{{10^n }} \hfill \\
+   \imp \limiteI{S_n} = \frac{1}
+{3} \hfill \\
+\end{gathered}
+\]
+
+\end{ex}
+
+\newpage
+
+\begin{ex}
+Calcule a reduzida da s\'erie $\sum\limits_{n = 1}^\infty  {\dfrac{1}{n}}$.
+
+\end{ex}
+
+\begin{sol}
+\[
+\begin{gathered}
+  S_1  = 1 \hfill \\
+  S_2  = 1 + \frac{1}
+{2} \hfill \\
+  S_3  = 1 + \frac{1}
+{2} + \frac{1}
+{3} \hfill \\
+   \vdots  \hfill \\
+  S_n  = 1 + \frac{1}
+{2} + \frac{1}
+{3} +  \ldots  + \frac{1}
+{n} \hfill \\
+\end{gathered}
+\]
+
+Neste caso, $S_n  = 1 + \dfrac{1}{2} + \dfrac{1}{3} +  \ldots  + \dfrac{1}{n}$
+
+\end{sol}
+
+\begin{defn}[converg\^encia]
+Uma s\'erie $\serie{a_n}$ \'e dita \textit{convergente} \index{S\'erie(s)!convergente} se existe um n\'umero real $S$ tal que $S = \limiteI S_n$, onde $S_n = \serieSoma{a}$.
+
+Caso contr\'ario (n\~ao existe tal $S$) a s\'erie \'e dita \textit{divergente}.
+\end{defn}
+
+\begin{ex}
+Seja $\serie{(-1)^n}$.
+
+\[
+\begin{gathered}
+  \serie{( - 1)^n}  =  - 1 + 1 - 1 + 1 - 1 +  \ldots  \hfill \\
+  S_1  =  - 1 \hfill \\
+  S_2  = 0 \hfill \\
+  S_3  =  - 1 \hfill \\
+  S_4  = 0 \hfill \\
+   \vdots  \hfill \\
+\end{gathered}
+\]
+
+Como a sequ\^encia \'e divergente, a s\'erie \'e divergente.
+\end{ex}
+
+\newpage 
+
+\begin{ex}
+A \textit{s\'erie geom\'etrica} \index{S\'erie(s)!geom\'etrica} $\serie{a^n},|a| < 1$ \'e uma s\'erie convergente. De fato,
+
+\[
+\begin{gathered}
+  S_n  = 1 + a + a^2  +  \ldots  + a^n  \hfill \\
+  a.S_n  = a + a^2  +  \ldots  + a^n  + a^{n + 1}  \hfill \\
+  S_n  - a.S_n  = 1 - a^{n + 1}  \hfill \\
+  S_n (1 - a) = 1 - a^{n + 1}  \hfill \\
+   \imp \boxed{S_n  = \frac{{1 - a^{n + 1} }}
+{{1 - a}}} \hfill \\
+  S_n  = \frac{1}
+{{1 - a}} - \overbrace {\frac{{a^{n + 1} }}
+{{1 - a}}}^0 \hfill \\
+  \therefore \limiteI S_n  = \frac{1}
+{{1 - a}} \hfill \\
+\end{gathered}
+\]
+
+\end{ex}
+
+\begin{prop}\label{prop14}
+Se $\serie{a_n}$ converge, ent\~ao $\limiteI a_n = 0$, ou seja, o termo geral $a_n$ tende a zero.
+\end{prop}
+
+\begin{dem}
+Seja $S = \limiteI S_n = \limiteI S_{n - 1}$. Ent\~ao, $S_n - S_{n - 1}$ converge para zero.
+
+\[
+\begin{gathered}
+  \imp \serieSoma[n-1]{a} + a_n - (\serieSoma[n-1]{a}) \to 0 \hfill \\
+  \imp a_n \to 0 \hfill \\
+\end{gathered}
+\]
+
+\end{dem}
+
+\textbf{Obs}: A rec\'iproca desta proposi\c c\~ao \'e falsa. Exemplo, $\serie{\frac{1}{n}}$.
+
+
+\section{S\'erie de Termos n\~ao Negativos}
+\label{sec12}
+
+\begin{prop}\label{prop15}
+Seja $\serie{a_n}$, com $a_n \mai 0, \forall n \in \N$. Se $\serie{a_n}$ \'e uma s\'erie convergente de termos n\~ao negativos ent\~ao de qualquer modo que somarmos os seus termos obtemos a mesma soma. (Qualquer reorganiza\c{c}\~ao dos termos produz a mesma soma). Em outra palavras, $\serie{a_n}$ converge se, e s\'o se, $(s_n)$ \'e limitada.
+\end{prop}
+
+\newpage 
+
+\begin{dem}
+Existe $S = \limiteI{S_n} \imp S_n = \serieSoma{a}$.
+
+Seja $S'_n = \serieSoma{a'}$ uma soma qualquer de $n$ elementos obtidos de uma reordena\c{c}\~ao dos $a_n$.
+
+Existe $m \in \N$ tal que $S'_n \mei S_m$ para cada $n$.
+
+Note que $S'_n$ \'e uma sequ\^encia mon\'otona (n\~ao-decrescente). Al\'em disso, para cada $n$, existe $m \in \N$ tal que $S'_n \mei S_m \mei S$.
+
+$\imp S'_n$ \'e limitada.
+
+Portanto, $S'_n$ \'e convergente, isto \'e, existe $S'= \limiteI S_n$ e $S' \mei S$.
+
+Analogamente, $S \mei S'$.
+
+Portanto, $S = S'$.
+\end{dem}
+
+\begin{teo}[Crit\'erio da Compara\c{c}\~ao]\label{teo07}\index{Crit\'erio!compara\c{c}\~ao}
+Sejam $\serie{a_n}$ e $\serie{b_n}$ duas s\'eries de termos n\~ao negativos tais que $a_n \mei b_n, \forall n$.
+
+\begin{enumerate}[i)]
+  \item Se $\serie{b_n}$ converge, ent\~ao $\serie{a_n}$ tamb\'em converge.
+  \item Se $\serie{a_n}$ diverge, ent\~ao $\serie{b_n}$ tamb\'em diverge.
+\end{enumerate}
+\end{teo}
+
+\begin{dem}
+\begin{enumerate}[i)]
+  \item Sejam $S_n = \serieSoma{a}$ e $T_n = \serieSoma{b}$. Como $\serie{b_n}$ converge, $\exists T = \limiteI T_n$.
+
+Al\'em disso, $S_n \mei T_n \mei T, \forall n$.
+
+Como $S_n$ \'e mon\'otona ela \'e limitada por $T$, segue que $S_n$ \'e convergente.
+
+Portanto, $\exists S = \limiteI S_n$.
+
+  \item Se $\serie{b_n}$ convergisse, por $(i)$, $\serie{a_n}$ convergiria. Absurdo, logo $\serie{b_n}$ diverge.
+\end{enumerate}
+\end{dem}
+
+\newpage 
+
+\begin{ex}
+Seja $\serie{a_n}$ a seguinte s\'erie. $a_1 = 1$ e para $n > 1, a_n = \dfrac{1}{2^j}$ onde $j$ \'e tal que $2^{j-1} < n \mei 2^j$.
+
+\begin{minipage}[t]{0.45\textwidth}
+\[
+\begin{gathered}
+  a_1  = 1 \hfill \\
+  a_2  = {\raise0.5ex\hbox{$\scriptstyle 1$}
+\kern-0.1em/\kern-0.15em
+\lower0.25ex\hbox{$\scriptstyle 2$}} \hfill \\
+  a_3  = {\raise0.5ex\hbox{$\scriptstyle 1$}
+\kern-0.1em/\kern-0.15em
+\lower0.25ex\hbox{$\scriptstyle 4$}} \hfill \\
+  a_4  = {\raise0.5ex\hbox{$\scriptstyle 1$}
+\kern-0.1em/\kern-0.15em
+\lower0.25ex\hbox{$\scriptstyle 4$}} \hfill \\
+  a_5  = {\raise0.5ex\hbox{$\scriptstyle 1$}
+\kern-0.1em/\kern-0.15em
+\lower0.25ex\hbox{$\scriptstyle 8$}} \hfill \\
+  a_6  = {\raise0.5ex\hbox{$\scriptstyle 1$}
+\kern-0.1em/\kern-0.15em
+\lower0.25ex\hbox{$\scriptstyle 8$}} \hfill \\
+  a_7  = {\raise0.5ex\hbox{$\scriptstyle 1$}
+\kern-0.1em/\kern-0.15em
+\lower0.25ex\hbox{$\scriptstyle 8$}} \hfill \\
+  a_8  = {\raise0.5ex\hbox{$\scriptstyle 1$}
+\kern-0.1em/\kern-0.15em
+\lower0.25ex\hbox{$\scriptstyle 8$}} \hfill \\
+  a_9  = {\raise0.5ex\hbox{$\scriptstyle 1$}
+\kern-0.1em/\kern-0.15em
+\lower0.25ex\hbox{$\scriptstyle {16}$}} \hfill \\
+\end{gathered}
+\]
+\end{minipage}
+\begin{minipage}[t]{0.45\textwidth}
+\[
+\begin{gathered}
+  S_1  = 1 \hfill \\
+  S_2  = 1 + \frac{1}
+{2} \hfill \\
+  S_4  = 2 \hfill \\
+  S_8  = 2 + \frac{1}
+{2} \hfill \\
+  S_{16}  = 3 \hfill \\
+  S_{32}  = 3 + \frac{1}
+{2} \hfill \\
+  S_{64}  = 4 \hfill \\
+\end{gathered}
+\]
+\end{minipage}
+
+Portanto, $\serie{a_n}$ \'e divergente.
+\end{ex}
+
+\begin{ex}
+Seja $\serie{\frac{1}{n}} = \serie{b_n}$ a \textit{s\'erie harm\^onica}. \index{S\'erie(s)!harm\^onica} Mostre que a s\'erie harm\^onica \'e divergente.
+\end{ex}
+
+\begin{sol}
+Comparando com o exemplo anterior temos:
+
+\[
+\begin{gathered}
+  a_1  = b_1  \hfill \\
+  a_2  = b_2  \hfill \\
+  a_3  < b_3  \hfill \\
+  a_4  = b_4  \hfill \\
+   \vdots  \hfill \\
+  a_n \mei b_n ? \hfill \\
+\end{gathered}
+\]
+
+Sim, pois se $n = 2, a_n = b_n = \frac{1}{n} = \frac{1}{2^j}$.
+
+Se $n \ne 2^j, 2^{j - 1} < n < 2^j$
+
+$\imp b_n = \frac{1}{n}$ e $a_n = \frac{1}{2^j}$.
+
+Portanto, $\serie{\frac{1}{n}}$ diverge.
+
+\end{sol}
+
+\begin{ex}
+Seja $\serie{\frac{1}{n(n + 1)}} = \serie{a_n}$. Mostre que a s\'erie (conhecida como s\'erie telesc\'opica\index{S\'erie(s)!telesc\'opica}) \'e convergente.
+\end{ex}
+
+\begin{sol}
+Temos que
+
+\[
+\frac{1}
+{{n(n + 1)}} = \frac{1}
+{n} - \frac{1}
+{{n + 1}}
+\]
+
+\begin{minipage}[t]{0.45\textwidth}
+\[
+\begin{gathered}
+  a_1  = 1 - \frac{1}
+{2} \hfill \\
+  a_2  = \frac{1}
+{2} - \frac{1}
+{3} \hfill \\
+  a_3  = \frac{1}
+{3} - \frac{1}
+{4} \hfill \\
+   \vdots  \hfill \\
+  a_{n - 1}  = \frac{1}
+{{n - 1}} - \frac{1}
+{n} \hfill \\
+  a_n  = \frac{1}
+{n} - \frac{1}
+{{n + 1}} \hfill \\
+\end{gathered}
+\]
+\end{minipage}
+\begin{minipage}[t]{0.45\textwidth}
+\[
+\begin{gathered}
+  S_1  = 1 - \frac{1}
+{2} \hfill \\
+  S_2  = 1 - \frac{1}
+{3} \hfill \\
+  S_3  = 1 - \frac{1}
+{4} \hfill \\
+   \vdots  \hfill \\
+  S_n  = 1 - \frac{1}
+{{n + 1}} \hfill \\
+\imp \limiteI S_n = 1 \hfill \\
+\end{gathered}
+\]
+\end{minipage}
+
+Portanto, $\serie{a_n}$ converge.
+\end{sol}
+
+\begin{ex}
+Dada a s\'erie $\serie{b_n} = \serie{\frac{1}{n^2}}$. Verifique se ela \'e convergente ou divergente.
+\end{ex}
+
+\begin{sol}
+\[
+\begin{gathered}
+  \serie{\frac{1}{n^2}} = 1 + \serie[2]{\frac{1}{n^2}} \hfill \\
+  \imp \frac{1}
+{{n^2 }} \mei \frac{1}
+{{(n - 1)n}},\forall n \mai 2 \hfill \\
+\end{gathered}
+\]
+
+Pelo exemplo anterior, $\serie{\frac{1}{n^2}}$ converge.
+\end{sol}
+
+\newpage
+
+\begin{teo}[Teste da Raz\~ao]\label{teo08}\index{Teste!da raz\~ao}
+Seja $\serie{a_n}$ uma s\'erie de termos positivos tal que existe
+
+\[
+\limiteI \frac{a_{n+1}}{a_n} = L
+\]
+
+\begin{enumerate}[i)]
+  \item Se $L < 1$, ent\~ao $\serie{a_n}$ converge.
+  \item Se $L > 1$, ent\~ao $\serie{a_n}$ diverge.
+  \item Se $L = 1$, inconclusivo.
+\end{enumerate}
+\end{teo}
+
+\begin{dem}
+\begin{enumerate}[i)]
+  \item Sendo $L < 1$, seja $c \in \R$ tal que $L < c < 1$.
+
+Como $\limiteI \frac{a_{n+1}}{a_n} = L$, existe $N \in \N$ tal que $\frac{a_{n+1}}{a_n} \mei c, \forall n > N$. Assim, temos
+
+\[
+\begin{gathered}
+  a_{N + 1} \mei a_N .c{\text{ e }}\frac{{a_{N + 2} }}
+{{a_{N + 1} }} \mei c \hfill \\
+   \imp a_{N + 2} \mei a_{N + 1} .c \mei c^2 .a_N  \hfill \\
+   \imp a_{N + 2} \mei c^2 .a_N  \hfill \\
+  {\text{e }}a_{N + 3} \mei c.a_{N + 2}  \hfill \\
+   \imp a_{N + 3} \mei c^3 .a_N  \hfill \\
+\end{gathered}
+\]
+
+indutivamente concluimos que
+
+\[
+a_{N + j}  \mei c^i .a_N ,\forall j \mai 1.
+\]
+
+\[
+\begin{gathered}
+   \serie{a_n} = \serieSoma[n-1]{a} + a_n  + a_{n + 1}  +  \ldots  \hfill \\
+   = \serieSoma{a} + \sum\limits_{j = 1}^\infty  {a_{n + j} }  \hfill \\
+\end{gathered}
+\]
+
+Como $a_{n+j} \mei c^j.a_n$, $\sum\limits_{j = 1}^\infty  {i^j a_n }  = a_n \underbrace {\sum\limits_{j = 1}^\infty  {c^j } }_{{\text{s\'erie geom\'etrica}}}$.
+
+Como a s\'erie geom\'etrica converge, pelo Crit\'erio da Compara\c{c}\~ao, $\sum\limits_{j = 1}^\infty  {a_{n + j} }$ converge.
+
+
+  \item Seja $\limiteI \frac{a_{n+1}}{a_n} = L > 1$. Existe $c$ tal que $1 < c < L$. $\exists N \in \N$ tal que $\frac{a_{n+1}}{a_n} \mai c, \forall n > N$.
+
+Assim,
+
+\[
+\begin{gathered}
+  a_{N + 1} \mai c. a_n \hfill \\
+  a_{N + 2} \mai c^2 . a_n \hfill \\
+\end{gathered}
+\]
+
+indutivamente
+
+\[
+a_{N+j} \mai c^j. a_N
+\]
+
+Como $\sum\limits_{j = 1}^\infty  {c^j .a_N }$ diverge, pelo Crit\'erio da Compara\c{c}\~ao, $\sum\limits_{j = 1}^\infty  {a_{N + j} }$ tamb\'em diverge.
+
+  \item Temos $\serie{\frac{1}{n}}$ e $\serie{\frac{1}{n^2}}$
+
+\begin{minipage}[t]{0.4\textwidth}
+\[
+\begin{gathered}
+  \frac{{a_{n + 1} }}{{a_n }} = \frac{1}{{n + 1}}n \hfill \\
+   \imp \limiteI \frac{n}{{n + 1}} = 1 \hfill \\
+\end{gathered}
+\]
+\end{minipage}
+\begin{minipage}[t]{0.45\textwidth}
+\begin{eqnarray*}
+  \frac{{a_{n + 1} }}
+{{a_n }} &=& \frac{1}
+{{(n + 1)^2 }}n^2  \hfill \\
+   &=& \frac{{n^2 }}
+{{n^2  + 2n + 1}} \hfill \\
+   &=& \frac{{n^2 }}
+{{n^2 \left( {1 + \frac{2}
+{n} + \frac{1}
+{{n^2 }}} \right)}} \hfill \\
+   \imp \limiteI \frac{1}
+{{1 + \frac{2}
+{n} + \frac{1}
+{{n^2 }}}} &=& 1 \hfill \\
+\end{eqnarray*}
+\end{minipage}
+
+\end{enumerate}
+\end{dem}
+
+\newpage
+
+\begin{ex}
+Dada a s\'erie $\serie{n^b a^n}, 0 < a < 1$. Verifique se a s\'erie converge ou diverge.
+\end{ex}
+
+\begin{sol}
+\[
+\begin{gathered}
+  \frac{{a_{n + 1} }}
+{{a_n }} = \frac{{(n + 1)^b a^{n + 1} }}
+{{n^b .a^n }} = \left( {1 + \frac{1}
+{n}} \right)^b .a \hfill \\
+   \imp \limiteI \frac{{a_{n + 1} }}
+{{a_n }} = a < 1 \hfill \\
+\end{gathered}
+\]
+
+Pelo teste da Raz\~ao, $\serie{n^b a^n}$ converge.
+\end{sol}
+
+
+
+
+
+\section{Converg\^encia Absoluta e Condicional}
+\label{sec13}
+\index{Converg\^encia!absoluta}
+\index{Converg\^encia!condicional}
+
+\begin{defn}
+A s\'erie $\serie{a_n}$ \'e dita \textit{absolutamente convergente} quando $\serie{|a_n|}$ \'e uma s\'erie convergente.
+\end{defn}
+
+\begin{defn}
+Quando uma s\'erie $\serie{a_n}$ converge mas $\serie{|a_n|}$ \'e divergente, dizemos que $\serie{a_n}$ \'e \\
+\textit{condicionalmente convergente}.
+\end{defn}
+
+\begin{teo}\label{teo09}
+Toda s\'erie absolutamente convergente \'e convergente.
+\end{teo}
+
+\begin{dem}
+Seja $\serie{a_n}$ tal que $\serie{|a_n|}$ \'e convergente.
+
+Para cada $n \in N$, sejam
+
+\[
+\begin{gathered}
+  T_n = |a_1| + |a_2| + \ldots + |a_n| \hfill \\
+  S_n = \serieSoma{a} \hfill \\
+\end{gathered}
+\]
+
+E sejam $P_n$ igual a soma dos $a_r$, com $r \mei n$ e $a_r \mai 0$ e $q_n$ igual a soma dos valores absolutos dos $a_r$, com $r \mei n$ e $a_r < 0$.
+
+Note que $T_n = P_n + q_n$ e $S_n = P_n - q_n$.
+
+$P_n$ \'e uma sequ\^encia n\~ao decrescente, logo \'e mon\'otona. O mesmo vale para $q_n$.
+
+$P_n \mei T_n \mei T$, onde $T = \limiteI T_n$
+
+$q_n \mei T_n \mei T$.
+
+Logo, $P_n$ e $q_n$ s\~ao limitadas.
+
+Assim, $P_n \to P$ e $q_n \to q$. Assim, $S_n \to P - q$, pois $S_n = P_n - q_n$.
+
+Portanto, $\serie{a_n}$ \'e convergente.
+\end{dem}
+
+\begin{ex}
+Verifique a converg\^encia de $\serie{\frac{\sin 3n^2}{n^2 - \sqrt{n + 9}}}$.
+\end{ex}
+
+\begin{sol}
+Seja $a_n = \frac{\sin 3n^2}{n^2 - \sqrt{n + 9}}$.
+
+\[
+\begin{gathered}
+   \imp n^2 a_n  = \frac{{n^2 \sin 3n^2 }}
+{{n^2  - \sqrt {n + 9} }} \hfill \\
+   \imp n^2 |a_n | = \frac{{n^2 |\sin 3n^2 |}}
+{{|n^2  - \sqrt {n + 9} |}} \hfill \\
+   \imp n^2 |a_n | = \frac{{n^2 |\sin 3n^2 |}}
+{{n^2  - \sqrt {n + 9} }},{\text{ se }}n \mai 3{\text{ (verifique)}} \hfill \\
+   \imp n^2 |a_n | \mei \frac{{n^2 }}
+{{n^2  - \sqrt {n + 9} }} \hfill \\
+\end{gathered}
+\]
+
+Note que $\frac{n^2}{n^2 - \sqrt{n + 9}} \to 1$.
+
+A partir de um certo $n, n^2 |a_n| < 2 \imp |a_n| < \frac{2}{n^2}$.
+
+J\'a sabemos que $\serie{\frac{2}{n^2}}$ converge. Pelo Crit\'erio da Compara\c{c}\~ao $\serie{|a_n|}$ converge.
+
+Pelo Teo. \ref{teo09}, $\serie{a_n}$ converge.
+\end{sol}
+
+\begin{teo}[Leibniz]\label{teo10}\index{Teorema!de Leibniz}
+Se $(a_n)$ \'e uma sequ\^encia tal que $a_1 \mai a_2 \mai \ldots$ (n\~ao-crescente) com \\
+$\limiteI{a_n} = 0$, ent\~ao $\serie{(-1)^n a_n}$ \'e uma s\'erie convergente.
+\end{teo}
+
+\newpage 
+
+\begin{dem}
+Note que
+
+\[
+\begin{gathered}
+  S_2  = a_1  - a_2  \hfill \\
+  S_4  = a_1  - a_2  + a_3  - a_4  \hfill \\
+   \vdots  \hfill \\
+  \boxed{S_{2n}  = (a_1  - a_2 ) + (a_3  - a_4 ) +  \ldots  + (a_{2n - 1}  - a_{2n} )} \hfill \\
+  S_1  = a_1  \hfill \\
+  S_3  = a_1  - (a_2  - a_3 ) \hfill \\
+   \vdots  \hfill \\
+  \boxed{S_{2n + 1}  = a_1  - (a_2  - a_3 ) -  \ldots  - (a_{2n}  - a_{2n + 1} )} \hfill \\
+\end{gathered}
+\]
+
+Temos que $S_{2n}$ \'e n\~ao-decrescente e $S_{2n + 1}$ \'e n\~ao crescente. Note que
+
+\[
+\begin{gathered}
+  S_{2n}  = a_1  - (a_2  - a_3 ) -  \ldots  - (a_{2n - 2}  - a_{2n - 1} ) - a_{2n}  \hfill \\
+   \imp S_{2n} \mei a_1  \hfill \\
+\end{gathered}
+\]
+
+$\imp S_{2n}$ \'e convergente. Digamos $S_{2n} \to S$.
+
+\[
+\underbrace {S_{2n + 1} }_S = \underbrace {S_{2n} }_S + \underbrace {a_{2n + 1} }_0
+\]
+
+Agora, dado $\varepsilon > 0, \exists N_1 \in \N$, par, tal que $n > N_1$ ($n$ par)
+
+\[
+\imp |S_{2n} - S| < \varepsilon
+\]
+
+e $\exists N_2$ \'{\i}mpar tal que se $n > N_2$, ($n$ \'{\i}mpar)
+
+\[
+|S_{2n + 1} - S| < \varepsilon.
+\]
+
+Seja $N = \max \{ N_1,N_2 \}.$ Se $n > N \imp |S_n - S| < \varepsilon$.
+
+Implica que $S_n \to S$.
+
+Portanto, a s\'erie converge.
+\end{dem}
+
+\begin{ex}
+Seja $\serie{\frac{(-1)^{n+1}}{n}}$.
+
+\[
+ = 1 - \frac{1}
+{2} + \frac{1}
+{3} - \frac{1}
+{4} +  \ldots
+\]
+
+Portanto, a s\'erie converge.
+\end{ex}
+
+\begin{ex}
+Seja $\serie{(-1)^{n+1}\log \left({1 + \frac{1}{n}}\right)}$.
+
+\[
+\begin{gathered}
+  a_n  = \log \left( {1 + \frac{1}{n}} \right) \hfill \\
+  a_1 \mai a_2 \mai \ldots  \hfill \\
+  a_n  \to 0 \hfill \\
+\end{gathered}
+\]
+
+Portanto, a s\'erie converge.
+\end{ex}
+
+\begin{teo}[Riemann]\label{teo11}\index{Teorema!de Riemann}
+Se $\serie{a_n}$ \'e uma s\'erie condicionalmente convergente, ent\~ao podemos reagrupar os termos de $(a_n)$ de modo a obtermos uma s\'erie convergindo para qualquer n\'umero real especificado.
+\end{teo}
+
+\begin{dem}
+Temos que $\serie{a_n}$ converge, ent\~ao $a_n \to 0$ e $\serie{|a_n|}$ diverge.
+
+Seja $S_0$ o n\'umero real especificado.
+
+\begin{enumerate}[i)]
+  \item Considere os primeiros termos positivos da s\'erie, cuja soma supera $S$;
+  \item Adicione a esse resultado os primeiros n\'umeros negativos at\'e obter um resultado menor que $S$;
+  \item Volte a adicionar termos positivos at\'e superar $S$;
+  \item Adicione termos negativos at\'e obter resultado menor que $S$.
+\end{enumerate}
+
+Seguindo este processo obtemos a s\'erie desejada.
+
+Como $\serie{a_n}$ converge, dado $\varepsilon > 0, \exists N \in \N$ tal que se $n > N, |a_n| < \varepsilon$.
+
+Seja $a'_1 + a'_2 + \ldots$ a nova s\'erie. Escolha $j > N$ tal que $S'_{j-1} \mei S$.
+
+Mas $S'_j > S$, isto \'e,
+
+$S'_{j-1} = \serieSoma[j-1]{a'} \mei S$ mas
+
+$S'_j = \serieSoma[j-1]{a'} + a'_j > S \imp |S'_j - S| < \varepsilon$.
+
+Afirma\c{c}\~ao:
+
+$\forall j > J,|S'_J - S| < \varepsilon$, pois cada termo adicionado a partir de $a'_J$ \'e tal que $|a'_J| < \varepsilon$.
+
+Logo, as reduzidas $S_{J + R}$ oscilam em torno de $S$ a uma dist\^ancia menor que $\varepsilon, \forall k$.
+\end{dem}
+
+\begin{teo}[Teste da Ra\'{\i}z (Cauchy)]\label{teo12}\index{Teste!da ra\'{\i}z}
+Se $\serie{a_n}$ \'e tal que, a partir de um certo $N, \sqrt[n]{|a_n|} \mei c < 1$, ent\~ao $\serie{a_n}$ converge.
+\end{teo}
+
+\begin{dem}
+A partir de $N, \sqrt[n]{|a_n|} \mei c \imp |a_n| \mei c^n$.
+
+Pelo Crit\'erio da Compara\c{c}\~ao, $\serie{|a_n|}$ converge, pois $\serie{c_n}$ converge.
+
+Portanto, $\serie{a_n}$ converge.
+\end{dem}
+
+
+\begin{ex}
+Verifique a converg\^encia de $\serie{\left( {\frac{\log n}{n}} \right)^n}$.
+\end{ex}
+
+\begin{sol}
+Seja $a_n  = \left( {\frac{{\log n}}{n}} \right)^n$.
+
+\begin{eqnarray*}
+  \sqrt[n]{{a_n }} &=& \frac{{\log n}}
+{n} \hfill \\
+   &=& \frac{1}
+{n}.\log n \hfill \\
+   &=& \log n^{\frac{1}
+{n}}  \hfill \\
+   &=& \log \sqrt[n]{n} \to 0 \hfill \\
+\end{eqnarray*}
+
+Logo, a partir de um certo $N,\sqrt[n]{{a_n }} \mei \frac{1}{2} < 1$ e portanto, pelo Teste da Raiz, $\serie{a_n}$ \'e convergente.
+\end{sol}
+
+
+
+\subsubsection*{Teste da Integral}
+\index{Teste!da integral}
+
+Seja $f$ uma fun\c{c}\~ao positiva, decrescente e cont\'{\i}nua, para todo $x \mai 1$. Ent\~ao,
+
+\[
+\sum\limits_{n = 2}^N {f(n)}  \mei \int_1^N {f(x)dx}  \mei \sum\limits_{n = 1}^{N - 1} {f(n)}
+\]
+
+Assim, se $a_n = f(n)$, temos:
+
+\begin{itemize}
+  \item $\serie{a_n}$ diverge se $\int_1^N {f(x)dx}$ diverge.
+  \item $\serie{a_n}$ converge se $\int_1^N {f(x)dx}$ converge.
+\end{itemize}
+
+\Afig{figIntegral01}{Integra\c{c}\~ao}
+
+\[
+\begin{gathered}
+  \sum\limits_{n = 2}^N {f(n)}  = f(2) + f(3) +  \ldots  + f(n) \hfill \\
+  \sum\limits_{n = 1}^{N - 1} {f(n)}  = f(1) + f(2) +  \ldots  + f(n - 1) \hfill \\
+\end{gathered}
+\]
+
+
+
+\begin{ex}
+Usando o Teste da Integral verifique que $\serie{\frac{1}{n}}$ diverge.
+\end{ex}
+
+\begin{sol}
+\[
+\int_1^N {\frac{1}
+{x}dx = \left. {\log x} \right|_1^N  = \log N - \log 1 = \log n}
+\]
+
+Portanto, a s\'erie diverge.
+\end{sol}
+
+\newpage
+
+\begin{prop}[Crit\'erio de converg\^encia de Cauchy]\label{prop16}\index{Crit\'erio!de converg\^encia de Cauchy}
+Uma s\'erie $\serie{a_n}$ \'e convergente se, e somente se, dado $\varepsilon > 0, \exists N \in \N$ tal que\\
+ $|a_{n+1} + \ldots + a_{n+p}| < \varepsilon, \forall p \in \N$.
+\end{prop}
+
+\begin{dem}
+Por defini\c{c}\~ao, $\serie{a_n}$ converge se, e somente se, $S_n$ converge, onde $S_n$ \'e a sequ\^encia das reduzidas.
+
+Pelo Crit\'erio de Cauchy para sequ\^encias, $S_n$ converge se, e somente se, dado $\varepsilon > 0, \exists N \in \N$ tal que se $m,n > N$, ent\~ao $|S_m - S_n| < \varepsilon$.
+
+$n + 1 > N$. Dado qualquer $p \in \N, n + p > N$.
+
+$\imp |S_{n+p} - S_n| = |a_1 + \ldots + a_n + a_{n+1} + \ldots + a_{n+p} - (a_1 + \ldots + a_n)| = |a_{n+1} + \ldots + a_{n+p}| < \varepsilon$.
+\end{dem}
+
+
+\section{Exerc\'{\i}cios Propostos}
+\label{secEx03}
+
+\begin{exerc}\label{exerc4.01}
+Chama-se s\'erie harm\^onica, em geral, toda s\'erie do tipo
+
+\[
+\serie{\frac{1}{a + nr}},
+\]
+
+com $r \ne 0$. Mostre que toda s\'erie desse tipo \'e divergente.
+\end{exerc}
+
+
+
+
+\subsection*{Propriedades de somat\'orio.}
+
+\begin{enumerate}
+  \item $\sum\limits_{k = 1}^n {\left( {a_k  + b_k } \right)}  = \sum\limits_{k = 1}^n {a_k }  + \sum\limits_{k = 1}^n {b_k }$
+  \item $\sum\limits_{k = 1}^n {ca_k }  = c\sum\limits_{k = 1}^n {a_k }$
+  \item $\sum\limits_{k = 1}^n {\left( {a_{k + 1}  - a_k } \right)}  = a_{n + 1}  - a_1$
+\end{enumerate}
+
+\begin{ex}
+\[
+\sum\limits_{k = 1}^n {\left( {\frac{1}
+{{k + 1}} - \frac{1}
+{k}} \right)}  = \left( {\cancel{\frac{1}
+{2}} - 1} \right) + \left( {\cancel{\frac{1}
+{3}} - \cancel{\frac{1}
+{2}}} \right) +  \ldots  + \left( {\frac{1}
+{{n + 1}} - \cancel{\frac{1}
+{n}}} \right) = \frac{1}
+{{n + 1}} - 1
+\]
+
+\end{ex}
+
+\begin{exerc}\label{exerc4.02}
+Obtenha a reduzida da s\'erie $\serie{\frac{1}{n(n+1)}}$, e mostre que seu limite \'e $1$.
+\end{exerc}
+
+
+\begin{exerc}\label{exerc4.03}
+Sendo $a \ne -1$, mostre que a s\'erie $\serie{\frac{1}{(a+n)(a+n+1)}}$, converge para $\frac{1}{a+1}$.
+\end{exerc}
+
+
+\begin{exerc}\label{exerc4.04}
+Use o crit\'erio de Cauchy para mostrar que o termo geral de uma s\'erie convergente tende a zero.
+\end{exerc}
+
+
+\begin{exerc}\label{exerc4.05}
+Mostre que o termo geral da s\'erie $\serie{\log \left( {1+\frac{1}{n}} \right)}$ converge para zero, mas que a s\'erie \'e divergente.
+\end{exerc}
+
+
+\begin{exerc}\label{exerc4.06}
+Use o crit\'erio de Cauchy para mostrar que se $\serie{|a_n|}$, converge, ent\~ao $\serie{a_n}$ tamb\'em converge.
+\end{exerc}
+
+
+\begin{exerc}\label{exerc4.07}
+Calcule a reduzida da s\'erie $\serie{\frac{n-1}{n!}}$, e mostre que seu limite \'e $1$.
+\end{exerc}
+
+
+\begin{exerc}\label{exerc4.08}
+Mostre que a s\'erie $\serie[0]{\frac{(-1)^n(2n+5)}{(n+2)(n+3)}}$, converge para $\frac{1}{2}$.
+\end{exerc}
+
+
+\begin{ex}\label{ex09}
+Verifique se $\serie{(n^b a^n)}, 0 < a < 1, b$ fixo, converge.
+\end{ex}
+
+
+\begin{exerc}\label{exerc4.09}
+Mostre que a s\'erie $\serie[2]{\frac{n^2 - n - 1}{n!}}$, converge para $2$.
+\end{exerc}
+
+
+\begin{exerc}\label{exerc4.10}
+Sejam $\serie{a_n}$ e $\serie{b_n}$ s\'eries convergentes de termos positivos, com $a_n < b_n, \forall n$. Mostre que $\serie{a_n} < \serie{b_n}$.
+\end{exerc}
+
+
+\begin{exerc}\label{exerc4.11}
+Mostre que se $\serie{a_n}$ \'e uma s\'erie convergente de termos positivos, ent\~ao $\serie{(a_n)^2}$ tamb\'em \'e convergente.
+\end{exerc}
+
+
+\begin{exerc}\label{exerc4.12}
+Sejam $\serie{a_n}$ uma s\'erie convergente de termos positivos e $(b_n)$ uma sequ\^encia limitada de elementos positivos. Mostre que $\serie{a_n b_n}$ tamb\'em \'e convergente.
+\end{exerc}
+
+
+\begin{exerc}\label{exerc4.13}
+Sendo $a_n \mai 0$ e $b_n \mai 0$, mostre que se as s\'eries $\serie{(a_n)^2}$ e $\serie{(b_n)^2}$ s\~ao convergentes, ent\~ao $\serie{a_n b_n}$ tamb\'em \'e convergente.
+\end{exerc}
+
+
+\begin{exerc}\label{exerc4.14}
+Mostre que se $a_n \mai 0$ e $\serie{(a_n)^2}$ converge, ent\~ao $\serie{\frac{a_n}{n}}$ tamb\'em converge.
+\end{exerc}
+
+
+\begin{exerc}\label{exerc4.15}
+Verifique qual das s\'eries abaixo converge.
+
+\[
+\begin{array}{*{20}c}
+   {a) \serie[2]{\frac{\log n}{n}}} & {b) \serie{\frac{1}{\log n}}} & {c) \serie{\frac{1}{\sqrt{n^3 + 1}}}} & {d) \serie{\frac{1}{\sqrt[3]{n^2 + 1}}}}  \\
+ \end{array}
+\]
+
+\end{exerc}
+
+
+\subsection*{Extras}
+
+\begin{ex}
+Seja $\serie{a_n}$ convergente, $a_n > 0$. Mostre que
+
+\begin{enumerate}[a)]
+  \item $\serie{a_n x^n},x \in [-1,1]$ converge.
+  \item $\serie{a_n \cos(nx)}$ converge, $\forall x \in \R$.
+\end{enumerate}
+\end{ex}
+
+\begin{ex}
+Mostre que $\serie{\frac{1}
+{{n^{{\raise0.5ex\hbox{$\scriptstyle 3$}
+\kern-0.1em/\kern-0.15em
+\lower0.25ex\hbox{$\scriptstyle 2$}}} \log n}}}$ converge.
+\end{ex}
+
+
+
+
+
+\begin{exerc}\label{exerc5.01}
+Interprete as igualdades abaixo \`a luz da defini\c{c}\~ao de converg\^encia de s\'eries de n\'umeros reais.
+
+\begin{enumerate}[a)]
+  \item $0,333... = \frac{1}{3}$
+  \item $0,999... = 1$
+\end{enumerate}
+\end{exerc}
+
+
+\begin{exerc}\label{exerc5.02}
+Mostre que a s\'erie $\serie{a_n}$ em que
+
+\begin{equation*}
+a_n =\left\{ \begin{array}{cl}\displaystyle
+3^{-n} & \textrm{, se } n \textrm{ \'e \'{\i}mpar} \\
+2^{-n} & \textrm{, se } n \textrm{ \'e par}\end{array}\right.
+\end{equation*}
+
+\'e convergente.
+\end{exerc}
+
+
+\begin{exerc}\label{exerc5.03}
+Mostre que as s\'eries abaixo convergem.
+
+\begin{enumerate}[a)]
+  \item $\serie{e^{-n}}$
+  \item $\serie{n e^{-n^2}}$
+  \item $\serie{n e^{-n}}$
+\end{enumerate}
+\end{exerc}
+
+
+\begin{exerc}\label{exerc5.04}
+Verifique, em cada caso abaixo, se a s\'erie dada \'e convergente; e, em caso afirmativo, se absoluta ou condicionalmente.
+
+\begin{enumerate}[a)]
+  \item $\serie{\frac{\cos 3n}{n^2 + 1}}$
+  \item $\serie{\frac{(-1)^n n}{n^2 + 1}}$
+  \item $\serie{\frac{(-1)^n \sqrt n}{n + 1}}$
+  \item $\sum\limits_{k = 1}^\infty  {\frac{{\cos k - \sin k}}{{k\sqrt k }}}$
+  \item $\serie{\frac{2 + \cos n}{n^2 + 1}}$
+\end{enumerate}
+\end{exerc}
+
+
+\begin{exerc}\label{exerc5.05}
+A s\'erie
+
+\[
+1 - \frac{1}
+{2} + \frac{2}
+{3} - \frac{1}
+{3} + \frac{2}
+{4} - \frac{1}
+{4} + \frac{2}
+{5} - \frac{1}
+{5} + \frac{2}
+{6} - \frac{1}
+{6} +  \ldots
+\]
+
+tem termos alternadamente positivos e negativos e seu termo geral tende a zero. Mostre que essa s\'erie \'e divergente e explique por que isto n\~ao contradiz o teorema de Leibniz.
+\end{exerc}
+
+
+\begin{exerc}\label{exerc5.06}
+Mostre que \'e convergente a s\'erie obtida alternando-se os sinais dos termos da s\'erie harm\^onica, de modo que fiquem $p$ termos positivos, $p \in \N$ fixado seguidos de $p$ termos negativos, alternadamente.
+\end{exerc}
+
+
+\begin{exerc}\label{exerc5.07}
+Se uma s\'erie \'e condicionalmente convergente, mostre que existe uma altera\c{c}\~ao da ordem dos seus termos de modo a tornar sua soma igual a $+ \infty$.
+\end{exerc}
+
+
+\begin{exerc}\label{exerc5.08}
+Efetue uma reordena\c{c}\~ao dos termos da s\'erie
+
+\[
+1 - \frac{1}
+{2} + \frac{1}
+{3} - \frac{1}
+{4} + \frac{1}
+{5} - \frac{1}
+{6} +  \ldots
+\]
+
+de modo que sua soma se torne igual a zero.
+\end{exerc}
+
+\begin{exerc}\label{exerc5.09}
+Sejam $0 < a < b < 1$. Mostre que a s\'erie $a + b + a^2  + b^2  + a^3  + b^3  +  \ldots$ \'e convergente.
+\end{exerc}
+
+
+\begin{exerc}\label{exerc5.10}
+Se $\serie{a_n}$ \'e absolutamente convergente e se $(b_n)$ \'e uma sequ\^encia que converge para zero, pondo $c_n = a_0 b_n + a_1 b_{n - 1} + \ldots + a_n b_0$, mostre que $(c_n)$ converge para zero.
+\end{exerc}
+
+
+
+
+\chapter{Fun\c{c}\~oes de uma Vari\'avel Real}
+\label{chap05}
+\index{Fun\c{c}\~ao}
+
+\begin{defn}
+Sejam $D,Y \subset \R$ conjuntos n\~ao-vazios. Uma \textbf{fun\c{c}\~ao} $f:D \to Y$ \'e uma lei que associa elementos do conjunto $D$, chamado o dom\'inio da fun\c{c}\~ao, a elementos do conjunto $Y$, chamado o contradom\'inio da fun\c{c}\~ao.
+\end{defn}
+
+Nota\c{c}\~ao:
+
+\myfunc{f}{D}{Y}{x}{f(x)}
+
+\begin{defn}
+Seja $f:D \to Y$. O conjunto de todos os valores da fun\c{c}\~ao,
+
+\[
+\im(f) = \left\{ {y = f(x): x \in D} \right\},
+\]
+
+\'e chamado a \textit{imagem de $D$ pela $f$}, e indicado por $f(D)$.
+\end{defn}
+
+\begin{defn}
+Seja $f:D \to Y$. O conjunto
+
+\[
+G(f) = \left\{ {(x,f(x)):x \in D} \right\},
+\]
+
+\'e chamado \textit{gr\'afico de $f$}.
+\end{defn}
+
+
+
+
+\section{Tipos de Fun\c{c}\~oes}
+\label{sec14}
+
+\subsection*{fun\c{c}\~ao crescente}
+\index{Fun\c{c}\~ao!crescente}
+
+\begin{defn}
+A fun\c{c}\~ao $f:D \to Y$ \'e dita \textit{crescente} se $\forall x_1,x_2 \in D$, com $x_1 < x_2$, tivermos $f(x_1) < f(x_2)$.
+\end{defn}
+
+\begin{ex}
+Seja $f:\R \to \R$ tal que $f(x) = x^3$. $f$ \'e crescente.
+\end{ex}
+
+\begin{sol}
+De fato, se $x_1 < x_2$ vamos mostrar que $f(x_1) < f(x_2)$.
+
+\begin{eqnarray*}
+  f(x_2 ) - f(x_1 ) &=& x_2^3  - x_1^3  \hfill \\
+   &=& \underbrace {(x_2  - x_1 )}_{ > 0}\underbrace {(x_2^2  + x_1 x_2  + x_1^2 )}_{(*)} \hfill \\
+\end{eqnarray*}
+
+Note que
+
+\[
+2(x_2^2  + x_1 x_2  + x_1^2 ) = x_2^2  + 2x_1 x_2  + x_1^2  + x_2^2  + x_1^2  = (x_2  + x_1 )^2  + x_2^2  + x_1^2  > 0
+\]
+
+Simplificando, se $2a > 0$, ent\~ao $a > 0$. Logo $(*) > 0 \imp f(x_2) - f(x_1) > 0$.
+
+Portanto, $f(x_1) < f(x_2)$.
+\end{sol}
+
+\begin{ex}
+Mostre que $f:\R \to \R$ tal que $f(x) = x^5$ \'e crescente. De um modo geral, $f(x) = x^n$, com $n$ \'{\i}mpar \'e crescente.
+\end{ex}
+
+\subsection*{fun\c{c}\~ao decrescente}
+\index{Fun\c{c}\~ao!decrescente}
+
+\begin{defn}
+A fun\c{c}\~ao $f:D \to Y$ \'e dita \textit{decrescente} se $\forall x_1,x_2 \in D$, com $x_1 < x_2$, tivermos $f(x_1) > f(x_2)$.
+\end{defn}
+
+\begin{ex}
+Seja $f:\R \to \R$ tal que $f(x) = ax + b, a < 0$. Mostre que $f$ \'e decrescente.
+\end{ex}
+
+\begin{sol}
+Se $x_1 < x_2$, ent\~ao
+
+\begin{eqnarray*}
+  f(x_2 ) - f(x_1 ) &=& a x_2 + b  - a x_2 - b  \hfill \\
+   &=& \underbrace {(a)}_{ < 0}\underbrace {(x_2 - x_1)}_{>0} < 0 \hfill \\
+\end{eqnarray*}
+
+$\imp f(x_2) - f(x_1) < 0$.
+
+Portanto, $f(x_1) > f(x_2)$.
+\end{sol}
+
+\subsection*{fun\c{c}\~ao n\~ao decrescente}
+
+\begin{defn}
+A fun\c{c}\~ao $f:D \to Y$ \'e dita \textit{n\~ao decrescente} se $\forall x_1 < x_2$, tivermos $f(x_1) \mei f(x_2)$.
+\end{defn}
+
+\subsection*{fun\c{c}\~ao n\~ao crescente}
+
+\begin{defn}
+A fun\c{c}\~ao $f:D \to Y$ \'e dita \textit{n\~ao crescente} se $\forall x_1 < x_2$, tivermos $f(x_1) \mai f(x_2)$.
+\end{defn}
+
+\textbf{Obs}: Todas essas fun\c{c}\~oes s\~ao chamadas de \textit{mon\'otonas.}
+
+\subsection*{fun\c{c}\~ao injetiva}
+\index{Fun\c{c}\~ao!injetiva}
+
+\begin{defn}
+Seja $f:D \to Y$. a fun\c{c}\~ao $f$ \'e dita \textit{injetiva} sempre que se $x_1 \ne x_2$, ent\~ao $f(x_1) \ne f(x_2)$. Equivalentemente, se $f(x_1) = f(x_2)$, ent\~ao $x_1 = x_2$.
+\end{defn}
+
+\begin{ex}
+Seja $f:\R \to \R$ tal que $f(x) = x^3$. $f$ \'e injetiva, pois \'e crescente.
+\end{ex}
+
+\subsection*{fun\c{c}\~ao sobrejetiva}
+\index{Fun\c{c}\~ao!sobrejetiva}
+
+\begin{defn}
+Seja $f:D \to Y$. A fun\c{c}\~ao $f$ \'e dita \textit{sobrejetiva} se $f(D) = Y$. Equivalentemente, dado $y \in Y, \exists x \in D$ tal que $f(x) = y$.
+\end{defn}
+
+\begin{ex}
+Seja $f:\R \to \R$ tal que $f(x) = ax + b, a \ne 0$. Mostre que $f$ \'e sobrejetiva.
+\end{ex}
+
+\begin{sol}
+Dado $y \in \R$, a equa\c{c}\~ao $f(x) = y$ sempre tem solu\c{c}\~ao.
+
+\[
+\begin{gathered}
+  ax + b = y \hfill \\
+   \Leftrightarrow ax = y - b \hfill \\
+   \Leftrightarrow x = \frac{{y - b}}
+{a} \hfill \\
+\end{gathered}
+\]
+
+\end{sol}
+
+\begin{ex}
+Seja $f:\R \to \R$ tal que $f(x) = x^2$. Mostre que $f$ n\~ao \'e injetiva e nem sobrejetiva.
+\end{ex}
+
+\begin{sol}
+$f$ n\~ao \'e injetiva, pois
+
+\[
+    f(-1) = f(1) \imp -1 \ne 1
+\]
+
+$f$ n\~ao \'e sobrejetiva, pois $f(x) = - 2$ n\~ao possui solu\c{c}\~ao real.
+\end{sol}
+
+\subsection*{fun\c{c}\~ao bijetiva}
+\index{Fun\c{c}\~ao!bijetiva}
+
+\begin{defn}
+Seja $f:D \to Y$. Uma fun\c{c}\~ao $f$ \'e dita \textit{bijetiva} se $f$ \'e injetiva e sobrejetiva.
+\end{defn}
+
+Nesse caso existe, bem definida a fun\c{c}\~ao $f^{-1}:Y \to D$ tal que $f^{-1}(y) = x \sse f(x) = y$.
+
+$f^{-1}$ \'e chamada de \textit{fun\c{c}\~ao inversa} de $f$.
+
+\begin{ex}
+Seja $f:A \to B$ tal que $f(x) = x^2$, onde $A = \left\{ {x \in \R;x \mai 0} \right\}$ e $B = \left\{ {x \in \R;x \mai 0} \right\}$.
+\end{ex}
+
+\begin{sol}
+$f$ \'e injetiva. De fato, se $f(x_1) = f(x_2)$
+
+\[
+\begin{gathered}
+   \Rightarrow x_1^2  = x_2^2  \hfill \\
+   \Rightarrow x_1^2  - x_2^2  = 0 \hfill \\
+   \Rightarrow (x_1  - x_2 )\underbrace {(x_1  + x_2 )}_{ \ne 0} = 0 \hfill \\
+   \Rightarrow x_1  - x_2  = 0 \hfill \\
+   \Rightarrow x_1  = x_2  \hfill \\
+\end{gathered}
+\]
+
+$f$ \'e sobrejetiva. De fato,
+
+Dado $y \in B, f(x) = y$ tem solu\c{c}\~ao
+
+\[
+    x^2 = y \imp x = \sqrt y.
+\]
+\end{sol}
+
+\subsection*{fun\c{c}\~ao par}
+\index{Fun\c{c}\~ao!par}
+
+\begin{defn}
+Se $D$ \'e sim\'etrico em rela\c{c}\~ao \`a origem, isto \'e, $\forall x \in D, - x \in D. f:D \to Y$ \'e dita \textit{par} se $f(x) = f(-x),\forall x \in D$.
+\end{defn}
+
+\subsection*{fun\c{c}\~ao \'{\i}mpar}
+\index{Fun\c{c}\~ao!\'{\i}mpar}
+
+\begin{defn}
+Se $D$ \'e sim\'etrico em rela\c{c}\~ao \`a origem. $f:D \to Y$ \'e dita \textit{\'{\i}mpar} se $f(-x) = - f(x),\forall x \in D$.
+\end{defn}
+
+\newpage
+
+\begin{ex}
+Seja $f:\R \to \R$ tal que $f(x) = x^5 + x$. $f$ \'e \'{\i}mpar.
+\end{ex}
+
+\begin{sol}
+De fato,
+
+\[
+f(-x) = (-x)^5 + (-x) = -x^5 - x = - (x^5 + x) = - f(x)
+\]
+\end{sol}
+
+\begin{prop}\label{prop17}
+Se $D$ \'e sim\'etrico em rela\c{c}\~ao \`a origem, ent\~ao toda fun\c{c}\~ao $f:D \to Y$ se escreve, de modo \'unico, na forma $f = f_P + f_I$, onde $f_P$ \'e par e $f_I$ \'e \'{\i}mpar.
+\end{prop}
+
+\begin{dem}
+Defina $f_P(x) = \frac{f(x) + f(-x)}{2}$ e $f_I(x) = \frac{f(x) - f(-x)}{2}$.
+
+\[
+f_P(x) + f_I(x) = f(x)
+\]
+
+Agora mostremos que $f_P$ \'e par e $f_I$ \'e \'{\i}mpar.
+
+\[
+\begin{gathered}
+  f_P ( - x) = \frac{{f( - x) + f(x)}}
+{2} = f(x) \hfill \\
+   \Rightarrow f_P (x) = f_P ( - x) \hfill \\
+\end{gathered}
+\]
+
+Portanto, $f_P$ \'e par.
+
+\begin{eqnarray*}
+  f_I ( - x) &=& \frac{{f( - x) - f(x)}}{2} \hfill \\
+   &=& \frac{{ - f(x) + f( - x)}}{2} \hfill \\
+   &=&  - \frac{{\left[ {f(x) - f( - x)} \right]}}{2} \hfill \\
+  f_I ( - x) &=&  - f_I (x) \hfill \\
+\end{eqnarray*}
+
+Portanto, $f_I$ \'e \'{\i}mpar.
+
+\
+
+Mostremos a unicidade:
+
+Suponha $f = f_P + f_I = g_P + g_I$ com $f_P$ e $g_P$ pares e $f_I$ e $g_P$ \'{\i}mpares.
+
+\[
+\begin{gathered}
+  f_P  - g_P  = g_I  - f_I  \hfill \\
+  (f_P  - g_P )(x) = f_P (x) - g_P (x) \hfill \\
+  (f_P  - g_P )( - x) = f_P ( - x) - g_P ( - x) = f_P (x) - g_P (x) \hfill \\
+\end{gathered}
+\]
+
+$\imp f_P - g_P$ \'e par.
+
+
+\begin{eqnarray*}
+  (g_I - f_I)(x) &=& g_I(x) - f_I(x) \hfill \\
+  (g_I - f_I)(-x) &=& g_I(-x) - f_I(-x) \hfill \\
+  &=& - g_I(x) + f_I(x) \hfill \\
+  &=& - (g_I(x) - f_I(x))
+  \imp (g_I - f_I)(-x) = - (g_I - f_I)(x)
+\end{eqnarray*}
+
+Portanto, $g_I - f_I$ \'e \'{\i}mpar.
+
+$\imp f_P - g_P = 0 \imp f_P = g_P$ da mesma forma
+
+$g_I - f_I = 0 \imp g_I = f_I$
+\end{dem}
+
+
+\subsection*{Fun\c{c}\~ao composta}
+\index{Fun\c{c}\~ao!composta}
+
+Sejam $f:D \to Y$ e $g:Y \to X$ tal que $g \circ f: D \to X$ \'e definida por $g \circ f (x) = g(f(x))$.
+
+$g \circ f$ \'e chamada de \textit{fun\c{c}\~ao composta} de $g$ e $f$.
+
+\begin{ex}
+Seja $f:D \to Y$ bijetora e $f^{-1}: Y \to D$, ent\~ao
+
+$f \circ f:D \to D$, $f^{-1} \circ f(x) = f^{-1}(f(x)) = x$ e $f \circ f^{-1}:Y \to Y$, $f \circ f^{-1}(y) = f(f^{-1}(y))=y$.
+\end{ex}
+
+\begin{ex}
+Sejam $f:\R \to \R$ bijetora e $f^{-1}:\R \to \R$ a inversa.
+\end{ex}
+
+\begin{sol}
+
+\Afig{figSimetria}{}
+
+Porque existe a simetria entre $f$ e $f^{-1}$ em rela\c{c}\~ao a reta $y = x$?
+
+Note pela Fig. que $f$ produz $(x,f(x))$ e $f^{-1}$ produz $(f(x),x)$.
+
+\[
+\begin{gathered}
+  m = \frac{{f(x) - x}}
+{{x - f(x)}} \hfill \\
+  m =  - 1 \hfill \\
+\end{gathered}
+\]
+
+\[
+\begin{gathered}
+  d_{PA}  = \sqrt {\left( {f(x) - a} \right)^2  + (x - a)^2 }  \hfill \\
+  d_{PB}  = \sqrt {(x - a)^2  + \left( {f(x) - a} \right)^2 }  \hfill \\
+   \Rightarrow d_{PA}  = d_{PB}  \hfill \\
+\end{gathered}
+\]
+
+Portanto, $f_1$ e $f^{-1}$ s\~ao sim\'etricos.
+\end{sol}
+
+
+
+
+\section{Imagens Inversas de Conjuntos}
+\label{sec15}
+\index{Imagem!inversa}
+
+\begin{defn}
+Sejam $f:D \to Y$ e $A \subset Y$. Definimos $f^{-1}(A) = \{ {x \in D;f(x) \in A} \}$ como a \textit{imagem inversa} de $A$.
+\end{defn}
+
+\begin{ex}
+$f:D \to Y$; $f^{-1}(y) = \{ x \in D;f(x) \in Y \} = D$
+\end{ex}
+
+\begin{ex}
+$f:D \to Y,A \subset Y$ e $A \cap \im (f) = \emptyset$; $f^{-1}(A) = \{ x \in D;f(x) \in A \} = \emptyset$
+\end{ex}
+
+Em particular:
+
+se $y \in Y$; $f^{-1}(y) = \{ x \in D;f(x) = y \}$
+
+se $y = 0$; $f^{-1}(0) = \{ x \in D;f(x) = 0 \}$ \'e chamado de \textit{conjunto dos zeros} de $f$.
+
+
+\section{Exerc\'{\i}cios Propostos}
+\label{secEx04}
+
+\begin{exerc}\label{exerc6.01}
+Seja $f:\R \to \R$ definida por $f(x) = x^n$, com $n$ um inteiro positivo \'{\i}mpar. Mostre que $f$ \'e crescente.
+\end{exerc}
+
+\begin{exerc}\label{exerc6.02}
+Seja $f:\R \to \R$ definida por $f(x) = ax + b$ com $a$ e $b$ n\'umeros reais e $a \ne 0$. Mostre que $f$ \'e crescente se, e somente se, $a > 0$ e que $f$ \'e decrescente se, e somente se, $a < 0$.
+\end{exerc}
+
+
+\begin{exerc}\label{exerc6.03}
+Seja $f:\R \to (-1,1)$ definida por $f(x) = \frac{x}{\sqrt{x^2 + 1}}$. Mostre que $f$ \'e bijetiva.
+\end{exerc}
+
+
+\begin{exerc}\label{exerc6.04}
+Seja $f:(0,1) \to \R$ definida por $f(x) = \serie{x^n}$. $f$ \'e injetiva? \'E sobrejetiva? Determine o conjunto imagem de $f$.
+\end{exerc}
+
+
+\begin{exerc}\label{exerc6.05}
+Se $f:D \to Y$ \'e crescente e bijetiva, mostre que $f^{-1}: Y \to D$ tamb\'em \'e crescente.
+\end{exerc}
+
+
+\begin{exerc}\label{exerc6.06}
+Defina uma fun\c{c}\~ao sobrejetiva $f:\N \to \N$ tal que, para todo $n \in \N,f^{-1}(n)$ \'e um conjunto com infinitos elementos.
+\end{exerc}
+
+
+\begin{exerc}\label{exerc6.07}
+Seja $f:\R \to \R$ uma fun\c{c}\~ao satisfazendo $f(x + y) = f(x) + f(y)$ e $f(x) \mai 0$, para todo $x \mai 0$. Mostre que $f(x) = ax$ para algum $a \in \R$ positivo.
+\end{exerc}
+
+
+\begin{exerc}\label{exerc6.08}
+Se $f$ \'e uma fun\c{c}\~ao com dom\'inio $D$ e se $A$ e $B$ s\~ao subconjuntos de $D$, mostre que
+
+\[
+f(A \cup B) = f(A) \cup f(B)\textrm{ e }f(A \cap B) \subseteq f(A) \cap f(B).
+\]
+
+D\^e um contra-exemplo para mostrar que $f(A \cap B)$ pode ser diferente de $f(A) \cap f(B)$.
+\end{exerc}
+
+
+\begin{exerc}\label{exerc6.09}
+Mostre, de um modo geral, que se $f$ \'e uma fun\c{c}\~ao com dom\'inio $D$ e se $\mathop {(A_i )}\nolimits_{i = 1}^\infty$ \'e uma cole\c{c}\~ao enumer\'avel de subconjuntos de $D$, valem as seguintes rela\c{c}\~oes:
+
+\[
+f\left( {\bigcup\limits_{i = 1}^\infty  {A_i } } \right) = \bigcup\limits_{i = 1}^\infty  {f(A_i )} {\text{ e }}f\left( {\bigcap\limits_{i = 1}^\infty  {A_i } } \right) \subseteq \bigcap\limits_{i = 1}^\infty  {f(A_i )} .
+\]
+
+\end{exerc}
+
+
+\begin{exerc}\label{exerc6.10}
+Se $f:D \to Y$ \'e uma fun\c{c}\~ao qualquer e $B$ um subconjunto de $Y$, mostre que $f^{-1}(Y - B) = D - f^{-1}(B)$.
+\end{exerc}
+
+
+\begin{exerc}\label{exerc6.11}
+Se $f:D \to Y$ \'e uma fun\c{c}\~ao qualquer e se $A$ e $B$ s\~ao subconjuntos de $Y$, mostre que $f^{-1}(A \cup B) = f^{-1}(A) \cup f^{-1}(B)$.
+\end{exerc}
+
+
+\begin{exerc}\label{exerc6.12}
+Mostre que se $f:D \to Y$ \'e uma fun\c{c}\~ao injetiva e se $A \subset D$, ent\~ao $f^{-1}(f(A)) = A$. D\^e um contra-exemplo para mostrar que isso n\~ao \'e necessariamente verdade se $f$ n\~ao for injetiva.
+\end{exerc}
+
+
+\begin{exerc}\label{exerc6.13}
+Mostre que se $f:D \to Y$ \'e uma fun\c{c}\~ao sobrejetiva e se $A \subset Y$, ent\~ao $f(f^{-1}(A)) = A$. D\^e um contra-exemplo para mostrar que isso n\~ao \'e necessariamente verdade se $f$ n\~ao for sobrejetiva.
+\end{exerc}
+
+
+\begin{exerc}\label{exerc6.14}
+Uma fun\c{c}\~ao $f:D \to Y$ \'e dita limitada quando o conjunto $f(D)$ \'e limitado. Neste caso definimos $\sup (f) = \sup (f(D))$ e $\inf (f) = \inf (f(D))$. Mostre que se $f$ e $g$ s\~ao limitadas, ent\~ao:
+
+\[
+\sup (f + g) \mei \sup (f) + \sup (g){\text{ e }}\inf (f + g) \mai \inf (f) + \inf (g).
+\]
+
+\end{exerc}
+
+
+\section{Topologia na Reta}
+\index{Topologia na reta}
+\label{sec16}
+
+\subsection*{Intervalos}
+\index{Intervalo}
+
+
+Sejam $a,b \in \R, a \ne b$
+
+$(a,b)=\{ x \in \R; a < x < b \}$
+
+$[a,b]=\{ x \in \R; a \mei x \mei b \}$
+
+$[a,b)=\{ x \in \R; a \mei x < b \}$
+
+$(a,b]=\{ x \in \R; a < x \mei b \}$
+
+$(-\infty,a)=\{ x \in \R; x < a \}$
+
+$(a,+\infty)=\{ x \in \R; x > a \}$
+
+
+\subsection*{Ponto interior de um conjunto}
+\index{Ponto(s)!interior}
+
+\begin{defn}
+Sejam $Y \subset \R$ e $p \in Y, p$ \'e dito \textit{ponto interior} de $Y$ se existe $(a,b) \subset Y$ com $p \in (a,b)$.
+\end{defn}
+
+\subsection*{Conjunto aberto}
+\index{Conjunto(s)!aberto}
+
+\begin{defn}
+Seja $Y \subset \R$. $Y$ \'e dito \textit{aberto} se todos os seus pontos s\~ao interiores.
+\end{defn}
+
+\begin{ex}
+$Y = (m,n)$ \'e um conjunto aberto.
+\end{ex}
+
+\begin{sol}
+De fato, seja $p \in Y$. Ent\~ao
+
+\[
+\begin{gathered}
+  m < p < n \hfill \\
+   \Rightarrow m < \frac{{m + p}}
+{2} < p < \frac{{p + n}}
+{2} < n \hfill \\
+  {\text{e }}p \in \left( {\frac{{m + p}}
+{2},\frac{{p + n}}
+{2}} \right) \hfill \\
+\end{gathered}
+\]
+
+\end{sol}
+
+\begin{ex}
+O conjunto dos n\'umeros reais \'e aberto?
+\end{ex}
+
+\begin{sol}
+Dado $p \in \R$.
+
+\[
+\begin{gathered}
+  p - 1 < p < p + 1 \hfill \\
+  {\text{e }}p \in (p - 1,p + 1) \hfill \\
+\end{gathered}
+\]
+
+\end{sol}
+
+\newpage
+
+\begin{ex}
+$Y = \emptyset$ \'e aberto?
+\end{ex}
+
+\begin{sol}
+Sim.
+\end{sol}
+
+\subsection*{Vizinhan\c{c}a}
+\index{Vizinhan\c{c}a}
+
+\begin{defn}
+Seja $x \in \R$. Uma \textit{vizinhan\c{c}a} de $x$ \'e qualquer conjunto que cont\'em $x$ como ponto interior.
+\end{defn}
+
+\begin{ex}
+Dado $x \in \R$ e $\varepsilon > 0, (x - \varepsilon, x + \varepsilon)$ \'e uma vizinhan\c{c}a de $x$.
+\end{ex}
+
+Nota\c{c}\~ao: $V_\varepsilon (x) = \{ y \in \R; x - \varepsilon < y < x + \varepsilon \}$
+
+\textbf{Obs}: $V_\varepsilon ' (x) = \{ y \in \R; x - \varepsilon < y < x + \varepsilon \text{, com } y \ne x \}$
+
+\'e chamada vizinhan\c{c}a perfurada de $x$.
+
+\Afig{figIntervalo01}{Vizinhan\c{c}a perfurada.}
+
+ou $V_\varepsilon ' (x) = \{ y \in \R; 0 < |y - x| < \varepsilon \}$
+
+\subsection*{Ponto de acumula\c{c}\~ao}
+\index{Ponto(s)!de acumula\c{c}\~ao}
+
+\begin{defn}
+$p$ \'e dito um \textit{ponto de acumula\c{c}\~ao} de $Y \subset \R$ se toda vizinhan\c{c}a perfurada de $p$ cont\'em elementos de $Y$.
+\end{defn}
+
+\begin{ex}
+Se $Y = (q,p],q$ \'e um ponto de acumula\c{c}\~ao de $Y$.
+\end{ex}
+
+\begin{sol}
+Seja $V_\varepsilon ' (q)$ uma vizinhan\c{c}a de centro em $q$ e raio $\varepsilon$, isto \'e,
+
+$V_\varepsilon ' (q) = (q - \varepsilon, q + \varepsilon) - \{ q \}$
+
+\Afig{figIntervalo02}{$q$ \'e ponto de acumula\c{c}\~ao.}
+\end{sol}
+
+\newpage
+
+\begin{ex}
+Se $Y = (a,b), b \notin Y$ mas $b$ \'e ponto de acumula\c{c}\~ao de $Y$.
+\end{ex}
+
+\begin{sol}
+Seja $V_\varepsilon ' (b)$ uma vizinhan\c{c}a de $V_\varepsilon ' (b) = (b - \varepsilon, b + \varepsilon) - \{ b \}$.
+
+\Afig{figIntervalo03}{$b$ \'e ponto de acumula\c{c}\~ao.}
+
+$b - \varepsilon < b$. Se $b - \varepsilon > a \imp b - \varepsilon \in Y$. Tome $b - \varepsilon < x < b$.
+
+Se $b - \varepsilon < a$, nesse caso, todo $x \in Y$ \'e tal que $x \in V_\varepsilon ' (b)$.
+\end{sol}
+
+\begin{ex}
+Seja $Y = \left\{ {\frac{1}{n},n \in \N} \right\},Y \subset \R$. $1$ \'e ponto de acumula\c{c}\~ao?
+\end{ex}
+
+\begin{sol}
+N\~ao.
+
+\Afig{figIntervalo04}{$1$ n\~ao \'e ponto de acumula\c{c}\~ao.}
+
+Dado $\varepsilon > 0, \exists n \in \N,n > \frac{1}{\varepsilon} \imp \frac{1}{n} < \varepsilon$
+
+\Afig{figIntervalo05}{$0$ \'e ponto de acumula\c{c}\~ao.}
+
+$\frac{1}{n} \in Y$ e $\frac{1}{n} \in V_\varepsilon ' (0)$.
+\end{sol}
+
+\subsection*{Ponto isolado}
+\index{Ponto(s)!isolado}
+
+\begin{defn}
+$p$ \'e dito \textit{ponto isolado} de $Y \subset \R$ se existe $V_\varepsilon ' (p)$ tal que
+
+$V_\varepsilon ' (p) \cap Y = \emptyset$.
+\end{defn}
+
+\begin{ex}
+Todo ponto de $\Z \subset \R$ \'e um ponto isolado de $\Z$.
+\end{ex}
+
+\begin{sol}
+De fato, dado $n \in \Z$, tome $V_{{\raise0.5ex\hbox{$\scriptstyle 1$}\kern-0.1em/\kern-0.15em\lower0.25ex\hbox{$\scriptstyle 2$}}} '(n)$.
+\end{sol}
+
+
+
+
+
+
+\section{Limite de Fun\c{c}\~oes}
+\label{sec17}
+\index{Limite(s)}
+
+\begin{defn}
+Seja $f:D \to Y$ e $a$ um ponto de acumula\c{c}\~ao de $D$. Dizemos que
+
+\[
+\limite{f(x)}{x}{a} = L
+\]
+
+se $\forall \varepsilon > 0, \exists \delta > 0$ tal que se $x \in V_\delta ' (a)$, ent\~ao $f(x) \in V_\varepsilon (L)$, ou seja, se $0 < |x - a| < \delta$, ent\~ao $|f(x) - L| < \varepsilon$.
+\end{defn}
+
+\begin{ex}
+Seja $f:(0,1) \to \R$ tal que $f(x) = x + 1$. Mostre que $\limite{f(x)}{x}{0} = 1$.
+\end{ex}
+
+\begin{sol}
+Temos que $D=(0,1)$ e $0 \notin D$. Al\'em disso, $0$ \'e ponto de acumula\c{c}\~ao de $D$.
+
+Dado $\varepsilon > 0$, queremos $\delta > 0$ tal que se $0 < |x - 0| < \delta$, ent\~ao $|f(x) - 1| < \varepsilon$.
+
+Temos que
+
+\[
+|f(x) - 1| = |x + 1 - 1| = |x| < \varepsilon
+\]
+
+sempre que $0 < |x| < \delta$.
+
+Basta tomar $\delta = \varepsilon$.
+\end{sol}
+
+\begin{prop}\label{prop18}
+Seja $f:D \to Y$ e $a$ um ponto de acumula\c{c}\~ao de $D$.
+
+$\limite{f(x)}{x}{a} = L$ se, e somente se, para toda sequ\^encia $x_n \to a$, tivermos $f(x_n) \to L$.
+\end{prop}
+
+\begin{dem}
+$\imp)$ Se $\limite{f(x)}{x}{a} = L$, dado $\varepsilon > 0, \exists \delta > 0$ tal que, se $0 < |x - a| < \delta$, ent\~ao $|f(x) - L| < \varepsilon$.
+
+Seja $x_n$ uma sequ\^encia tal que $x_n \to a$. $\forall \delta > 0, \varepsilon N \in \N$; se $n > N$, ent\~ao $0 < |x_n - a| < \delta \imp |f(x_n) - L| < \varepsilon$.
+
+Portanto, $f(x_n) \to L$.
+
+\
+
+$\volta)$ Se para toda sequ\^encia $x_n \to a$, tivermos $f(x_n) \to L$ vamos mostrar que $\limite{f(x)}{x}{a} = L$.
+
+Suponha que para alguma sequ\^encia $x_n \to a$, mas $f(x_n)$ n\~ao converge para $L$.
+
+Dado $\varepsilon > 0, \exists \delta > 0$ tal que $0 < |x_n - a| < \delta$ mas $|f(x_n) - L| \mai \varepsilon$.
+
+Em outras palavras, dado $\varepsilon > 0$, tome $\delta = \frac{1}{n}$, seja $x_n \in V_{{\raise0.5ex\hbox{$\scriptstyle 1$}\kern-0.1em/\kern-0.15em\lower0.25ex\hbox{$\scriptstyle n$}}} '(a) \cap D$ mas $f(x_n) \notin V_\varepsilon (L)$.
+
+Agora, para cada $n$, escolha $x_n \in D \cap V_{{\raise0.5ex\hbox{$\scriptstyle 1$}\kern-0.1em/\kern-0.15em\lower0.25ex\hbox{$\scriptstyle n$}}} '(a)$.
+
+Ent\~ao, $x_n \to a$.
+\end{dem}
+
+\begin{ex}
+Seja $f:\R \to \R$ tal que
+
+\myfuncS{f(x)}{0}{x=0}{\sin\frac{1}x{}}{x \ne 0}
+
+existe $\limite{f(x)}{x}{0}$?
+\end{ex}
+
+\begin{sol}
+Seja $x_n = \frac{1}{2n\pi}$, ent\~ao $x_n \to 0$.
+
+\[
+f(x_n) = \sin \frac{1}{x_n} = \sin 2n\pi,f(x_n) \to 0
+\]
+
+Seja $x_n = \frac{1}{\frac{\pi}{2} + 2n\pi}, x_n \to 0$
+
+\[
+f(x_n) = \sin \left( {\frac{\pi}{2} + 2n\pi} \right),f(x_n) \to L
+\]
+\end{sol}
+
+
+
+\section{Exerc\'{\i}cios Propostos}
+\label{secEx05}
+
+\begin{ex}\label{ex7.1}
+Seja $Y = (0,1)$. Mostre que $p$ \'e ponto interior de $Y$.
+\end{ex}
+
+
+
+\begin{exerc}\label{exerc7.01}
+\begin{enumerate}[a)]
+%a
+  \item Mostre que $\R$ e $\phi$ s\~ao subconjuntos abertos de $\R$.
+
+%b
+  \item Mostre que uma uni\~ao qualquer de subconjuntos abertos de $\R$ \'e um subconjunto aberto.
+
+%c
+  \item Um subconjunto de $\R$ \'e dito fechado se seu complementar \'e aberto. Mostre que uma uni\~ao finita de subconjuntos fechados \'e um subconjunto fechado.
+
+%d
+  \item Mostre que o intervalo $[1,2]$ \'e um subconjunto fechado de $\R$.
+
+%e
+  \item Mostre que um subconjunto de $\R$ contendo apenas um elemento \'e fechado.
+
+%f
+  \item Sejam $A$ e $B$ subconjuntos abertos de $\R$. Mostre que $A \cap B$ \'e um conjunto aberto.
+
+%g
+  \item Mostre que uma intersec\c{c}\~ao infinita de subconjuntos abertos pode n\~ao ser um conjunto aberto.
+
+\end{enumerate}
+\end{exerc}
+
+
+\begin{exerc}\label{exerc7.02}
+\begin{enumerate}[a)]
+  \item Seja $\mathbb{A} = \left\{ \frac{1}{n}, n \in \N \right\}$. Mostre que $0$ \'e o \'unico ponto de acumula\c{c}\~ao de $\mathbb{A}$ e que $\mathbb{A}$ n\~ao \'e um conjunto fechado.
+
+  \item Se $f:\mathbb{A} \to \R$ \'e dada por $f(x) = x + 1$, existe $\limite{f(x)}{x}{\frac{1}{3}}$?
+
+  \item Se $f$ \'e a fun\c{c}\~ao do item anterior, existe $\limite{f(x)}{x}{0}$?
+
+\end{enumerate}
+\end{exerc}
+
+
+\begin{exerc}\label{exerc7.03}
+Sejam $f,g:\R \to \R$ definidas por
+
+\myfuncS{f(x)}{0}{x \text{ \'e irracional}}{x}{x \text{ \'e racional}}
+
+\myfuncS{g(x)}{0}{x \ne 0}{1}{x = 0}
+
+Mostre que $\limite{f(x)}{x}{0} = 0$ e que $\limite{g(x)}{x}{0} = 0$, por\'em, n\~ao existe $\limite{g(f(x))}{x}{0}$.
+\end{exerc}
+
+
+\begin{exerc}\label{exerc7.04}
+Seja $f:\R \to \R$ definida por
+
+\myfuncS{f(x)}{0}{x = 0}{\sin \frac{1}{x}}{x \ne 0}
+
+Existe $\limite{f(x)}{x}{0}$?
+\end{exerc}
+
+\textbf{Dica}: Para resolver os exerc\'{\i}cios de limites devemos encontrar uma constante real $c$, tal que, para $\limite{f(x)}{x}{a} = L$,
+
+\[
+|f(x) - L| < c |x - a| < \varepsilon \imp |x - a| < \frac{\varepsilon}{c} = \delta
+\]
+
+Ent\~ao, tome $\delta  = \min \left\{ {1,\frac{\varepsilon }{c}} \right\}$.
+
+\begin{exerc}\label{exerc7.05}
+Usando a defini\c{c}\~ao, mostre que
+
+\begin{enumerate}[a)]
+  \item $\limite{\frac{5}{x-1}}{x}{6} = 1$
+  \item $\limite{\frac{x}{x+1}}{x}{1} = \frac{1}{2}$
+  \item $\limite{\sqrt{x}}{x}{a} = \sqrt{a}, \forall a \in D$
+\end{enumerate}
+\end{exerc}
+
+
+\begin{ex}\label{ex7.2}
+Mostre que $\limite{x^2 + 1}{x}{3} = 10$.
+\end{ex}
+
+
+
+\begin{ex}\label{ex7.3}
+Mostre que $\limite{\frac{x - 1}{x^2 - 1}}{x}{4} = \frac{1}{5}$.
+\end{ex}
+
+
+
+\begin{exerc}\label{exerc7.06}
+Seja $f:\R \to \R$ definida por
+
+\myfuncS{f(x)}{0}{x \text{ \'e irracional}}{1}{x \text{ \'e racional}}
+
+Existe $\limite{f(x)}{x}{a}$ para algum $a \in \R$?
+\end{exerc}
+
+
+\begin{exerc}\label{exerc7.07}
+Seja $f:\R \to \R$ definida por
+
+\myfuncS{f(x)}{x}{x \text{ \'e irracional}}{1-x}{x \text{ \'e racional}}
+
+Mostre que existe $\limite{f(x)}{x}{\frac{1}{2}}$. Existe $\limite{f(x)}{x}{a}$, para algum $a \ne \frac{1}{2}$?
+\end{exerc}
+
+
+\begin{exerc}\label{exerc7.08}
+Seja $f:\R \to \R$ definida por
+
+\myfuncS{f(x)}{1}{x \mai 0}{-1}{x < 0}
+
+Mostre que n\~ao existe $\limite{f(x)}{x}{0}$. \'E poss\'{\i}vel definir $f(0)$ de modo que exista $\limite{f(x)}{x}{0}$?
+\end{exerc}
+
+
+\begin{exerc}\label{exerc7.09}
+Seja $f:\R \to \R$ definida por
+
+\myfuncS{f(x)}{0}{x = 0}{\sin \frac{1}{x}}{x \ne 0}
+
+Mostre que, para todo $c \in [-1,1]$, existe uma sequ\^encia de pontos $x_n \ne 0$ tal que $\limite{x_n}{n}{\infty} = 0$ e $\limite{f(x_n)}{n}{\infty} = c$.
+\end{exerc}
+
+
+\begin{exerc}\label{exerc7.10}
+Seja $f:\R \to \R$ definida por $f(x) = [x]$, em que $[x]$ \'e o maior inteiro menor ou igual a $x$.
+
+Mostre que, para todo $a \in \Z, \limite{f(x)}{x}{a}$ n\~ao existe. Determine o conjunto imagem de $f$.
+\end{exerc}
+
+
+
+
+\section{Continuidade de Fun\c{c}\~oes}
+\label{sec18}
+\index{Fun\c{c}\~ao!cont\'{\i}nua}
+
+\begin{defn}
+Seja $f:D \to Y$ e $a \in D$. Dizemos que $f$ \'e \textit{cont\'{\i}nua} em $a$ se dado $\varepsilon > 0$, existe $\delta > 0$ tal que se $x \in D$ e $|x - a| < \delta$, ent\~ao $|f(x) - f(a)| < \varepsilon$.
+
+Al\'em disso, $f$ \'e cont\'{\i}nua em $D$ se $f$ for cont\'{\i}nua em todos os pontos de $D$.
+\end{defn}
+
+\begin{ex}
+Se $a$ \'e um ponto de isolado de $D$, ent\~ao $f$ \'e cont\'{\i}nua em $a$.
+\end{ex}
+
+\begin{sol}
+De fato, $\exists \delta > 0$ tal que $(a - \delta, a + \delta) \cap D = \{ a \}$.
+
+Assim, dado $\varepsilon > 0$, tome $\delta$ dado acima. Logo, se $|x - a| < \delta$ \'e porque $x = a$, ent\~ao $|f(x) - f(a)| = |f(a) - f(a)| = 0 < \varepsilon$.
+\end{sol}
+
+\begin{ex}
+Seja $f: \Z \to \R$ tal que $f(x) = 2x + 1$. $f$ \'e cont\'{\i}nua. (Fig. \ref{figGraf01})
+
+\Afig{figGraf01}{$f$ \'e cont\'{\i}nua em todo seu dom\'inio.}
+\end{ex}
+
+\textbf{Obs}: Se $a$ \'e um ponto de acumula\c{c}\~ao de $D$, $f$ \'e \textit{cont\'{\i}nua} em $a$ se
+
+\begin{enumerate}[i)]
+  \item $f(a)$ existir;
+  \item $\limite{f(x)}{x}{a} = f(a)$
+\end{enumerate}
+
+\newpage 
+
+\begin{ex}
+Seja $f:\R \to \R$ tal que $f(x) = ax + b,a \ne 0$. $f$ \'e cont\'{\i}nua em todos os pontos do dom\'inio.
+\end{ex}
+
+\begin{sol}
+Suponha $f$ cont\'{\i}nua em $c \in \R$. De fato, dado $\varepsilon > 0$, devemos encontrar $\delta > 0$ de modo que se $x \in \R$ e $|x - c| < \delta$, ent\~ao $|f(x) - f(c)| < \varepsilon$.
+
+Rascunho:
+
+\begin{eqnarray*}
+  |f(x) - f(c)| &=& |ax + b - ac - b| \\
+   &=& |a(x - c)| \\
+   &=& |a||x - c|
+\end{eqnarray*}
+
+Ent\~ao, tome $\delta = \frac{\varepsilon}{|a|}$.
+
+\[
+\begin{gathered}
+  |x - c| < \delta \hfill \\
+  \imp |a||x - c| < |a| \delta \hfill \\
+  \imp |f(x) - f(c)| < |a| \frac{\varepsilon}{|a|} < \varepsilon . \hfill \\
+\end{gathered}
+\]
+
+\end{sol}
+
+\begin{teo}[do Valor Intermedi\'ario]\label{teo13}\index{Teorema!do valor intermedi\'ario}
+Se $f:[a,b] \to \R$ \'e cont\'{\i}nua e $f(a) \ne f(b)$, ent\~ao $f(x)$ assume todos os valores entre $f(a)$ e $f(b)$.
+\end{teo}
+
+\textbf{Consequ\^encia}
+
+Se $f(a) < 0$ e $f(b) > 0$, ent\~ao $f(x) = 0$, para algum $x$.
+
+\begin{ex}%%[Mestrado Unicamp 2006]
+Seja $f:[0,1] \to \R$ cont\'{\i}nua. Se $0 \mei f(x) \mei 1$, mostre que existe $c \in [0,1]$ tal que $f(c) = c$.
+\end{ex}
+
+\begin{sol}
+Seja $g:[0,1] \to \R$ tal que $g(x) = f(x) - x$. $g(x)$ \'e cont\'{\i}nua, ent\~ao
+
+\[
+\begin{gathered}
+  g(0) = f(0) \mai 0 \hfill \\
+  g(1) = f(1) - 1 \mei 0 \hfill \\
+  \imp g(1) \mei 0 \mei g(0) \hfill \\
+\end{gathered}
+\]
+
+Pelo Teo. \ref{teo13} (T.V.I.), $\exists c \in [0,1]$ tal que $g(c) = 0$, ent\~ao $f(c) - c = 0 \imp f(c) = c$.
+\end{sol}
+
+\begin{ex}%%[Mestrado Unicamp 2006]
+Seja $f$ cont\'{\i}nua em $[a,b]$ e tal que $f(a) < f(b)$. Suponha que $f$ \'e injetora. Mostre que $f$ \'e crescente.
+\end{ex}
+
+\begin{sol}
+Primeiro vamos mostrar que se $a < x < b$, ent\~ao $f(a) < f(x) < f(b)$.
+
+$\imp f(x) \ne f(a)$ e $f(x) \ne f(b)$.
+
+\Afig{figGraf02}{}
+
+Suponha $f(x) > f(b)$, ent\~ao $f(a) < f(b) < f(x)$ (Fig. \ref{figGraf02}).
+
+Logo, $\exists c \in [a,x]$ tal que $f(c) = f(b)$.
+
+Absurdo, pois $f$ \'e injetora.
+
+De modo an\'alogo, $f(x) < f(a)$ n\~ao pode acontecer.
+
+\
+
+Sejam $x_1, x_2 \in [a,b]$, com $x_1 < x_2$. $f(a) < f(x_2) < f(b)$.
+
+Se $f(x_1) > f(x_2)$, ent\~ao $f(x_2) < f(x_1) < f(b)$
+
+$\imp \exists c \in [x_2,b]$ tal que $f(c) = f(x)$. Absurdo, pois $f$ \'e injetora.
+
+Portanto, $f(x_1) < f(x_2)$.
+
+Logo, $f$ \'e crescente.
+\end{sol}
+
+\begin{prop}\label{prop19}
+Seja $f:D \to Y$ cont\'{\i}nua em $a$, ent\~ao $|f|:D \to Y$ tamb\'em \'e cont\'{\i}nua em $a$.
+\end{prop}
+
+\begin{dem}
+Lembrando que
+
+\begin{enumerate}[i)]
+  \item $|x + y| \mei |x| + |y|$
+  \item $||x| - |y|| \mei |x - y|$
+\end{enumerate}
+
+Como $f$ \'e cont\'{\i}nua em $a$, dado $\varepsilon > 0, \exists \delta > 0$ tal que se $x \in D$ e $|x - a| < \delta$, ent\~ao $|f(x) - f(a)| < \varepsilon$.
+
+Assim, dado $\varepsilon > 0, ||f(x)| - |f(a)|| \mei |f(x) - f(a)| < \varepsilon$ com o mesmo $\delta$.
+\end{dem}
+
+\begin{prop}\label{prop20}
+Se $\limite{f(x)}{x}{a} = L$ e $A < L < B$, ent\~ao $\exists \delta > 0$ tal que se $x \in D$ e $|x - a| < \delta$, ent\~ao $A < f(x) < B$.
+\end{prop}
+
+\begin{dem}
+Considere $\varepsilon = \min \{ L - A, B - L \}$. Neste caso, $\exists \delta > 0$ tal que se $x \in D$ e $0 < |x - a| < \delta$, ent\~ao $|f(x) - L| < \varepsilon \imp L - \varepsilon < f(x) < L + \varepsilon$.
+
+Se $\varepsilon = L - A \imp L - \varepsilon = A$ e $L + \varepsilon < B$, pois $\varepsilon < B - L$. Ent\~ao, $A < f(x) < B$.
+
+Se $L - A = B - L$, ent\~ao $\varepsilon = L - A$ e $\varepsilon = B - L$, ent\~ao $A = L - \varepsilon$ e $B = L + \varepsilon$.
+\end{dem}
+
+\begin{cor}\label{cor04}
+Se $\limite{f(x)}{x}{a} = L$ e $L \ne 0$, ent\~ao existe $\delta > 0$ tal que $f(x) > \frac{L}{2}$ se $L > 0$, e $f(x) < \frac{L}{2}$ se $L < 0$.
+\end{cor}
+
+\begin{dem}
+Temos que
+
+\begin{enumerate}[i)]
+  \item $L > 0, \frac{L}{2} < L < 2L$.
+
+Basta tomar $A = \frac{L}{2}$ e $B = 2L$ na Prop. \ref{prop20}.
+
+  \item $L < 0, 2L < L < \frac{L}{2}$.
+
+Basta tomar $A = 2L$ e $B = \frac{L}{2}$ na Prop. \ref{prop20}.
+\end{enumerate}
+
+\end{dem}
+
+\textbf{Consequ\^encia}:
+
+Se $\limite{f(x)}{x}{a} = L, L \ne 0$, ent\~ao $|f(x)| > \frac{|L|}{2}$.
+
+\begin{prop}\label{prop21}
+Se $f:D \to Y$ e $g:D \to Y$ s\~ao cont\'{\i}nuas em $a$, ent\~ao
+
+\begin{enumerate}
+  \item $f + g$ \'e cont\'{\i}nua em $a$;
+  \item $f.g$ \'e cont\'{\i}nua em $a$;
+  \item Se $g(a) \ne 0$, ent\~ao $\frac{f}{g}$ \'e cont\'{\i}nua em $a$.
+\end{enumerate}
+\end{prop}
+
+\begin{dem}
+Exerc\'{\i}cio.
+\end{dem}
+
+\begin{ex}
+Seja $f:\R \to \R$ tal que $f(x) = a_n x^n  + a_{n - 1} x^{n - 1}  +  \ldots  + a_1 x + a_0$. $f$ \'e cont\'{\i}nua.
+\end{ex}
+
+\begin{ex}
+Seja $f:\R - \{ 0,2 \} \to \R$ tal que $f(x) = \frac{x^2 + 3x + 1}{x^2 - 2x}$. $f$ \'e cont\'{\i}nua em todo seu dom\'inio.
+\end{ex}
+
+
+
+
+
+
+\section{Limites Infinitos e Limites no Infinito}
+\label{sec19}
+\index{Limite(s)!infinitos}
+
+\begin{defn}
+Seja $f:D \to Y$ com $D,Y \subset \R$ e $a$ um ponto de acumula\c{c}\~ao de $D$.
+
+\begin{enumerate}[i)]
+%i
+  \item $\limite{f(x)}{x}{a} = + \infty$
+
+se dado $k > 0, \exists \delta > 0$ tal que se $x \in D$ e $0 < |x - a| < \delta$, ent\~ao $f(x) > k$.
+
+%ii
+  \item $\limite{f(x)}{x}{a} = - \infty$
+
+se dado $k < 0, \exists \delta > 0$ tal que se $x \in D$ e $0 < |x - a| < \delta$, ent\~ao $f(x) < k$.
+
+%iii
+  \item Se $D$ \'e ilimitado superiormente $\limite{f(x)}{x}{+ \infty} = L$
+
+se dado $\varepsilon > 0, \exists k > 0$ tal que se $x \in D$ e $x > k$, ent\~ao $|f(x) - L| < \varepsilon$.
+
+%iv
+  \item $\limite{f(x)}{x}{+ \infty} = + \infty$
+
+se dado $R > 0, \exists k > 0$ tal que se $x \in D$ e $x > k$, ent\~ao $f(x) > R$.
+
+\textbf{Obs}: Neste caso, $D$ e $Y$ s\~ao ilimitados superiormente.
+
+%v
+  \item $\limite{f(x)}{x}{+ \infty} = - \infty$
+
+se dado $R < 0, \exists k > 0$ tal que se $x \in D$ e $x > k$, ent\~ao $f(x) < R$.
+
+\textbf{Obs}: Neste caso, $D$ ilimitado superiormente e $Y$ ilimitado interiormente.
+
+%vi
+  \item Se $D$ \'e ilimitado inferiormente $\limite{f(x)}{x}{- \infty} = L$
+
+se dado $\varepsilon > 0, \exists k < 0$ tal que se $x \in D$ e $x < k$, ent\~ao $|f(x) - L| < \varepsilon$.
+
+%vii
+  \item $\limite{f(x)}{x}{- \infty} = + \infty$
+
+se dado $R > 0, \exists k < 0$ tal que se $x \in D$ e $x < k$, ent\~ao $f(x) > R$.
+
+%viii
+  \item $\limite{f(x)}{x}{- \infty} = - \infty$
+
+se dado $R < 0, \exists k < 0$ tal que se $x \in D$ e $x < k$, ent\~ao $f(x) < R$.
+
+\end{enumerate}
+\end{defn}
+
+\newpage 
+
+\begin{prop}\label{prop22}
+Se $\limite{f(x)}{x}{a} = 0$, com $f(x) > 0, \forall x$, ent\~ao $\limite{\frac{1}{f(x)}}{x}{a} = + \infty$.
+\end{prop}
+
+\begin{dem}
+Como $\limite{f(x)}{x}{a} = 0$, dado $k > 0, \exists \delta > 0$ tal que se $x \in D$ e $0 < |x - a| < \delta$, ent\~ao $f(x) < \frac{1}{k} \imp \frac{1}{f(x)} > k$.
+
+Portanto, $\limite{\frac{1}{f(x)}}{x}{a} = + \infty$.
+\end{dem}
+
+\begin{prop}\label{prop23}
+Se $\limite{f(x)}{x}{+ \infty} = + \infty$, ent\~ao $\limite{\frac{1}{f(x)}}{x}{+ \infty} = 0$.
+\end{prop}
+
+\begin{dem}
+Dado $\varepsilon > 0, \exists k > 0$ tal que se $x \in D$ e $x > k$, ent\~ao $f(x) > \frac{1}{\varepsilon} \imp \frac{1}{f(x)} < \varepsilon$.
+
+Portanto, $\limite{\frac{1}{f(x)}}{x}{+ \infty} = 0$.
+\end{dem}
+
+\begin{prop}\label{prop24}
+Seja $f:D \to Y$, com $D$ ilimitado superiormente, $f$ limitada e mon\'otona. Ent\~ao, $\limite{f(x)}{x}{+ \infty} = L, L \in \R$.
+\end{prop}
+
+\begin{dem}
+Suponha $f$ n\~ao decrescente, isto \'e, $x_1 > x_2, f(x_1) \mai f(x_2)$.
+
+$f$ \'e limitada, ent\~ao $f$ \'e limitada superiormente, ent\~ao seja $B = \sup(f(x)), x \in D$, logo, dado $\varepsilon > 0, \exists k \in D$ tal que $B - \varepsilon < f(x) \mei B$.
+
+Agora, se $x > k, f(x) \mai f(k)$, ent\~ao $B - \varepsilon < f(x) \mei B$.
+
+Portanto, $\limite{f(x)}{x}{+ \infty} = B = \sup (f(x))$.
+\end{dem}
+
+\begin{prop}\label{prop25}
+Se $\limite{f(x)}{x}{+ \infty} = A$ e $\limite{g(x)}{x}{+ \infty} = B$, ent\~ao
+
+\begin{enumerate}[i)]
+  \item $\limite{(f(x) + g(x))}{x}{+ \infty} = A + B$
+  \item $\limite{(kf(x))}{x}{+ \infty} = kA$
+  \item $\limite{(f(x)g(x))}{x}{+ \infty} = AB$
+  \item Se $B \ne 0$, ent\~ao $\limite{\frac{f(x)}{g(x)}}{x}{+ \infty} = \frac{A}{B}$.
+\end{enumerate}
+\end{prop}
+
+\newpage 
+
+\begin{dem}
+
+\begin{enumerate}[i)]
+  \item Dado $\varepsilon > 0, \exists k_1 > 0$ tal que se $x \in D$ e $x > k_1$, ent\~ao $|f(x) - A| < \frac{\varepsilon}{2}$ e $\exists k_2 > 0$ tal que se $x \in D$ e $x > k_2$, ent\~ao $|g(x) - B| < \frac{\varepsilon}{2}$. Se $k = \max \{ k_1,k_2 \}$
+
+\begin{eqnarray*}
+  |f(x) + g(x) - A - B| &=& |f(x) - A + g(x) - B| \\
+   &\mei& |f(x) - A| + |g(x) - B| \\
+   &<& \frac{\varepsilon}{2} + \frac{\varepsilon}{2} = \varepsilon
+\end{eqnarray*}
+\end{enumerate}
+
+\end{dem}
+
+\begin{teo}[do Confronto]\label{teo14}\index{Teorema!do confronto}
+Sejam $f,g,h$ fun\c{c}\~oes com o mesmo dom\'inio e tais que $f(x) \mei g(x) \mei h(x)$. Se $\limite{f(x)}{x}{a} = \limite{h(x)}{x}{a} = L$, ent\~ao $\limite{g(x)}{x}{a} = L$.
+\end{teo}
+
+\begin{dem}
+Dado $\varepsilon > 0, \exists \delta_1 > 0$ tal que se $x \in D$ e $0 < |x - a| < \delta_1$, ent\~ao $|f(x) - L| < \varepsilon$. $(I)$
+
+De modo an\'alogo, $\exists \delta_2 > 0$ tal que se $x \in D$ e $0 < |x - a| < \delta_2$, ent\~ao $|h(x) - L| < \varepsilon$. $(II)$
+
+Se $\delta = \min \{ \delta_1, \delta_2 \}$ valem $(I)$ e $(II)$ simultaneamente.
+
+De $|f(x) - L| < \varepsilon \imp L - \varepsilon < f(x) < L + \varepsilon$.
+
+De $|h(x) - L| < \varepsilon \imp L - \varepsilon < h(x) < L + \varepsilon$.
+
+Sabemos que $f(x) \mei g(x) \mei h(x)$, logo se $x \in D$ e $x \in V_\delta (a)$, ent\~ao
+
+\[
+\begin{gathered}
+  L - \varepsilon  < f(x) \mei g(x) \mei h(x) < L + \varepsilon  \hfill \\
+  \imp L - \varepsilon  < g(x) < L + \varepsilon  \hfill \\
+  \imp |g(x) - L| < \varepsilon  \hfill \\
+\end{gathered}
+\]
+
+Portanto, $\limite{g(x)}{x}{a} = L$.
+\end{dem}
+
+\begin{prop}\label{prop26}
+Sejam $f:Y_1 \to Y_2$ e $g:Y_2 \to Y_3$. Dado $a \in Y_1$, se $f$ \'e cont\'{\i}nua em $a$ e $g$ \'e cont\'{\i}nua em $f(a)$, ent\~ao $g \circ f: Y_1 \to Y_3$ \'e cont\'{\i}nua em $a$.
+\end{prop}
+
+\begin{dem}
+Dado $\varepsilon > 0, \exists \delta _1 > 0$ tal que se $z \in Y_2$ e $|z - f(a)| < \delta _1$,
+
+ent\~ao $|g(z) - g(f(a))| < \varepsilon$.
+
+Agora, para este $\delta _1, \exists \delta _2 > 0$ tal que se $x \in Y_1$ e $|x - a| < \delta _2$,
+
+ent\~ao $|f(x) - f(a)| < \delta _1$.
+
+Assim, se $|x - a| < \delta _2 \imp |f(x) - f(a)| < \delta _1 \imp |g(f(x)) - g(f(a))| < \varepsilon$.
+
+Portanto, $g \circ f$ \'e cont\'{\i}nua em $a$.
+\end{dem}
+
+\begin{ex}
+Seja $f:[0,\infty) \to \R$ tal que $f(x) = \sqrt x$. $f$ \'e cont\'{\i}nua.
+\end{ex}
+
+\begin{sol}
+Dado $a \in (0,\infty)$
+
+\begin{eqnarray*}
+  |f(x) - f(a)| &=& \left| \sqrt x - \sqrt a \right| \\
+   &=& \left| {\left( {\sqrt x  - \sqrt a } \right)\frac{{\left( {\sqrt x  + \sqrt a } \right)}}
+{{\sqrt x  + \sqrt a }}} \right| \\
+   &=& \frac{{|x - a|}}{{\sqrt x  + \sqrt a }} \mei \frac{{|x - a|}}{{\sqrt a }}
+\end{eqnarray*}
+
+Dessa forma, dado $\varepsilon > 0$, tome $\delta = \varepsilon \sqrt a$.
+
+Assim, se $|x - a| < \delta = \varepsilon \sqrt a \imp |f(x) - f(a)| \mei \frac{|x - a|}{\sqrt a} < \frac{\varepsilon \sqrt a}{\sqrt a} = \varepsilon$.
+
+\
+
+Falta mostrar que $f$ \'e cont\'{\i}nua em $0$. Dado $\varepsilon > 0$, vamos mostrar que $\exists \delta > 0$ tal que se $|x - 0| < \delta$, ent\~ao $\left| {\sqrt x } \right| < \varepsilon$ ou $x < \delta$, ent\~ao $\sqrt x < \varepsilon$. Tome $\delta = \varepsilon ^2$.
+
+Pois, se $x < \varepsilon ^2$, ent\~ao $\sqrt x < \varepsilon$.
+\end{sol}
+
+\begin{ex}
+Seja $f(x) = \sqrt {x^2 + 1}$. A composi\c{c}\~ao de $f$ \'e dada por
+
+\begin{minipage}[t]{0.45\textwidth}
+  \myfunc{g}{\R}{\R}{x}{g(x)=x^2 + 1}
+\end{minipage}
+\begin{minipage}[t]{0.45\textwidth}
+  \myfunc{h}{[0,\infty)}{\R}{x}{h(x)=\sqrt x}
+\end{minipage}
+
+$\imp f = h \circ g: \R \to \R$ \'e cont\'{\i}nua.
+\end{ex}
+
+\begin{teo}[TVI]\label{teo13TVI}\index{Teorema!do valor intermedi\'ario}
+Se $f:[a,b] \to \R$ \'e cont\'{\i}nua e $f(a) \ne f(b)$, ent\~ao $f(x)$ assume todos os valores entre $f(a)$ e $f(b)$.
+
+Em outras palavras, dado $d$ tal que $f(a) < d < f(b)$, existe $c \in (a,b)$ tal que $f(c) = d$.
+\end{teo}
+
+\begin{dem}
+Vamos supor $f(a) < f(b)$ e que $d = 0$. O caso geral se reduz a este considerando a fun\c{c}\~ao $g(x) = f(x) - d$. Temos assim $f(a) < 0 < f(b)$.
+
+Vamos mostrar que existe $c \in (a,b)$ tal que $f(c) = 0$. Seja $r$ o ponto m\'edio de $[a,b]$.
+
+Se $f(r) = 0$ \'e imediato. Caso contr\'ario, obtemos dois intervalos $[a,r]$ e $[r,b]$. Se $f(r) > 0$ escolha o primeiro intervalo e se $f(r) < 0$ escolha o segundo.
+
+Seja $I_1 = [a_1,b_1]$ o escolhido, $I_1 \subset I$. Repita o processo no intervalo $I_1$ e obtenha $I_2, I_2 \subset I_1 \subset I$.
+
+Continuando assim o processo p\'ara se encontrarmos um dos pontos m\'edios $r$, tal que $f(r) = 0$ ou obtemos uma sequ\^encia de intervalos
+
+$I \supset I_1  \supset I_2  \supset  \ldots  \supset I_n  \supset  \ldots$ tais que $\frac{l}{2^n}$ \'e o comprimento de $I = [a,b]$.
+
+Como $\limiteI{\frac{l}{2^n}} = 0$, a intersec\c{c}\~ao dos intervalos acima se reduz a um \'unico ponto $c$.
+
+Vamos mostrar que $f(c) = 0$.
+
+\[
+\begin{gathered}
+  f(a_n) < 0,\forall n \hfill \\
+  f(b_n) > 0,\forall n \hfill \\
+  \imp \limiteI f(a_n) \mei 0 \text{ e } \limiteI f(b_n) \mai 0 \hfill \\
+  \limiteI a_n = c \text{ e } \limiteI b_n = c \hfill \\
+\end{gathered}
+\]
+
+ent\~ao
+
+\[
+\begin{gathered}
+  \limiteI f(a_n) = f(\limiteI a_n) = f(c) \text{ e} \hfill \\
+  \limiteI f(b_n) = f(\limiteI b_n) = f(c) \hfill \\
+\end{gathered}
+\]
+
+assim, $0 \mei f(c) \mei 0$. Portanto, $f(c) = 0$.
+\end{dem}
+
+\
+
+\textbf{Aplica\c{c}\~ao}: Todo polin\^omio de grau \'{\i}mpar possui uma ra\'{\i}z real.
+
+\begin{ex}
+Seja $f(x) = a_n x^n  + a_{n - 1} x^{n - 1}  +  \ldots  + a_1 x + a_0$, com $n$ \'{\i}mpar e $a_n > 0$. $f$ possui ra\'{\i}z real.
+\end{ex}
+
+\begin{sol}
+\[
+f(x) = x^n \left( {a_n  + \frac{{a_{n - 1} }}
+{x} + \frac{{a_{n - 2} }}
+{{x^2 }} +  \ldots  + \frac{{a_0 }}
+{{x^n }}} \right)
+\]
+
+temos $\limiteI f(x) =  + \infty$ e $\limite{f(x)}{x}{- \infty} = - \infty$ ent\~ao, $\exists a \in \R$ tal que $f(a) < 0$ e $\exists b \in \R$ tal que $f(b) > 0$, pelo T.V.I., como $f(a) < 0 < f(b), \exists c \in (a,b)$ tal que $f(c) = 0$.
+\end{sol}
+
+
+
+
+
+\section{Fun\c{c}\~oes Cont\'{\i}nuas em Intervalos Fechados}
+\label{sec20}
+\index{Fun\c{c}\~ao!cont\'{\i}nua}
+
+Trataremos de fun\c{c}\~oes do tipo $f:[a,b] \to \R$.
+
+\begin{prop}\label{prop27}
+Toda fun\c{c}\~ao cont\'{\i}nua definida num intervalo fechado e limitado $I = [a,b]$, \'e limitada.
+\end{prop}
+
+\begin{dem}
+Vamos mostrar que $A \mei f(x) \mei B$.
+
+Suponha o contr\'ario, ou seja, que $f$ n\~ao \'e limitada. Divida o intervalo $[a,b]$ ao meio obtendo $[a,r]$ e $[r,b]$. Em algum desses intervalos $f$ \'e ilimitada.
+
+Seja $I_1 = [a_1,b_1]$ esse intervalo. Divida $I_1$ ao meio e seja $I_2 = [a_2,b_2]$ com a mesma propriedade.
+
+Continuando com esse processo obtemos uma sequ\^encia de intervalos encaixados $I \supset I_1  \supset  \ldots  \supset I_n  \supset  \ldots$ onde $I_n = [a_n,b_n]$ e o comprimento de $I_n$ \'e $\frac{l}{2^n}$, onde $l$ \'e o comprimento de $I = [a,b]$.
+
+Pelo Teorema dos intervalos encaixados, a intersec\c{c}\~ao desses intervalos se reduz a um ponto $c$.
+
+Tomando $\varepsilon = 1$, existe $\delta > 0$ tal que se $x \in V_\delta (c)$, ent\~ao $|f(x) - f(c)| < 1$.
+
+Logo, se $x \in V_\delta (c)$, ent\~ao
+
+\[
+\begin{gathered}
+   - 1 < f(x) - f(c) < 1 \hfill \\
+  \imp f(c) - 1 < f(x) < f(c) + 1 \hfill \\
+\end{gathered}
+\]
+
+Logo, $f(x)$ \'e limitada para todo $x \in V_\delta (c)$. Absurdo.
+
+Portanto, $f$ \'e limitada.
+\end{dem}
+
+
+
+
+\section{Valor M\'aximo e Valor M\'{\i}nimo}
+\label{sec21}
+\index{Valor!m\'aximo}
+\index{Valor!m\'inimo}
+
+\begin{defn}
+Seja $f:Y \to \R. M \in \R$ \'e dito \textit{valor m\'aximo} de $f$ se $\exists x_0 \in Y$ tal que $f(x_0) = M$ e
+
+$f(x) \mei M,\forall x \in Y$.
+
+$m \in \R$ \'e dito \textit{valor m\'inimo} de $f$ se $\exists x_1 \in Y$ tal que $f(x_1) = m$ e $f(x) \mai m,\forall x \in Y$.
+\end{defn}
+
+\begin{prop}\label{prop28}
+Toda fun\c{c}\~ao cont\'{\i}nua definida num intervalo fechado e limitado $I = [a,b]$, assume valor m\'aximo e valor m\'inimo.
+\end{prop}
+
+\begin{dem}
+Note que, pela Prop. \ref{prop27}, $f$ \'e limitada. Seja $M = \sup f(x)$, com $x \in [a,b]$. Vamos mostrar que $M$ \'e o valor m\'aximo de $f$. Temos que $f(x) \mei M,\forall x$. Suponha que $f(x) < M,\forall x$, ent\~ao $M - f(x) > 0 \imp \frac{1}{M - f(x)} > 0$.
+
+Seja $g:[a,b] \to \R$ dada por $g(x) = \frac{1}{M - f(x)}$. Pela Prop. \ref{prop27}, $g(x)$ \'e limitada.
+
+Seja $M' = \sup g(x)$.
+
+\[
+\begin{gathered}
+  \imp \frac{1}{M - f(x)} \mei M' \hfill \\
+  \imp 1 \mei MM' - f(x)M' \hfill \\
+  \imp f(x)M' \mei MM' - 1 \hfill \\
+  \imp f(x) \mei M - \frac{1}{M'},\forall x \in [a,b] \hfill \\
+\end{gathered}
+\]
+
+Absurdo, pois $M$ \'e a menor das cotas superiores $(M = \sup f(x))$. Logo, $f(x) = M$ para algum $x$.
+
+\
+
+Agora, mostremos que $f$ assume valor m\'inimo.
+
+Seja $m = \inf f(x), x \in [a,b]$. Ent\~ao, $f(x) \mai m,\forall x \in [a,b]$.
+
+Suponha $f(x) > m,\forall x \in [a,b]$, ent\~ao $m - f(x) < 0$.
+
+Seja $g:[a,b] \to \R$ dada por $g(x) = \frac{1}{m - f(x)}$. Pela Prop. \ref{prop27}, $g$ \'e limitada.
+
+Seja $M' = \inf g(x)$.
+
+\[
+\begin{gathered}
+  \imp \frac{1}{m - f(x)} \mai m' \hfill \\
+  \imp 1 \mei mm' - m'f(x) \hfill \\
+  \imp m'f(x) \mei mm' - 1 \hfill \\
+  \imp f(x) \mai m - \frac{1}{m'} \hfill \\
+\end{gathered}
+\]
+
+Absurdo, pois $m - \frac{1}{m'} > m$ e $m = \inf (x)$. Logo, $f(x) = m$ para algum $x$.
+\end{dem}
+
+
+
+
+\section{Exerc\'{\i}cios Propostos}
+\label{secEx06}
+
+Os exerc\'{\i}cios a seguir referem-se \`a p\'agina $166$ do livro ``An\'alise Matem\'atica para Licenciatura'' de Geraldo \'Avila.
+
+\begin{exerc}\label{exerc8.02}
+Prove que a equa\c{c}\~ao $x^4 + 10x^3 - 8 = 0$ tem pelo menos duas ra\'{\i}zes reais. Use uma calculadora cient\'{\i}fica para determinar uma dessas ra\'{\i}zes com a aproxima\c{c}\~ao de duas casas decimais.
+\end{exerc}
+
+\begin{exerc}\label{exerc8.03}
+Prove que um polin\^omio de grau \'{\i}mpar tem um n\'umero \'{\i}mpar de ra\'{\i}zes reais, contando as multiplicidades.
+\end{exerc}
+
+\begin{exerc}\label{exerc8.04}
+Prove que se $n$ \'e par, $p(x) = x^n + a_{n - 1}x^{n - 1} + \ldots + a_1 x + a_0$ assume um valor m\'inimo $m$. Em consequ\^encia, prove que $p(x) = a$ tem pelo menos duas solu\c{c}\~oes distintas se $a > m$ e nenhuma se $a < m$.
+\end{exerc}
+
+\begin{exerc}\label{exerc8.05}
+Prove que se um polin\^omio de grau $n$ tiver $r$ ra\'{\i}zes, contando as multiplicidades, ent\~ao $n - r$ \'e par.
+\end{exerc}
+
+\begin{exerc}\label{exerc8.06}
+Prove que todo n\'umero $a > 0$ possui ra\'{\i}zes quadradas, uma positiva e outra negativa.
+\end{exerc}
+
+
+\begin{exerc}\label{exerc8.07}
+Prove que todo n\'umero $a > 0$ possui uma raiz n-\'esima positiva; e se $n$ for par, possuir\'a tamb\'em uma raiz n-\'esima negativa.
+\end{exerc}
+
+
+\begin{exerc}\label{exerc8.08}
+Seja $f$ uma fun\c{c}\~ao cont\'{\i}nua num intervalo, onde ela \'e sempre diferente de zero. Prove que $f$ \'e sempre positiva ou sempre negativa.
+\end{exerc}
+
+
+\begin{exerc}\label{exerc8.09}
+Sejam $f$ e $g$ fun\c{c}\~oes cont\'{\i}nuas num intervalo $[a,b]$ tais que $f(a) < g(a)$ e $f(b) > g(b)$. Prove que existe um n\'umero $c$ entre $a$ e $b$, tal que $f(c) = g(c)$. Fa\c{c}a um gr\'afico para entender bem o que se passa.
+\end{exerc}
+
+
+\begin{exerc}\label{exerc8.10}
+Seja $f$ uma fun\c{c}\~ao cont\'{\i}nua no intervalo $[0,1]$, com valores nesse mesmo intervalo. Prove que existe $c \in [0,1]$ tal que $f(c) = c$. Interprete este resultado geometricamente.
+\end{exerc}
+
+
+\begin{exerc}\label{exerc8.11}
+Nas mesmas hip\'oteses do exerc\'{\i}cio anterior, prove que existe $c \in [0,1]$ tal que $f(c) = 1 - c$. Interprete este resultado geometricamente.
+\end{exerc}
+
+
+\begin{exerc}\label{exerc8.12}
+Seja $f$ uma fun\c{c}\~ao cont\'{\i}nua no intervalo $[0,1]$, com $f(0) = f(1)$. Prove que existe um n\'umero $c \in [0,1/2]$ tal que $f(c) = f(c + 1/2)$.
+\end{exerc}
+
+
+\begin{exerc}\label{exerc8.13}
+Complete a demonstra\c{c}\~ao do Teorema $6.30$, provando que $g$ \'e cont\'{\i}nua em $b$, na hip\'otese de que $b$ seja uma das extremidades do intervalo $J$. Fa\c{c}a tamb\'em a demonstra\c{c}\~ao completa do teorema no caso em que $f$ (e, consequentemente, tamb\'em $g$) \'e uma fun\c{c}\~ao decrescente.
+\end{exerc}
+
+
+\begin{exerc}\label{exerc8.14}
+Sejam $f$ e $g$ fun\c{c}\~oes crescentes num intervalo $I$, onde $f(x) \mei g(x)$. Prove que $f^{-1}(y) \mai g^{-1}(y)$ para todo $y \in f(I) \cap g(I)$.
+\end{exerc}
+
+
+\begin{exerc}\label{exerc8.15}
+Prove que a imagem de um intervalo aberto por uma fun\c{c}\~ao cont\'{\i}nua injetiva \'e um intervalo aberto. D\^e exemplos em que o intervalo-dom\'inio \'e limitado, mas sua imagem \'e ilimitada.
+\end{exerc}
+
+
+\begin{exerc}\label{exerc8.16}
+D\^e exemplo de uma fun\c{c}\~ao cujo dom\'inio n\~ao seja nem fechado nem limitado, mas tenha valores m\'aximo e m\'inimo.
+\end{exerc}
+
+
+\begin{exerc}\label{exerc8.17}
+Prove que $f(x) = x$ se $x$ for racional, e $f(x) = 1 - x$ se $x$ for irracional, \'e cont\'{\i}nua em $x = 1/2$ e somente neste ponto.
+\end{exerc}
+
+
+\begin{exerc}\label{exerc8.18}
+Considere a fun\c{c}\~ao $f$ assim definida: $f(x) =  - x$ se $x$ for racional e $f(x) = 1/x$ se $x$ for irracional. Fa\c{c}a o gr\'afico dessa fun\c{c}\~ao e mostre que ela \'e uma bije\c{c}\~ao descont\'{\i}nua em todos os pontos.
+\end{exerc}
+
+
+
+%%%%%%EXTRAS
+
+\begin{ex}\label{ex9.1}
+Seja $f(x) = \sqrt x$. Mostre que $f'(x) = \frac{1}{2 \sqrt x}$.
+\end{ex}
+
+
+\begin{ex}\label{ex9.2}
+Seja $f(x)$ tal que
+
+\myfuncS{f(x)}{x}{x \in \Q}{ - x}{x \in \R - \Q}
+
+Mostre que $f$ \'e cont\'{\i}nua apenas em $x = 0$ e $|f(x)|$ \'e cont\'{\i}nua em todo ponto.
+\end{ex}
+
+
+\begin{ex}\label{ex9.3}
+Seja $f(x) = ax^2 + bx + c,a \ne 0$. Ache os pontos de m\'aximo e m\'inimo de $f$ se existir.
+\end{ex}
+
+
+\begin{exerc}\footnote{An\'alise Matem\'atica para Licenciatura - p\'ag. 148.}
+Prove, pela defini\c{c}\~ao de limite, que $f(x) = \frac{1}{x}$ \'e cont\'{\i}nua para todo $x \ne 0$.
+\end{exerc}
+
+
+\begin{exerc}\footnote{An\'alise Matem\'atica para Licenciatura - p\'ag. 149.}
+Prove que se $f(x)$ \'e cont\'{\i}nua em $x = a$ e $f(x) \mai 0$, ent\~ao $g(x) = \sqrt{f(x)}$ \'e cont\'{\i}nua em $x = a$.
+\end{exerc}
+
+
+\chapter{Derivada}
+\label{chap06}
+\index{Derivada}
+
+\begin{defn}
+Seja $f:X \to \R, x_0 \in X$ com $x_0$ ponto de acumula\c{c}\~ao de $X$. Se existe e \'e finito o limite $\limite{\frac{f(x) - f(x_0)}{x - x_0}}{x}{x_0}$ dizemos que $f$ \'e \textit{deriv\'avel} em $x_0$ e denotamos tal limite por
+
+\[
+f'(x_0) = \limite{\frac{f(x) - f(x_0)}{x - x_0}}{x}{x_0}
+\]
+
+\end{defn}
+
+\Afig{figTaxaVar}{A reta tangente \'e o limite da reta secante em $P_0$.}
+
+\newpage
+
+\begin{defn}
+Quando $f'(x_0)$ existe, a reta de equa\c{c}\~ao
+
+\[
+y - f(x_0) = f'(x_0)(x - x_0)
+\]
+
+\'e chamada \textit{reta tangente} \index{Reta tangente} ao gr\'afico da curva $y = f(x)$ no ponto $(x_0,f(x_0))$.
+\end{defn}
+
+\begin{ex}
+Seja $f:\R \to \R$ tal que $f(x) = x^3$ e seja $x_0 = 0$. $f$ \'e deriv\'avel em $x = 0$?
+\end{ex}
+
+\begin{sol}
+Temos que
+
+\[
+\begin{gathered}
+  \limite{\frac{f(x) - f(x_0)}{x - x_0}}{x}{x_0} = \limite{\frac{x^3 - 0^3}{x - 0}}{x}{0} = \limite{x^2}{x}{0} = 0 \hfill \\
+  \imp f'(0) = 0 \hfill \\
+\end{gathered}
+\]
+
+E equa\c{c}\~ao da reta tangente \'e
+
+\[
+\begin{gathered}
+  y - 0 = 0(x - 0) \hfill \\
+  \imp y = 0 \hfill \\
+\end{gathered}
+\]
+\end{sol}
+
+\begin{ex}
+Seja $f:\R \to \R$ tal que $f(x) = |x|$. Existe $f'(0)$?
+\end{ex}
+
+\begin{sol}
+\[
+\limite{\frac{f(x) - f(0)}{x - 0}}{x}{0} = \limite{\frac{|x|}{x}}{x}{0}
+\]
+
+Se $x > 0, \limite{\frac{|x|}{x}}{x}{0} = \limite{\frac{x}{x}}{x}{0} = 1$
+
+Se $x < 0, \limite{\frac{|x|}{x}}{x}{0} = \limite{\frac{-x}{x}}{x}{0} = - 1$
+
+Como os limites a esquerda e a direita s\~ao diferentes, o limite n\~ao existe. Portanto, $f'(0)$ n\~ao existe.
+\end{sol}
+
+\begin{teo}\label{teo15}
+Se $f$ \'e deriv\'avel em $x_0$, ent\~ao $f$ \'e cont\'{\i}nua em $x_0$.
+\end{teo}
+
+\begin{dem}
+$f$ \'e deriv\'avel, ent\~ao existe
+
+\[
+f'(x_0) = \limite{\frac{f(x) - f(x_0)}{x - x_0}}{x}{x_0}
+\]
+
+Seja $g(x) = \frac{f(x) - f(x_0)}{x - x_0} - f'(x_0)$.
+
+\[
+\begin{gathered}
+  \imp \limite{g(x)}{x}{x_0} = 0 \hfill \\
+  \imp g(x)(x - x_0) = f(x) - f(x_0) - f'(x_0)(x - x_0) \hfill \\
+  \imp f(x) = g(x)(x - x_0) + f(x_0) + f'(x_0)(x - x_0) \hfill \\
+\end{gathered}
+\]
+
+aplicando o limite para $x \to x_0$, obtemos
+
+\[
+\limite{f(x)}{x}{x_0} = f(x_0)
+\]
+
+Portanto, $f$ \'e cont\'{\i}nua em $x_0$.
+\end{dem}
+
+
+
+
+\section{Opera\c{c}\~oes com Derivadas}
+\label{sec22}
+
+\begin{teo}\label{teo16}
+Se $f$ e $g$ s\~ao deriv\'aveis em $x_0$, o mesmo ocorre com $f + g,fg$ e $\frac{f}{g}$ se $g(x_0) \ne 0$.
+
+\begin{enumerate}[i)]
+  \item $(f + g)'(x_0) = f'(x_0) + g'(x_0)$
+  \item $(fg)'(x_0) = f'(x_0)g(x_0) + f(x_0)g'(x_0)$
+  \item $\left( \frac{f}{g} \right)'(x_0) = \frac{f'(x_0)g(x_0) - f(x_0)g'(x_0)}{[g(x_0)]^2}$
+\end{enumerate}
+\end{teo}
+
+\begin{dem}
+\begin{enumerate}[i)]
+  \item Temos que
+
+\begin{eqnarray*}
+   (f + g)'(x_0) &=& \limite{\frac{(f + g)(x) - (f + g)(x_0)}{x - x_0}}{x}{x_0} \\
+   &=& \limite{\frac{f(x) + g(x) - f(x_0) - g(x_0)}{x - x_0}}{x}{x_0} \\
+   &=& \limite{\frac{f(x) - f(x_0)}{x - x_0}}{x}{x_0} + \limite{\frac{g(x) - g(x_0)}{x - x_0}}{x}{x_0} \\
+   (f + g)'(x_0) &=& f'(x_0) + g'(x_0)
+\end{eqnarray*}
+
+\newpage 
+
+  \item Temos que
+
+\begin{eqnarray*}
+   (fg)'(x_0) &=& \limite{\frac{fg(x) - fg(x_0)}{x - x_0}}{x}{x_0} \\
+   &=& \limite{\frac{f(x)g(x) - f(x_0)g(x_0)}{x - x_0}}{x}{x_0} \\
+   &=& \limite{\frac{f(x)g(x) - g(x)f(x_0) + g(x)f(x_0) - f(x_0)g(x_0)}{x - x_0}}{x}{x_0} \\
+   &=& \limite{\left(\frac{[f(x) - g(x_0)]}{x - x_0}g(x) + f(x_0)\frac{[g(x) - g(x_0)]}{x - x_0}\right)}{x}{x_0} \\
+   &=& \limite{\frac{f(x) - f(x_0)}{x - x_0}}{x}{x_0}.\limite{g(x)}{x}{x_0} + \limite{f(x_0)}{x}{x_0}.\limite{\frac{g(x) - g(x_0)}{x - x_0}}{x}{x_0} \\
+   (fg)'(x_0) &=& f'(x_0)g(x_0) + f(x_0)g'(x_0)
+\end{eqnarray*}
+
+  \item Primeiro verifiquemos o caso
+
+\begin{eqnarray*}
+  \left( \frac{1}{g} \right)'(x_0) &=& \limite{\frac{\frac{1}{g}(x) - \frac{1}{g}(x_0)}{x - x_0}}{x}{x_0} \\
+   &=& \limite{\frac{\frac{1}{g(x)} - \frac{1}{g(x_0)}}{x - x_0}}{x}{x_0} \\
+   &=& \limite{\frac{g(x_0) - g(x)}{(x - x_0)g(x)g(x_0)}}{x}{x_0} \\
+   &=& \limite{\frac{-\left({g(x) - g(x_0)}\right)}{x - x_0}.\frac{1}{g(x).g(x_0)}}{x}{x_0} \\
+   &=& \frac{ - g'(x_0)}{[g(x_0)]^2}
+\end{eqnarray*}
+
+O caso geral
+
+\begin{eqnarray*}
+  \left( {\frac{f}
+{g}} \right)'(x_0 ) &=& \left( {f.\frac{1}
+{g}} \right)'(x_0 ) \hfill \\
+   &=& f'(x_0 ).\frac{1}
+{{g(x_0 )}} + f(x_0 ).\frac{{\left( { - g'(x_0 )} \right)}}
+{{\left[ {g(x_0 )} \right]^2 }} \hfill \\
+   &=& \frac{{f'(x_0 )g(x_0 ) - f(x_0 )g'(x_0 )}}
+{{\left[ {g(x_0 )} \right]^2 }} \hfill \\
+\end{eqnarray*}
+
+\end{enumerate}
+\end{dem}
+
+\Afig{figAcum}{}
+
+\begin{ex}
+Seja $f:[0,\infty) \to \R$ tal que $f(x) = \sqrt x. f'(0)$ existe?
+\end{ex}
+
+\begin{sol}
+\[
+f'(0) = \mathop {\lim }\limits_{\mathop {x \to 0}\limits_{x > 0} } \frac{{\sqrt x  - \sqrt 0 }}
+{{x - 0}} = \mathop {\lim }\limits_{\mathop {x \to 0}\limits_{x > 0} } \frac{{x^\mfrac{1}{2} }}
+{x} = \mathop {\lim }\limits_{\mathop {x \to 0}\limits_{x > 0} } \frac{1}
+{{\sqrt x }} =  + \infty
+\]
+
+Portanto, $f'(0)$ n\~ao existe.
+\end{sol}
+
+\begin{ex}
+Seja $f:[1,2] \to \R$ tal que $f(x) = x^2. f'(1)$ existe?
+\end{ex}
+
+\begin{sol}
+
+\[
+f'(1) = \limite{\frac{x^2 - 1^2}{x - 1}}{x}{1^+} = \limite{\frac{(x - 1)(x + 1)}{(x - 1)}}{x}{1^+} = \limite{(x + 1)}{x}{1^+} = 2
+\]
+
+Portanto, $f'(1)$ existe.
+\end{sol}
+
+\begin{ex}
+Seja $f:\R \to \R$ tal que $f(x) = c,c \in \R. f'(x_0)$ existe?
+\end{ex}
+
+\begin{sol}
+\[
+f'(x_0) = \limite{\frac{c - c}{x - x_0}}{x}{x_0} = \limite{\frac{0}{x - x_0}}{x}{x_0} = 0
+\]
+\end{sol}
+
+
+
+
+\section{M\'aximos e M\'{\i}nimos}
+\label{sec23}
+\index{Ponto!m\'aximo}
+\index{Ponto!m\'inimo}
+
+\begin{defn}
+Sejam $f:X \to \R$ e $x_0 \in X$. $x_0$ \'e dito um ponto de \textit{m\'inimo local} se existe $V_\delta (x_0)$ tal que $f(x) \mai f(x_0),\forall x \in V_\delta (x_0)$. E $x_0$ \'e dito um ponto de \textit{m\'aximo local} se existe $V_\delta (x_0)$ tal que $f(x) \mei f(x_0),\forall x \in V_\delta (x_0)$.
+\end{defn}
+
+\begin{prop}\label{prop29}
+Sejam $f:X \to \R$ e $x_0 \in X$ um ponto de acumula\c{c}\~ao bilateral. Se $f$ \'e deriv\'avel em $x_0$ e $x_0$ \'e ponto de m\'inimo ou de m\'aximo, ent\~ao $f'(x_0) = 0$.
+\end{prop}
+
+\begin{dem}
+Caso em que $x_0$ \'e ponto de m\'inimo.
+
+\[
+\mathop {\lim }\limits_{\mathop {x \to x_0 }\limits_{x > x_0 } } \frac{{f(x) - f(x_0 )}}
+{{x - x_0 }} \mai 0{\text{ e }}\mathop {\lim }\limits_{\mathop {x \to x_0 }\limits_{x < x_0 } } \frac{{f(x) - f(x_0 )}}
+{{x - x_0 }} \mei 0
+\]
+
+\[
+\begin{gathered}
+  \imp 0 \mei f'(x_0) \mei 0 \hfill \\
+  \imp f'(x_0) = 0 \hfill \\
+\end{gathered}
+\]
+\end{dem}
+
+\textbf{Obs}: A rec\'{\i}proca \'e falsa. Exemplo, $f:\R \to \R$ tal que $f(x) = x^3$.
+
+\[
+\begin{gathered}
+  f'(x) = 3x^2 \hfill \\
+  \imp f'(0) = 0 \hfill \\
+\end{gathered}
+\]
+
+Mas $0$ n\~ao \'e ponto de m\'aximo nem de m\'inimo.
+
+\begin{teo}[Michel Rolle]\label{teo17}\index{Teorema!Rolle}
+Seja $f:[a,b] \to \R$ cont\'{\i}nua em $[a,b]$ e deriv\'avel em $(a,b)$. Se $f(a) = f(b)$, ent\~ao existe $c \in (a,b)$ tal que $f'(c) = 0$.
+\end{teo}
+
+\Afig{figRolle}{}
+
+\begin{dem}
+Se $f$ \'e constante. OK, pois $f'(c) = 0,\forall c \in \R$.
+
+Se $f$ n\~ao \'e constante, $f(x) \ne f(a)$ para algum $x \in (a,b)$.
+
+Como $f$ \'e cont\'{\i}nua e $[a,b]$ \'e limitado e fechado, $f$ assume valor m\'aximo e valor m\'inimo. Pela Prop. \ref{prop29}, existe $c \in (a,b)$ tal que $c$ \'e ponto de m\'aximo ou ponto de m\'inimo e, portanto, $f'(c) = 0$.
+\end{dem}
+
+\begin{teo}[Teorema do Valor M\'edio]\label{teo18}\index{Teorema!do valor m\'edio}\footnote{Lagrange}
+Seja $f:[a,b] \to \R$ cont\'{\i}nua em $[a,b]$ e deriv\'avel em $(a,b)$. Ent\~ao, $\exists c \in (a,b)$ tal que
+
+\[
+f'(c) = \frac{f(b) - f(a)}{b - a}
+\]
+\end{teo}
+
+\Afig{figValorMedio01}{A inclina\c{c}\~ao da reta $t$ \'e a mesma da reta $s$.}
+
+
+
+\begin{dem}
+Seja $g:[a,b] \to \R$ definida por
+
+\[
+g(x) = f(x) - f(a) - \left( {\frac{{f(b) - f(a)}}
+{{b - a}}} \right)(x - a)
+\]
+
+Note que $g(a) = 0$ e $g(b) = 0$. $\imp g(a) = g(b)$. Pelo Teorema de Rolle, existe $c \in (a,b)$ tal que $g'(c) = 0$. Logo,
+
+\[
+\begin{gathered}
+  g'(x) = f'(x) - \left( {\frac{{f(b) - f(a)}}
+{{b - a}}} \right) \hfill \\
+  \imp g'(c) = f'(c) - \left( {\frac{{f(b) - f(a)}}
+{{b - a}}} \right) \hfill \\
+  \imp f'(c) - \left( {\frac{{f(b) - f(a)}}
+{{b - a}}} \right) = 0 \hfill \\
+  \imp f'(c) = \frac{{f(b) - f(a)}}
+{{b - a}} \hfill \\
+\end{gathered}
+\]
+
+\end{dem}
+
+\newpage
+
+\section{Exerc\'{\i}cios Propostos}
+\label{secEx07}
+
+\begin{exerc}\label{exerc9.01}
+Seja $f:\R \to \R$ definida por
+
+\[
+f(x) = |2x + 1| - | - x - 7|
+\]
+
+\begin{enumerate}[a)]
+  \item Mostre, usando a defini\c{c}\~ao, que $f$ \'e cont\'{\i}nua em todos os pontos do dom\'inio.
+  \item $f$ assume valor m\'aximo? E m\'inimo?
+  \item $f$ \'e injetora? Sobrejetora? Qual \'e o conjunto imagem de $f$?
+\end{enumerate}
+\end{exerc}
+
+
+\begin{exerc}\label{exerc9.02}
+Em cada afirmativa abaixo, prove, se for verdadeira, ou d\^e um contra-exemplo, em caso falso.
+
+\begin{enumerate}[a)]
+  \item Se $f$ \'e cont\'{\i}nua em $a$, ent\~ao $f$ \'e deriv\'avel em $a$.
+  \item Se $f$ \'e deriv\'avel em $a$, ent\~ao $f$ \'e cont\'{\i}nua em $a$.
+  \item Se $f$ assume um valor m\'aximo ou m\'inimo em $x = a$, ent\~ao $f$ \'e deriv\'avel em $a$.
+\end{enumerate}
+\end{exerc}
+
+
+\begin{exerc}\label{exerc9.03}
+Seja $f:(0,+ \infty) \to \R$ definida por $f(x) = \frac{1}{x}$. Mostre que a regi\~ao compreendida pela reta tangente ao gr\'afico de $f$ no ponto $(1,f(1))$ pela reta perpendicular \`a tangente nesse mesmo ponto e pelo eixo das abscissas \'e um tri\^angulo is\'osceles.
+\end{exerc}
+
+
+\begin{exerc}\label{exerc9.04}
+O conjunto de zeros de uma fun\c{c}\~ao $f:\R \to \R$ \'e o conjunto
+
+\[
+Z(f) = \{ x \in \R; f(x) = 0 \}
+\]
+
+\begin{enumerate}[a)]
+  \item Existe $f:\R \to \R$, cont\'{\i}nua, tal que $Z(f) = [0,1]$?
+  \item Existe $f:\R \to \R$, cont\'{\i}nua, tal que $Z(f) = \emptyset$?
+  \item Existe $f:\R \to \R$, cont\'{\i}nua, tal que $Z(f) = \R$?
+\end{enumerate}
+\end{exerc}
+
+
+\begin{exerc}\label{exerc9.05}
+Seja $f:\R \to \R$ uma fun\c{c}\~ao deriv\'avel em todos os pontos do dom\'inio e com $f'$ cont\'{\i}nua. Se
+
+\[
+x f'(x) = x^2 + f(x)^2
+\]
+
+para todo $x \in \R$, mostre que
+
+\begin{enumerate}[a)]
+  \item $f(0) = 0$
+  \item $f'(0) = 0$
+\end{enumerate}
+
+\end{exerc}
+
+
+\begin{exerc}\label{exerc9.06}
+Sejam $f,g: \R \to \R$. Prove ou d\^e um contra-exemplo para as seguintes afirma\c{c}\~oes.
+
+\begin{enumerate}[a)]
+  \item Se $f + g$ \'e cont\'{\i}nua, ent\~ao $f$ e $g$ s\~ao cont\'{\i}nuas.
+  \item Se $fg$ \'e cont\'{\i}nua, ent\~ao $f$ e $g$ s\~ao cont\'{\i}nuas.
+  \item Se $f(x + y) = f(x) + f(y)$ e $f$ \'e cont\'{\i}nua em $x = 0$, ent\~ao $f$ \'e cont\'{\i}nua em todo $x$.
+\end{enumerate}
+
+\end{exerc}
+
+
+\begin{exerc}\label{exerc9.07}
+Seja $f:\R \to \R$ uma fun\c{c}\~ao. Mostre que se $|f(x)| \mei x^2$, para todo $x \in \R$, ent\~ao existe $f'(0)$.
+\end{exerc}
+
+
+\begin{exerc}\label{exerc9.08}
+Seja $f:\R \to \R$ definida por
+
+\myfuncS{f(x)}{0}{x \in \R - \Q}{x^2}{x \in \Q}
+
+Mostre que $f$ \'e deriv\'avel em $x = 0$.
+\end{exerc}
+
+
+\begin{exerc}\label{exerc9.09}
+Seja $f:\R \to \R$ cont\'{\i}nua e tal que $\limite{\frac{f(x)}{x}}{x}{0} = L < \infty$,
+
+\begin{enumerate}[a)]
+  \item Mostre que $f(0) = 0$.
+  \item Mostre que $f$ \'e diferenci\'avel em $x = 0$ e que $f'(0) = L$.
+\end{enumerate}
+\end{exerc}
+
+
+\begin{exerc}\label{exerc9.10}
+Seja $f:\R \to \R$ uma fun\c{c}\~ao tal que $f(0) = 0$ e $f'(x)$ \'e crescente no intervalo $(0, + \infty)$. Mostre que a fun\c{c}\~ao $g:(0, + \infty) \to \R$ definida por \\ $g(x) = \frac{f(x)}{x}$ \'e crescente.
+\end{exerc}
+
+
+\begin{exerc}\label{exerc9.11}
+Seja $f:\R \to \R$ definida por $f(x) = x^n$ com $n \in \Z$. Mostre que \\ $f'(x) = n x^{n-1}, n \ne 0$.
+\end{exerc}
+
+\begin{exerc}\label{exerc9.12}
+Seja $f:\R \to \R$ tal que $f'(x) = 0, \forall x$. Mostre que $f$ \'e uma fun\c{c}\~ao constante.
+\end{exerc}
+
+
+\begin{exerc}\label{exerc9.13}
+Seja $f:[0, + \infty) \to \R$ definida por $f(x) = \sqrt x$. Encontre os pontos cr\'{\i}ticos de $f$ e os pontos de m\'aximo e m\'inimo se existirem.
+\end{exerc}
+
+
+\begin{exerc}\label{exerc9.14}
+Seja $f:[-1,1] \to \R$ definida por $f(x) = x^2$. Encontre os pontos cr\'{\i}ticos de $f$ e os pontos de m\'aximo e m\'inimo se existirem. Verifique que embora $1$ seja ponto de m\'aximo, $f'(1)$ \'e diferente de zero. Por que isso n\~ao contraria a teoria estudada?
+\end{exerc}

@@ -1,0 +1,81 @@
+%\documentclass[10pt]{article}
+%\usepackage[utf8]{inputenc}
+%\usepackage{pstricks,pstricks-add,pst-math,pst-xkey,pst-eps}
+%\pagestyle{empty}
+%\begin{document}
+%\begin{TeXtoEPS}
+\newrgbcolor{zzttqq}{0.6 0.2 0}
+%\begin{document}
+\psset{xunit=0.5cm,yunit=0.5cm,algebraic,dotstyle=*,dotsize=3pt 0,arrowsize=3pt 2,arrowinset=0.25}
+\begin{pspicture*}(-3.64,-4.38)(9.84,6.9)
+%Eixos
+\psline[linewidth=0.8pt]{->}(-0.24,-0.06)(-2.86,-2.16)
+\psline[linewidth=0.8pt]{->}(-0.24,-0.06)(9,-1)
+\psline[linewidth=0.8pt]{->}(-0.24,-0.06)(-0.24,6.48)
+\rput[bl](-0.66,0.02){$0$}
+\uput[180](-2.86,-2.16){$x$}
+\rput[bl](9.22,-1.1){$y$}
+\uput[180](-0.24,6.48){$z$}
+%Pontos C e D
+\psdots(2.54,-0.34)
+\rput[bl](2.62,-0.22){$C$}
+\psdots(6.02,-0.7)
+\rput[bl](6.1,-0.58){$D$}
+%Traos do fundo
+\psarc[linestyle=dashed](2.66,-3.13){2.95}{68.33}{97.98}
+\psarc[linestyle=dashed](0.13,3.36){0.91}{273.34}{339.47}
+%Linhas verticais
+\psline[linestyle=dashed](0.24,1.54)(0.22,-2.78)
+\psline[linestyle=dashed](1.84,2.72)(1.86,-1.14)
+\psline[linestyle=dashed](4.44,1.88)(4.48,-2.58)
+\psline[linestyle=dashed](4.84,2.36)(4.84,-2.12)
+%Flechas
+\psline{->}(3.48,5.4)(2.88,4.44)
+\psarc{<-}(4.42,2.58){0.52}{213.79}{12.31}
+\psline{->}(5.36,0.54)(3.94,-1.32)
+\psline{->}(3.94,-3.52)(3.44,-2.98)
+%Rtulos
+\rput[tl](3.68,6){$z=f_2(x,y)$}
+\rput[tl](5.52,3.4){$z=f_1(x,y)$}
+\rput[tl](5.62,1.1){$x=h_1(y)$}
+\rput[tl](4.18,-3.58){$x=h_2(y)$}
+\rput[tl](2.72,3.66){$E$}
+\rput[tc](2.62,-1.96){$R$}
+%Faces solidas superiores
+\psline(0.22,3.62)(0.2,1.52)
+\psarc(2.07,4.62){1.81}{238.91}{310.8}
+\psline(4.44,1.88)(4.46,4.34)
+\pspolygon[fillcolor=zzttqq,fillstyle=solid,opacity=0.1]
+(4.44,1.88)(4.84,2.36)(4.86,4.66)(4.46,4.34)
+\psline(4.44,1.88)(4.84,2.36)
+\psline(4.84,2.36)(4.86,4.66)
+\psline(4.86,4.66)(4.46,4.34)
+\psline(4.46,4.34)(4.44,1.88)
+\pscustom[fillcolor=zzttqq,fillstyle=solid,opacity=0.1]{%
+    \pscurve(4.46,4.34)(4.06,4.38)
+        (3.08,4.3)(2.14,3.9)
+        (1.38,3.64)(0.72,3.54)(0.22,3.62)
+    \psarc[liftpen=1](2.07,4.62){1.81}{238.91}{310.8}
+}
+\pscurve(0.22,3.62)(0.72,3.54)(1.38,3.64)
+        (2.14,3.9)(3.08,4.3)
+        (4.06,4.38)(4.46,4.34)
+\psarc(3.5,-0.13){2.49}{74.13}{131.14}
+\pscustom[fillcolor=zzttqq,fillstyle=solid,opacity=0.1]{%
+    \pscurve(0.22,3.62)(0.72,3.54)(1.38,3.64)
+        (2.14,3.9)(3.08,4.3)
+        (4.06,4.38)(4.46,4.34)
+    \psarc[liftpen=1](3.5,-0.13){2.49}{74.13}{131.14}
+}
+%Regio no plano XY.
+\psline(0.22,-2.78)(1.86,-1.14)
+\psline(4.48,-2.58)(4.84,-2.12)
+\psarc(2.05,3.79){3.41}{254.46}{290.91}
+\psarc(2.39,-4.56){1.73}{44.87}{98.72}
+\pscustom[fillcolor=zzttqq,fillstyle=solid,opacity=0.1]{%
+    \psarc(2.05,3.79){3.41}{254.46}{290.91}
+    \psarc[liftpen=1](2.39,-4.56){1.73}{44.87}{98.72}
+}
+\end{pspicture*}
+%\end{TeXtoEPS}
+%\end{document} 

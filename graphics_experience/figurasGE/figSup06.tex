@@ -1,0 +1,15 @@
+%\documentclass{article}
+%\usepackage{pst-solides3d,pst-eps}
+%\pagestyle{empty}
+%\begin{document}
+%\begin{TeXtoEPS}
+\psset{unit=0.5}
+\psset{viewpoint=50 20 30 rtp2xyz,Decran=70}
+\begin{pspicture*}(-6,-4)(6.5,4.5)
+\psSurface[algebraic,ngrid=.15 .15,hue=0 1,
+    linewidth=0.1\pslinewidth](-3,-3)(3,3){%
+    (sin(x^2+y^2))/3}
+\axesIIID(2,2,1)(4,4,3)
+\end{pspicture*}
+%\end{TeXtoEPS}
+%\end{document} 

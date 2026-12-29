@@ -1,0 +1,99 @@
+%\documentclass{article}
+%\usepackage[latin1]{inputenc}
+%\usepackage{tikz}
+%\usetikzlibrary{trees}
+%\usepackage[active,tightpage]{preview}
+%\PreviewEnvironment{tikzpicture}
+%\setlength\PreviewBorder{5pt}%
+%%minifração
+%\newcommand{\mfrac}[2]{%
+%{\raise0.5ex\hbox{$\scriptstyle #1$}
+%\kern-0.1em/\kern-0.15em
+%\lower0.25ex\hbox{$\scriptstyle #2$}}
+%}
+%\begin{document}
+
+% Set the overall layout of the tree
+\tikzstyle{level 1}=[level distance=3.5cm, sibling distance=3.5cm]
+\tikzstyle{level 2}=[level distance=3.5cm, sibling distance=1.5cm]
+
+% Define styles for bags and leafs
+\tikzstyle{bag} = [text width=2em, text centered]
+\tikzstyle{end} = [circle, minimum width=3pt,fill, inner sep=0pt]
+
+% The sloped option gives rotated edge labels. Personally
+% I find sloped labels a bit difficult to read. Remove the sloped options
+% to get horizontal labels.
+\begin{tikzpicture}[grow=right,sloped,scale=.6]
+
+%% Estrutura:
+%%
+%0 - A
+%1 - child{
+%      node {B}
+%        child{node{E} + edge from parent}
+%        child{node{F} + efp}
+%      + efp
+%}
+%2 - child{
+%      node {C}
+%        child{node{G} + efp}
+%        child{node{H} + efp}
+%      + efp
+%}
+%3 - child{
+%      node {D}
+%        child{node{I} + efp}
+%        child{node{H} + efp}
+%      + efp
+%}
+
+
+\node {}
+    child {
+        node[bag] {$3$}
+            child {
+                node {$2$}
+                edge from parent
+                node[below]  {$\mfrac{1}{2}$}
+            }
+            child {
+                node {$1$}
+                edge from parent
+                node[above] {$\mfrac{1}{2}$}
+            }
+        edge from parent
+        node[below]  {$\mfrac{1}{3}$}
+    }
+    child {
+        node[bag] {$2$}
+        child {
+                node {$3$}
+                edge from parent
+                node[below]  {$\mfrac{1}{2}$}
+            }
+            child {
+                node {$1$}
+                edge from parent
+                node[above] {$\mfrac{1}{2}$}
+            }
+        edge from parent
+        node[above]  {$\mfrac{1}{3}$}
+    }
+    child {
+        node[bag] {$1$}
+        child {
+                node {$3$}
+                edge from parent
+                node[below]  {$\mfrac{1}{2}$}
+            }
+            child {
+                node {$2$}
+                edge from parent
+                node[above] {$\mfrac{1}{2}$}
+            }
+        edge from parent
+        node[above]  {$\mfrac{1}{3}$}
+    };
+\end{tikzpicture}
+%\end{document} 

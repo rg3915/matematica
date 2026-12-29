@@ -1,0 +1,64 @@
+%\documentclass{article}
+%\usepackage[latin1]{inputenc}
+%\usepackage{tikz}
+%\usetikzlibrary{trees}
+%\usepackage[active,tightpage]{preview}
+%\PreviewEnvironment{tikzpicture}
+%\setlength\PreviewBorder{5pt}%
+%%minifração
+%\newcommand{\mfrac}[2]{%
+%{\raise0.5ex\hbox{$\scriptstyle #1$}
+%\kern-0.1em/\kern-0.15em
+%\lower0.25ex\hbox{$\scriptstyle #2$}}
+%}
+%\begin{document}
+
+% Set the overall layout of the tree
+\tikzstyle{level 1}=[level distance=3.5cm, sibling distance=3.5cm]
+\tikzstyle{level 2}=[level distance=3.5cm, sibling distance=1.5cm]
+
+% Define styles for bags and leafs
+\tikzstyle{bag} = [text width=2em, text centered]
+\tikzstyle{end} = [circle, minimum width=3pt,fill, inner sep=0pt]
+
+% The sloped option gives rotated edge labels. Personally
+% I find sloped labels a bit difficult to read. Remove the sloped options
+% to get horizontal labels.
+\begin{tikzpicture}[grow=right,sloped,scale=.6]
+\node[bag] {}
+    child {
+        node[bag] {D}
+            child {
+                node[label=right:
+                    {D}] {}
+                edge from parent
+                node[below]  {$\mfrac{3}{11}$}
+            }
+            child {
+                node[label=right:
+                    {B}] {}
+                edge from parent
+                node[above] {$\mfrac{8}{11}$}
+            }
+            edge from parent
+            node[below]  {$\mfrac{4}{12}$}
+    }
+    child {
+        node[bag] {B}
+        child {
+                node[label=right:
+                    {D}] {}
+                edge from parent
+                node[below]  {$\mfrac{4}{11}$}
+            }
+            child {
+                node[label=right:
+                    {B}] {}
+                edge from parent
+                node[above] {$\mfrac{7}{11}$}
+            }
+        edge from parent
+            node[above]  {$\mfrac{8}{12}$}
+    };
+\end{tikzpicture}
+%\end{document} 

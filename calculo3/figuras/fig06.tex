@@ -1,0 +1,28 @@
+%\documentclass[10pt]{article}
+%\usepackage[utf8]{inputenc}
+%\usepackage{pstricks,pstricks-add,pst-math,pst-xkey,pst-eps}
+%\usepackage{pst-3dplot}
+%\pagestyle{empty}
+%\begin{document}
+%\begin{TeXtoEPS}
+%Grfico de um plano.
+\psset{unit=0.5,linewidth=1pt}
+\begin{pspicture}(-4.5,-2.5)(8,7.5)
+\psset{Alpha=60, Beta=20}
+\pstThreeDLine[arrows=->,linecolor=black](2,0,0)(7,0,0)
+\pstThreeDLine[arrows=->,linecolor=black](0,3,0)(0,7,0)
+\pstThreeDLine[arrows=->,linecolor=black](0,0,6)(0,0,7)
+\pstThreeDPut(7.5,0,0){$x$}
+\pstThreeDPut(0,7.5,0){$y$}
+\pstThreeDPut(0,0,7.5){$z$}
+\pstThreeDPut(2,-2,0){$(2,0,0)$}
+\pstThreeDPut(-1.5,4,0){$(0,3,0)$}
+\pstThreeDPut(0,2,6){$(0,0,6)$}
+\pstThreeDCoor[arrows=-,linecolor=black,linestyle=dashed,%
+    xMin=0,xMax=2,yMin=0,yMax=3,zMin=0,zMax=6,%
+    nameX=,nameY=,nameZ=]
+\pstThreeDTriangle[fillstyle=solid,opacity=0.4,fillcolor=blue](2,0,0)(0,3,0)(0,0,6)
+
+\end{pspicture}
+%\end{TeXtoEPS}
+%\end{document} 

@@ -1,0 +1,25 @@
+%\documentclass[10pt]{article}
+%\usepackage[utf8]{inputenc}
+%\usepackage{pstricks,pstricks-add,pst-math,pst-xkey,pst-eps}
+%\pagestyle{empty}
+%\begin{document}
+%\begin{TeXtoEPS}
+\psset{xunit=1.0cm,yunit=1.0cm,algebraic=true,dotstyle=*,dotsize=3pt 0,linewidth=0.8pt,arrowsize=3pt 2,arrowinset=0.25}
+\begin{pspicture*}(0,-0.5)(5.5,3.5)
+\pscircle[linestyle=dashed,fillcolor=blue,fillstyle=solid,opacity=0.1](2,1.14){0.68}
+\psline(2,1.14)(2.48,1.62)
+\parametricplot[arrows=->]{1.2624517453708821}{1.9488800713284906}{1*2.56*cos(t)+0*2.56*sin(t)+3.4|0*2.56*cos(t)+1*2.56*sin(t)+-1.38}
+\psccurve(0.62,0.42)(3.24,0.32)(3.24,1.54)(3.22,3.1)(1.16,2.56)(1.08,1.8)
+%\psdots[linecolor=blue](3.22,3.1)
+\uput[225](3.22,3.1){$V$}
+\psdots(2,1.14)
+\uput[-90](2,1.14){$z_0$}
+\uput[60](2,1.14){$r$}
+%\psdots(2.48,1.62)
+%\psdots(4.18,1.06)
+\uput[0](4.18,1.06){$B_r(z_0)$}
+%\psdots(3.08,1.16)
+%\psdots(2.46,1)
+\end{pspicture*}
+%\end{TeXtoEPS}
+%\end{document} 

@@ -1,0 +1,281 @@
+\chapter{Números Reais}
+\label{chap_Números Reais}
+
+
+
+\section{Inequações}
+\label{sec_Inequações}
+\index{Inequação(ões)}
+
+%LIVRO - EXEMPLOS DA PRIMEIRA APOSTILA
+
+Nesta seção faremos uma breve introdução a inequações do ponto de vista algébrico. Na Seção \ref{sec_InequaçõesF} veremos inequações do ponto de vista de funções, incluindo uma interpretação geométrica.
+
+
+
+\begin{ex}\exN{ex31}\label{ex31}
+Calcule $2x-1<x+5$.
+\end{ex}
+
+\begin{sol}
+\[
+\begin{gathered}
+  2x - 1 < x + 5 \hfill \\
+  2x - x < 5 + 1 \hfill \\
+  \boxed{x < 6} \hfill \\
+  S = \left\{ {x \in \R:x < 6} \right\} \hfill \\
+\end{gathered}
+\]
+
+\end{sol}
+
+
+\begin{ex}\exN{ex32}\label{ex32}
+Calcule $x^2-2x>0$.
+\end{ex}
+
+\begin{sol}
+Neste caso, calculemos as raizes de
+
+\[
+\begin{gathered}
+  x^2  - 2x = 0 \hfill \\
+  x(x - 2) = 0 \hfill \\
+  \boxed{x = 0}{\text{ ou }}\boxed{x = 2} \hfill \\
+\end{gathered}
+\]
+
+e fazemos um estudo do sinal a partir de
+
+\[
+x(x - 2) > 0
+\]
+
+
+\figGE{figIneq07}{}
+
+
+
+Como queremos a parte positiva, temos
+
+\[
+S = \left\{ {x \in \R:x < 0{\text{ ou }}x > 2} \right\}
+\]
+
+\end{sol}
+
+
+
+\section{Módulo de um Número Real}
+\label{sec_Módulo de um Número Real}
+
+\begin{defn}\label{defn15}\cite{guidorizzi}
+Seja $x$ um número real; definimos o \textbf{módulo} \index{Módulo} \index{Módulo!de um número real} (ou \textit{valor absoluto}) de $x$ por:
+
+\begin{equation*}
+\left| x \right| = \left\{ \begin{array}{cl}
+x & \textrm{se } x \mai 0\\
+-x & \textrm{se } x < 0\end{array}\right.
+\end{equation*}
+
+De acordo com a definição acima, para todo $x$, $\left| x \right| \mai 0$, isto é, o módulo de um número real é sempre positivo.
+\end{defn}
+
+
+\begin{ex}\exN{ex33}\label{ex33}
+Mostre que, para todo $x$ real,
+
+\[
+\left| x \right|^2  = x^2
+\]
+
+\end{ex}
+
+\begin{sol}
+Se $x \mai 0$, $\left| x \right| = x$ e daí $\left| x \right|^2  = x^2$.
+
+Se $x<0$, $\left| x \right| = -x$ e daí $\left| x \right|^2 = (-x)^2 = x^2$.
+
+Assim, para todo $x$ real, $\left| x \right|^2  = x^2$.
+
+Lembrando que $\sqrt a$ indica raiz quadrada positiva de $a( {a \mai 0} )$, segue do exemplo que, para todo $x$ real,
+
+\[
+\boxed{\sqrt {x^2 }  = \left| x \right|}
+\]
+
+\end{sol}
+
+
+\begin{ex}\exN{ex34}\label{ex34}
+Suponha $a>0$. Resolva a equação $\left| x \right| = a$.
+\end{ex}
+
+\begin{sol}
+Como $\left| x \right| \mai 0$ e $a>0$,
+
+\[
+\left| x \right| = a \Leftrightarrow \left| x \right|^2  = a^2
+\]
+
+Mas $\left| x \right|^2  = x^2$, assim
+
+\[
+\left| x \right| = a \Leftrightarrow x^2  = a^2  \Leftrightarrow ( {x - a} )( {x + a} ) = 0 \Leftrightarrow x = a{\textrm{ ou }}x =  - a
+\]
+
+Portanto,
+
+\[
+\left| x \right| = a \Leftrightarrow x = a{\textrm{ ou }}x =  - a
+\]
+
+\end{sol}
+
+
+\begin{ex}\exN{ex35}\label{ex35}
+\label{exModulo}
+Suponha $r>0$. Mostre que
+
+\[
+\left| x \right| < r \Leftrightarrow  - r < x < r
+\]
+
+\end{ex}
+
+\begin{sol}
+\[
+\left| x \right| < r \Leftrightarrow \left| x \right|^2  < r^2  \Leftrightarrow x^2  < r^2
+\]
+
+mas,
+
+\[
+x^2  < r^2  \Leftrightarrow ( {x - r} )( {x + r} ) < 0 \Leftrightarrow  - r < x < r
+\]
+
+Portanto,
+
+\[
+\left| x \right| < r \Leftrightarrow  - r < x < r
+\]
+
+\end{sol}
+
+
+\newpage
+
+\begin{ex}\exN{ex36}\label{ex36}
+Resolva a inequação $\left| x \right| < 3$.
+\end{ex}
+
+\begin{sol}
+Pelo Exemplo \ref{exModulo},
+
+\[
+\left| x \right| < 3 \Leftrightarrow  - 3 < x < 3
+\]
+
+\end{sol}
+
+Na reta real módulo é definido como \textit{comprimento} ou \textit{distância}, então se $x \mai 0$ a distância de $x$ até $O$ é $x$ e se $x<0$ a distância será $-(-x)$, conforme Fig. \ref{figMod01}.
+
+\figGE{figMod01}{}
+
+
+
+\textbf{Cuidado}: Não confundir $-(-x)$ com $-|-x|$. Temos que $-(-x) = x$ e $-|-x| = -|x|$.
+
+%1.3
+
+\begin{ex}\exN{ex37}\label{ex37}
+Na reta real temos que o comprimento de $x$ é menor que o valor $r$. Fig. \ref{figMod02}.
+
+\figGE{figMod02}{}
+
+
+
+\end{ex}
+
+
+
+
+
+\section{Intervalos}
+\label{sec_Intervalos}
+
+\cite{guidorizzi}Sejam $a$ e $b$ dois reais, com $a<b$. Um intervalo em $\R$ é um subconjunto de $\R$ que tem uma das seguintes formas:
+
+$
+\begin{gathered}
+  \left[ {a,b} \right] = \left\{ {x \in \R/a \mei x \mei b} \right\} \hfill \\
+  \left] {a,b} \right[ = \left\{ {x \in \R/a < x < b} \right\} \hfill \\
+  \left] {a,b} \right] = \left\{ {x \in \R/a < x \mei b} \right\} \hfill \\
+  \left[ {a,b} \right[ = \left\{ {x \in \R/a \mei x < b} \right\} \hfill \\
+  \left] { - \infty ,a} \right[ = \left\{ {x \in \R/x < a} \right\} \hfill \\
+\end{gathered}
+$
+
+\textbf{Obs:} $- \infty$ chama-se menos infinito e não é número, $- \infty$ é apenas um símbolo.
+
+$
+\begin{gathered}
+  \left] { - \infty ,a} \right] = \left\{ {x \in \R/x \mei a} \right\} \hfill \\
+  \left[ {a, + \infty } \right[ = \left\{ {x \in \R/x \mai a} \right\} \hfill \\
+  \left] {a, + \infty } \right[ = \left\{ {x \in \R/x > a} \right\} \hfill \\
+  \left] { - \infty , + \infty } \right[ = \R \hfill \\
+\end{gathered}
+$
+
+Os intervalos $\left] {a,b} \right[,\left] { - \infty ,a} \right[,\left] {a, + \infty } \right[$ e $\left] { - \infty , + \infty } \right[$ são denominados \textit{intervalos abertos}; $\left[ {a,b} \right]$ denomina-se \textit{intervalo fechado} de extremidades $a$ e $b$.
+
+
+
+\newpage
+
+\section{Potência com Expoente Racional}
+\label{sec_Potência com Expoente Racional}
+\index{Potência!com expoente racional}
+
+\begin{defn}[Raiz]\label{defn16}
+Sejam $b>0$ um real e $n \mai 1$ um natural. O único real positivo $a$ tal que
+
+\[
+a^n  = b
+\]
+
+denomina-se \textit{raiz n-ésima} \index{Raiz!n-ésima} positiva de $b$ e indica-se por $a = \sqrt[n]{b}$. Assim
+
+
+\eqGE{eq39}{%
+\boxed{%
+a = \sqrt[n]{b} \Leftrightarrow a^n  = b
+}
+}
+
+\end{defn}
+
+\textbf{Obs}: Pela definição tem-se que a radiciação é a operação pela qual se \textbf{determina a base} de um número.
+
+\begin{defn}\label{defn17}\cite{guidorizzi}
+Sejam $a>0$ um real e $r = \dfrac{m}{n},n > 0$, um racional. Definimos
+
+\[
+a^r  = a^{\frac{m}{n}}  = \sqrt[n]{{a^m }}
+\]
+
+Tal definição não depende da particular fração $\frac{m}{n},n>0$, que tomamos como representante do racional $r$.
+
+\end{defn}
+
+
+\begin{ex}\exN{ex38}\label{ex38}
+$2^{\frac{1}{3}}  = \sqrt[3]{2}$
+\end{ex}
+
+
+\begin{ex}\exN{ex39}\label{ex39}
+$5^{ - \frac{2}{3}}  = \sqrt[3]{{5^{ - 2} }}$
+\end{ex}
+
+Veja as propriedades de potenciação no Apêndice \ref{appPropriedades}.

@@ -1,0 +1,28 @@
+%\documentclass{article}
+%\usepackage[utf8]{inputenc}
+%\usepackage{pst-solides3d,pst-eps}
+%\pagestyle{empty}
+%\begin{document}
+%\begin{TeXtoEPS}
+%hyperboloid one sheet parametric surface
+\psset{unit=0.75}
+\begin{pspicture}(-4,-3)(4,4.5)
+\psset[pst-solides3d]{viewpoint=30 30 20 rtp2xyz,Decran=20}
+\psset{ngrid=.25 .25,linewidth=0.5\pslinewidth}
+%Parametric Surfaces
+%\defFunction[algebraic]{hyperboloidOne}(u,v)
+%    {cos(u)-v*sin(u)}
+%    {sin(u)+v*cos(u)}
+%    {v}
+%Second option
+\defFunction[algebraic]{hyperboloidOne}(u,v)
+    {sqrt(1+u^2)*cos(v)}
+    {sqrt(1+u^2)*sin(v)}
+    {u}
+\psSolid[object=surfaceparametree,%axe=0 0 1,
+    base=pi neg pi pi neg pi,hue=.3 0,incolor=yellow,
+    function=hyperboloidOne]
+\axesIIID(1,1,1)(7,5,6)
+\end{pspicture}
+%\end{TeXtoEPS}
+%\end{document} 

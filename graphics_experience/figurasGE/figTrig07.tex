@@ -1,0 +1,13 @@
+%\documentclass[10pt]{article}
+%\usepackage{pstricks,pstricks-add,pst-math,pst-xkey,pst-eps}
+%\pagestyle{empty}
+%\begin{document}
+%\begin{TeXtoEPS}
+\psset{xunit=0.75cm,yunit=0.75cm,algebraic,dotstyle=*,dotsize=3pt 0,linewidth=0.8pt,arrowsize=3pt 2,arrowinset=0.25}
+\psset{trigLabels,labelFontSize=\small}
+\begin{pspicture*}(-10.04,-1.9)(10.24,2.16)
+\psaxes[dx=\psPiH,trigLabelBase=2,ticksize=-2pt 2pt]{->}(0,0)(-10.04,-1.9)(10.24,2.16)[$x$,-135][$y$,-45]
+\psplot[plotpoints=200]{-10}{10}{sin(abs(x))}
+\end{pspicture*}
+%\end{TeXtoEPS}
+%\end{document} 

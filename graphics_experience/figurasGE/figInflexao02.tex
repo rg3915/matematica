@@ -1,0 +1,17 @@
+%\documentclass[10pt]{article}
+%\usepackage{pstricks,pstricks-add,pst-math,pst-xkey,pst-eps}
+%\pagestyle{empty}
+%\begin{document}
+%\begin{TeXtoEPS}
+\psset{xunit=1.0cm,yunit=1.0cm,algebraic,dotstyle=*,dotsize=3pt 0,linewidth=0.8pt,arrowsize=3pt 2,arrowinset=0.25}
+\begin{pspicture*}(-1,-1)(4,3)
+\psaxes[ticks=none]{->}(0,0)(-1,-1)(4,3)[$x$,-135][$y$,-45]
+\psline(-0.72,1.24)(2.94,1.24)
+\psline[linestyle=dashed](1.04,1.22)(1.04,0)
+\pscurve[linewidth=1.5pt](-0.48,2.36)(-0.18,1.88)(0.42,1.42)(1.04,1.22)(1.88,0.74)(2.22,0.18)
+\rput[bl](2.3,0.3){$f$}
+%\psdots(1.04,0.06)
+\uput[-90](1.04,0){$p$}
+\end{pspicture*}
+%\end{TeXtoEPS}
+%\end{document} 

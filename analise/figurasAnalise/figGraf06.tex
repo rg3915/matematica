@@ -1,0 +1,47 @@
+%\documentclass[10pt]{article}
+%\usepackage[utf8]{inputenc}
+%\usepackage{pstricks,pstricks-add,pst-math,pst-xkey,pst-eps}
+%\pagestyle{empty}
+%\begin{document}
+%\begin{TeXtoEPS}
+\psset{xunit=0.6cm,yunit=0.6cm,algebraic=true,dotstyle=*,dotsize=4pt 0,linewidth=0.8pt,arrowsize=3pt 2,arrowinset=0.25}
+\begin{pspicture*}(-5,-1)(13,5)
+\psaxes[ticks=none]{->}(0,0)(-5,-1)(13,5)[$x$,-135][$y$,-45]
+\psline[linestyle=dashed](-3.54,0)(-3.54,3.42)
+\psline[linestyle=dashed](-3.54,3.42)(11.66,3.42)
+\psline[linestyle=dashed](11.66,3.42)(11.66,0)
+\psline[linestyle=dashed](3.56,0)(3.56,0.6)
+\psline[linestyle=dashed](3.56,0.6)(0,0.6)
+\psline[linestyle=dashed](2.62,0)(2.62,1.3)
+\psline[linestyle=dashed](2.62,1.3)(0,1.3)
+\psline[linestyle=dashed](4.38,0)(4.38,1.3)
+\psline[linestyle=dashed](4.38,1.3)(2.62,1.3)
+\pscurve(-4.16,4.22)(-3.54,3.42)(-2.7,2.4)(-1.54,1.6)(-0.56,2.48)
+    (0.7,2.92)(1.54,2.24)(2.62,1.3)(3.56,0.6)(4.38,1.3)(5.44,2.22)
+    (6.36,2.56)(7.3,2.18)(8.34,1.62)(9.42,1.2)(10.62,2.2)(11.66,3.42)
+    (12.74,3.72)
+\psdots(2.62,1.3)
+%\rput[bl](2.7,1.42){\blue{$G$}}
+\psdots(3.56,0.6)
+%\rput[bl](3.64,0.72){\blue{$H$}}
+\psdots(4.38,1.3)
+%\rput[bl](4.46,1.42){\blue{$I$}}
+\psdots(3.56,0)
+\uput[-90](3.56,0){$c$}
+\psdots(2.62,0)
+\uput[-90](2.62,0){$x_1$}
+\psdots(0,1.3)
+\uput[180](0,1.3){$a$}
+\psdots(0,0.6)
+\uput[180](0,0.6){$m$}
+\psdots(4.38,0)
+\uput[-90](4.38,0){$x_2$}
+\psdots[dotstyle=|](-3.54,0)
+\uput[-90](-3.54,0){$a$}
+\psdots[dotstyle=|](11.66,0)
+\uput[-90](11.66,0){$b$}
+\psdots(0,3.42)
+\uput[45](0,3.42){$y_0$}
+\end{pspicture*}
+%\end{TeXtoEPS}
+%\end{document} 

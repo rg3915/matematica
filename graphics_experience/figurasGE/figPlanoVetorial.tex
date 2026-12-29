@@ -1,0 +1,32 @@
+%\documentclass[10pt]{article}
+%\usepackage{pstricks,pstricks-add,pst-math,pst-xkey,pst-eps}
+%\pagestyle{empty}
+%\begin{document}
+%\begin{TeXtoEPS}
+\psset{xunit=1.0cm,yunit=1.0cm,algebraic,dotstyle=*,dotsize=3pt 0,linewidth=0.8pt,arrowsize=3pt 2,arrowinset=0.25}
+\begin{pspicture*}(-1,-1)(7.42,4)
+\pspolygon(0,-0.5)(5,-0.5)(7,3.5)(2,3.5)(0,-0.5)
+\psline[linestyle=dashed]{->}(1.78,1.34)(3.78,2.56)
+\psline{->}(1.78,1.34)(2.68,1.89)
+\psline[linestyle=dashed]{->}(1.78,1.34)(3.46,0.42)
+\psline{->}(1.78,1.34)(2.5,0.94)
+\psline[linestyle=dashed](3.78,2.56)(5.46,1.64)
+\psline[linestyle=dashed](5.46,1.64)(3.46,0.42)
+\psline{->}(1.78,1.34)(5.46,1.64)
+%\psdots[linecolor=blue](7,3.5)
+\uput[225](7,3.5){\blue{$\pi$}}
+\psdots[linecolor=blue](1.78,1.34)
+\uput[180](1.78,1.34){\blue{$A$}}
+%\psdots[linecolor=blue](3.78,2.56)
+\uput[90](3.78,2.56){$t \overrightarrow{v}$}
+%\psdots[linecolor=blue](3.46,0.42)
+\uput[-90](3.46,0.42){$h \overrightarrow{u}$}
+%\psdots[linecolor=blue](2.68,1.89)
+\uput[90](2.68,1.89){$\overrightarrow{v}$}
+%\psdots[linecolor=blue](2.5,0.94)
+\uput[-90](2.5,0.94){$\overrightarrow{u}$}
+\psdots[linecolor=blue](5.46,1.64)
+\uput[0](5.46,1.64){\blue{$P$}}
+\end{pspicture*}
+%\end{TeXtoEPS}
+%\end{document} 

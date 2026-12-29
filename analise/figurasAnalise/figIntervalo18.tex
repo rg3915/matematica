@@ -1,0 +1,25 @@
+%\documentclass[10pt]{article}
+%\usepackage[utf8]{inputenc}
+%\usepackage[centertags]{amsmath}
+%\usepackage{pstricks,pstricks-add,pst-math,pst-xkey,pst-eps}
+%\pagestyle{empty}
+%\begin{document}
+%\begin{TeXtoEPS}
+\psset{xunit=1.0cm,yunit=1.0cm,algebraic=true,dotstyle=|,dotsize=3pt 0,linewidth=0.8pt,arrowsize=3pt 2,arrowinset=0.25}
+\begin{pspicture*}(-1,-1)(4,1)
+\psline{->}(-1,0)(4,0)
+\psline{(-)}(1,0)(3,0)
+\psdots(0,0)
+\uput[-90](0,0){$0$}
+%\psdots(1,0)
+\uput[-90](1,0){$\frac{|a|}{2}$}
+\psdots(2,0)
+\uput[-90](2,0){$|a|$}
+%\psdots(3,0)
+\uput[-90](3,0){$\frac{3|a|}{2}$}
+\psbrace[ref=ct,nodesepB=-5pt,%
+    braceWidth=0.5pt,braceWidthInner=3pt,braceWidthOuter=3pt,rot=-90]
+    (2,0.2)(1,0.2){$\delta = \tfrac{|a|}{2}$}
+\end{pspicture*}
+%\end{TeXtoEPS}
+%\end{document} 

@@ -1,0 +1,26 @@
+%\documentclass{article}
+%\usepackage{pst-solides3d,pst-eps}
+%\pagestyle{empty}
+%\begin{document}
+%\begin{TeXtoEPS}
+%Toro
+\begin{pspicture*}(-2.5,-2)(2.5,2)
+\psset{lightsrc=30 30 20, viewpoint=100 30 30 rtp2xyz,Decran=50}
+\psset{ngrid=.25 .25,linewidth=0.5\pslinewidth}
+%Parametric Surface
+%\defFunction[algebraic]{toro}(u,v)
+%    {(3+cos(u))*sin(v)}
+%    {(3+cos(u))*cos(v)}
+%    {sin(u)}
+%\psSolid[object=surfaceparametree,
+%    base=0 2 pi mul 0 2 pi mul,hue=0 .15,incolor=yellow,
+%    fillstyle=solid,opacity=0.5,
+%    function=toro]
+\psSolid[r1=3,r0=1,ngrid=18 36,
+    object=tore,
+    linewidth=0.1\pslinewidth,
+    fillcolor=yellow]
+\axesIIID(4,4,0)(6,5,4)
+\end{pspicture*}
+%\end{TeXtoEPS}
+%\end{document} 

@@ -1,0 +1,34 @@
+%\documentclass[10pt]{article}
+%\usepackage[utf8]{inputenc}
+%\usepackage{pstricks,pstricks-add,pst-math,pst-xkey,pst-eps}
+%\pagestyle{empty}
+%\begin{document}
+%\begin{TeXtoEPS}
+\psset{xunit=1.0cm,yunit=1.0cm,algebraic,dotstyle=*,dotsize=3pt 0,linewidth=0.8pt,arrowsize=3pt 2,arrowinset=0.25}
+\begin{pspicture*}(-4,-3)(2,2)
+\psaxes[ticks=none]{->}(0,0)(-4,-3)(2,2)[$x$,-135][$y$,-45]
+\psarc(0,0){1}{0}{90}
+\psarc{->}(0,0){1}{0}{45}
+\psline[linestyle=dashed](-3,0)(-3,-2)
+\psline[linestyle=dashed](-3,-2)(0,-2)
+\psline(-3,-2)(1,0)
+\psline{->}(-3,-2)(-1,-1)
+\psdots(-3,-2)
+\uput[-90](-3,-2){$(-3, -2)$}
+%\psdots(0,0)
+\uput[225](0,0){$0$}
+%\psdots(-1,-1)
+\uput[-45](-1,-1){$C_1$}
+%\psdots(-3,0)
+\uput[-90](-3,0){$-3$}
+%\psdots(0,-2)
+\uput[225](0,-2){$-2$}
+%\psdots(1,0)
+\uput[-90](1,0){$1$}
+%\psdots(0,1)
+\uput[180](0,1){$1$}
+%\psdots(0.76,0.65)
+\uput[0](0.76,0.65){$C_2$}
+\end{pspicture*}
+%\end{TeXtoEPS}
+%\end{document} 

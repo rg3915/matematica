@@ -1,0 +1,43 @@
+%\documentclass[10pt]{article}
+%\usepackage[utf8]{inputenc}
+%\usepackage{pgf,tikz}
+%\usetikzlibrary{arrows,calc}
+%\usepackage[active,tightpage]{preview}
+%\PreviewEnvironment{tikzpicture}
+%\setlength\PreviewBorder{5pt}%
+%\begin{document}
+\tikzset{%
+  >=stealth',inner sep=0pt,outer sep=2pt,
+  marca/.style={outer sep=0pt,minimum size=3pt,fill=blue,circle}
+}
+\begin{tikzpicture}
+%%Eixos
+\draw[->] (-0.5,0) -- (4,0);
+\draw[->] (0,-0.5) -- (0,3.5);
+%%Coordenadas
+\coordinate[marca] (A) at (0,1);
+\coordinate[marca] (B) at (0,3);
+\coordinate (C) at (1,1);
+\coordinate (D) at (2.38,1);
+\coordinate (C2) at ($(C)!.5!(D)$);
+\coordinate (E) at (3.26,3);
+\coordinate (C3) at ($(D)!.5!(E)$);
+\coordinate (F) at (1.46,3);
+\coordinate (C4) at ($(E)!.5!(F)$);
+\coordinate (C1) at ($(C)!.5!(F)$);
+%%Curvas
+\tiny
+\draw[->] (C) -- (C2) node[below] {$P_1$};
+\draw (C2) -- (D);
+\draw[->] (D) to[out=70,in=270] (C3) node[right] {$\sigma _1 (y)$};
+\draw (C3) to[out=90,in=270] (E);
+\draw[->] (E) -- (C4) node[above] {$P_2$};
+\draw (C4) -- (F);
+\draw[->] (F) to[out=250,in=90] (C1) node[left] {$\sigma _2 (y)$};
+\draw (C1) to[out=270,in=70] (C);
+%%Projeções
+\normalsize
+\draw[dashed] (A) node[blue,left=2pt] {$a$} -- (C);
+\draw[dashed] (B) node[blue,left=2pt] {$b$} -- (F);
+\end{tikzpicture}
+%\end{document} 

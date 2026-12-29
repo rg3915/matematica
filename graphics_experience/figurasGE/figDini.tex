@@ -1,0 +1,22 @@
+%\documentclass{article}
+%\usepackage{pstricks,pst-solides3d,pst-eps}
+%\pagestyle{empty}
+%\begin{document}
+%\begin{TeXtoEPS}
+%Dini
+%\psset{unit=0.5}
+\begin{pspicture}(-3,-2)(3,3.5)
+\psset{viewpoint=50 40 20 rtp2xyz,Decran=50}
+\psset{ngrid=.15 .15,linewidth=0.1\pslinewidth}
+%Parametric surface
+\defFunction[algebraic]{Dini}(u,v)
+    {cos(u)*sin(v)}
+    {sin(u)*sin(v)}
+    {cos(v)+2*log(tan(0.5*v))+0.2*u}
+\psSolid[object=surfaceparametree,
+    base=0 12.4 0.1 2,hue=.3 0,incolor=yellow,
+    function=Dini]
+\axesIIID(1,1,2)(3,3,3)
+\end{pspicture}
+%\end{TeXtoEPS}
+%\end{document} 

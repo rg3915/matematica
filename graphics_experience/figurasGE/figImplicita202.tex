@@ -1,0 +1,22 @@
+%\documentclass{article}
+%\usepackage{pst-solides3d,pst-eps}
+%\pagestyle{empty}
+%\begin{document}
+%\begin{TeXtoEPS}
+%cylinder
+\psset{unit=0.5}
+\begin{pspicture*}(-5.5,-3.5)(4,4)
+\psset[pst-solides3d]{viewpoint=30 30 20 rtp2xyz,Decran=50}
+\psset{ngrid=.25 .25,linewidth=0.5\pslinewidth}
+%Parametric Surface
+\defFunction[algebraic]{cylinder}(u,v)
+    {u}
+    {sin(v)}
+    {cos(v)}
+\psSolid[object=surfaceparametree,
+    base=0 3 0 2 pi mul,hue=0 .3,incolor=yellow,
+    function=cylinder]
+\axesIIID(1,1,1)(5,2,2)
+\end{pspicture*}
+%\end{TeXtoEPS}
+%\end{document} 

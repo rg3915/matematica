@@ -1,0 +1,40 @@
+% rubber: makeidx.style indexstyle.ist
+%Algebra Linear 2008 - 3ª edição - 2011
+%impresso em Agosto de 2011
+\documentclass{book}
+\usepackage[paperwidth=18cm,paperheight=24cm,margin=3cm]{geometry}
+\usepackage{preAlgLin}
+\usepackage{capa/precapa}
+%\geometry{paperwidth=18cm,paperheight=24cm}
+\usepackage[a4,center]{crop}	%sem marcas de corte
+\usepackage{hyperref}
+\hypersetup{pdfpagelayout=TwoPageLeft, %SinglePage
+  bookmarksopen=true,
+  colorlinks=true,
+  urlcolor=blue,
+  linkcolor=black,
+  pdftitle={\'Algebra Linear 3ed 2011},
+  pdfauthor={R\'egis S. Santos}
+}
+%As páginas ficaram com 18 x 24 cm.
+\setlength{\textheight}{18cm}
+%*******************************************************
+\title{\'Algebra Linear}
+\author{R\'egis da Silva Santos}
+\date{UFMT 2008}
+%*******************************************************
+\makeindex
+\begin{document}
+  \thispagestyle{empty}
+  \input{capa/algebra_linear_3ed_capa}
+\newpage
+  \thispagestyle{empty}
+  \noprint
+\pagestyle{fancy}
+\frontmatter   %for book
+\maketitle
+\include{algebra_linear}
+
+\printindex
+
+\end{document}

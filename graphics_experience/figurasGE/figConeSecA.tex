@@ -1,0 +1,37 @@
+%\documentclass[10pt]{article}
+%\usepackage[utf8]{inputenc}
+%\usepackage{pst-eps}
+%\usepackage{pst-solides3d}
+%\pagestyle{empty}
+%\begin{document}
+%\begin{TeXtoEPS}
+\psset{xunit=0.8cm,yunit=0.8cm,algebraic,dotstyle=*,dotsize=3pt 0,linewidth=0.8pt,arrowsize=3pt 2,arrowinset=0.25}
+\begin{pspicture*}(-2.5,-3)(2.7,3)
+\psset{viewpoint=70 30 20 rtp2xyz,Decran=50}
+%Plano definido a partir da equação geral: ax + by + cz + d = 0.
+%Plano: y - 1 = 0.
+\psSolid[object=plan,definition=equation,
+    args={[0 1 0 -1]},base=-2 2 -2.5 2.5,
+    linewidth=0.5\pslinewidth,fillcolor=yellow,
+    fillstyle=solid,opacity=0.3]
+%Plano: y - 2 = 0.
+\psSolid[object=plan,definition=equation,
+    args={[0 1 0 -2]},base=-2 2 -2.5 2.5,
+    linewidth=0.5\pslinewidth,fillcolor=yellow,
+    fillstyle=solid,opacity=0.3]
+\defFunction[algebraic]{cone}(u,v){u*cos(v)}{u*sin(v)}{u}
+\psSolid[object=surfaceparametree,
+    action=draw,
+    base=-2.5 2.5 0 6.28,
+    linecolor=darkgray!10,
+    intersectiontype=0,
+    intersectionplan={%
+    [0 1 0 -1]
+    [0 1 0 -2]},
+    intersectioncolor=(bleu),
+    function=cone,
+    ngrid=10 20]
+\axesIIID(-3,-3,-3)(3.5,3.5,4)
+\end{pspicture*}
+%\end{TeXtoEPS}
+%\end{document} 

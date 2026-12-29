@@ -1,0 +1,402 @@
+\chapter{Funções de Duas Variáveis}
+\label{chap_Funções de Duas Variáveis}
+
+
+
+%com adaptação das apostilas R^n e C^3.
+\begin{defn}\label{defn67}\cite{guidorizzi}
+Uma \textit{função de duas variáveis reais} \index{Função(ões)!de duas variáveis} a valores reais é uma função $f:A \subset \R^2  \to \R$, onde $A$ é um subconjunto de $\R^2$. Uma tal função associa, a cada par $(x,y) \in A$, um único número $z=f(x,y) \in \R$. O conjunto $A$ é o domínio de $f$ e será indicada por $D_f$. O conjunto
+
+\[
+\operatorname{Im} f = \left\{ {z = f(x,y) \in \R:(x,y) \in D_f } \right\}
+\]
+
+é a imagem de $f$.
+\end{defn}
+
+\textbf{Notação:}
+
+\myfunc{f}{A \subset \R^2}{\R}{(x,y)}{z=f(x,y)}
+
+\figGE{figF2V01}{$f$ transforma o par $(x,y)$ no número $f(x,y)$.}
+
+
+
+
+%guidorizzi
+\begin{ex}\exN{ex169}\label{ex169}
+Seja $f:\R^2 \to \R$ dada por $f(x,y) = \frac{x + y}{x - y}$. O domínio de $f$ é o conjunto de todos os pares $(x,y)$ de números reais, com $x \ne y$, isto é, $D_f  = \left\{ {(x,y) \in \R^2 :x \ne y} \right\}$. Esta função transforma o par $(x,y)$ no número real $\frac{{x + y}}{{x - y}}$.
+\end{ex}
+
+\begin{ex}\exN{ex170}\label{ex170}
+Represente graficamente o domínio da função $f$ dada por
+
+\[
+f(x,y) = \sqrt {y - x}  + \sqrt {1 - y}
+\]
+
+\end{ex}
+
+\begin{sol}
+O domínio de $f$ é o conjunto de todos os pares $(x,y)$, com $y - x \mai 0$ e $1 - y \mai 0: D_f  = \left\{ {(x,y) \in \R^2 :y \mai x{\text{ e }}y \mei 1} \right\}$ (Fig. \ref{figDom01}).
+
+\figGE{figDom01}{}
+
+
+
+\end{sol}
+
+\newpage
+
+\begin{ex}\exN{ex171}\label{ex171}
+Determine o domínio e a imagem de $g\left( {x,y} \right) = \sqrt {9 - x^2  - y^2 }$.
+\end{ex}
+
+\begin{sol}
+O domínio de $g$ é dado por (Fig. \ref{figDom02})
+
+\[
+\begin{gathered}
+  D_g :9 - x^2  - y^2  \mai 0 \hfill \\
+  9 \mai x^2  + y^2  \hfill \\
+  D_g  = \left\{ {\left( {x,y} \right) \in \R^2 :x^2  + y^2  \mei 9} \right\} \hfill \\
+\end{gathered}
+\]
+
+\figGE{figDom02}{Domínio de $g$ é uma circunferência de raio $3$.}
+
+
+
+
+A imagem de $g$ é
+
+\[
+\operatorname{Im} g  = \left\{ {z \in \R : z = \sqrt {9 - x^2  - y^2 } ,\forall \left( {x,y} \right) \in D_g} \right\}
+\]
+
+como $z$ é a raiz quadrada positiva, $z \mai 0$. Temos também
+
+\[
+\begin{gathered}
+  9 - x^2  - y^2  \mei 9 \hfill \\
+   \Rightarrow \sqrt {9 - x^2  - y^2 }  \mei 3 \hfill \\
+\end{gathered}
+\]
+
+Assim a imagem é
+
+\[
+\operatorname{Im} g = \left\{ {z \in \R:0 \mei z \mei 3} \right\} = \left[ {0,3} \right]
+\]
+\end{sol}
+
+\section{Exercícios Propostos}
+\label{sec_ExProp12}
+
+\begin{exerc}\label{exerc42}
+Represente graficamente o domínio da função $z=f(x,y)$ dada por $z = \sqrt {y - x^2 }$.
+\end{exerc}
+
+\begin{exerc}\label{exerc43}
+Represente graficamente o domínio da função $z=f(x,y)$ dada por $z = \sqrt { - \left| x \right| - \left| y \right| + 1}$.
+\end{exerc}
+
+
+\section{Curvas de Nível}
+\label{sec_Curvas de Nível}
+
+\begin{defn}\label{defn68}\cite{guidorizzi}
+Seja $f:A \subset \R^2 \to \R$ tal que $z=f(x,y)$, uma função real de duas variáveis reais. O conjunto
+
+\[
+G_f  = \left\{ {(x,y,z) \in \R^3 :z = f(x,y),(x,y) \in A} \right\}
+\]
+
+denomina-se \textbf{gráfico} \index{Gráfico} de $f$.
+\end{defn}
+
+Munindo-se o espaço de um sistema ortogonal de coordenadas cartesianas, o gráfico de $f$ pode então ser pensado como o lugar geométrico descrito pelo ponto $(x,y,f(x,y))$, quando $(x,y)$ percorre o domínio de $f$.
+
+\figGE{figF2V02}{Gráfico de $f$, superfície em $\R^3$.}
+
+
+
+A representação geométrica do gráfico de uma função de duas variáveis não é tarefa fácil. Em vista disso, quando se pretende ter uma visão geométrica da função, lança-se mão de suas \textit{curvas de nível}, cuja representação geométrica é sempre mais fácil de ser obtida do que o gráfico da função.
+
+\begin{defn}\label{defn69}
+Sejam $z=f(x,y)$ uma função e $c \in \operatorname{Im} f$. O conjunto de todos os pontos $(x,y) \in D_f$ tais que $f(x,y)=c$ denomina-se \textbf{curva de nível} \index{Curva(s)!de nível} de $f$ correspondente ao nível $z=c$. Assim, $f$ é \textit{constante} sobre cada curva de nível.
+\end{defn}
+
+\textbf{Obs}: \textit{O gráfico de $f$ é um subconjunto do $\R^3$. Uma curva de nível é um subconjunto do domínio de $f$, portanto, do $\R^2$.}
+
+%Guidorizzi
+\begin{ex}\exN{ex172}\label{ex172}
+O gráfico da função constante $f(x,y)=k$ é um plano paralelo ao plano $xy$.
+
+\figGE{figF2V03}{Superfície em $\R^3$.}
+
+
+
+\end{ex}
+
+\begin{ex}\exN{ex173}\label{ex173}
+(a) Desenhe as curvas de nível de $f(x,y)=x^2 + y^2$. (b) Esboce o gráfico de $f$.
+\end{ex}
+
+\begin{sol}
+\begin{enumerate}[a)]
+  \item Observamos, inicialmemente, que a imagem de $f$ é o conjunto de todos os reais $z \mai 0$. Seja, então, $c \mai 0$. A curva de nível correspondente a $z=c$ é
+
+\[
+f\left( {x,y} \right) = c{\textrm{ ou }}x^2  + y^2  = c
+\]
+
+Assim, as curvas de nível $(c > 0)$ são circunferências concêntricas de centro na origem. Sobre cada curva de nível $x^2+y^2=c$ a função assume sempre o mesmo valor $c$. A curva de nível correspondente a $c=0$ é o ponto $(0,0)$.
+
+A intersecção do gráfico de $f$ com o plano $x=0$ é a parábola $\left\{ \begin{gathered}
+  x = 0 \hfill \\
+  z = y^2  \hfill \\
+\end{gathered}  \right.$ localizada no plano $yz$. Por outro lado, a intersecção do gráfico de $f$ com o plano $z=c(c>0)$ é a circunferência $\left\{ \begin{gathered}
+  z = c \hfill \\
+  x^2+y^2 = c  \hfill \\
+\end{gathered}  \right.$ de centro no eixo $Oz$ e localizada no plano $z=c$. Assim, o gráfico de $f$ é obtido girando, em torno do eixo $Oz$, a parábola $\left\{ \begin{gathered}
+  x = 0 \hfill \\
+  z = y^2  \hfill \\
+\end{gathered}  \right.$.
+
+
+\subfigGE{figCNivel01a}{Curvas de nível de $f$.}
+        {figCNivel01b}{As mesmas curvas de nível de $f$ em $\R^3$.}
+        {figCNivel01}{Curvas de nível de $f$.}
+
+
+Na Fig. \ref{figCNivel01b} temos as mesmas curvas de nível de $f$, porém, colocamos em perspectiva para visualizar cada nível de $z=c$. É importante destacar que este ainda não é o gráfico da função.
+
+  \item O gráfico de $f$ é um \textbf{parabolóide de rotação} \index{Parabolóide!de rotação} (Fig. \ref{figSup01}). Observe que a curva de nível $f(x,y)=c$ nada mais é que a projeção no plano $xy$ da intersecção do gráfico de $f$ com o plano $z=c$.
+
+%guido, v. 2, 153 ex. 5
+
+\figGE{figSup01}{Parabolóide de revolução.}
+
+\end{enumerate}
+\end{sol}
+
+\newpage
+
+\begin{ex}\exN{ex174}\label{ex174}
+%EX 1.7 DO C^3
+Seja $f$ a função dada por $z = \frac{1}{{x^2  + y^2 }}$.
+
+\begin{enumerate}[a)]
+  \item Determine o domínio e a imagem.
+  \item Desenhe as curvas de nível.
+  \item Esboce o gráfico.
+\end{enumerate}
+\end{ex}
+
+\begin{sol}
+\begin{enumerate}[a)]
+  \item $D_f  = \left\{ {\left( {x,y} \right) \in \R^2 :\left( {x,y} \right) \ne \left( {0,0} \right)} \right\}$ e $\operatorname{Im} f = \left\{ {z \in \R:z > 0} \right\}$
+
+  \item A curva de nível correspondente a $z=c(c>0)$ é
+
+\[
+\frac{1}{{x^2  + y^2 }} = c{\textrm{ ou }}x^2  + y^2  = \frac{1}{c}
+\]
+
+As curvas de nível são então circunferências concêntricas de centro na origem (Fig. \ref{figCNivel02}). Quando $z=c$ tende a $+ \infty$, o raio tende a zero. Por outro lado, quando $z=c$ tende a zero, o raio tende a $+ \infty$.
+
+  \item O plano $x=0$ intercepta o gráfico de $f$ segundo a curva $\left\{ \begin{gathered}
+  x = 0 \hfill \\
+  z = \frac{1}
+{{y^2 }} \hfill \\
+\end{gathered}  \right.$. Para cada $c>0$, o plano $z=c$ intercepta o gráfico de $f$ segundo a circunferência $\left\{ \begin{gathered}
+  z = c \hfill \\
+  x^2  + y^2  = \frac{1}{c} \hfill \\
+\end{gathered}  \right.$. O gráfico de $f$ é obtido, então, girando em torno do eixo $Oz$, a curva $\left\{ \begin{gathered}
+  x = 0 \hfill \\
+  z = \frac{1}
+{{y^2 }} \hfill \\
+\end{gathered}  \right.$. (Fig. \ref{figSup02})
+
+\end{enumerate}
+
+%\mpageGE{figCNivel02}{Curvas de nível de $f$.}
+%        {figSup02}{Superfície de $f$.}
+
+%Minipage
+\begin{figure}[!htb]
+  \begin{minipage}[t]{0.45\textwidth}
+  \centering
+  \VText{\input{figurasGE/figCNivel02}}{figCNivel02}
+  \caption{Curvas de nível de $f$.}\label{figCNivel02}
+  \end{minipage}
+  \begin{minipage}[t]{0.45\textwidth}
+  \centering
+  \VText{\includegraphics[width=5cm]{figurasGE/figPS/figSup02}}{figSup02}
+  \caption{Superfície de $f$.}\label{figSup02}
+  \end{minipage}
+\end{figure}
+
+
+\end{sol}
+
+%Stewart pág. 887
+\begin{ex}\exN{ex175}\label{ex175}
+Determine o domínio e a imagem de $f(x,y) = \sqrt {9 - x^2  - y^2 }$ e esboce seu gráfico.
+\end{ex}
+
+\begin{sol}
+Fazendo $9 - x^2 - y^2 \mai 0$ temos que o domínio de $f$ é $D_f  = \left\{ {(x,y) \in \R^2 :x^2  + y^2 \mei 9} \right\}$.
+
+A imagem de $f$ é $\im f = \{ z \in \R: z \mai 0 \}$.
+
+A curva de nível correspondente a $z = c (c \mai 0)$ é
+
+\[
+\begin{gathered}
+  \sqrt {9 - x^2  - y^2 }  = c \hfill \\
+   \Rightarrow 9 - x^2  - y^2  = c^2  \hfill \\
+   \Rightarrow x^2  + y^2  = 9 - c^2  \hfill \\
+\end{gathered}
+\]
+
+As curvas de nível são então circunferências concêntricas de centro na origem.
+
+Como o domínio de $f$ é $x^2 + y^2 \mei 9$ temos que $0 \mei c \mei 3$, ou seja, o maior raio da circunferência é $3$.
+
+Então, se $c = 0$, temos $x^2 + y^2 = 9$, que é a maior circunferência das curvas de nível e se $c = 3$, obtemos o ponto $(0,0,3)$.
+
+As curvas de nível de $f$ encontram-se na Fig. \ref{figCNivel03} e o gráfico de $f$ na Fig. \ref{figSup03}.
+
+\mpageGE{figCNivel03}{Curvas de nível de $f$.}
+        {figSup03}{Semi-esfera.}
+
+\index{Semi-esfera}
+
+\end{sol}
+
+\section{Exercícios Propostos}
+\label{sec_ExProp13}
+
+Desenhe as curvas de nível e esboce o gráfico.
+
+\begin{exerc}\label{exerc44}
+$z = \sqrt {x^2  - y^2  - 1}$
+\end{exerc}
+
+\begin{exerc}\label{exerc45}
+$z = x^2 - y^2 - 1$
+\end{exerc}
+
+\begin{exerc}\label{exerc46}
+$z = y^2 - x^2$
+\end{exerc}
+
+\begin{exerc}\label{exerc47}
+$z = \frac{3x^2 y}{x^2+y^2}$
+\end{exerc}
+
+%-----------
+\newpage
+\begin{ex}\exN{ex176}\label{ex176}
+Segue abaixo mais alguns exemplos de gráficos de superfícies.
+\end{ex}
+
+\begin{enumerate}[a)]
+  \item $f(x,y) = \sin x + \sin y$
+  \item $g(x,y) = \left| x \right| + \left| y \right|$
+  \item $h(x,y) = \frac{1}{3} \sin (x^2 + y^2)$
+\end{enumerate}
+
+%Minipage
+\begin{figure}[!htb]
+  \begin{minipage}[t]{0.45\textwidth}
+  \centering
+  \VText{\includegraphics[width=5cm]{figurasGE/figPS/figCNivel04}}{figCNivel04}
+  \caption{Curvas de nível de $f$.}\label{figCNivel04}
+  \end{minipage}
+  \begin{minipage}[t]{0.45\textwidth}
+  \centering
+  \VText{\input{figurasGE/figSup04}}{figSup04}
+  \caption{Superfície de $f$.}\label{figSup04}
+  \end{minipage}
+\end{figure}
+
+
+\mpageGE{figCNivel05}{Curvas de nível de $g$.}
+        {figSup05}{Superfície de $g$.}
+
+%Minipage
+\begin{figure}[!htb]
+  \begin{minipage}[t]{0.45\textwidth}
+  \centering
+  \VText{\includegraphics[width=5cm]{figurasGE/figPS/figCNivel06}}{figCNivel06}
+  \caption{Curvas de nível de $h$.}\label{figCNivel06}
+  \end{minipage}
+  \begin{minipage}[t]{0.45\textwidth}
+  \centering
+  \VText{\input{figurasGE/figSup06}}{figSup06}
+  \caption{Superfície de $h$.}\label{figSup06}
+  \end{minipage}
+\end{figure}
+
+
+\newpage
+
+\section{Equações Implícitas com Duas Variáveis}
+\label{sec_Equacoes Implicitas com Duas Variaveis}
+\index{Equações implícitas com duas variáveis}
+
+Assim como nas funções de uma variável real existem equações na forma implícita também existem equações implícitas com duas variáveis. Um exemplo são as quádricas. Vejamos mais alguns exemplos.
+
+\begin{ex}\exN{ex177}\label{ex177}
+Considere as superfícies, cuja equação na forma implícita, são $x^2 + y^2 = 1$ e $y^2 + z^2 = 1$ em $\R^3$. O gráfico de ambas são cilindros regulares, conforme a Fig. \ref{figCilindro}.
+
+
+\subfigGE{figCilindro}{Cilindro cujo eixo de rotação é o eixo $z$.}
+        {figImplicita202}{Cilindro cujo eixo de rotação é o eixo $x$.}
+        {figCilindroefigImplicita202}{Cilindros regulares.}
+
+
+
+Nota: Quando estamos tratando de superfícies, é importante reconhecer que uma equação como $x^2 + y^2 = 1$ representa uma superfície cilíndrica e não uma circunferência. O traço dessa superfície cilíndrica $x^2 + y^2 = 1$ no plano $XY$ é a circunferência de equação $x^2 + y^2 = 1,z = 0$.
+\end{ex}
+
+\begin{ex}\exN{ex178}\label{ex178}
+Seja a equação na forma implícita dada por $x^2 + y^2 + z^2 = 4$, o gráfico é uma esfera de raio $2$ e centro na origem (Fig. \ref{figImplicita203}).
+
+%\figGE{figImplicita203}{Esfera}
+
+%NÃO MEXER
+\begin{figure}[!htb]
+  \begin{minipage}[t]{0.45\textwidth}
+  \centering
+  \VText{\input{figurasGE/figImplicita203}}{figImplicita203}
+  \caption{Esfera}\label{figImplicita203}
+  \end{minipage}
+  \begin{minipage}[t]{0.45\textwidth}
+  \centering
+  \VText{\input{figurasGE/figConeSecC}}{figImplicita204 = figConeSecC}
+  \caption{Cone}\label{figImplicita204}
+  \end{minipage}
+\end{figure}
+
+
+
+\end{ex}
+
+\begin{ex}\exN{ex179}\label{ex179}
+Seja a equação na forma implícita dada por $x^2 + y^2 = z^2$, o gráfico é um cone com eixo $z$ como eixo de rotação (Fig. \ref{figImplicita204}).
+
+%%igual figConeSecC
+%
+%\begin{figure}[!htb]
+%  \centering
+%  \VText{\input{figurasGE/figConeSecC}}{figImplicita204 = figConeSecC}
+%  \caption{Cone}\label{figImplicita204}
+%\end{figure}
+
+\end{ex}
+
+Lembramos que equações implícitas geralmente não são funções reais, mas algumas vezes a equação na forma implícita nos dá o gráfico completo. 

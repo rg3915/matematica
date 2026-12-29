@@ -1,0 +1,344 @@
+%Preambulo
+%Probabilidade e Estatística 2010.
+\usepackage{amssymb,newlfont,indentfirst,amsfonts}
+\usepackage{enumerate,multicol,subfigure,caption,cancel}
+\usepackage[centertags]{amsmath}
+\usepackage[latin1]{inputenc}
+\usepackage[brazil]{babel}
+\usepackage[T1]{fontenc}
+\usepackage[normalem]{ulem}
+\usepackage{wallpaper}
+%\usepackage{changepage} %não deletar.
+\usepackage[explicit,clearempty]{titlesec}
+\usepackage{colortbl}	% Cores em tabelas
+\usepackage{booktabs} % Melhora a aparência de tabelas
+\usepackage{fancyhdr}
+\usepackage{tikz}
+\usetikzlibrary{arrows,calc,trees,patterns,shapes,positioning,decorations.pathreplacing}
+\hyphenation{ou-tras cor-res-pon-dên-ci-a dis-cre-ta pro-ba-bi-li-da-de es-pe-ra-rí-a-mos}
+\usepackage{hyperref}
+\usepackage{wasysym,mathrsfs}
+\hypersetup{bookmarksopen=true,colorlinks=true,linkcolor=black,pdfcenterwindow=true}
+
+%Configurações de página.
+\usepackage[lmargin=2.5cm,rmargin=2.5cm,tmargin=3cm,bmargin=2cm]{geometry}
+%********************************************************************
+\usepackage{theorem}
+
+\newtheorem{teo}{Teorema}[chapter]
+\newtheorem{cor}[teo]{Corol\'ario}
+\newtheorem{lem}[teo]{Lema}
+\newtheorem{prop}[teo]{Proposi\c{c}\~ao}
+\newtheorem{axi}[teo]{Axioma}
+\theorembodyfont{\normalfont\upshape}
+\newtheorem{defn}[teo]{Defini\c{c}\~ao}
+\newtheorem{ex}{Exemplo}[chapter]
+\newtheorem{exerc}{}
+
+% Ambiente para demonstração que coloca quadrado no final, usando \rule
+% Nota: \rule{largura}{altura} produz um retagulo preto.
+\newenvironment{dem}[1][Demonstração]{\textbf{#1:}\
+
+}  {\hfill\rule{1ex}{1ex}}
+
+% Ambiente para resolução de exercícios.
+\newenvironment{sol}[1][Solução]{\uline{#1}:\
+
+}  {\hfill $\Box$}
+%********************************************************************
+%%Capa e capítulos
+
+%Definição de novas cores.
+\definecolor{verdeEscuro}{rgb}{0.098,0.482,0.188}
+\definecolor{verdeClaro}{rgb}{0.82,1,0}
+
+%% Command to hold chapter illustration image
+\newcommand\chapterillustration{}
+
+%% Define how the chapter title is printed
+\titleformat{\chapter}{}{}{0pt}{
+%% Background image at top of page
+\ThisULCornerWallPaper{1}{\chapterillustration}
+%% Draw a semi-transparent rectangle across the top
+%\tikz[overlay,remember picture]
+%  \fill[LightGreen,opacity=.7]
+%  (current page.north west) rectangle
+%  ([yshift=-3cm] current page.north east);
+    \begin{tikzpicture}[overlay,remember picture]
+    \node[anchor=south east,text=white,
+      xshift=-20mm,yshift=-30mm,
+      font=\sffamily\bfseries\huge]
+      at (current page.north east)
+      {\chaptername\ \thechapter};
+    \node[text=white,
+      font=\Huge\bfseries,
+      inner sep=12pt, inner xsep=20pt,
+      anchor=east,
+      xshift=-15mm,yshift=-40mm]
+      at ( current page.north east) {#1};
+    \end{tikzpicture}
+}
+
+%% Sumário
+%% Define how the chapter title is printed
+\titleformat{name=\chapter,numberless}{}{}{0pt}{
+%% Draw a semi-transparent rectangle across the top
+\tikz[overlay,remember picture]
+  \fill[LightGreen,opacity=.7]
+  (current page.north west) rectangle
+  ([yshift=-3cm] current page.north east);
+    \begin{tikzpicture}[overlay,remember picture]
+    \node[fill=verdeEscuro,text=white,
+      font=\Huge\bfseries,
+      inner sep=12pt, inner xsep=20pt,
+      rounded rectangle,anchor=west,
+      xshift=20mm,yshift=-30mm]
+      at ( current page.north west) {#1};
+    \end{tikzpicture}
+}
+\titlespacing*{\chapter}{0pt}{0pt}{50mm} %Capitulos
+\titlespacing*{name=\chapter,numberless}{0pt}{0pt}{50mm} %Sumário
+
+%% Set the uniform width of the colour box
+%% displaying the page number in footer
+%% to the width of "99"
+\newlength\pagenumwidth
+\settowidth{\pagenumwidth}{99}
+
+%% Define style of page number colour box
+\tikzset{pagefooter/.style={
+anchor=base,font=\sffamily\bfseries\small,
+text=white,fill=verdeEscuro,text centered,
+text depth=17mm,text width=\pagenumwidth}}
+
+%% Concoct some colours of our own
+\definecolor[named]{GreenTea}{HTML}{CAE8A2}
+
+%%%%%%%%%%
+%%% Redefinindo cabeçalho
+%%%%%%%%%%
+%evenside - lado par
+%oddside - lado impar
+\pagestyle{fancy}
+\renewcommand{\chaptermark}[1]{\markboth{#1}{}}
+\fancypagestyle{headings}{%
+  \fancyhf{}   % Clear all headers and footers first
+  %% Right headers on odd pages
+  \fancyhead[R]{%
+    %% Then the decorative line and the right mark
+    \begin{tikzpicture}[xshift=-.75\baselineskip,yshift=.25\baselineskip,remember picture,overlay,fill=GreenTea,draw=GreenTea]
+    \fill circle(3pt);
+    \draw[semithick](0,0) -- (current page.west |- 0,0);
+    \end{tikzpicture}
+    \sffamily\itshape\small\nouppercase{\rightmark} %%capítulo
+  }
+
+  %% Right footers on odd pages and left footers on even pages,
+  %% display the page number in a colour box
+  \fancyfoot[R]{\tikz[baseline]\node[pagefooter]{\thepage};}
+  \fancyfoot[L]{Régis {\color{blue} \smiley} 2010}
+  \renewcommand{\headrulewidth}{0pt}
+  \renewcommand{\footrulewidth}{0pt}
+}
+%%%%%%%%%%
+%%% Redefinindo rodapé do sumario
+%%%%%%%%%%
+\fancypagestyle{plain}{%
+  %% Clear all headers and footers
+  \fancyhf{}
+  %% Right footers on odd pages and left footers on even pages,
+  %% display the page number in a colour box
+  \fancyfoot[R]{\tikz[baseline]\node[pagefooter]{\thepage};}
+  \renewcommand{\headrulewidth}{0pt}
+  \renewcommand{\footrulewidth}{0pt}
+}
+
+%% Título da capa
+\newcommand{\capa}{
+\tikz[remember picture,overlay,anchor=current page.north west,shift={(6.5,-6.2)}]{
+\fill[verdeEscuro] (0,0) rectangle (2,-2);
+\fill[yellow] (0,-2) rectangle (2,-4);
+\fill[verdeClaro] (0,-4) rectangle (2,-6);
+\node[text=DarkOrange,anchor=west]%
+  at (.5,-1){\bfseries\itshape\color{orange}\fontsize{36pt}{46pt}\selectfont
+    Probabilidade};
+\node[text=DarkOrange,anchor=west]%
+  at (.5,-3){\bfseries\itshape\color{orange}\fontsize{36pt}{46pt}\selectfont
+    \&};
+\node[text=DarkOrange,anchor=west]%
+  at (.5,-5){\bfseries\itshape\color{orange}\fontsize{36pt}{46pt}\selectfont
+    Estatística};
+}
+
+%% Rodapé da capa
+\tikz[remember picture,overlay,node distance=0mm,font=\LARGE,text=OrangeRed]{
+\node[yshift=2cm] (n1)
+ at (current page.south) {Régis da Silva Santos};
+%\node [below = of n1] {UFMT 2010};
+}
+}
+%********************************************************************
+%Definição de novos comandos.
+
+\everymath{\displaystyle} %Mantém todas as frações no tamanho padrão.
+
+%Limpa páginas em branco.
+
+\makeatletter
+\def\cleardoublepage{\clearpage\if@twoside \ifodd\c@page\else
+\hbox{}
+\vspace*{\fill}
+\vspace{\fill}
+\thispagestyle{empty}
+\newpage
+\if@twocolumn\hbox{}\newpage\fi\fi\fi}
+\makeatother
+
+%Definição de \underbracket, braço inferior em expressões matemáticas.
+\makeatletter
+\def\underbracket {%
+\@ifnextchar [{\@underbracket }{\@underbracket [\@bracketheight ]}%
+}
+\def\@underbracket [#1]{ %
+\@ifnextchar [{\@under@bracket [#1]}{\@under@bracket [#1][0.4 em ]}%
+}
+\def\@under@bracket [#1][#2]#3{ %\message { Underbracket : #1 ,#2 ,#3}
+\mathop {\vtop {\m@th \ialign {##\crcr $\hfil \displaystyle {#3}\hfil $
+%
+\crcr \noalign {\kern 3\p@ \nointerlineskip }\upbracketfill {#1}{#2}
+\crcr \noalign {\kern 3\p@ }}}}\limits }
+\def\upbracketfill #1#2{$\m@th \setbox \z@ \hbox {$\braceld $}
+\edef \@bracketheight {\the\ht\z@ }\bracketend {#1}{#2}
+\leaders \vrule \@height #1 \@depth \z@ \hfill
+\leaders \vrule \@height #1 \@depth \z@ \hfill
+\bracketend {#1}{#2}$}
+\def\bracketend #1#2{\vrule height #2 width #1\relax}
+\makeatother
+
+
+%Definição de novos comandos.
+\providecommand{\sin}{} \renewcommand{\sin}{\hspace{2pt}\textrm{sen}}
+\providecommand{\tan}{} \renewcommand{\tan}{\hspace{2pt}\textrm{tg}}
+\newcommand{\graus}{\textrm{\ensuremath{^\circ}}}
+\newcommand{\N}{\mathbb{N}}
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\C}{\mathbb{C}}
+\newcommand{\mei}{\leqslant} %menor ou igual
+\newcommand{\mai}{\geqslant} %maior ou igual
+\newcommand{\imp}{\Rightarrow} %implica
+\newcommand{\volta}{\Leftarrow} %volta
+\newcommand{\sse}{\Leftrightarrow} %se só se
+\newcommand{\re}{\operatorname{Re}} %parte real
+\newcommand{\im}{\operatorname{Im}} %parte imaginária
+\newcommand{\zb}[1][z]{\overline{ #1 }} %z barra
+\newcommand{\pint}[1]{\mathop #1\limits^ \circ} %interior de um conjunto
+\newcommand{\dvp}[2]{\frac{\partial #1}{\partial #2}} %Derivada parcial
+\newcommand{\serieSoma}[2][n]{#2_1 + #2_2 + \ldots + #2_{#1}} %série 'a_1 + a_2 + ... + a_n'
+\newcommand{\serie}[2][1]{\sum\limits_{n = #1}^\infty  {#2}} %série de n = 1 a \infty.
+\newcommand{\mc}[1][U]{\mathcal{#1}}
+\newcommand{\E}{\mathscr{E}} %Experiência aleatória.
+\newcommand{\var}{\operatorname{var}} %Variância
+\newcommand{\cov}{\operatorname{cov}} %Covariância
+\newcommand{\ber}{\operatorname{Ber}} %Bernoulli
+\newcommand{\me}{\operatorname{Me}} %Média
+\newcommand{\mo}{\operatorname{Mo}} %Moda
+\newcommand{\md}{\operatorname{Md}} %Mediana
+
+%Lower horizontal brace. Exemplo: n.n.n.n ->  n vezes.
+\newcommand{\ubrace}[2]{\underbrace {#1}_{#2}}
+
+%Define i = 1,2,...,n.
+\newcommand{\ind}[1][n]{1,2,\ldots,#1}
+
+%Define uma sequencia de termos de 1 a n.
+%Usar, por exemplo, \seq[n]{a}, onde {n} é opcional, ou seja, pode deixar em branco ou %escrever n+1.
+\newcommand{\seq}[2][n]{#2_1,#2_2,\ldots,\,#2_{#1}}
+
+%Define uma combinação linear de 1 a n.
+%Exemplo, \comb[n]{\alpha}{v}
+\newcommand{\comb}[3][n]{#2_1#3_1 + #2_2#3_2 + \ldots + #2_{#1}#3_{#1}}
+
+%Definição de função.
+\newcommand{\myfunc}[5]{%
+\begin{alignat*}{3}
+  #1 \hspace{2pt} : \hspace{2pt} & #2 & \hspace{2pt} \to \hspace{2pt}  & #3  \hfill \\
+  & #4 & \hspace{2pt} \mapsto \hspace{2pt} & #5 \hfill \\
+\end{alignat*}
+}
+
+%Função de duas sentenças. Similar a definição de módulo.
+\newcommand{\myfuncS}[5]{%
+\begin{equation*}
+#1 = \left\{
+\begin{array}{cl}
+#2 & \textrm{, se } #3\\
+#4 & \textrm{, se } #5
+\end{array}\right.
+\end{equation*}
+}
+
+%Função de três sentenças.
+\newcommand{\myfuncST}[7]{%
+\begin{equation*}
+#1 = \left\{ \begin{array}{cl}
+#2 & \textrm{, se } #3\\
+#4 & \textrm{, se } #5\\
+#6 & \textrm{, se } #7\\
+\end{array}\right.
+\end{equation*}
+}
+
+%Função de quatro sentenças.
+\newcommand{\myfuncSQ}[9]{%
+\begin{equation*}
+#1 = \left\{ \begin{array}{cl}
+#2 & \textrm{, se } #3\\
+#4 & \textrm{, se } #5\\
+#6 & \textrm{, se } #7\\
+#8 & \textrm{, se } #9\\
+\end{array}\right.
+\end{equation*}
+}
+
+%Limite de #1 quando #2 tende a #3.
+\newcommand{\limite}[3]{%
+\mathop {\lim }\limits_{#2 \to #3 } #1
+}
+
+%Limite quando #1 tende a infinito.
+\newcommand{\limiteI}[1][n]{%
+\mathop {\lim }\limits_{#1 \to \infty }
+}
+
+%minifração
+\newcommand{\mfrac}[2]{%
+{\raise0.5ex\hbox{$\scriptstyle #1$}
+\kern-0.1em/\kern-0.15em
+\lower0.25ex\hbox{$\scriptstyle #2$}}
+}
+
+%Figuras
+\newcommand{\myfig}[2]{%
+    \begin{figure}[!htb]
+      \centering
+      \input{figuras/#1}
+      \caption{#2}\label{#1}
+    \end{figure}
+}
+
+%Minipage
+\newcommand{\mpage}[4]{%
+\begin{figure}[!htb]
+  \begin{minipage}[t]{0.45\textwidth}
+  \centering
+  \input{figuras/#1}
+  \caption{#2}\label{#1}
+  \end{minipage}
+  \begin{minipage}[t]{0.45\textwidth}
+  \centering
+  \input{figuras/#3}
+  \caption{#4}\label{#3}
+  \end{minipage}
+\end{figure}
+} 

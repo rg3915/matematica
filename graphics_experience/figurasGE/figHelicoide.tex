@@ -1,0 +1,21 @@
+%\documentclass{article}
+%\usepackage{pst-solides3d,pst-eps}
+%\pagestyle{empty}
+%\begin{document}
+%\begin{TeXtoEPS}
+%Helicoide
+\begin{pspicture*}(-2,-4.5)(2,3)
+\psset{viewpoint=70 30 20 rtp2xyz,Decran=50}
+\psset{ngrid=.25 .25,linewidth=0.5\pslinewidth}
+%Parametric Surface
+\defFunction[algebraic]{Helicoide}(u,v)
+    {u*cos(v)}
+    {u*sin(v)}
+    {v}
+\psSolid[object=surfaceparametree,
+    base=-1 1 2 pi neg mul pi,hue=0 .3,incolor=yellow,
+    function=Helicoide]
+\axesIIID(0,0,0)(3,2,4)
+\end{pspicture*}
+%\end{TeXtoEPS}
+%\end{document} 

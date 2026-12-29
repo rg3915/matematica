@@ -1,0 +1,343 @@
+\chapter{Funções Reais em Coordenadas Polares}
+\label{chap_Funções Reais em Coordenadas Polares}
+
+%LIVRO - STEWART E APOSTILA
+
+\section{Gráficos de Equações em Coordenadas Polares}
+\label{sec_Gráficos de Equações em Coordenadas Polares}
+
+
+Esboce o gráfico dos exemplos a seguir.
+
+
+\begin{ex}\exN{ex131}\label{ex131}
+$r=2$, Fig. \ref{figPolarCirc}
+
+%\figGE{figPolarCirc}{Circunferência}
+
+
+
+\end{ex}
+
+
+\begin{ex}\exN{ex132}\label{ex132}
+$r=2(1 - \cos \theta)$, Fig. \ref{figPolarCardioide}
+
+%\figGE{figPolarCardioide}{Cardióide}
+
+\mpageGE{figPolarCirc}{Circunferência}
+        {figPolarCardioide}{Cardióide}
+
+\index{Circunferência}
+\index{Cardióide}
+
+\end{ex}
+
+
+\begin{ex}\exN{ex133}\label{ex133}
+$r=4 \sin \theta$, Fig. \ref{figPolar12}
+
+%\figGE{figPolar12}{Circunferência}
+
+
+\end{ex}
+
+
+
+\begin{ex}\exN{ex134}\label{ex134}
+$r=1 - 2 \cos \theta$, Fig. \ref{figPolarLimacon}
+
+%\figGE{figPolarLimacon}{Limaçon}
+
+\end{ex}
+
+\mpageGE{figPolar12}{Circunferência}
+        {figPolarLimacon}{Limaçon}
+
+\index{Limaçon}
+
+\newpage
+
+\begin{ex}\exN{ex135}\label{ex135}
+$r= 4 \cos 3 \theta$, Fig. \ref{figPolarRosacea3}
+
+\figGE{figPolarRosacea3}{Rosácea de três pétalas.}
+
+\index{Rosácea}
+
+\end{ex}
+
+
+\begin{ex}\exN{ex136}\label{ex136}
+\label{exCardioide}
+Esboce a curva $r = 1 + \sin \theta$.
+\end{ex}
+
+\begin{sol}
+
+\figGE{figPolar15}{$r = 1 + \sin \theta$ em coordenadas cartesianas, $0 \mei \theta  \mei 2\pi$.}
+
+
+
+Em vez de plotarmos os pontos, primeiro esboçamos o gráfico de $r = 1 + \sin \theta$ em coordenadas \textit{cartesianas} na Fig. \ref{figPolar15} pelo deslocamento da curva seno uma unidade para cima. Isso nos permite ler facilmente os valores de $r$ que correspondem a valores crescentes de $\theta$. Por exemplo, vemos que $\theta$ aumenta de $0$ até $\pi / 2$, $r$ (a distância a partir de $O$) aumenta de $1$ até $2$, assim esboçamos a parte correspondente da curva polar na Fig. \ref{figPolar16a}. Quando $\theta$ aumenta de $\pi / 2$ até $\pi$, a Fig. \ref{figPolar15} mostra que $r$ diminui de $2$ até $1$, e dessa forma esboçamos a próxima parte da curva na Fig. \ref{figPolar16b}. Quando $\theta$ aumenta de $\pi$ até $3 \pi / 2$, $r$ diminui de $1$ para $0$, como apresentado na Fig. \ref{figPolar16c}. Finalmente, quando $\theta$ aumenta de $3 \pi / 2$ até $2 \pi$, $r$ aumenta de $0$ para $1$, como mostrado na Fig. \ref{figPolar16d}. Se deixássemos $\theta$ aumentar além de $2 \pi$ ou diminuir além de $0$, simplesmente retraçaríamos nossa trajetória. Juntando as partes da curva a partir das Figuras \ref{figPolar16a} - \ref{figPolar16d}, esboçamos a curva completa na parte \ref{figPolar16d}. Ela é chamada de \textbf{cardióide} \index{Cardióide} porque tem o formato parecido com o de um coração.
+
+
+%Subfigure4
+\begin{figure}[!htb]
+  \centering
+  \subfigure[]{\label{figPolar16a}%
+  \VText{\input{figurasGE/figPolar16a}}{figPolar16a}}\quad
+  \subfigure[]{\label{figPolar16b}%
+  \VText{\input{figurasGE/figPolar16b}}{figPolar16b}}\quad
+  \subfigure[]{\label{figPolar16c}%
+  \VText{\input{figurasGE/figPolar16c}}{figPolar16c}}\quad
+  \subfigure[]{\label{figPolar16d}%
+  \VText{\input{figurasGE/figPolar16d}}{figPolar16d}}
+  \caption{Estágios do esboço da cardióide $r = 1 + \sin \theta$.}\label{figPolar16}
+\end{figure}
+\end{sol}
+
+\newpage
+
+\begin{ex}\exN{ex137}\label{ex137}
+Esboce a curva $r = \cos 2 \theta$.
+\end{ex}
+
+\begin{sol}
+
+\figGE{figPolar15N}{Coordenadas cartesianas.}
+
+
+
+Como no Exemplo \ref{exCardioide}, primeiro esboçamos $r = \cos 2 \theta$, $0 \mei \theta  \mei 2\pi$, em coordenadas cartesianas na Fig. \ref{figPolar15N}. Quando $\theta$ aumenta de $0$ até $\pi / 4$, a Fig.  \ref{figPolar15N} mostra que $r$ diminui de $1$ até $0$, e assim desenhamos a parte correspondente da curva polar na Fig. \ref{figPolar16N} (indicada por uma seta simples). Quando $\theta$ aumenta de $\pi / 4$ até $\pi / 2$, $r$ varia de $0$ até $-1$. Isso significa que a distância de $O$ aumenta de $0$ até $1$, mas em vez de ser no primeiro quadrante essa parte da curva polar (indicada com o número $(2)$) está no lado oposto ao pólo no terceiro quadrante. O restante da curva é desenhado de maneira semelhante, com números e setas indicando a ordem na qual as porções são traçadas. A curva resultante tem quatro laços e é denominada \textbf{rosa de quatro pétalas}.
+
+\figGE{figPolar16N}{Rosa de quatro pétalas.}
+
+
+\end{sol}
+
+
+
+\section{Simetria}
+\label{sec_Simetria}
+\index{Simetria(s)}
+
+Ao esboçar curvas polares, lembre-se de que é útil algumas vezes levar em conta a simetria. As três regras seguintes são explicadas pela Fig. \ref{figPolar17}.
+
+\begin{enumerate}[a)]
+  \item Se uma equação polar não mudar quando $\theta$ for trocado por $- \theta$, a curva será simétrica ao redor do eixo polar.
+  \item Se a equação não mudar quando $r$ for trocado por $-r$, ou quando $\theta$ for trocado por $\theta + \pi$, a curva será simétrica ao pólo. (Isso significa que a curva permanecerá inalterada se a girarmos $180º$ ao redor da origem.)
+  \item Se a equação não mudar quando $\theta$ for trocado por $\pi - \theta$, a curva será simétrica ao redor da reta vertical $\theta = \pi / 2$.
+\end{enumerate}
+
+
+\subfigGEc{figPolar17a}{}
+        {figPolar17b}{}
+        {figPolar17c}{}
+        {figPolar17}{Simetrias}
+
+
+\section{Algumas Equações Especiais e seus Gráficos}
+\label{sec_Algumas Equações Especiais e seus Gráficos}
+
+\subsubsection{Equações de retas}
+\index{Reta(s)!equação polar da} \index{Equação!polar!reta}
+
+$\theta  = \theta _1  \pm n\pi ,n \in \mathbb{Z}$ é uma reta que passa pelo pólo e faz um ângulo de $\theta _1  \pm n\pi$ radianos com o eixo polar.
+
+\figGE{figPolar18}{}
+
+
+
+$r\sin \theta  = a$ e $r = \cos \theta  = b,a,b \in \R$ são retas paralelas aos eixos polar e $\pi / 2$, respectivamente (Fig. \ref{figPolar19e20} e \ref{figPolar21e22}).
+
+
+\subfigGE{figPolar19}{$r\sin \theta  = a,a > 0$}
+        {figPolar20}{$r\sin \theta  = a,a < 0$}
+        {figPolar19e20}{}
+
+
+
+
+
+\subfigGE{figPolar21}{$r\cos \theta  = b,b > 0$}
+        {figPolar22}{$r\cos \theta  = b,b < 0$}
+        {figPolar21e22}{}
+
+
+
+
+\subsubsection{Circunferências}
+\index{Circunferência!equação polar da} \index{Equação!polar!circunferência}
+
+$r = c,c \in \R$ é uma circunferência centrada no pólo e raio $|c|$ (Fig. \ref{figPolar23}).
+
+
+\figGE{figPolar23}{Circunferência}
+
+
+
+$r = 2a\cos \theta$ é uma circunferência de centro no eixo polar tangente ao eixo $\theta  = \pi /2$.
+
+\begin{itemize}
+  \item se $a>0$, o gráfico está à direita do pólo. Fig. \ref{figPolar24}.
+  \item se $a<0$, o gráfico está à esquerda do pólo. Fig. \ref{figPolar25}.
+\end{itemize}
+
+
+\subfigGE{figPolar24}{$r = 2a\cos \theta ,a > 0$}
+        {figPolar25}{$r = 2a\cos \theta ,a < 0$}
+        {figPolar24e25}{}
+
+
+$r = 2b\sin \theta$ é uma circunferência de centro no eixo $\pi / 2$ e que tangencia o eixo polar.
+
+\begin{itemize}
+  \item se $b>0$, o gráfico está acima do pólo. Fig. \ref{figPolar26}.
+  \item se $b<0$, o gráfico está abaixo do pólo. Fig. \ref{figPolar27}.
+\end{itemize}
+
+
+\subfigGE{figPolar26}{$r = 2b\sin \theta ,b > 0$}
+        {figPolar27}{$r = 2b\sin \theta ,b < 0$}
+        {figPolar26e27}{}
+
+\newpage
+
+\subsubsection{Limaçons}
+\index{Limaçon}
+
+$r = a \pm b\cos \theta$ ou $r = a \pm b\sin \theta$ são \textbf{limaçons}.
+
+\begin{itemize}
+  \item se $b>a$, então o gráfico tem um laço. Figs. \ref{figPolar28e29} e \ref{figPolar30e31}.
+\end{itemize}
+
+
+\subfigGE{figPolar28}{$r = a + b\cos \theta ,b > a$}
+        {figPolar29}{$r = a - b\cos \theta ,b > a$}
+        {figPolar28e29}{Limaçons}
+
+
+
+\subfigGE{figPolar30}{$r = a + b\sin \theta ,b > a$}
+        {figPolar31}{$r = a - b\sin \theta ,b > a$}
+        {figPolar30e31}{Limaçons}
+
+\newpage
+
+\begin{itemize}
+  \item se $b=a$, então o gráfico tem o formato de um coração, por isso é chamado de \textbf{cardióide}. \index{Cardióide} Figs. \ref{figPolar32e33} e \ref{figPolar34e35}.
+\end{itemize}
+
+
+\subfigGE{figPolar32}{$r = a(1 + \cos \theta )$}
+        {figPolar33}{$r = a(1 - \cos \theta )$}
+        {figPolar32e33}{Cardióides}
+
+
+
+\subfigGE{figPolar34}{$r = a(1 + \sin \theta )$}
+        {figPolar35}{$r = a(1 - \sin \theta )$}
+        {figPolar34e35}{Cardióides}
+
+
+\begin{itemize}
+  \item se $b<a$, então o gráfico não tem um laço. Figs. \ref{figPolar36e37} e \ref{figPolar38e39}.
+\end{itemize}
+
+
+\subfigGE{figPolar36}{$r = a + b\cos \theta ,b < a$}
+        {figPolar37}{$r = a - b\cos \theta ,b < a$}
+        {figPolar36e37}{}
+
+
+
+\subfigGE{figPolar38}{$r = a + b\sin \theta ,b < a$}
+        {figPolar39}{$r = a - b\sin \theta ,b < a$}
+        {figPolar38e39}{}
+
+\newpage
+
+\subsubsection{Rosáceas}
+\index{Rosácea}
+
+$r = a\cos n\theta$ ou $r = a\sin n\theta$ são \textbf{Rosáceas}.
+
+\begin{itemize}
+  \item se $n$ é \textbf{par} temos uma rosácea de $2n$ pétalas. Fig. \ref{figPolar40e41}.
+\end{itemize}
+
+
+\subfigGE{figPolar40}{$r = a\cos n\theta$}
+        {figPolar41}{$r = a\sin n\theta$}
+        {figPolar40e41}{Rosáceas}
+
+
+\begin{itemize}
+  \item se $n$ é \textbf{ímpar} temos uma rosácea de $n$ pétalas. Fig. \ref{figPolar42e43}.
+\end{itemize}
+
+
+\subfigGE{figPolar42}{$r = a\cos n\theta$}
+        {figPolar43}{$r = a\sin n\theta$}
+        {figPolar42e43}{Rosáceas}
+
+
+
+\subsubsection{Lemniscatas}
+\index{Lemniscata}
+
+$r^2  =  \pm a^2 \cos 2\theta$ ou $r^2  =  \pm a^2 \sin 2\theta$ são \textbf{Lemniscatas}. Figs. \ref{figPolarLemniscataefigPolar45} e \ref{figPolar46e47}.
+
+
+\subfigGE{figPolarLemniscata}{$r^2  = a^2 \cos 2\theta$}
+        {figPolar45}{$r^2  = - a^2 \cos 2\theta$}
+        {figPolarLemniscataefigPolar45}{Lemniscatas}
+
+
+
+\subfigGE{figPolar46}{$r^2  = a^2 \sin 2\theta$}
+        {figPolar47}{$r^2  = - a^2 \sin 2\theta$}
+        {figPolar46e47}{Lemniscatas}
+
+
+\newpage
+
+\subsubsection{Espirais}
+
+$r = a \theta$ é chamada \textbf{espiral de Arquimedes}. \index{Espiral de Arquimedes} Fig. \ref{figPolarArquimedes}.
+
+\figGE{figPolarArquimedes}{Espiral de Arquimedes.}
+
+
+
+Veremos, agora, dois exemplos de simetrias.
+
+
+\begin{ex}\exN{ex138}\label{ex138}
+Se $r = 0 \Rightarrow \cos 2\theta  = 0 \Rightarrow \theta  = \frac{\pi }
+{4},\frac{{3\pi }}
+{4}$
+
+Simetria em relação ao eixo polar, pois $\cos (2\theta ) = \cos ( - 2\theta )$. Fig. \ref{figPolarRosacea4}.
+
+%\figGE{figPolarRosacea4}{}
+
+
+\end{ex}
+
+
+\begin{ex}\exN{ex139}\label{ex139}
+Se $r = 0 \Rightarrow \sin 2\theta  = 0 \Rightarrow \theta  = 0,\frac{\pi }
+{2},\pi$
+
+Simetria em relação à reta vertical, pois $\sin 2(\pi  - \theta ) = \sin 2\theta$. Fig. \ref{figPolar50}.
+
+%\figGE{figPolar50}{Rosácea}
+
+
+\end{ex}
+
+\mpageGE{figPolarRosacea4}{Rosácea, $r = \cos 2 \theta$.}
+        {figPolar50}{Rosácea, $r = \sin 2 \theta$.} 

@@ -1,0 +1,20 @@
+%\documentclass[10pt]{article}
+%\usepackage{pstricks,pstricks-add,pst-math,pst-xkey,amsmath,pst-eps}
+%\pagestyle{empty}
+%\begin{document}
+%\begin{TeXtoEPS}
+\psset{xunit=0.75cm,yunit=0.75cm,algebraic,dotstyle=*,dotsize=3pt 0,linewidth=0.8pt,arrowsize=3pt 2,arrowinset=0.25}
+\begin{pspicture*}(-4,-2)(4,3)
+\psaxes[xAxis=true,yAxis=true,Dx=1,Dy=1,ticksize=-2pt 2pt]{->}(0,0)(-3.9,-1.9)(4,3)[$x$,-135][$y$,-45]
+\psline[linestyle=dashed](3.46,2)(0,0)
+\psplot{-4.1}{0}{(-0-1.91*x)/-3.3}
+\psline[linestyle=dashed](0,2)(3.46,2)
+\psline[linestyle=dashed](3.46,0)(3.46,2)
+\psarc{->}(0,0){1}{0}{210.03}
+\psdots[linecolor=blue](3.46,2)
+\uput[90](3.46,2){\blue{$P$}}
+\psdots(0,0)
+\uput{1.1}[135](0,0){$\dfrac{7\pi}{6}$}
+\end{pspicture*}
+%\end{TeXtoEPS}
+%\end{document} 

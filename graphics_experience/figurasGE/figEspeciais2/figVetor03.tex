@@ -1,0 +1,32 @@
+%\documentclass[10pt]{article}
+%\usepackage{pstricks-add,pst-eucl,pst-coil,pst-math,pst-xkey,pst-eps}
+%\usepackage{pstricks,pst-plot,pst-func,pst-solides3d,pst-eucl}
+%\usepackage{pst-3dplot}
+%\pagestyle{empty}
+%\begin{document}
+%\begin{TeXtoEPS}
+%Distância em R^3.
+\psset{unit=0.75cm}
+
+\begin{pspicture}(-1.5,-2)(4.2,3.2)
+\psset{Alpha=75,Beta=20}
+%Eixo 3D
+\pstThreeDCoor[linecolor=black,xMin=0,xMax=4,yMin=0,yMax=4,zMin=0,zMax=3]
+
+\psset{dotstyle=*,dotsize=3pt,drawCoor=true}
+%Ponto 3D
+\pstThreeDDot(1,1,1)
+\pstThreeDDot(2,2,2)
+
+%Texto 3D
+%\pstThreeDPut(1,1,1.5){$A$}
+%\pstThreeDPut(2,2,2.5){$B$}
+\pstThreeDPut(0.5,0.5,1){$\overrightarrow{v}$}
+
+%vetor
+\pstThreeDLine[linewidth=0.7pt]{->}(1,1,1)(2,2,2)
+\pstThreeDLine[linewidth=1.5pt]{->}(0,0,0)(1,1,1)
+
+\end{pspicture}
+%\end{TeXtoEPS}
+%\end{document} 

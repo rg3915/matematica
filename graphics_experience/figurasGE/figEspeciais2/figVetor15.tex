@@ -1,0 +1,50 @@
+%\documentclass[10pt]{article}
+%\usepackage[utf8]{inputenc}
+%\usepackage{pst-eps}
+%\usepackage{pgf,tikz}
+%\usetikzlibrary{calc,arrows,decorations.pathreplacing}
+%\pagestyle{empty}
+%\begin{document}
+%\begin{TeXtoEPS}
+\begin{tikzpicture}[line cap=round,line join=round,>=triangle 45,x=1.0cm,y=1.0cm]
+\draw (0.5,4.5)-- (0.5,1.5);
+\draw (3.5,4.5)-- (3.5,1.5);
+\path (1,4) node {$\vec{i}$};
+\path (2,4) node {$\vec{j}$};
+\path (3,4) node {$\vec{k}$};
+\path (4,4) node {$\vec{i}$};
+\path (5,4) node {$\vec{j}$};
+\path (1,3) node {$x_1$};
+\coordinate (A) at (2,3);
+\path (A) node {$y_1$};
+\coordinate (B) at (3,3);
+\path (B) node {$z_1$};
+\coordinate (C) at (4,3);
+\path (C) node {$x_1$};
+\coordinate (D) at (5,3);
+\path (D) node {$y_1$};
+\path (1,2) node {$x_2$};
+\coordinate (E) at (2,2);
+\path (E) node {$y_2$};
+\coordinate (F) at (3,2);
+\path (F) node {$z_2$};
+\coordinate (G) at (4,2);
+\path (G) node {$x_2$};
+\coordinate (H) at (5,2);
+\path (H) node {$y_2$};
+\path (0,3) node {$\vec{w}=$};
+\draw[dashed] (A)++(.2,-.2) -- (2.8,2.2);
+\draw[dashed] (B)++(.2,-.2) -- (3.8,2.2);
+\draw[dashed] (C)++(.2,-.2) -- (4.8,2.2);
+\draw[dashed] (B)++(-.2,-.2) -- (2.2,2.2);
+\draw[dashed] (C)++(-.2,-.2) -- (3.2,2.2);
+\draw[dashed] (D)++(-.2,-.2) -- (4.2,2.2);
+%\draw[snake=brace,raise snake=5pt] (F) -- node[below=5pt] {$a$} (E);
+%\draw[snake=brace,raise snake=5pt] (H) -- node[below=5pt] {$c$} (G);
+%\draw[snake=brace,raise snake=15pt] (G) -- node[below=15pt] {$b$} (F);
+\draw[decorate,decoration=brace] (3,1.75) -- node[below] {$a$} (2,1.75);
+\draw[decorate,decoration=brace] (5,1.75) -- node[below] {$c$} (4,1.75);
+\draw[decorate,decoration=brace] (4,1.5) -- node[below] {$b$} (3,1.5);
+\end{tikzpicture}
+%\end{TeXtoEPS}
+%\end{document} 

@@ -1,0 +1,24 @@
+%\documentclass[10pt]{article}
+%\usepackage[utf8]{inputenc}
+%\usepackage{pgf,tikz}
+%\usetikzlibrary{arrows}
+%\usepackage[active,tightpage]{preview}
+%\PreviewEnvironment{tikzpicture}
+%\setlength\PreviewBorder{5pt}%
+%\begin{document}
+\tikzset{%
+  >=stealth',inner sep=0pt,outer sep=2pt,
+  marca/.style={outer sep=0pt,minimum size=3pt,fill=blue,circle}
+}
+\begin{tikzpicture}
+%%Eixo
+\draw (2,0) node[below] {\footnotesize $Re$};
+\draw (0,2) node[right] {\footnotesize $Im$};
+\draw[->] (-2,0) -- (2,0);
+\draw[->] (0,-.5) -- (0,2);
+\draw[|-|,thick] (0,0)
+    node[below right] {\footnotesize $0$} --
+    node[left] {$C$} (0,1)
+    node[right=5pt] {\footnotesize $i$};
+\end{tikzpicture}
+%\end{document} 

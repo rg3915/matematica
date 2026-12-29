@@ -1,0 +1,38 @@
+%\documentclass[10pt]{article}
+%\usepackage[utf8]{inputenc}
+%\usepackage{pstricks,pstricks-add,pst-math,pst-xkey,pst-eps}
+%\pagestyle{empty}
+%\begin{document}
+%\begin{TeXtoEPS}
+\psset{xunit=1.0cm,yunit=1.0cm,algebraic,dotstyle=*,dotsize=3pt 0,linewidth=0.8pt,arrowsize=3pt 2,arrowinset=0.25}
+\begin{pspicture*}(-1,-1)(8,3)
+\psaxes[ticks=none]{->}(0,0)(-1,-1)(6.5,3)[$x$,-135][$y$,-45]
+\psplot[plotpoints=200]{1.0}{6.0}{0.06*x^2+0.5}
+\psline[linestyle=dashed](1.36,0)(1.36,0.61)
+\psline[linestyle=dashed](5.48,0)(5.48,2.3)
+\psline[linestyle=dashed](5.48,2.3)(0,2.3)
+\psline[linestyle=dashed](0,0.61)(5.48,0.61)
+\psplot{1.36}{6.5}{(--0.22--1.69*x)/4.12}
+\psplot{1.36}{6.5}{(--1.6--0.67*x)/4.12}
+\psdots[linecolor=blue](1.36,0.61)
+\uput[90](1.36,0.61){\blue{$P_0$}}
+\psdots[linecolor=blue](5.48,2.3)
+\uput[90](5.48,2.3){\blue{$P$}}
+%\psdots(1.36,0)
+\uput[-90](1.36,0){$x_0$}
+%\psdots(0,0.61)
+\uput[180](0,0.61){$f(x_0)$}
+%\psdots(5.48,0)
+\uput[-90](5.48,0){$x$}
+%\psdots(0,2.3)
+\uput[180](0,2.3){$f(x)$}
+%\psdots(3.42,0.61)
+\uput[-90](3.42,0.61){$x - x_0$}
+\psbrace*[ref=l,nodesepB=-10pt,%
+    braceWidth=0.5pt,braceWidthInner=3pt,braceWidthOuter=3pt]
+    (5.48,0.61)(5.48,2.3){$f(x) - f(x_0)$}
+\uput[0](6,2.5){secante}
+\uput[0](6,1.2){tangente}
+\end{pspicture*}
+%\end{TeXtoEPS}
+%\end{document} 

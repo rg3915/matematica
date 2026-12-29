@@ -1,0 +1,105 @@
+%Limpa páginas em branco.
+
+\makeatletter
+\def\cleardoublepage{\clearpage\if@twoside \ifodd\c@page\else
+\hbox{}
+\vspace*{\fill}
+\vspace{\fill}
+\thispagestyle{empty}
+\newpage
+\if@twocolumn\hbox{}\newpage\fi\fi\fi}
+\makeatother
+
+
+%Definição de \underbracket, braço inferior em expressões matemáticas.
+\makeatletter
+\def\underbracket {%
+\@ifnextchar [{\@underbracket }{\@underbracket [\@bracketheight ]}%
+}
+\def\@underbracket [#1]{ %
+\@ifnextchar [{\@under@bracket [#1]}{\@under@bracket [#1][0.4 em ]}%
+}
+\def\@under@bracket [#1][#2]#3{ %\message { Underbracket : #1 ,#2 ,#3}
+\mathop {\vtop {\m@th \ialign {##\crcr $\hfil \displaystyle {#3}\hfil $
+%
+\crcr \noalign {\kern 3\p@ \nointerlineskip }\upbracketfill {#1}{#2}
+\crcr \noalign {\kern 3\p@ }}}}\limits }
+\def\upbracketfill #1#2{$\m@th \setbox \z@ \hbox {$\braceld $}
+\edef \@bracketheight {\the\ht\z@ }\bracketend {#1}{#2}
+\leaders \vrule \@height #1 \@depth \z@ \hfill
+\leaders \vrule \@height #1 \@depth \z@ \hfill
+\bracketend {#1}{#2}$}
+\def\bracketend #1#2{\vrule height #2 width #1\relax}
+\makeatother
+
+
+%Definição de novos comandos.
+\newcommand{\mysin}{\hspace{2pt}\textrm{sen}}
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\mei}{\leqslant} %menor ou igual
+\newcommand{\mai}{\geqslant} %maior ou igual
+
+%Define uma sequencia de termos de 1 a n.
+%Usar, por exemplo, \seq[n]{a}, onde {n} é opcional, ou seja, pode deixar em branco ou %escrever n+1.
+\newcommand{\seq}[2][n]{#2_1,#2_2,\ldots,\,#2_{#1}}
+
+%Define uma sequencia de elementos matriciais, termos de _11 a _1n.
+%Exemplo, \seqM[n]{a}{1}
+\newcommand{\seqM}[3][n]{#2_{#3 1},#2_{#3 2},\ldots,\,#2_{#3#1}}
+
+%Define uma combinação linear de 1 a n.
+%Exemplo, \comb[n]{\alpha}{v}
+\newcommand{\comb}[3][n]{#2_1#3_1 + #2_2#3_2 + \ldots + #2_{#1}#3_{#1}}
+
+%Define uma combinação linear escalares matriciais.
+%Exemplo, \combM[n]{\alpha}{1}{v}
+\newcommand{\combM}[4][n]{#2_{#3 1}#4_1 + #2_{#3 2}#4_2 + \ldots + #2_{#3#1}#4_{#1}}
+
+%Definição de função.
+\newcommand{\myfunc}[5]{%
+\begin{alignat*}{3}
+  #1 \hspace{2pt} : \hspace{2pt} & #2 & \hspace{2pt} \to \hspace{2pt}  & #3  \hfill \\
+  & #4 & \hspace{2pt} \mapsto \hspace{2pt} & #5 \hfill \\
+\end{alignat*}
+}
+
+%Função de duas sentenças.
+\newcommand{\myfuncxy}[3]{%
+\begin{equation*}
+#1(x,y)=\left\{ \begin{array}{cl}\displaystyle
+#2 & \textrm{se }\left( {x,y} \right) \ne \left( {0,0} \right)\\
+#3 & \textrm{se }\left( {x,y} \right) = \left( {0,0} \right)\end{array}\right.
+\end{equation*}
+}
+
+%Regra da Cadeia para função de uma variável e duas parcelas.
+\newcommand{\mycadeiaA}[4]{%
+\frac{{d#1}}
+{{d#2}} = \frac{{\partial #1}}
+{{\partial #3}}\frac{{d#3}}
+{{d#2}} + \frac{{\partial #1}}
+{{\partial #4}}\frac{{d#4}}
+{{d#2}}
+}
+
+%Regra da Cadeia para função de duas variáveis e duas parcelas.
+\newcommand{\mycadeiaB}[4]{%
+\frac{{\partial #1}}
+{{\partial #2}} = \frac{{\partial #1}}
+{{\partial #3}}\frac{{\partial #3}}
+{{\partial #2}} + \frac{{\partial #1}}
+{{\partial #4}}\frac{{\partial #4}}
+{{\partial #2}}
+}
+
+%Regra da Cadeia para função de duas variáveis e três parcelas.
+\newcommand{\mycadeiaC}[5]{%
+\frac{{\partial #1}}
+{{\partial #2}} = \frac{{\partial #1}}
+{{\partial #3}}\frac{{\partial #3}}
+{{\partial #2}} + \frac{{\partial #1}}
+{{\partial #4}}\frac{{\partial #4}}
+{{\partial #2}} + \frac{{\partial #1}}
+{{\partial #5}}\frac{{\partial #5}}
+{{\partial #2}}
+} 

@@ -1,0 +1,16 @@
+%\documentclass[10pt]{article}
+%\usepackage{pstricks,pstricks-add,pst-math,pst-xkey,pst-eps}
+%\usepackage[latin1]{inputenc}
+%\pagestyle{empty}
+%\begin{document}
+%\begin{TeXtoEPS}
+\psset{xunit=0.35cm,yunit=0.35cm,algebraic,dotstyle=*,dotsize=3pt 0,linewidth=0.8pt,arrowsize=3pt 2,arrowinset=0.25}
+\psset{trigLabels,labelFontSize=\small}
+\begin{pspicture*}(-4.92,-3.2)(12.92,2.3)
+\psaxes[dx=\psPi,labels=x,trigLabelBase=1,ticks=none,ticksize=-2pt 2pt]{->}(0,0)(-4.92,-2.7)(12.92,2.3)[$x$,-135][$y$,-45]
+\psplot[plotpoints=200]{-4.92}{12}{sin(x)}
+\psline{<->|}(0,-1.7)(6.28,-1.7)
+\uput[-90](3.14,-1.7){$1$ período}
+\end{pspicture*}
+%\end{TeXtoEPS}
+%\end{document} 

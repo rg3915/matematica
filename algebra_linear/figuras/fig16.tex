@@ -1,0 +1,30 @@
+\psset{unit=1cm}
+
+\begin{pspicture}(-2,-1)(10,3)
+%Eixo Ox e Oy
+\psaxes[labels=none,ticks=none]{->}(0,0)(-0.5,-0.5)(3,3)[$x$,-90][$y$,0]
+
+%Vetores e linhas
+\psline[linewidth=1.5pt]{->}(0,0)(1,1)
+\psline[linestyle=dashed](1,0)(1,1)(0,1)
+
+%Rótulos
+\uput[90](1,1){$u$}
+
+%Outro desenho na mesma figura.
+%Eixo Ox e Oy
+\psaxes[labels=none,ticks=none]{->}(6,0)(5.5,-0.5)(9,3)[$x$,-90][$y$,0]
+\uput[0](6,3){$y$}
+
+%Vetores e linhas
+\psline[linewidth=1.5pt]{->}(6,0)(8,1)
+\pspolygon[linestyle=dashed](6,0)(7,0)(8,1)(7,1)
+
+%Rótulos
+\uput[90](8,1){$T(u)$}
+
+%Curva
+\psbezier{->}(3,2)(3.5,2.2)(4.5,2.2)(5,2)
+\uput[90](4,2.2){$T$}
+
+\end{pspicture} 

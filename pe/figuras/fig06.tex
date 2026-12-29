@@ -1,0 +1,24 @@
+%\documentclass{article}
+%\usepackage{tikz}
+%\usepackage{verbatim}
+%\usepackage[active,tightpage]{preview}
+%\PreviewEnvironment{tikzpicture}
+%\usetikzlibrary{patterns}
+%\setlength\PreviewBorder{5pt}%
+%\begin{document}
+
+% Definition of circles
+\def\firstcircle{(0,0) circle (1.5cm)}
+\def\secondcircle{(0:2cm) circle (1.5cm)}
+
+\tikzset{filled/.style={pattern=north east lines,thick},
+        outline/.style={thick}}
+
+\setlength{\parskip}{5mm}
+% Set A and B
+\begin{tikzpicture}[scale=.5]
+    \draw[thick] (0:1cm) ellipse (3.5 and 2.5) node[above=1cm,right=1.25cm] {$S$};
+    \draw[outline] \firstcircle node[above=.7cm] {$A$};
+    \draw[outline] \secondcircle node[above=.7cm] {$B$};
+\end{tikzpicture}
+%\end{document} 

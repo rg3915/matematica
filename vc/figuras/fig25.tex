@@ -1,0 +1,24 @@
+%\documentclass[10pt]{article}
+%\usepackage[utf8]{inputenc}
+%\usepackage{pgf,tikz}
+%\usetikzlibrary{arrows}
+%\usepackage[active,tightpage]{preview}
+%\PreviewEnvironment{tikzpicture}
+%\setlength\PreviewBorder{5pt}%
+%\begin{document}
+\tikzset{%
+  >=stealth',inner sep=0pt,outer sep=2pt,
+  marca/.style={outer sep=0pt,minimum size=3pt,fill=blue,circle}
+}
+\begin{tikzpicture}
+%%Coordenadas
+\coordinate[marca] (A);
+\coordinate[marca] (B) at (2,1);
+\coordinate[marca] (C) at (4,0);
+\coordinate[marca] (D) at (6,1);
+%%Curvas
+\draw (A) to[out=90,in=270] node[below right] {$C_1$} (B);
+\draw (B) to[out=270,in=90] node[below left] {$C_2$} (C);
+\draw (C) to[out=90,in=270] node[below right] {$C_3$} (D);
+\end{tikzpicture}
+%\end{document} 

@@ -1,0 +1,17 @@
+\psset{unit=1cm}
+
+\begin{pspicture}(-3,-1)(4,4)
+\psset{Alpha=60,Beta=20}
+\pstThreeDCoor[linecolor=black,%
+    nameX=$$,nameY=$W_1$,nameZ=$W_2$,%
+    xMin=0,xMax=4,yMin=0,yMax=4,zMin=0,zMax=3]
+\pstThreeDPut(0,2,-0.5){$u$}
+\pstThreeDPut(0,-0.5,1){$v$}
+\pstThreeDPut(0,2,1.5){$u+v$}
+%vetor
+\pstThreeDLine[linewidth=2pt]{->}(0,0,0)(0,2,0)
+\pstThreeDLine[linewidth=2pt]{->}(0,0,0)(0,0,1)
+\pstThreeDLine[linewidth=2pt]{->}(0,0,0)(0,2,1)
+\pstThreeDLine[linestyle=dashed](0,2,0)(0,2,1)
+\pstThreeDLine[linestyle=dashed](0,0,1)(0,2,1)
+\end{pspicture}

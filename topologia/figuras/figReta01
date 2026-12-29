@@ -1,0 +1,16 @@
+\begin{tikzpicture}
+	\draw (-3,0) -- (3,0);
+
+	\fill (-2,0) circle (2pt) node[below] {$a$};
+%	\node at (-2-.7,0) {$($};
+%	\node[above=2mm]  at (-2-.7,0) {$a - \varepsilon$};
+	\node at (-1+.7,0) {$)$};
+	\node[below=2mm]  at (-1+.7,0) {$A$};
+
+	\fill (2,0) circle (2pt) node[below] {$b$};
+	\node at (1-.7,0) {$($};
+	\node[above=2mm]  at (1-.7,0) {$B$};
+%	\node at (2+.7,0) {$)$};
+%	\node[above=2mm]  at (2+.7,0) {$b + \delta$};
+
+\end{tikzpicture}

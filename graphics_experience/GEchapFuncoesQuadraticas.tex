@@ -1,0 +1,197 @@
+\chapter{Funções Quadráticas}
+\label{chap_Funções Quadráticas}
+\index{Função(ões)!quadrática}
+
+
+\section{Concavidade}
+\label{sec_Concavidade}
+\index{Concavidade}
+
+\cite{iezzi}A parábola representativa da função quadrática $y=ax^2+bx+c$ pode ter a concavidade voltada para ``cima'' ou voltada para ``baixo''.
+
+
+\begin{itemize}
+  \item Se $a>0$, a concavidade da parábola está voltada \textbf{para cima}.
+
+  \item Se $a<0$, a concavidade da parábola está voltada \textbf{para baixo}.
+\end{itemize}
+
+
+
+\mpageGE{figConcav01}{$a>0$ - Concavidade para cima.}
+        {figConcav02}{$a<0$ - Concavidade para baixo.}
+
+Podemos explicar porque a concavidade é para cima ou para baixo de duas maneiras: na Seção \ref{sec_Forma Canônica}, pela forma canônica, onde o coeficiente $a$ se comporta como um fator multiplicativo da função; podendo assim, fazer uma \textit{reflexão} do gráfico (Cap. \ref{chap_Transformações de Funções}). E na Seção \ref{sec_Máximo e Mínimo} pelos valores máximos ou mínimos da função.
+
+\section{Forma Canônica}
+\label{sec_Forma Canônica}
+\index{Forma canônica}
+
+\cite{GAAL}Para iniciarmos um estudo analítico mais detalhado da função quadrática, vamos primeiramente transformá-la em outra forma mais conveniente, chamada \textit{forma canônica}.
+
+\[
+\begin{gathered}
+  f(x) = ax^2  + bx + c = a\left( {x^2  + \frac{b}
+{a}x + \frac{c}
+{a}} \right) = a\left[ {x^2  + \frac{b}
+{a}x + \frac{{b^2 }}
+{{4a^2 }} - \frac{{b^2 }}
+{{4a^2 }} + \frac{c}
+{a}} \right] =  \hfill \\
+   = a\left[ {\left( {x^2  + \frac{b}
+{a}x + \frac{{b^2 }}
+{{4a^2 }}} \right) - \left( {\frac{{b^2 }}
+{{4a^2 }} - \frac{c}
+{a}} \right)} \right] = a\left[ {\left( {x + \frac{b}
+{{2a}}} \right)^2  - \left( {\frac{{b^2  - 4ac}}
+{{4a^2 }}} \right)} \right] \hfill \\
+\end{gathered}
+\]
+
+Representando $b^2 - 4ac$ por $\Delta$, também chamado discriminante do trinômio do segundo grau, temos a forma canônica.
+
+\[
+\boxed{%
+f(x) = a\left[ {\left( {x + \frac{b}
+{{2a}}} \right)^2  - \frac{\Delta }
+{{4a^2 }}} \right]
+}
+\]
+
+Note que se $f(x) = \alpha \left[ {(x + \beta)^2 + \gamma} \right]$ podemos fazer ampliações e translações (Cap. \ref{chap_Transformações de Funções}) com o gráfico de $f(x)$.
+
+
+
+\section{Zeros}
+\label{sec_Zeros}
+\index{Função(ões)!zero(s) da|see{Função(ões)!raiz(es) da}}
+\index{Função(ões)!raiz(es) da}
+
+Os \textbf{zeros} ou \textbf{raizes} da função quadrática $f(x)=ax^2+bx+c$ são os valores de $x$ reais tais que $f(x)=0$ e, portanto, as soluções da equação do segundo grau
+
+\[
+ax^2+bx+c=0
+\]
+
+Utilizando a forma canônica, temos:
+
+\[
+\begin{gathered}
+  ax^2  + bx + c = 0 \Leftrightarrow a\left[ {\left( {x + \frac{b}
+{{2a}}} \right)^2  - \frac{\Delta }
+{{4a^2 }}} \right] = 0 \Leftrightarrow  \hfill \\
+   \Leftrightarrow \left( {x + \frac{b}
+{{2a}}} \right)^2  - \frac{\Delta }
+{{4a^2 }} = 0 \Leftrightarrow \left( {x + \frac{b}
+{{2a}}} \right)^2  = \frac{\Delta }
+{{4a^2 }} \Leftrightarrow  \hfill \\
+   \Leftrightarrow x + \frac{b}
+{{2a}} =  \pm \frac{{\sqrt \Delta  }}
+{{2a}} \hfill \\
+   \Leftrightarrow \boxed{%
+   x = \frac{{ - b \pm \sqrt \Delta  }}{{2a}}} \hfill \\
+\end{gathered}
+\]
+
+
+
+\section{Máximo e Mínimo}
+\label{sec_Máximo e Mínimo}
+
+\begin{defn}\label{defn27}\cite{iezzi}
+Dizemos que o número $y_M  \in \operatorname{Im} (f)$ é o \textbf{valor máximo} \index{Valor!máximo} \index{Máximo da função}  \index{Função(ões)!máximo da} da função $y=f(x)$ se, e somente se, $y_M  \mai y$ para qualquer $y \in I_M (f)$. O número $x_M \in D(f)$ tal que $y_M=f(x_M)$ é chamado \textit{ponto de máximo} da função.
+
+Dizemos que o número $y_m  \in \operatorname{Im} (f)$ é o \textbf{valor mínimo} \index{Valor!mínimo} \index{Mínimo da função} \index{Função(ões)!mínimo da} da função $y=f(x)$ se, e somente se, $y_m \mei y$ para qualquer $y \in I_m (f)$. O número $x_m \in D(f)$ tal que $y_m=f(x_m)$ é chamado \textit{ponto de mínimo} da função.
+\end{defn}
+
+%FIGURA pg 146 iezzi
+
+
+\subfigGE{figGrafMax}{Ponto de mínimo.}
+        {figGrafMin}{Ponto de máximo.}
+        {figGrafMaxeMin}{}
+
+
+
+\begin{defn}[Vértice]\label{defn28}
+O ponto $V\left( { - \dfrac{b}{{2a}}, - \dfrac{\Delta }{{4a}}} \right)$ é chamado \textbf{vértice da parábola} \index{Vértice da parábola} \index{Parábola!vértice da} representativa da função quadrática.
+\end{defn}
+
+\textbf{Nota}: Seja $V(x_v,y_v)$ o vértice da parábola. Uma outra maneira de encontrar o ponto $V$ é calculando, para $x_v$, o ponto médio das raizes da equação e depois substituindo $x_v$ em $y=f(x)$, obtendo assim, $y_v=f(x_v)$. Porém, isto só é válido quando $y=f(x)$ possui duas raizes reais distintas.
+
+\newpage
+
+\begin{ex}\exN{ex84}\label{ex84}
+Encontre o vértice da parábola de $f(x)=x^2-2x$.
+\end{ex}
+
+\begin{sol}
+As raizes de $f(x)=0$ são $0$ e $2$. Então,
+
+\[
+\begin{gathered}
+  x_v  = \frac{{0 + 2}}
+{2} = 1 \hfill \\
+  y_v  = f(1) = (1)^2  - 2.(1) =  - 1 \hfill \\
+\end{gathered}
+\]
+
+Portanto, $V(x_v ,y_v ) = (1, - 1)$.
+\end{sol}
+
+
+\begin{teo}\label{teo01}
+
+\
+
+\begin{enumerate}[i.]
+  \item Se $a<0$, a função quadrática $y=ax^2+bx+c$ admite o \textbf{valor máximo} $y_M=- \dfrac{\Delta}{4a}$ para $x_M=- \dfrac{b}{2a}$.
+
+  \item Se $a>0$, a função quadrática $y=ax^2+bx+c$ admite o \textbf{valor mínimo} $y_m=- \dfrac{\Delta}{4a}$ para $x_m=- \dfrac{b}{2a}$.
+\end{enumerate}
+\end{teo}
+
+\begin{dem}
+\begin{enumerate}[i.]
+  \item Consideremos a função quadrática na forma canônica:
+
+
+
+\eqGE{eq47}{y = a\left[ {\left( {x + \frac{b}{{2a}}} \right)^2  - \frac{\Delta }{{4a^2 }}} \right]}
+
+Sendo $a<0$, o valor de $y$ será tanto maior quanto menor for o valor da diferença ${\left( {x + \dfrac{b}{{2a}}} \right)^2  - \dfrac{\Delta }{{4a^2 }}}$.
+
+Nessa diferença, $- \dfrac{\Delta }{{4a^2 }}$ é constante (porque não depende de $x$) e ${\left( {x + \dfrac{b}{{2a}}} \right)}^2 \mai 0$ para todo $x$ real. Então a diferença assume o menor valor possível quando ${\left( {x + \dfrac{b}{{2a}}} \right)}^2 = 0$, ou seja, quando $x= - \dfrac{b}{2a}$.
+
+Para $x= - \dfrac{b}{2a}$, temos na expressão \ref{eq47}:
+
+\[
+\begin{gathered}
+  y = a\left[ {\left( { - \frac{b}
+{{2a}} + \frac{b}
+{{2a}}} \right)^2  - \frac{\Delta }
+{{4a^2 }}} \right] = a\left[ {0 - \frac{\Delta }
+{{4a^2 }}} \right] \hfill \\
+   \Rightarrow y =  - \frac{\Delta }
+{{4a}} \hfill \\
+\end{gathered}
+\]
+
+  \item Prova-se de modo análogo.
+\end{enumerate}
+\end{dem}
+
+
+
+\section{Exercícios Propostos}
+\label{sec_ExProp05}
+
+\begin{exerc}\label{exerc12}
+Considere a função $f$ dada por $f(x) = x^2 + 4x + 5$.
+
+\begin{enumerate}[a)]
+  \item Mostre que $f(x) = (x + 2)^2 +1$.
+  \item Esboce o gráfico de $f$.
+  \item Qual o menor valor de $f(x)$? Em que $x$ este menor valor é atingido?
+\end{enumerate}
+\end{exerc} 

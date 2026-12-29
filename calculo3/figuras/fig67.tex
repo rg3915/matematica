@@ -1,0 +1,52 @@
+%\documentclass[10pt]{article}
+%\usepackage[utf8]{inputenc}
+%\usepackage{pstricks,pstricks-add,pst-math,pst-xkey,pst-eps}
+%\pagestyle{empty}
+%\begin{document}
+%\begin{TeXtoEPS}
+\psset{xunit=0.5cm,yunit=0.5cm,algebraic,dotstyle=*,dotsize=3pt 0,linewidth=0.8pt,arrowsize=3pt 2,arrowinset=0.25}
+\begin{pspicture*}(-4,-4.8)(7.5,6)
+\psarc(2.76,-0.99){2.05}{132.33}{185.22}
+\psarc(-1.14,1.99){1.67}{266.88}{323.65}
+\psarc(7.76,-0.99){2.05}{132.33}{185.22}
+\pscustom[linestyle=none,linewidth=1pt,fillstyle=hlines,hatchangle=0,hatchcolor=blue]{%
+    \psarc(2.76,-0.99){2.05}{132.33}{185.22}
+    \psarc(-4.06,3.88){2.96}{297.6}{341.85}
+}
+\pscustom[linestyle=none,linewidth=1pt,fillstyle=hlines,hatchangle=90,hatchcolor=blue]{%
+    \psarc(-1.14,1.99){1.67}{266.88}{323.65}
+    \pscurve(1.4,2)(0.86,0.6)(-1.32,-1.36)
+}
+\psline(-1.32,-1.36)(3.68,-1.36)
+\psline(3.68,-1.36)(5,0)
+\psline(5,0)(5,2.04)
+\psarc(-1.14,5.87){1.67}{266.88}{323.65}
+\psline(-1.32,2.52)(-1.32,-1.36)
+\psline(1.56,3.88)(1.56,0)
+\psline(0,2.04)(5,2.04)
+\psline(-1.32,2.52)(0,3.88)
+\psline(0,3.88)(1.56,3.88)
+\psline{->}(0,0)(0,5)
+\psline{->}(0,0)(6.54,0)
+\psline{->}(0,0)(-3.36,-3.46)
+\psarc(-4.06,3.88){2.96}{297.6}{341.85}
+\rput[tl](1,2.94){$f$}
+\rput[tl](3.26,1.88){$g$}
+\psline{->}(1.6,-1.68)(0.91,-0.67)
+%\psdots(-3.36,-3.46)
+\uput[225](-3.36,-3.46){$x$}
+%\psdots(6.54,0)
+\uput[0](6.54,0){$y$}
+%\psdots(0,5)
+\uput[90](0,5){$z$}
+%\psdots(0,2.04)
+\uput[45](0,1.8){$\frac{9}{2}$}
+%\psdots(-1.32,-1.36)
+\uput[180](-1.32,-1.36){$3$}
+%\psdots(1.56,0)
+\uput[45](1.56,0){$3$}
+%\psdots(1.6,-1.68)
+\uput[-45](1.6,-1.68){$y=\sqrt{9-x^2}$}
+\end{pspicture*}
+%\end{TeXtoEPS}
+%\end{document} 

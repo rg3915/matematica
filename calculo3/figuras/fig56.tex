@@ -1,0 +1,34 @@
+%\documentclass[10pt]{article}
+%\usepackage[utf8]{inputenc}
+%\usepackage{pstricks,pstricks-add,pst-math,pst-xkey,pst-eps}
+%\pagestyle{empty}
+%\begin{document}
+%\begin{TeXtoEPS}
+%\begin{document}
+\newrgbcolor{zzttqq}{0.6 0.2 0}
+\psset{xunit=1.0cm,yunit=1.0cm}
+\begin{pspicture*}(-1,-1)(4.5,4.5)
+\psset{xunit=1.0cm,yunit=1.0cm,algebraic,dotstyle=*,dotsize=3pt 0,linewidth=0.8pt,arrowsize=3pt 2,arrowinset=0.25}
+\psaxes[labels=none,ticks=none]{->}(0,0)(-1,-1)(4,4)[$x$,-90][$y$,0] \psplot{-1.12}{4.22}{(--3-1*x)/1}
+\psline(0,1.4)(0,1.6)
+\psline[linestyle=dashed](0,1.5)(1.5,1.5)
+\psline[linestyle=dashed](1.5,1.5)(1.5,0)
+\uput[-90](3,0){$3$}
+\uput[180](0,3){$3$}
+\rput[tl](-0.9,-0.06){$y=0$}
+\rput[tl](0.08,-0.64){$x=0$}
+\rput[tl](0.54,1.06){$D$}
+\rput[tl](2,2){$y=3-x$}
+\psline(1.4,1.5)(1.6,1.5)
+\psline(1.4,0)(1.6,0)
+\psline(1.4,1.5)(1.4,0)
+\psline(1.6,1.5)(1.6,0)
+\psdots(1.5,1.5)
+\uput[-90](1.5,0){$dx$}
+\pscustom[fillcolor=zzttqq,fillstyle=solid,opacity=0.1]{
+    \psplot{3}{0}{(--3-1*x)/1}
+    \psplot{0}{3}{0}
+}
+\end{pspicture*}
+%\end{TeXtoEPS}
+%\end{document} 

@@ -1,0 +1,37 @@
+%\documentclass{article}
+%\usepackage[centertags]{amsmath}
+%\usepackage{pstricks,pst-node,pst-eucl,pst-eps}
+%\usepackage{pst-solides3d}
+%\pagestyle{empty}
+%%minifração
+%\newcommand{\minifracF}[2]{%
+%{\raise0.5ex\hbox{$\scriptstyle #1$}
+%\kern-0.1em/\kern-0.15em
+%\lower0.25ex\hbox{$\scriptstyle #2$}}
+%}
+%\begin{document}
+%\begin{TeXtoEPS}
+\psset{viewpoint=50 10 20,Decran=50}
+\psset{dotstyle=*,dotsize=4pt 0,arrowsize=3pt 2,arrowinset=0.25}
+\begin{pspicture*}(-6,-2.5)(4.5,4.5)
+\psPoint(2.5,-4.33,0){Q}
+\psPoint(2.5,-4.33,3){P}
+\psPoint(2.5,0,0){A}
+\psPoint(0,-4.33,0){B}
+\psdots(Q)(P)
+%\psline[linestyle=dashed,linewidth=1.5pt](O)(Q)
+\psline[linestyle=dashed,linewidth=1.5pt](Q)(P)
+\psline[linestyle=dotted](Q)(A)
+\psline[linestyle=dotted](Q)(B)
+%\pstMarkAngle[arrows=<-]{Q}{O}{A}{$-60^o$}
+%\uput[-45](O){$0$}
+\uput[-90](Q){$Q$}
+\uput[0](P){$P = (\minifracF{5}{2}, \frac{- 5\sqrt 3}{2},3)$}
+\pcline[linestyle=none](P)(Q) %linha de conexão.
+\lput{:U}{\rput[r]{N}(0,-.3){$3$}}
+\uput[0](A){$\minifracF{5}{2}$}
+\uput[60](B){$\frac{- 5\sqrt 3}{2}$}
+\axesIIID(0,-6,0)(5,4,4)
+\end{pspicture*}
+%\end{TeXtoEPS}
+%\end{document} 

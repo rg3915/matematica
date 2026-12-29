@@ -1,0 +1,20 @@
+latex algebra_linear_3ed_Final11
+bibtex algebra_linear_3ed_Final11
+latex algebra_linear_3ed_Final11
+makeindex -s indexstyle.ist algebra_linear_3ed_Final11
+latex algebra_linear_3ed_Final11
+dvips algebra_linear_3ed_Final11.dvi
+ps2pdf algebra_linear_3ed_Final11.ps
+rm *.aux
+rm *.bbl
+rm *.blg
+rm *.dvi
+rm *.idx
+rm *.ilg
+rm *.ind
+rm *.lof
+rm *.log
+rm *.out
+rm *.ps
+rm *.toc
+acroread algebra_linear_3ed_Final11.pdf

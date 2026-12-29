@@ -1,0 +1,32 @@
+%\documentclass[10pt]{article}
+%\usepackage{pstricks,pstricks-add,pst-math,pst-xkey,pst-eps}
+%\pagestyle{empty}
+%\begin{document}
+%\begin{TeXtoEPS}
+%Distância em R^2.
+\psset{unit=0.75cm}
+
+\begin{pspicture}(-2.5,-2.5)(4.5,4.5)
+\pnode(1,1){A}\pnode(2,3){B}
+%Eixo Ox e Oy
+\psaxes[labels=none,ticks=none]{->}(0,0)(-2,-2)(4,4)[$x$,-90][$y$,0]
+
+%Vetores
+\psline[linewidth=1.5pt]{->}(A)(B)
+
+%Pontos e projeções
+\psdot(A)
+\psline[linestyle=dashed](1,0)(A)(0,1)
+\psdot(B)
+\psline[linestyle=dashed](2,0)(B)(0,3)
+
+%Rótulos dos pontos
+\uput[0](A){$A$}
+\uput[0](B){$B$}
+\uput[-90](1,0){$x_A$}
+\uput[-90](2,0){$x_B$}
+\uput[180](0,1){$y_A$}
+\uput[180](0,3){$y_B$}
+\end{pspicture}
+%\end{TeXtoEPS}
+%\end{document} 

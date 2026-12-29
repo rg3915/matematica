@@ -1,0 +1,34 @@
+%\documentclass[10pt]{article}
+%\usepackage[utf8]{inputenc}
+%\usepackage{pstricks,pstricks-add,pst-math,pst-xkey,pst-eps}
+%\pagestyle{empty}
+%\begin{document}
+%\begin{TeXtoEPS}
+%Domnio dado por retas.
+\psset{unit=0.75cm}
+\psset{algebraic}
+\begin{pspicture*}(-3,-3)(4.5,4.5)
+%Eixo Ox e Oy
+\psaxes[labels=none,ticks=none]{->}(0,0)(-2,-2)(4,4)[$x$,-90][$y$,0]
+
+%Domnio
+%a ordem dos xMin e xMax influenciam no dominio.
+\pscustom[linestyle=none,linewidth=1pt,fillstyle=hlines,hatchcolor=blue]{
+    \psplot{-2}{3}{-x-1}
+    \psplot{3}{-2}{2}
+    }
+
+%Grficos
+\parametricplot[algebraic,linewidth=1pt,linestyle=dashed]{-3}{4}{1|t}
+\psplot[linewidth=1pt]{-2}{3}{-x-1}
+
+%Rtulos
+\uput[-90](-1,0){$-1$}
+\uput[-45](1,0){$1$}
+\uput[180](0,-1){$-1$}
+\rput(-0.5,-2.5){$y=-x-1$}
+\uput[45](1,2.5){$x=1$}
+\rput(2,1){\psframebox*{$D_f$}}
+\end{pspicture*}
+%\end{TeXtoEPS}
+%\end{document} 

@@ -1,0 +1,18 @@
+%\documentclass{article}
+%\usepackage[utf8]{inputenc}
+%\usepackage{pst-solides3d,pst-eps}
+%\pagestyle{empty}
+%\begin{document}
+%\begin{TeXtoEPS}
+%paraboloide hiperblico
+\psset{unit=0.5}
+\psset{viewpoint=80 30 30 rtp2xyz,Decran=50}
+\psset{ngrid=.25 .25,linewidth=0.5\pslinewidth}
+\begin{pspicture}(-4,-3.5)(5,5)
+\psSurface[hue=.3 0,
+    algebraic](-4,-4)(4,4){%
+    (y^2-x^2)/4 }
+\axesIIID(0,3,0)(10,8,8)
+\end{pspicture}
+%\end{TeXtoEPS}
+%\end{document} 

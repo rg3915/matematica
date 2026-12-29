@@ -1,0 +1,26 @@
+%\documentclass[10pt]{article}
+%\usepackage[utf8]{inputenc}
+%\usepackage{pstricks,pstricks-add,pst-math,pst-xkey,pst-eps}
+%\pagestyle{empty}
+%\begin{document}
+%\begin{TeXtoEPS}
+\psset{xunit=0.3cm,yunit=0.15cm,algebraic=true,dotstyle=*,dotsize=3pt 0,linewidth=0.8pt,arrowsize=3pt 2,arrowinset=0.25}
+\begin{pspicture*}(-10,-10)(10,17)
+\psaxes[ticks=none]{->}(0,0)(-10,-10)(10,17)[$x$,-135][$y$,-45]
+\psplot[plotpoints=200]{-10.0}{-7.0}{-(x)+6}
+\psplot[plotpoints=200]{-7.0}{-0.5}{-3*x-8}
+\psplot[plotpoints=200]{-0.5}{10.0}{x-6}
+\pnode(-7,13){A}\pnode(-0.5,-6.5){B}
+%projeção
+\psline[linestyle=dashed](A|0,0)(A)(0,0|A)
+\psline[linestyle=dashed](B|0,0)(B)(0,0|B)
+\uput[-90](A|0,0){$-7$}
+\uput[110](B|0,0){$-\frac{1}{2}$}
+\uput[0](0,0|A){$13$}
+\uput[0](0,0|B){$-\frac{13}{2}$}
+\uput[45](-8,14){$-x + 6$}
+\uput[45](-5,7){$-3x - 8$}
+\uput[135](8,2){$x - 6$}
+\end{pspicture*}
+%\end{TeXtoEPS}
+%\end{document} 

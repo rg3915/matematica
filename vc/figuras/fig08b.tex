@@ -1,0 +1,19 @@
+%\documentclass[10pt]{article}
+%\usepackage[utf8]{inputenc}
+%\usepackage{pstricks,pstricks-add,pst-math,pst-xkey,pst-eps}
+%\pagestyle{empty}
+%\begin{document}
+%\begin{TeXtoEPS}
+\psset{xunit=0.5cm,yunit=0.5cm,algebraic=true,dotstyle=*,dotsize=3pt 0,linewidth=0.8pt,arrowsize=3pt 2,arrowinset=0.25}
+\begin{pspicture*}(-4,-0.5)(4,4)
+\psaxes[ticks=none]{->}(0,0)(-4,-0.5)(4,4)
+\parametricplot{1.199140632527491}{2.036500284747795}{1*4.19*cos(t)+0*4.19*sin(t)+0.08|0*4.19*cos(t)+1*4.19*sin(t)+-2.28}
+\psccurve(-2.46,0.92)(-1.2,0.98)(-1.4,1.96)(-1.18,2.94)(-2.2,2.6)
+\psccurve(0.8,0.94)(2.2,0.68)(2.72,1.96)(1.22,2.74)
+\psdots(-1.8,1.46)
+\uput[90](-1.8,1.46){$t_1$}
+\psdots(1.6,1.62)
+\uput[90](1.6,1.62){$t_2$}
+\end{pspicture*}
+%\end{TeXtoEPS}
+%\end{document} 

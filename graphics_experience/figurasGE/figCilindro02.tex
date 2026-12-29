@@ -1,0 +1,23 @@
+%\documentclass{article}
+%\usepackage{pst-solides3d,pst-eps}
+%\pagestyle{empty}
+%\begin{document}
+%\begin{TeXtoEPS}
+\begin{pspicture*}(-1,-1.5)(2.5,2.5)
+\psset{unit=0.5}
+\psset{viewpoint=100 20 30 rtp2xyz,Decran=50}
+\psset{algebraic,linewidth=0.1\pslinewidth}
+\scriptsize%
+\defFunction{FI}(t){2*cos(t)-4*sin(t)^2+5}{sin(t)+4}{}
+\psSolid[object=prismecreux,h=8,
+    fillcolor=yellow,
+    base=0 6 {FI} CourbeR2+]
+\uput[180](2.5,-1.5){$C$}
+\psdots(0.7,-2)
+\uput[-45](0.7,-2){$Q=(x_0,y_0,0)$}
+\psdots(0.7,1.7)
+\uput[135](0.8,1.7){$P$}
+\axesIIID(0,0,0)(8,6,10)
+\end{pspicture*}
+%\end{TeXtoEPS}
+%\end{document} 

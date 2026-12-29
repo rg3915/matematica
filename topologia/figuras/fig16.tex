@@ -1,0 +1,30 @@
+%\documentclass[10pt]{article}
+%\usepackage[utf8]{inputenc}
+%\usepackage{pstricks,pstricks-add,pst-math,pst-xkey,pst-eps}
+%\pagestyle{empty}
+%\begin{document}
+%\begin{TeXtoEPS}
+\psset{xunit=1.0cm,yunit=1.0cm,algebraic,dotstyle=*,dotsize=3pt 0,linewidth=0.8pt,arrowsize=3pt 2,arrowinset=0.25}
+\begin{pspicture*}(-3,-0.5)(5,0.5)
+\psline(-3,0)(5,0)
+\psline{(-)}(-2.18,0)(-1.18,0)
+\psline{(-)}(2.76,0)(3.56,0)
+\psdots[dotstyle=|](-1.68,0)
+\uput[-90](-1.68,0){$y$}
+\psdots[dotstyle=|](0,0)
+\uput[-90](0,0){$0$}
+\psdots[dotstyle=|](2,0)
+\uput[-90](2,0){$1$}
+\psdots[dotstyle=|](3.16,0)
+\uput[-90](3.16,0){$y$}
+%\psdots(-1.18,0)
+\uput[90](-1.18,0){$y + \varepsilon$}
+%\psdots(-2.18,0)
+\uput[90](-2.18,0){$y - \varepsilon$}
+%\psdots(2.76,0)
+\uput[90](2.76,0){$y - \varepsilon$}
+%\psdots(3.56,0)
+\uput[60](3.56,0){$y + \varepsilon$}
+\end{pspicture*}
+%\end{TeXtoEPS}
+%\end{document} 

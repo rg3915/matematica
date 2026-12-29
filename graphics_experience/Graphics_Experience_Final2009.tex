@@ -1,0 +1,113 @@
+%Graphics_Experience_Final2009 - 06/09/09 - DISTRIBUIÇÃO.
+%Estudo de Gráficos de Funções - 1ª edição - 2009.
+
+%%%%%%%%%%   Sem \subsections e sem \index nas figuras    %%%%%%%%%%%%%%%%%
+
+\documentclass[svgnames]{book}
+\usepackage{preambuloGEFinal}
+
+\hypersetup{pdftitle={Graphics Experience},
+    pdfsubject={Estudo de Gráficos de Funções},
+    pdfauthor={Régis da Silva Santos}}
+
+%Rascunho
+%\usepackage{draftwatermark}
+%\SetWatermarkScale{2.5}
+%\SetWatermarkText{RASCUNHO}
+%*****************************************
+\makeindex
+
+\begin{document}
+%%\PSTricksMonochrome%
+\frontmatter
+
+\begin{titlepage}
+  \include{GECapaFinal} % Capa
+\end{titlepage}
+
+\include{GEPrefacio1ed} % Prefácio
+
+\tableofcontents    % Sumário
+%\listoffigures      % Figuras
+\mainmatter
+
+
+\part{Vetores e Geometria Analítica}
+
+\include{GEchapVetores} % Vetores
+
+\include{GEchapConicas} % Cônicas
+
+
+\part{Funções}
+
+\include{GEchapNumerosReais} % Números Reais
+
+\include{GEchapFuncoes} % Funções
+
+\include{GEchapOperPropFuncoesReais} % Operações e Propriedades das Funções Reais
+
+\include{GEchapSistCoord} % Sistemas de Coordenadas
+
+\include{GEchapFuncoesQuadraticas} % Funções Quadráticas
+
+\include{GEchapTransfFuncoes} % Transformações de Funções
+
+\include{GEchapFuncoesInversas} % Funções Inversas
+
+\include{GEchapFuncoesExpLog} % Funções Exponenciais e Logarítmicas
+
+\include{GEchapNovasFuncoes} % Novas Funções a Partir de Antigas
+
+\include{GEchapFuncoesTrigonometricas} % Funções Trigonométricas
+
+\include{GEchapFuncoesHiperbolicas} % Funções Hiperbólicas
+
+\include{GEchapFuncoesImplicitas} % Funções Implícitas
+
+\include{GEchapFuncoesCoordPolares} % Funções Reais em Coordenadas Polares
+
+
+\part{Introdução ao Cálculo}
+
+\include{GEchapDerivadas} % Derivadas
+
+\include{GEchapEquaçoesParametricas} % Equações Paramétricas
+
+\include{GEchapFuncoesVetoriais} % Funções Vetoriais
+
+
+\part{Superfícies}
+
+\include{GEchapQuadricas} % Quádricas
+
+\include{GEchapCoordCilindricasEsfericas} % Coordenadas Cilíndricas e Esféricas
+
+\include{GEchapFuncoesDuasVariaveis} % Funções de Duas Variáveis
+
+\include{GEchapSuperficies} % Superfícies
+
+
+\appendix
+
+\include{GEappPotRadLog} % Propriedades de Potenciação, Radiciação e Logarítmicas
+
+\include{GEappTrigonometria} % Trigonometria
+
+\chapter{Ciclo Trigonométrico}
+\label{appCicloTrig}
+
+\figGE{figCicloTrig}{Ciclo trigonométrico.}
+
+
+\include{GEappPropTrigHiper} % Propriedades Trigonométricas e Hiperbólicas
+
+\include{GEappLimite} % Limite
+
+\include{GEappDerivada} % Derivadas Imediatas
+
+\include{GEbibliografia}
+
+\printindex
+
+\end{document} 

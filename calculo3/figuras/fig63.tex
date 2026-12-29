@@ -1,0 +1,24 @@
+%\documentclass[10pt]{article}
+%\usepackage[utf8]{inputenc}
+%\usepackage{pstricks,pstricks-add,pst-math,pst-xkey,pst-eps}
+%\pagestyle{empty}
+%\begin{document}
+%\begin{TeXtoEPS}
+\newrgbcolor{zzttqq}{0.6 0.2 0}
+\psset{xunit=0.75cm,yunit=0.75cm,algebraic,dotstyle=*,dotsize=3pt 0,linewidth=0.8pt,arrowsize=3pt 2,arrowinset=0.25}
+\begin{pspicture*}(-2,-3.5)(6,4.5)
+\psaxes[labels=none,ticks=none]{->}(0,0)(-2,-3)(4,4)[$x$,-90][$y$,0]
+\pspolygon[linewidth=1pt,fillstyle=vlines,hatchcolor=blue](0,0)(0.67,-1.33)(1.67,-0.33)(1,1)
+\psplot{-2.04}{4.18}{(-0--1*x)/1}
+\psplot{-2.04}{4.18}{(-2--1*x)/1}
+\psplot{-2.04}{4.18}{(-0-2*x)/1}
+\psplot{-2.04}{4.18}{(--3-2*x)/1}
+\rput[tl](2.46,2.3){$y=x$}
+\rput[tl](3.08,0.94){$y=x-2$}
+\rput[tl](2.62,-1.66){$y=3-2x$}
+\rput[tl](1.6,-2.64){$y=-2x$}
+\uput[180](0,-2){$-2$}
+\uput[180](0,3){$3$}
+\end{pspicture*}
+%\end{TeXtoEPS}
+%\end{document} 

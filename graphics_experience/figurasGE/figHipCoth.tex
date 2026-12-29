@@ -1,0 +1,20 @@
+%\documentclass[10pt]{article}
+%\usepackage{pstricks,pstricks-add,pst-math,pst-xkey,pst-eps}
+%\pagestyle{empty}
+%\begin{document}
+%\begin{TeXtoEPS}
+%REQUER os pacotes pst-math.
+\psset{xunit=0.75cm,yunit=0.75cm,algebraic,dotstyle=*,dotsize=3pt 0,linewidth=0.8pt,arrowsize=3pt 2,arrowinset=0.25}
+\begin{pspicture*}(-3,-3)(3,3)
+\psaxes[ticks=none]{->}(0,0)(-3,-3)(3,3)[$x$,-135][$y$,225]
+\psplot[linestyle=dashed]{-3}{3}{(--1-0*x)/1}
+\psplot[linestyle=dashed]{-3}{3}{(-1-0*x)/1}
+\psplot[linewidth=1.5pt,linecolor=blue,plotpoints=200]{-2.9}{-0.1}{COSH(x)/SINH(x)}
+\psplot[linewidth=1.5pt,linecolor=blue,plotpoints=200]{0.1}{2.9}{COSH(x)/SINH(x)}
+%\psdots[linecolor=darkgray](0,1)
+\uput[135](0,1){\darkgray{$1$}}
+%\psdots[linecolor=darkgray](0,-1)
+\uput[225](0,-1){\darkgray{$-1$}}
+\end{pspicture*}
+%\end{TeXtoEPS}
+%\end{document} 

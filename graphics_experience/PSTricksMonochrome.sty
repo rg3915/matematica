@@ -1,0 +1,17 @@
+\usepackage[monochrome]{pstcol}
+
+\makeatletter
+\def\PSTricksMonochrome{%
+\def\psset@bordercolor##1{\pst@getcolor{white}{\psbordercolor}}%
+\def\psset@doublecolor##1{\pst@getcolor{white}{\psdoublecolor}}%
+\def\psset@shadowcolor##1{\pst@getcolor{darkgray}{\psshadowcolor}}%
+\def\psset@linecolor##1{\pst@getcolor{black}{\pslinecolor}}%
+\def\psset@fillcolor##1{\pst@getcolor{white}{\psfillcolor}}%
+\def\psset@gridcolor##1{\pst@getcolor{black}{\psgridcolor}}%
+\def\psset@gridlabelcolor##1{\pst@getcolor{black}{\psgridlabelcolor}}%
+\def\psset@hatchcolor##1{\pst@getcolor{black}{\pshatchcolor}}%
+\def\psset@subgridcolor##1{\pst@getcolor{gray}{\pssubgridcolor}}}
+\def\blue{\black}%
+\def\red{\black}%
+\def\darkgray{\black}%
+\makeatother 

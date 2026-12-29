@@ -1,0 +1,39 @@
+%\documentclass[10pt]{article}
+%\usepackage[utf8]{inputenc}
+%\usepackage{pstricks,pstricks-add,pst-math,pst-xkey,pst-eps}
+%\pagestyle{empty}
+%\begin{document}
+%\begin{TeXtoEPS}
+\newrgbcolor{zzttqq}{0.6 0.2 0}
+\psset{xunit=0.5cm,yunit=0.5cm,algebraic,dotstyle=*,dotsize=3pt 0,linewidth=0.8pt,arrowsize=3pt 2,arrowinset=0.25}
+\begin{pspicture*}(-1.6,-1.6)(10.22,7.48)
+\psaxes[labels=none,ticks=none]{->}(0,0)(-1.6,-1.6)(10,7)[$x$,-90][$y$,0]
+%\psline[linestyle=dashed](1.86,0)(1.86,2.96)
+\psline[linestyle=dashed](8.68,0)(8.68,2.98)
+\rput[tc](5.18,1.24){$g$}
+%\rput[tl](5.3,3.72){$D$}
+\rput[tc](5.18,6.4){$f$}
+%\psdots(1.86,0)
+%\uput[-90](1.86,0){$a$}
+\uput[225](0,0){$0$}
+\psdots(8.68,0)
+\uput[-90](8.68,0){$1$}
+
+\pscustom[linewidth=1pt,fillstyle=hlines,hatchcolor=blue]{%
+    \pscurve
+        (0,2.96)
+        (2.76,2.22)(3.88,1.74)
+        (5.28,1.7)(6.62,2.06)
+        (8.68,2.98)
+    \pscurve[liftpen=1]
+        (8.68,6.24)
+        (7.54,5.56)(5.96,5.14)
+        (4.26,5.58)(3.32,5.94)
+        (2.28,5.46)(1.5,5)
+        (0,4.58)
+    }
+%\psline(1.86,2.96)(1.86,4.58)
+\psline(8.68,2.98)(8.68,6.24)
+\end{pspicture*}
+%\end{TeXtoEPS}
+%\end{document} 

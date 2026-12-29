@@ -1,0 +1,33 @@
+%\documentclass{article}
+%\usepackage[centertags]{amsmath}
+%\usepackage{pstricks,pst-node,pst-eucl,pst-eps}
+%\usepackage{pst-solides3d}
+%\pagestyle{empty}
+%\begin{document}
+%\begin{TeXtoEPS}
+\psset{viewpoint=50 20 20,Decran=50}
+\psset{dotstyle=*,dotsize=3pt 0,arrowsize=3pt 2,arrowinset=0.25}
+\begin{pspicture*}(-2,-2)(4.5,4.5)
+\psPoint(2,2,0){Q}
+\psPoint(2,2,3){P}
+\psPoint(4,0,0){A}
+\psdots(Q)(P)
+\psline{->}(O)(A)
+\psline(O)(Q)
+\psline(Q)(P)
+\pstMarkAngle[arrows=->,LabelSep=0.6]{A}{O}{Q}{$\theta$}
+\uput[135](O){$0$}
+\uput[-45](Q){$Q$}
+\uput[0](P){$P = \left\{ \begin{gathered}
+  (x,y,z) \hfill \\
+  (r,\theta ,z) \hfill \\
+\end{gathered}  \right.$}
+\pcline[linestyle=none](O)(Q) %linha de conexão.
+%\lput{:U}{$|r|$} %texto alinhado com a linha de conexão
+\lput{:U}{\rput[r]{N}(0.2,.4){$|r|$}}
+\pcline[linestyle=none](P)(Q)
+\lput{:U}{\rput[r]{N}(0,.4){$|z|$}}
+\axesIIID(0,0,0)(4,4,4)
+\end{pspicture*}
+%\end{TeXtoEPS}
+%\end{document} 

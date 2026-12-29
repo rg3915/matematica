@@ -1,0 +1,29 @@
+%\documentclass[10pt]{article}
+%\usepackage[utf8]{inputenc}
+%\usepackage{pstricks,pstricks-add,pst-math,pst-xkey,pst-eps}
+%\usepackage[centertags]{amsmath}
+%\pagestyle{empty}
+%\begin{document}
+%\begin{TeXtoEPS}
+\psset{xunit=1.0cm,yunit=1.0cm,algebraic=true,dotstyle=*,dotsize=3pt 0,linewidth=0.8pt,arrowsize=3pt 2,arrowinset=0.25}
+\begin{pspicture*}(-1,-1)(5,1)
+\psline(-1,0)(5,0)
+\psline{(-)}(2,0)(4,0)
+\psdots[dotstyle=|](0,0)
+\uput[-90](0,0){$0$}
+\psdots(0.4,0)
+\uput[-90](0.4,0){$\tfrac{1}{N}$}
+\psdots[dotstyle=|](1,0)
+\uput[-90](1,0){$b-a$}
+%\psdots(2,0)
+\uput[-90](2,0){$a$}
+\psdots[dotstyle=|](2.76,0)
+\uput[90](2.76,0){$c$}
+%\psdots(4,0)
+\uput[-90](4,0){$b$}
+\psbrace[ref=ct,nodesepB=-5pt,%
+    braceWidth=0.5pt,braceWidthInner=3pt,braceWidthOuter=3pt,rot=-90]
+    (1,0.2)(0,0.2){\footnotesize{$b-a$}}
+\end{pspicture*}
+%\end{TeXtoEPS}
+%\end{document} 

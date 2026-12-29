@@ -1,0 +1,17 @@
+%\documentclass[10pt]{article}
+%\usepackage[utf8]{inputenc}
+%\usepackage{pstricks,pst-solides3d,pst-eps}
+%\usepackage{pst-3dplot}
+%\pagestyle{empty}
+%\begin{document}
+%\begin{TeXtoEPS}
+\begin{pspicture*}(-2.5,-4)(4.5,4.5)
+\psset{unit=1,Alpha=75,Beta=20}
+%Eixo 3D
+\psSolid[object=conecreux,
+h=1,r=0.5,
+incolor=white,mode=4](0,0,-1)
+\axesIIID(0,0,-1)(1,1,1)
+\end{pspicture*}
+%\end{TeXtoEPS}
+%\end{document} 

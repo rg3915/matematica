@@ -1,0 +1,87 @@
+%\documentclass[10pt]{article}
+%\usepackage[utf8]{inputenc}
+%\usepackage{pstricks,pstricks-add,pst-math,pst-xkey,pst-eps}
+%\pagestyle{empty}
+%\begin{document}
+%\begin{TeXtoEPS}
+\newrgbcolor{zzttqq}{0.6 0.2 0}
+\newrgbcolor{ffzzqq}{1 0.6 0}
+\newrgbcolor{ttffqq}{0.2 1 0}
+\psset{xunit=0.75cm,yunit=0.75cm,algebraic,dotstyle=*,dotsize=3pt 0,linewidth=0.8pt,arrowsize=3pt 2,arrowinset=0.25}
+\begin{pspicture*}(-1,0)(13,8.48)
+
+\pspolygon[linecolor=ffzzqq,fillcolor=ffzzqq,fillstyle=solid,opacity=0.1](3.68,4.66)(7.34,4.66)(8.6,6.14)(5.2,6.18)
+\psline[linecolor=ffzzqq](3.68,4.66)(7.34,4.66)
+\psline[linecolor=ffzzqq](7.34,4.66)(8.6,6.14)
+\psline[linecolor=ffzzqq](8.6,6.14)(5.2,6.18)
+\psline[linecolor=ffzzqq](5.2,6.18)(3.68,4.66)
+\pscustom*[linecolor=zzttqq,fillcolor=zzttqq,fillstyle=solid,opacity=0.1]{%
+\psarc(3.45,20.15){11.62}{270.85}{284.62}
+\psarc(4.1,8.83){3.68}{311.59}{338.83}
+\psarc(-3.44,10.96){7.13}{318.48}{333.89}
+\psarc(6.38,13.41){5.06}{259.04}{289.9}
+}
+\psarc[linecolor=zzttqq](3.45,20.15){11.62}{270.85}{284.62}
+\psarc[linecolor=zzttqq](4.1,8.83){3.68}{311.59}{338.83}
+\psarc[linecolor=zzttqq](-3.44,10.96){7.13}{318.48}{333.89}
+\psarc[linecolor=zzttqq](6.38,13.41){5.06}{259.04}{289.9}
+
+\psline[linestyle=dashed](3.68,4.66)(4.98,5.72)
+\psline[linestyle=dashed](4.98,5.72)(7.94,5.38)
+\psline(7.94,5.38)(8.52,5.32)
+\psline(3.68,4.66)(7.26,4.28)
+\psline(7.26,4.28)(8.52,5.32)
+\psline(8.52,5.32)(8.52,2.98)
+\psline(8.52,2.98)(7.24,1.98)
+\psline(7.24,1.98)(3.68,2.34)
+\psline(3.68,2.34)(3.68,4.66)
+\psline(3.68,2.34)(4.98,3.36)
+\psline(4.98,3.36)(8.52,2.98)
+\psline[linestyle=dashed](4.98,5.72)(4.98,4.7)
+\psline(4.98,4.7)(4.98,3.36)
+\psline(7.26,4.28)(7.24,1.98)
+\psline(8.86,5.32)(10.28,5.32)
+\psline(8.88,6.14)(9.44,6.14)
+\psline{<->}(9.14,5.32)(9.14,6.14)
+\psline(9.46,7.04)(10.28,7.04)
+\psline{<->}(9.92,5.32)(9.94,7.04)
+\rput[tl]{33}(3.6,3){$\Delta x = dx$}
+\rput[tl](4.62,2.04){$\Delta y = dy$}
+\psline{->}(5.12,7.02)(5.36,6.46)
+\psline{->}(8.86,7.42)(8.68,7.06)
+\psline{->}(2.84,5.02)(3.68,4.66)
+\psline{->}(8.28,1.88)(7.45,4.79)
+\rput[bc](8,1){$z-f(a,b)=f_x(a,b)(x-a)+f_y(a,b)(y-b)$}
+\psline{->}(3.18,3.92)(1.22,2.3)
+\psline{->}(3.18,3.92)(9.92,3.18)
+\psline{->}(3.18,3.92)(3.16,7.88)
+%\psdots[linecolor=red](3.68,4.66)
+%\psdots[linecolor=ttffqq](8.52,5.32)
+%\psdots[linecolor=ttffqq](8.52,2.98)
+\uput[-45](8.52,2.98){$(a+\Delta x,b+\Delta y,0)$}
+%\psdots[linecolor=red](3.68,2.34)
+\uput[225](3.68,2.34){$(a,b,0)$}
+\rput[bl](9.3,5.65){$u$}
+\rput[bl](10.06,6.2){$v$}
+%\psdots[linecolor=blue](3.18,3.92)
+\uput[180](3.18,3.92){$0$}
+%\psdots[linecolor=blue](1.22,2.3)
+\uput[225](1.22,2.3){$x$}
+%\psdots[linecolor=blue](9.92,3.18)
+\uput[0](9.92,3.18){$y$}
+%\psdots[linecolor=blue](3.16,7.88)
+\uput[90](3.16,7.88){$z$}
+%\psdots[linecolor=blue](5.12,7.02)
+\uput[90](5.12,7.02){superfcie $z=f(x,y)$}
+%\psdots[linecolor=blue](8.86,7.42)
+\uput[90](8.86,7.42){$\left( {a + \Delta x,b + \Delta y,f\left( {a + \Delta x,b + \Delta y} \right)} \right)$}
+%\psdots[linecolor=blue](2.84,5.02)
+\uput[180](2.84,5.02){$(a,b,f(a,b))$}
+%\psdots[linecolor=blue](8.28,1.88)
+\uput[-90](8.28,1.88){reta tangente}
+
+\psbrace[ref=lt,nodesepA=5pt,nodesepB=-2.5pt,braceWidth=0.5pt,braceWidthInner=5pt,braceWidthOuter=5pt](8.52,2.98)(8.52,5.32){$f(a,b)$}
+\psbrace[ref=rt,nodesepB=-3.5pt,braceWidth=0.5pt,braceWidthInner=5pt,braceWidthOuter=5pt,rot=180](3.68,4.66)(3.68,2.34){$f(a,b)$}
+\end{pspicture*}
+%\end{TeXtoEPS}
+%\end{document} 

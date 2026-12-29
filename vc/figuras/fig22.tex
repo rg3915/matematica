@@ -1,0 +1,31 @@
+%\documentclass[10pt]{article}
+%\usepackage[utf8]{inputenc}
+%\usepackage{pgf,tikz}
+%\usetikzlibrary{arrows}
+%\usepackage[active,tightpage]{preview}
+%\PreviewEnvironment{tikzpicture}
+%\setlength\PreviewBorder{5pt}%
+%\begin{document}
+\tikzset{%
+  >=stealth',inner sep=0pt,outer sep=2pt
+}
+\begin{tikzpicture}[line cap=round,line join=round,x=1.0cm,y=1.0cm]
+%%Intervalo
+\draw (-4.26,-1.02)-- (-3.28,1.36);
+\draw[|-|] (-3.97,-0.32) node[right] {$a$} -- (-3.56,0.67) node[right] {$b$};
+%%draw arc
+\draw[->] (-3,1) to[bend left=20] node[above] {$z$} (-1,1);
+%%Eixo
+\draw[->] (-2.5,0) -- (3,0);
+\draw[->] (0,-1.5) -- (0,2);
+\draw (3,0) node[below] {\footnotesize $Re$};
+\draw (0,2) node[left] {\footnotesize $Im$};
+%%Curva
+\draw[->] (-1.5,-1) to[out=90,in=225] (-1,-.25);
+\draw[->] (-1,-.25) to[out=45,in=225](1,1);
+\draw (1,1) to[out=45,in=270](1.5,2);
+\draw (.8,1) node[left] {$C$};
+\fill [color=blue] (-1.5,-1) circle (1.5pt) node[below left] {$z(a)$};
+\fill [color=blue] (1.5,2) circle (1.5pt) node[above right] {$z(b)$};
+\end{tikzpicture}
+%\end{document} 

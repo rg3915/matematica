@@ -1,0 +1,18 @@
+%\documentclass[10pt]{article}
+%\usepackage[utf8]{inputenc}
+%\usepackage{pstricks,pstricks-add,pst-math,pst-xkey,pst-eps}
+%\pagestyle{empty}
+%\begin{document}
+%\begin{TeXtoEPS}
+\psset{xunit=1.0cm,yunit=1.0cm,algebraic=true,dotstyle=*,dotsize=6pt 0,linewidth=0.8pt,arrowsize=3pt 2,arrowinset=0.25}
+\begin{pspicture*}(-0.5,-0.5)(2.5,0.5)
+\psline{(-)}(0,0)(2,0)
+\psdots[dotstyle=o](1,0)
+\uput[-90](1,0){$x$}
+%\psdots(0,0)
+\uput[-90](0,0){$x - \varepsilon$}
+%\psdots(2,0)
+\uput[-90](2,0){$x + \varepsilon$}
+\end{pspicture*}
+%\end{TeXtoEPS}
+%\end{document} 

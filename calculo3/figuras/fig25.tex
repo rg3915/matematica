@@ -1,0 +1,63 @@
+%\documentclass[10pt]{article}
+%\usepackage[utf8]{inputenc}
+%\usepackage{pstricks,pstricks-add,pst-math,pst-xkey,pst-eps}
+%\pagestyle{empty}
+%\begin{document}
+%\begin{TeXtoEPS}
+\newrgbcolor{zzttqq}{0.6 0.2 0}
+\psset{xunit=1.0cm,yunit=1.0cm,algebraic,dotstyle=*,dotsize=3pt 0,linewidth=0.8pt,arrowsize=3pt 2,arrowinset=0.25}
+\begin{pspicture*}(0,0)(6.76,5.16)
+\psccurve[linecolor=zzttqq,fillcolor=zzttqq,fillstyle=solid,opacity=0.1](0.96,1.78)
+(1.14,1.8)
+(2.36,1.98)
+(3.88,2.16)
+(5.32,2.06)
+(5.52,2.04)
+(5.58,2.22)
+(5.88,2.74)
+(6.48,3.28)
+(6.56,3.38)
+(6.36,3.48)
+(5.04,3.84)
+(3.62,3.9)
+(2.06,3.4)
+(1.88,3.32)
+(1.72,3.18)
+(1.12,2.4)
+(0.98,2)
+
+\psarc(3.87,-2.6){5.7}{69.35}{118.82}
+\psarc(6.04,1.11){3.15}{118.49}{162.52}
+\psline(1.94,2.94)(5.24,3.26)
+\psline(2.52,1.76)(4.64,4.38)
+\rput[tl](2.96,3.54){$S$}
+%\psdots(5.88,2.74)
+\uput[0](5.88,2.74){$C_2$}
+\psdots(3.6,3.1)
+\uput[-45](3.6,3.1){$P(a,b,c)$}
+%\psdots(4.54,3.88)
+\uput[45](4.54,3.88){$C_1$}
+%\psdots(5.24,3.26)
+\uput[45](5.24,3.26){$T_2$}
+%\psdots(4.64,4.38)
+\uput[45](4.64,4.38){$T_1$}
+
+\psline[linestyle=dashed,dash=5pt 5pt](3.6,3.1)(3.58,0.78)
+\psline[linestyle=dashed,dash=5pt 5pt](3.58,0.78)(4.5,1.63)
+\psline[linestyle=dashed,dash=5pt 5pt](3.58,0.78)(1.06,1.33)
+\psline{->}(2.04,2.16)(0.58,0.92)
+\psline{->}(2.04,2.16)(6.1,1.28)
+\psline{->}(2.04,2.16)(2.04,4.78)
+\psdots(3.58,0.78)
+\uput[-45](3.58,0.78){$(a,b,0)$}
+%\psdots(2.04,2.16)
+\uput[180](2.04,2.16){$0$}
+%\psdots(0.58,0.92)
+\uput[225](0.58,0.92){$x$}
+%\psdots(2.04,4.78)
+\uput[90](2.04,4.78){$z$}
+%\psdots(6.1,1.28)
+\uput[0](6.1,1.28){$y$}
+\end{pspicture*}
+%\end{TeXtoEPS}
+%\end{document} 

@@ -1,0 +1,24 @@
+%\documentclass[10pt]{article}
+%\usepackage[utf8]{inputenc}
+%\usepackage{pstricks,pstricks-add,pst-math,pst-xkey}
+%\pagestyle{empty}
+%\begin{document}
+\psset{xunit=1.0cm,yunit=1.0cm,algebraic,dotstyle=*,dotsize=3pt 0,linewidth=0.8pt,arrowsize=3pt 2,arrowinset=0.25}
+\begin{pspicture*}(0,-0.5)(6,0.5)
+\psline{(-)}(1,0)(2,0)
+\psline{(-)}(4,0)(5,0)
+\psline(0,0)(6,0)
+%\psdots(1,0)
+\uput[-90](1,0){$a-\varepsilon$}
+%\psdots(2,0)
+\uput[-90](2,0){$a + \varepsilon$}
+%\psdots(4,0)
+\uput[-90](4,0){$b-\delta$}
+%\psdots(5,0)
+\uput[-90](5,0){$b + \delta$}
+\psdots(1.5,0)
+\uput[90](1.5,0){$a$}
+\psdots(4.5,0)
+\uput[90](4.5,0){$b$}
+\end{pspicture*}
+%\end{document} 

@@ -1,0 +1,23 @@
+%\documentclass[10pt]{article}
+%\usepackage[utf8]{inputenc}
+%\usepackage{pstricks,pstricks-add,pst-math,pst-xkey,pst-eps,pst-coil}
+%\pagestyle{empty}
+%\begin{document}
+%\begin{TeXtoEPS}
+\psset{xunit=1.0cm,yunit=1.0cm,algebraic=true,dotstyle=*,dotsize=6pt 0,linewidth=0.8pt,arrowsize=3pt 2,arrowinset=0.25}
+\begin{pspicture*}(-0.5,-0.5)(4,0.5)
+\psline(-0.5,0)(0,0)
+\psline{(-)}(0,0)(2,0)
+\psline(2,0)(4,0)
+\pszigzag[coilheight=0.3,coilwidth=0.2,coilarm=0,linearc=0.005,linewidth=0.5pt](1,0)(1.95,0)
+\psdots[dotstyle=o](1,0)
+\uput[90](1,0){$q$}
+%\psdots(0,0)
+\uput[-90](0,0){$q - \varepsilon$}
+%\psdots(2,0)
+\uput[-90](2,0){$q + \varepsilon$}
+\psdots[dotstyle=*](3.5,0)
+\uput[90](3.5,0){$p$}
+\end{pspicture*}
+%\end{TeXtoEPS}
+%\end{document} 

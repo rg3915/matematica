@@ -1,0 +1,21 @@
+%\documentclass{article}
+%\usepackage{pgf,tikz}
+%\usetikzlibrary{arrows,automata}
+%\usepackage[latin1]{inputenc}
+%\usepackage{verbatim}
+%
+%\begin{document}
+
+\begin{tikzpicture}[shorten >=1pt,auto,node distance=1.5cm]
+  \tikzstyle{every state}=[draw=none]
+
+  \node[state] (A)              {$K$};
+  \node[state] (B) [below of=A] {$F(a)$};
+  \node[state] (C) [below of=B] {$F$};
+
+  \path (A) edge (B)
+        (B) edge (C)
+        (C) edge [bend left] (A);
+\end{tikzpicture}
+
+%\end{document} 

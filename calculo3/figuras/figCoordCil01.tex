@@ -1,0 +1,30 @@
+%\documentclass[10pt]{article}
+%\usepackage[utf8]{inputenc}
+%\usepackage{pstricks,pstricks-add,pst-math,pst-xkey,pst-eps}
+%\pagestyle{empty}
+%\begin{document}
+%\begin{TeXtoEPS}
+\psset{xunit=1.0cm,yunit=1.0cm,algebraic,dotstyle=*,dotsize=3pt 0,linewidth=0.8pt,arrowsize=3pt 2,arrowinset=0.25}
+\begin{pspicture*}(-0.66,-1.78)(4.28,3.36)
+\psline(0,0)(3,0)
+\psline(1.06,1.52)(0,0)
+\psline(1.8,0.98)(2.86,0.54)
+\psline(2.86,0.54)(2.86,2.9)
+\psline{->}(1.8,0.98)(0.46,-1.2)
+\psline(3,0)(4.06,1.52)
+\psline(4.06,1.52)(1.06,1.52)
+\psarc{->}(1.8,0.98){0.41}{240.95}{337.46}
+%\psdots(1.8,0.98)
+\uput[90](1.8,0.98){$O$}
+\psdots(2.86,0.54)
+\uput[-90](2.86,0.54){$Q$}
+\psdots(2.86,2.9)
+\uput[90](2.86,2.9){$P$}
+%\psdots(0.46,-1.2)
+\uput[-90](0.46,-1.2){eixo polar}
+\rput[bl](1.85,0.3){$\theta$}
+\rput[bl](2.2,0.8){$|r|$}
+\rput[bl](3,1.8){$|z|$}
+\end{pspicture*}
+%\end{TeXtoEPS}
+%\end{document} 

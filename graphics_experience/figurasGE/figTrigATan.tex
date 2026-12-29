@@ -1,0 +1,25 @@
+%\documentclass[10pt]{article}
+%\usepackage{pstricks,pstricks-add,pst-math,pst-xkey,pst-eps}
+%\pagestyle{empty}
+%\begin{document}
+%\begin{TeXtoEPS}
+\psset{xunit=0.65cm,yunit=0.65cm,algebraic,dotstyle=*,dotsize=3pt 0,linewidth=0.8pt,arrowsize=3pt 2,arrowinset=0.25}
+\begin{pspicture*}(-3,-3)(5.2,3)
+\footnotesize%
+\psaxes[ticks=none]{->}(0,0)(-3,-3)(5,3)[$x$,-135][$y$,-45]
+\psplot[linestyle=dashed]{-3}{4}{(-0--1*x)/1}
+\psplot[linewidth=1.5pt,linecolor=blue,plotpoints=200]{-3}{4.0}{ATAN(x)}
+\psline{->}(2.24,0.7)(1.6,1.01)
+\psplot[plotpoints=200]{-1.23}{1.23}{tan(x)}
+\psline{->}(-0.26,2.42)(0.94,1.37)
+\psplot[linestyle=dashed]{-3.14}{4.5}{\psPiH}
+\psplot[linestyle=dashed]{-3.14}{4.5}{-\psPiH}
+\uput[225](0,\psPiH){$\pi/2$}
+\uput[-45](0,-\psPiH){$-\pi/2$}
+%\psdots(2.24,0.7)
+\uput[0](2.24,0.7){$y=\tan^{-1}(x)$}
+%\psdots(-0.26,2.42)
+\uput[180](-0.26,2.42){$y=\tan(x)$}
+\end{pspicture*}
+%\end{TeXtoEPS}
+%\end{document} 

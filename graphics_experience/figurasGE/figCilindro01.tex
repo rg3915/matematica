@@ -1,0 +1,29 @@
+%\documentclass{article}
+%\usepackage{pst-solides3d,pst-eps}
+%\pagestyle{empty}
+%\begin{document}
+%\begin{TeXtoEPS}
+\begin{pspicture*}(-3,-3)(0.5,2.5)
+\psset{viewpoint=100 30 30 rtp2xyz,Decran=50}
+\psset{algebraic,linewidth=0.1\pslinewidth}
+\defFunction{FI}(t){2*cos(t)-4*sin(t)^2}{sin(t)}{}
+\psSolid[object=prismecreux,h=8,RotY=90,
+    fillcolor=yellow,
+    base=0 6 {FI} CourbeR2+]
+\defFunction{FII}(t){8}{sin(t)}{-2*cos(t)+4*sin(t)^2}
+\psSolid[object=courbe,r=0.01,
+    range=0 2 pi mul,
+    linecolor=blue,
+    function=FII]
+\defFunction{reta}(t){t}{3}{0}
+\psSolid[object=courbe,r=0.01,
+    range=0 8,
+    linecolor=blue,
+    function=reta]
+\psline{->}(-2.7,-2.5)(-2.3,-2.2)
+\uput[180](-2.5,-2.5){$C$}
+\uput[135](-1.2,1.2){$L$}
+%\axesIIID(6,4,8)(8,6,10)
+\end{pspicture*}
+%\end{TeXtoEPS}
+%\end{document} 

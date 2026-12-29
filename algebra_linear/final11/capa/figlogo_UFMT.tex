@@ -1,0 +1,18 @@
+\begin{scope}
+\newcommand{\raioA}{14mm}
+\newcommand{\raioB}{8.5mm}
+\fill[even odd rule] circle (2)
+	circle (1.7)
+	circle (.6)
+	circle (.3);
+
+\fill (55.23:\raioA) arc (55.23:124.77:\raioA) -- cycle;
+\fill (145.23:\raioA) arc (145.23:214.77:\raioA) -- cycle;
+\fill (235.23:\raioA) arc (235.23:304.77:\raioA) -- cycle;
+\fill (325.23:\raioA) arc (325.23:394.77:\raioA) -- cycle;
+
+\fill (15.27:\raioB) arc (15.27:74.73:\raioB) -- (.82,.82) -- cycle;
+\fill (105.27:\raioB) arc (105.27:164.73:\raioB) -- (-.82,.82) -- cycle;
+\fill (195.27:\raioB) arc (195.27:254.73:\raioB) -- (-.82,-.82) -- cycle;
+\fill (285.27:\raioB) arc (285.27:344.73:\raioB) -- (.82,-.82) -- cycle;
+\end{scope}

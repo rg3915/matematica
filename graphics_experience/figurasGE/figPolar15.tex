@@ -1,0 +1,17 @@
+%\documentclass[10pt]{article}
+%\usepackage{pstricks,pstricks-add,pst-math,pst-xkey,pst-eps}
+%\pagestyle{empty}
+%\begin{document}
+%\begin{TeXtoEPS}
+\psset{xunit=0.5cm,yunit=0.5cm,algebraic,dotstyle=*,dotsize=3pt 0,linewidth=0.8pt,arrowsize=3pt 2,arrowinset=0.25}
+\begin{pspicture*}(-1,-1.5)(7.5,3)
+\small%
+\psset{trigLabels,labelFontSize=\small}
+\psaxes[dx=\psPiH,labels=x,trigLabelBase=2,ticksize=-2pt 2pt]{->}(0,0)(-1,-0.9)(7.5,3)[$\theta$,-135][$r$,-45]
+\psplot[plotpoints=200]{0.0}{\psPiTwo}{1+sin(x)}
+\uput[225](0,0){$0$}
+\uput[180](0,1){$1$}
+\uput[180](0,2){$2$}
+\end{pspicture*}
+%\end{TeXtoEPS}
+%\end{document} 

@@ -1,0 +1,753 @@
+\chapter{Superfícies}
+\label{chap_Superfícies}
+\index{Superfície(s)}
+
+
+\section{Esferas}
+\label{sec_Esferas}
+
+
+\begin{defn}\label{defn70}
+Se $P=(x,y,z)$ e $P_0=(x_0,y_0,z_0)$, então, a distância entre $P$ e $P_0$ é dada por
+
+\[
+\left| {\overline {PP_0 } } \right| = \sqrt {( {x - x_0 } )^2  + ( {y - y_0 } )^2  + ( {z - z_0 } )^2 }
+\]
+
+Portanto, a equação
+
+\[
+( {x - x_0 } )^2  + ( {y - y_0 } )^2  + ( {z - z_0 } )^2  = r^2
+\]
+
+onde $r$ é uma constante positiva, mostra que a distância entre $P$ e $P_0$ é $r$ unidades: logo, esta equação representa a superfície de uma \textbf{esfera} \index{Esfera} de raio $r$ com centro no ponto $P=(x_0,y_0,z_0)$, conforme Fig. \ref{figEsfera01}. Em particular, se $P_0=(0,0,0)$, então a equação da esfera resume-se a
+
+\[
+x^2  + y^2  + z^2  = r^2
+\]
+
+\end{defn}
+
+\figGE{figEsfera01}{Esfera com centro em $P=(x_0,y_0,z_0)$.}
+
+
+
+
+
+\begin{ex}\exN{ex180}\label{ex180}
+Encontre o raio e o centro da esfera cuja equação é
+
+\[
+x^2  + y^2  + z^2  - 6x + 2y + 4z - 11 = 0
+\]
+
+\end{ex}
+
+\begin{sol}
+Reagrupando os termos e completando os quadrados obtemos
+
+\[
+\begin{gathered}
+  ( {x^2  - 6x + 9} ) + ( {y^2  + 2y + 1} ) + ( {z^2  + 4z + 4} ) = 9 + 1 + 4 + 11 \hfill \\
+   \Rightarrow ( {x - 3} )^2  + ( {y + 1} )^2  + ( {z + 2} )^2  = 25 \hfill \\
+\end{gathered}
+\]
+
+que representa uma esfera de raio $5$ com centro em $(3,-1,-2)$.
+\end{sol}
+
+\section{Cilindros}
+\label{sec_Cilindros}
+
+\begin{defn}\label{defn71}\cite{munem}
+Uma reta $L$ no espaço, movendo-se de modo a permanecer paralela à uma reta fixa $L_0$ interceptando uma curva fixa $C$ gera uma \textbf{superfície cilíndrica} ou somente um \textbf{cilindro} \index{Cilindro} Fig. \ref{figCilindro01}. Qualquer posição particular da reta $L$ é chamada de \textbf{geratriz} \index{Geratriz} do cilindro e a curva $C$ é chamada de \textbf{diretriz}. \index{Diretriz} Se a diretriz $C$ é um círculo e todas as geratrizes são perpendiculares ao plano do círculo, a superfície é então chamada de \textbf{cilindro circular reto}. Um cilindro cuja diretriz é uma elipse, parábola ou hipérbole é chamado de cilindro \textit{elíptico, parabólico} ou \textit{hiperbólico}, respectivamente. \footnote{Na maioria dos softwares de computação gráfica cilindro é chamado de \textit{extrusão} ou \textit{superfície de extrusão}.}
+\end{defn}
+
+
+%\figGE{figCilindro01}{Cilindro num espaço qualquer.}
+
+%\begin{figure}[!htb]
+%  \centering
+%  \VText{\includegraphics[width=3.5cm]{figurasGE/figPS/figCilindro01}}{figCilindro01}
+%  \caption{Cilindro num espaço qualquer.}\label{figCilindro01}
+%\end{figure}
+
+\begin{figure}[!htb]
+  \begin{minipage}[t]{0.45\textwidth}
+  \centering
+  \VText{\includegraphics[width=3.5cm]{figurasGE/figPS/figCilindro01}}{figCilindro01}
+  \caption{Cilindro num espaço qualquer.}\label{figCilindro01}
+  \end{minipage}
+  \begin{minipage}[t]{0.45\textwidth}
+  \centering
+  \VText{\includegraphics[width=4cm]{figurasGE/figPS/figCilindro02}}{figCilindro02}
+  \caption{Cilindro num eixo coordenado de $\R^3$.}\label{figCilindro02}
+  \end{minipage}
+\end{figure}
+
+
+Consideraremos somente cilindros cujas geratrizes são paralelas a um dos eixos coordenados e cuja diretriz pertença ao plano coordenado perpendicular àquele eixo. Por exemplo, o cilindro da Fig. \ref{figCilindro02} possui geratrizes paralelas ao eixo $z$; logo, se o ponto $Q=(x_0,y_0,0)$ está na diretriz, então todos os pontos da forma $P=(x_0,y_0,z)$ também pertencem ao cilindro. Concluímos, então, que a equação do cilindro não pode ter nenhuma restrição para qualquer que seja $z$, isto é, ou $z$ não está presente na equação ou está, porém pode ser removido da equação por uma manipulação algébrica.
+
+
+
+%\figGE{figCilindro02}{Cilindro num eixo coordenado de $\R^3$.}
+
+%\begin{figure}[!htb]
+%  \centering
+%  \VText{\includegraphics[width=3.5cm]{figurasGE/figPS/figCilindro02}}{figCilindro02}
+%  \caption{Cilindro num eixo coordenado de $\R^3$.}\label{figCilindro02}
+%\end{figure}
+
+
+Para desenhar o gráfico de uma superfície cilíndrica cuja equação não possui uma das variáveis $x,y$ ou $z$, simplesmente desenhamos o gráfico da equação no plano coordenado envolvendo as variáveis presentes, obtendo assim a diretriz $C$. A superfície é então varrida por uma reta perpendicular a este plano coordenado e interceptando a diretriz.
+
+
+\begin{ex}\exN{ex181}\label{ex181}
+Seja $z=\sin{x}$ o gráfico de um cilindro.
+
+\begin{enumerate}[(a)]
+  \item Identifique o eixo coordenado que é paralelo às geratrizes.
+  \item Especifique o eixo coordenado que contém a diretriz.
+  \item Descreva a diretriz.
+  \item Desenhe o cilindro.
+\end{enumerate}
+\end{ex}
+
+\begin{sol}
+\begin{enumerate}[(a)]
+  \item A variável $y$ está faltando; logo as geratrizes são paralelas ao eixo $y$.
+  \item A diretriz está contida no plano $xz$.
+  \item A diretriz é uma senóide.
+  \item O gráfico está na Fig. \ref{figCilindro03}.
+\end{enumerate}
+
+\figGE{figCilindro03}{Cilindro gerado por uma senóide.}
+
+
+
+
+\end{sol}
+
+
+\begin{ex}\exN{ex182}\label{ex182}
+Seja $y=\pm \sqrt{1-x^2}$ o gráfico de um cilindro.
+
+\begin{enumerate}[(a)]
+  \item Identifique o eixo coordenado que é paralelo às geratrizes.
+  \item Especifique o eixo coordenado que contém a diretriz.
+  \item Descreva a diretriz.
+  \item Desenhe o cilindro.
+\end{enumerate}
+\end{ex}
+
+\begin{sol}
+\begin{enumerate}[(a)]
+  \item A variável $z$ está faltando; logo as geratrizes são paralelas ao eixo $z$.
+  \item As diretrizes está contida no plano $xy$.
+  \item Temos duas diretrizes que são ambas um semi-círculo. Juntas formam um círculo.
+  \item O gráfico está na Fig. \ref{figCilindro04}.
+\end{enumerate}
+
+%igual figCilindro
+
+\begin{figure}[!htb]
+  \centering
+  \VText{\input{figurasGE/figCilindro}}{figCilindro04 = figCilindro}
+  \caption{Cilindro circular reto.}\label{figCilindro04}
+\end{figure}
+
+
+\end{sol}
+
+
+\newpage
+
+\section{Superfícies Paramétricas}
+\label{sec_Superfícies Paramétricas}
+\index{Superfície(s)!paramétricas}
+
+\newcommand{\mf}{\mathcal{F}}
+
+\begin{defn}\label{defn72}\cite{valladares},\cite{carmo}
+Um subconjunto $S \subset \R^3$ é uma \textbf{superfície parametrizada} se existem um aberto $U \subset \R^2$ e uma aplicação diferenciável $\mf: U \subset \R^2 \to \R^3$ tal que $S=\mf(U)$ e $S$ é \textit{regular} se $\forall q \in U$, $\frac{{\partial \mf}}{{\partial u}}(q)$ e $\frac{{\partial \mf}}{{\partial v}}(q)$ são L.I.
+
+Podemos escrever ainda
+
+\eqGE{eq56}{S = \mf (u,v) = \left( x(u,v),y(u,v),z(u,v) \right)}
+
+já que $U \subset \R^2$ e $S \subset \R^3$; e a Eq. \ref{eq56} é de fato a equação de uma superfície parametrizada.
+\end{defn}
+
+\figGE{figParametrica}{}
+
+
+
+%Valladares
+\begin{ex}\exN{ex183}\label{ex183}
+O exemplo mais imediato de superfície parametrizada é o \textbf{plano}, conforme vimos na Seção \ref{sec_Equações Paramétricas de Retas e Planos}, pág. \pageref{sec_Equações Paramétricas de Retas e Planos}, podemos definir $\mf: \R^2 \to \R^3$ tal que $\mf(u,v) = q + uw_1 + vw_2$, onde $(u,v) \in \R^2$, $q$ pertence ao plano e $\frac{{\partial \mf}}{{\partial u}}=w_1$ e $\frac{{\partial \mf}}{{\partial v}}=w_2$ são vetores L.I.
+\end{ex}
+
+%Valladares
+\begin{ex}\exN{ex184}\label{ex184}
+O \textbf{cilindro} $C$ de equação $x^2 + y^2 = 1$ é uma superfície parametrizada. Para mostrar isto vamos usar um método bem natural que consiste em ``enrolar'' uma faixa de plano (como se fosse enrolar um papel para fazer um canudo). Pela definição de cilindro, vista na seção anterior, tomemos uma circunferência no plano $xy$ definindo $\gamma:\R \to \R^2$ na forma paramétrica como $\gamma(u) = (\cos u, \sin u)$ (Seção \ref{sec_Equações Paramétricas das Cônicas}, pág. \pageref{sec_Equações Paramétricas das Cônicas}). Tomando $v$ como a altura do cilindro, podemos então definir $\mf: U \subset \R^2 \to \R^3$ por $\mf (u,v) = (\cos u,\sin u,v)$.
+\end{ex}
+
+%Araújo, pág. 39
+\textbf{Nota}: Se $f:U \to \R^2$ for uma função diferenciável definida num aberto de $\R^2$, seu gráfico $\left\{ {\left( {u,v,f(u,v)} \right):(u,v) \in U} \right\} \subseteq \R^3$ é uma superfície que admite a \textbf{parametrização global} \index{Parametrização!global}
+
+\[
+\mf (u,v) = \left( u,v,f(u,v) \right),(u,v) \in U.
+\]
+
+%Tenenblat, pág. 114
+\begin{ex}\exN{ex185}\label{ex185}
+Seja $\mf:\R^2 \to \R^3$ tal que $\mf(u,v) = \left( {u,v,\frac{{u^2 }}{{a^2 }} + \frac{{v^2 }}{{b^2 }}} \right),(u,v) \in \R^2 ,a,b \in \R$ e $a,b \ne 0$.
+
+O gráfico é um \textbf{parabolóide elíptico} \index{Equação!paramétrica!parabolóide elíptico} (Fig. \ref{figParamParaboloide}), cuja imagem é $S = \left\{ {(x,y,z) \in \R^3 :z = \frac{{x^2 }}{{a^2 }} + \frac{{y^2 }}{{b^2 }}} \right\}$.
+
+\figGE{figParamParaboloide}{Parabolóide elíptico.}
+
+\end{ex}
+
+\newpage
+
+%Tenenblat, pág. 116
+\begin{ex}\exN{ex186}\label{ex186}
+As aplicações
+
+\[
+  \mf_1 (u,v) = \left( {u,v,\sqrt {a^2  - u^2  - v^2 } } \right) \text{ e }  \mf_2 (u,v) = \left( {u,v, - \sqrt {a^2  - u^2  - v^2 } } \right)
+\]
+
+onde $a > 0$ e $(u,v)$ varia em $U = \left\{ {(u,v) \in \R^2 :u^2  + v^2  < a^2 } \right\}$, são superfícies parametrizadas regulares cujas imagens são hemisférios da \textbf{esfera} centrada na origem e de raio $a$.
+
+\figGE{figParamEsfera01}{A aplicação $\mf$ leva a circunferência numa esfera.}
+
+\end{ex}
+
+%Carmo, pág. 66 e Araújo, pág. 39
+\begin{ex}\exN{ex187}\label{ex187}
+Conforme vimos na Seção \ref{sec_Coordenadas Esféricas}, podemos escrever as equações da \textbf{esfera} em coordenadas esféricas, então definimos as \textbf{equações paramétricas da esfera} \index{Esfera!equação paramétrica da|see{Equação paramétrica!esfera}} \index{Equação!paramétrica!esfera} como $\mf:\R^2 \to \R^3$ tal que
+
+\[
+\mf(u,v) = \left( {\sin u\cos v,\sin u\sin v,\cos u} \right),\text{ onde }0 < u < \pi\text{ e }0 < v < 2 \pi.
+\]
+
+Se fizermos $\mf(u,v) = \left( {a \sin u\cos v,b \sin u\sin v,c \cos u} \right),\text{ onde }0 < u < \pi\text{ e }0 < v < 2 \pi$ teremos as \textbf{equações paramétricas da elipsóide}. \index{Equação!paramétrica!elipsóide}
+\end{ex}
+
+
+
+\section{Superfícies de Revolução}
+\label{sec_Superfícies de Revolução}
+
+\subsection*{Superfícies de revolução}
+\label{subsec48}
+\index{Superfície(s)!de revolução}
+
+\begin{prop}\label{prop01}
+Seja $y = f(x)$. A equação da superfície obtida pela rotação do gráfico de $f$ em torno do eixo $Ox$ é dada por
+
+\[
+y^2  + z^2  = \left( {f(x)} \right)^2
+\]
+
+\end{prop}
+
+\begin{dem}
+A partir da Fig. \ref{figRev00a} temos que $(x,y,z) \in S \Leftrightarrow d\left( {(x,0,0),(x,y,z)} \right) = f(x)$
+
+\[
+\begin{gathered}
+    d\left( {(x,0,0),(x,y,z)} \right) = \sqrt {(x - x)^2  + (y - 0)^2  + (z - 0)^2 }  \hfill \\
+   \Rightarrow \sqrt {y^2  + z^2 }  = f(x) \hfill \\
+   \Rightarrow y^2  + z^2  = \left( {f(x)} \right)^2  \hfill \\
+\end{gathered}
+\]
+
+\end{dem}
+
+\figGE{figRev00a}{Superfície de revolução.}
+
+\newpage
+
+
+Mudando o eixo de rotação para $Oz$, temos
+
+\[
+\begin{gathered}
+  (x,y,z) \in S \Leftrightarrow d\left( {(0,0,z),(x,y,z)} \right) = f(z) \hfill \\
+  d\left( {(0,0,z),(x,y,z)} \right) = \sqrt {(x - 0)^2  + (y - 0)^2  + (z - z)^2 }  \hfill \\
+   \Rightarrow \sqrt {x^2  + y^2 }  = f(z) \hfill \\
+   \Rightarrow x^2  + y^2  = \left( {f(z)} \right)^2  \hfill \\
+\end{gathered}
+\]
+
+
+\begin{ex}\exN{ex188}\label{ex188}
+Seja $y = f(z) = z$. Façamos uma rotação em torno do eixo $Oz$. Temos, então
+
+\[
+\begin{gathered}
+  y^2  + x^2  = z^2  \hfill \\
+   \Rightarrow z =  \pm \sqrt {x^2  + y^2 }  \hfill \\
+\end{gathered}
+\]
+
+De $y = f(z) = z$ temos uma reta no plano $yz$ (Fig. \ref{figRev02a}).
+
+%igual figConeSecC
+%figRev02b = figConeSecC
+
+%Subfigure
+\begin{figure}[!htb]
+  \centering
+  \subfigure[Reta no plano $yz$.]{\label{figRev02a}%
+  \VText{\input{figurasGE/figRev02a}}{figRev02a}}\quad
+  \subfigure[Cone de revolução.]{\label{figRev02b}%
+  \VText{\input{figurasGE/figConeSecC}}{figConeSecC}}
+  \caption{Cone de revolução.}\label{figRev02}
+\end{figure}
+
+\end{ex}
+
+\begin{ex}\exN{ex189}\label{ex189}
+Seja $y = f(z) = \sqrt{z}$. Façamos uma rotação em torno do eixo $Oz$. Temos, então
+
+\[
+y^2  + x^2  = z
+\]
+
+A partir da Fig. \ref{figRev03a} temos o gráfico de $y = \sqrt{z}$ nos eixos $zy$. E na Fig. \ref{figRev03b} temos o parabolóide de revolução em torno do eixo $z$.
+
+%igual figParaboloide
+
+%Subfigure
+\begin{figure}[!htb]
+  \centering
+  \subfigure[]{\label{figRev03a}%
+  \VText{\input{figurasGE/figRev03a}}{figRev03a}}\quad
+  \subfigure[Parabolóide de revolução.]{\label{figRev03b}%
+  \VText{\input{figurasGE/figParaboloide}}{figRev03b = figParaboloide}}
+  \caption{}\label{figRev03ab}
+\end{figure}
+
+\end{ex}
+
+\begin{ex}\exN{ex190}\label{ex190}
+Seja a equação dada implicitamente por $y^2 + z^2 = 1$. Façamos uma rotação em torno do eixo $Oz$. Temos, então
+
+\[
+\begin{gathered}
+  y^2  = 1 - z^2  \hfill \\
+  y =  \pm \sqrt {1 - z^2 }  = f(z) \hfill \\
+\end{gathered}
+\]
+
+
+A partir da Fig. \ref{figRev04a} temos o gráfico de $y = \sqrt{1 - z^2}$ nos eixos $zy$. E na Fig. \ref{figRev04b} temos a esfera.
+
+
+\subfigGE{figRev04a}{}
+        {figRev04b}{Esfera.}
+        {figRev04}{}
+
+\end{ex}
+
+\begin{ex}\exN{ex191}\label{ex191}
+Seja a equação dada implicitamente por $y^2 - z^2 = 1$. Fazendo uma rotação em torno do eixo $Oz$, temos
+
+\[
+y = \pm \sqrt {1 + z^2}
+\]
+
+Façamos $y = f(z) = \sqrt {z^2 + 1}$. Então,
+
+\[
+\begin{gathered}
+  x^2  + y^2  = \left( {f(z)} \right)^2  \hfill \\
+   \Rightarrow x^2  + y^2  = z^2  + 1 \hfill \\
+   \Rightarrow \boxed{x^2  + y^2  - z^2  = 1} \hfill \\
+\end{gathered}
+\]
+
+A Fig. \ref{figRev05} mostra o gráfico obtido.
+
+%igual figHip1folha
+
+\begin{figure}[!htb]
+  \centering
+  \VText{\input{figurasGE/figHip1folha}}{figRev05 = figHip1folha}
+  \caption{Hiperbolóide de uma folha.}\label{figRev05}
+\end{figure}
+
+\end{ex}
+
+\newpage
+
+\begin{ex}\exN{ex192}\label{ex192}
+Seja a equação dada implicitamente por $- y^2 + z^2 = 1$. Fazendo uma rotação em torno do eixo $Oz$, temos
+
+\[
+y = \pm \sqrt {z^2 - 1}
+\]
+
+Façamos $y = f(z) = \sqrt {z^2 - 1}$. Então,
+
+\[
+\begin{gathered}
+  x^2  + y^2  = \left( {f(z)} \right)^2  \hfill \\
+   \Rightarrow x^2  + y^2  = z^2  - 1 \hfill \\
+   \Rightarrow \boxed{- x^2  - y^2  + z^2  = 1} \hfill \\
+\end{gathered}
+\]
+
+A Fig. \ref{figRev06} mostra o gráfico obtido.
+
+%igual figHip2folha01
+
+\begin{figure}[!htb]
+  \centering
+  \VText{\input{figurasGE/figHip2folha01}}{figRev06 = figHip2folha01}
+  \caption{Hiperbolóide de duas folhas.}\label{figRev06}
+\end{figure}
+
+\end{ex}
+
+
+
+\subsection*{Superfícies parametrizáveis de revolução}
+\label{subsec49}
+\index{Superfície(s)!parametrizáveis de revolução}
+
+%LIVRO - Carmo 89 e Valladares 150
+
+\begin{defn}\label{defn73}\cite{carmo}\cite{valladares}
+Dada uma reta $r$ e uma curva $C$, podemos obter uma superfície pela rotação de $C$ em torno de $r$. A superfície assim obtida é conhecida como uma \textbf{superfície de revolução} \index{Superfície(s)!de revolução} de eixo $r$ e geratriz $C$.
+
+Para parametrizar uma superfície de revolução $S$, consideremos o caso mais simples, embora absolutamente geral, em que $C$ é plana e coplanar com $r$. Neste caso consideremos $r$ como o eixo $Oz$, e $C$ no plano $y=0$; assim, se $g:I \to \R^3$ é uma parametrização para $C$, então $g=(x,0,z)$, onde $x=f(v)$ e $z=g(v)$. Como na Seção \ref{sec_Rotação de Eixos} (Eq. \ref{eq46}, pág. \pageref{eq46}), temos que uma rotação de ângulo $u$ em torno de $Oz$  é dada pela matriz
+
+\[
+A_u  = \left( {\begin{array}{*{20}c}
+   {\cos u} & { - \sin u} & 0  \\
+   {\sin u} & {\cos u} & 0  \\
+   0 & 0 & 1  \\
+ \end{array} } \right)
+\]
+
+aplicando $A_u$ aos pontos de $C$, e fazendo $v$ variar entre $0$ e $2\pi$, descrevemos a superfície $S \subset \R^3$, onde $u$ é o ângulo de rotação em torno do eixo $Oz$ e $v$ é o comprimento de arco da curva $C$.
+
+\begin{figure}[!htb]
+  \centering
+  \VText{\includegraphics[width=5cm]{figurasGE/figPS/figEixoGeratriz}}{figEixoGeratriz}
+  \caption{Superfície de revolução.}\label{figEixoGeratriz}
+\end{figure}
+
+Como os pontos de $C$ são descritos por $g$ temos que $S$ é dada por
+
+\[
+\left( {\begin{array}{*{20}c}
+   {\cos u} & { - \sin u} & 0  \\
+   {\sin u} & {\cos u} & 0  \\
+   0 & 0 & 1  \\
+ \end{array} } \right)\left( {\begin{array}{*{20}c}
+   {f(v)}  \\
+   0  \\
+   {g(v)}  \\
+ \end{array} } \right) = \left( {\begin{array}{*{20}c}
+   {f(v)\cos u}  \\
+   {f(v)\sin u}  \\
+   {g(v)}  \\
+ \end{array} } \right)
+\]
+
+o que nos induz a definir $f:U \subset \R^2 \to \R^3$ por
+
+\eqGE{eq57}{%
+\boxed{%
+f(u,v) = ( f(v)\cos u , f(v)\sin u , g(v) )
+}
+}
+
+do conjunto aberto $U = \left\{ {( {u,v} ) \in \R^2 :0 < u < 2\pi ,a < v < b} \right\}$ em $S \subset \R^3$.
+
+Em uma superfície de revolução a curva $C$ é chamada de \textbf{curva geratriz} \index{Curva(s)!geratriz} \index{Geratriz!curva|see{Curva(s)!geratriz}} de $S$, e o eixo $Oz$ é o \textbf{eixo de rotação} de $S$. Os círculos descritos pelos pontos de $C$ são chamados de \textbf{paralelos} de $S$, e as várias posições de $C$ sobre $S$ são os chamados \textbf{meridianos} de $S$.
+\end{defn}
+
+\begin{ex}\exN{ex193}\label{ex193}
+Mostre que a esfera \index{Esfera!equação paramétrica da|see{Equação paramétrica!esfera}} \index{Equação!paramétrica!esfera} é uma superfície parametrizável de revolução.
+\end{ex}
+
+\begin{sol}
+A superfície deve satisfazer a Eq. \ref{eq57}, então tomando $f(v) = \sin v$ e $g(v) = \cos v$, temos que
+
+\[
+\left( {\sin v\cos u,\sin v\sin u,\cos v} \right) = \left( {f(v)\cos u,f(v)\sin u,g(v)} \right)
+\]
+
+Portanto, a esfera é uma superfície parametrizável de revolução.
+\end{sol}
+
+%Gray, 490
+\begin{ex}\exN{ex194}\label{ex194}
+Seja $f:\R^2 \to \R^3$ tal que $f(u,v) = \left( {\cos u\sin v,\sin u\sin v,\cos v + \log \left( {\tan \left( {0.5v} \right)} \right)} \right)$.
+
+O gráfico é uma \textbf{Pseudo-esfera} \index{Pseudo-esfera}, conforme a Fig. \ref{figPseudoEsfera}.
+
+%\figGE{figPseudoEsfera}{Pseudo-esfera}
+
+\end{ex}
+
+\mpageGE{figPseudoEsfera}{Pseudo-esfera}
+      {figDini}{Dini}
+
+%Gray,493
+\begin{ex}\exN{ex195}\label{ex195}
+A pseudo-esfera girada é chamada de superfície de \textbf{Dini} \index{Dini} (Fig. \ref{figDini}); sua parametrização é
+
+\[
+\mf(u,v) = \left( {a\cos u\sin v,a\sin u\sin v,a\left( {\cos v + \log \left( {\tan (v/2)} \right) + bu} \right)} \right)
+\]
+
+%\figGE{figDini}{Dini}
+
+\end{ex}
+
+\newpage
+
+\begin{ex}\exN{ex196}\label{ex196}
+A parametrização do \textbf{cilindro regular} \index{Cilindro!equação paramétrica da|see{Equação paramétrica!cilindro}} \index{Equação!paramétrica!cilindro} em $f:\R^2 \to \R^3$ é dada por
+
+\[
+f(u,v) = \left( {a\cos u,a\sin u,v} \right)
+\]
+
+%igual figCilindro
+
+\begin{figure}[!htb]
+  \centering
+  \VText{\input{figurasGE/figCilindro}}{figCilindro05 = figCilindro}
+  \caption{Cilindro circular reto.}\label{figCilindro05}
+\end{figure}
+
+\end{ex}
+
+%Valladares
+\begin{ex}\exN{ex197}\label{ex197}
+O \textbf{toro} \index{Toro} é a superfície de revolução cuja geratriz é uma circunferência.
+
+Seja $\alpha (u) = \left( {a + r\cos u,0,r\sin u} \right),u \in \R$ a geratriz que descreve a circunferência contida no plano $xz$ com raio $0<r<a$ e centro em $(a,0,0)$. Como a geratriz e o eixo de rotação $Oz$ não se interceptam, levando $g$ na forma geral de $f$, temos (Fig. \ref{figRev01toro})
+
+%\figGE{figRev00}{Geratriz do Toro.}
+
+\mpageGE{figRev00}{Geratriz do Toro.}
+      {figRev01toro}{Toro}
+
+
+\[
+f( {u,v} ) = ( {( {a + r\cos u} )\cos v,( {a + r\cos u} )\sin v,r\sin u} )
+\]
+
+%\figGE{figRev01toro}{Toro}
+
+
+
+Um bom exemplo para um toro é uma câmara de ar de carro.
+\end{ex}
+
+%Valladares
+\begin{ex}\exN{ex198}\label{ex198}
+O \textbf{catenóide} \index{Catenóide} é a superfície de revolução cuja geratriz é uma catenária, e cujo eixo é o domínio de definição de $a\cosh$. Assim, tomando $Oz$ como eixo de revolução, e situando a catenária no plano $y=0$, temos que esta será dada por $u \to ( {a\cosh u,0,u} ),u \in \R$. Daí temos que $f$ dada por
+
+\[
+f( {u,v} ) = ( {\cosh u\cos v,\cosh u\sin v,u} )
+\]
+
+é uma parametrização para o catenóide. (Fig. \ref{figRev02Catenoide})
+
+\figGE{figRev02Catenoide}{Catenóide}
+
+\end{ex}
+
+%Valladares
+\begin{ex}\exN{ex199}\label{ex199}
+Se a curva $C$ no plano $y=0$ verifica a equação $E(x,0,z)=a$, então a superfície de revolução $S$ de geratriz $C$ e eixo $Oz$ verifica a equação $E( {\sqrt {x^2  + y^2 } ,z} ) = a$.
+
+De fato, se $g( u ) = ( {\alpha ( u ),0,\beta ( u )} )$ é uma parametrização para $C$, temos $E(\alpha,\beta)=a$.
+
+Assim, como $f( {u,v} ) = ( {\alpha \cos v,\alpha \sin v,\beta } )$ é uma parametrização, temos que se $f_1,f_2,f_3$ são as coordenadas de $f$, então $f_1^2  + f_2^2  = \alpha ^2$ e $f_3=\beta$, e daí segue que $S$ verifica $E( {\sqrt {x^2  + y^2 } ,z} ) = a$
+\end{ex}
+
+%Valladares
+\begin{ex}\exN{ex200}\label{ex200}
+Do exemplo acima se deduz que se a geratriz é um gráfico $z=h(x)$, então a superfície será dada por $z = h( {\sqrt {x^2  + y^2 } } )$
+
+%\figGE{figRev03}{}
+
+%FECHAR
+
+
+
+\end{ex}
+
+%Valladares
+\begin{ex}\exN{ex201}\label{ex201}
+O \textbf{hiperbolóide de revolução de uma folha} \index{Hiperbolóide!de revolução!de uma folha} \index{Equação!paramétrica!Hiperbolóide de uma folha} pode ser obtido pela rotação de uma reta em torno do eixo $Oz$. De fato, tomando a reta $g(v)=(a,v,c v)$, com $a$ e $c > 0$, então temos que
+
+\[
+f( {u,v} ) = ( {a\cos u - v\sin u,a\sin u + v\cos u,c v} )
+\]
+
+é uma parametrização para a superfície de revolução $S$ de geratriz $g$ e eixo $Oz$.
+
+%\figGE{figRevHiperboloide}{Geratriz do hiperbolóide}
+
+%FECHAR - REVER
+
+Expressando $S$ em equações paramétricas temos
+
+\[
+\begin{gathered}
+  x = a\cos u - v\sin u \hfill \\
+  y = a\sin u + v\cos u \hfill \\
+  z = c v \hfill \\
+\end{gathered}
+\]
+
+Elevando as duas primeiras equações ao quadrado e somando-as membro a membro, temos que
+
+\[
+x^2  + y^2  = a^2  + v^2
+\]
+
+substituindo $v$ por $z/c$ de acordo com a terceira equação; dividindo tudo por $a^2$ e fazendo $a c = b$, temos
+
+\[
+\frac{{x^2 }}{{a^2 }}
++ \frac{{y^2 }}{{a^2 }}
+- \frac{{z^2 }}{{b^2 }} = 1
+\]
+
+que é a equação cartesiana do hiperbolóide de revolução de uma folha.
+
+%igual figHip1folha
+
+\begin{figure}[!htb]
+  \centering
+  \VText{\input{figurasGE/figHip1folha}}{figRev04Hiperboloide1 = figHip1folha}
+  \caption{Hiperbolóide de uma folha.}\label{figRev04Hiperboloide1}
+\end{figure}
+
+Uma outra forma das equações paramétricas do hiperbolóide de uma folha é dada por
+
+\[
+\begin{gathered}
+  x = a\cos u \cosh v \hfill \\
+  y = b\sin u \cosh v \hfill \\
+  z = c \sinh v \hfill \\
+\end{gathered}
+\]
+
+com $0 \mei u < 2 \pi$ e $v \in \R$. Ou ainda,
+
+\[
+\begin{gathered}
+  x = a\sqrt{1 + v^2} \sin u \hfill \\
+  y = b\sqrt{1 + v^2} \cos u \hfill \\
+  z = c v \hfill \\
+\end{gathered}
+\]
+\end{ex}
+
+
+\begin{ex}\exN{ex202}\label{ex202}
+A equação paramétrica do \textbf{hiperbolóide de duas folhas} \index{Hiperbolóide!de revolução!de duas folhas} \index{Equação!paramétrica!Hiperbolóide de duas folhas} é dada por
+
+\[
+\begin{gathered}
+  x = a \cosh v \hfill \\
+  y = b \cos u \sinh v \hfill \\
+  z = c \sin u \sinh v \hfill \\
+\end{gathered}
+\]
+
+com $0 \mei u < 2 \pi$ e $0 \mei v < + \infty$. Ou
+
+\[
+\begin{gathered}
+  x = a \sqrt{v^2 - 1} \sin u \hfill \\
+  y = b \sqrt{v^2 - 1} \cos u \hfill \\
+  z = c v \hfill \\
+\end{gathered}
+\]
+
+com $0 \mei u < 2 \pi$ e $1 \mei v < + \infty$.
+
+%igual figHip2folha
+
+\begin{figure}[!htb]
+  \centering
+  \VText{\input{figurasGE/figHip2folha}}{figRev05Hiperboloide2 = figHip2folha}
+  \caption{Hiperbolóide de duas folhas.}\label{figRev05Hiperboloide2}
+\end{figure}
+
+\end{ex}
+
+\newpage
+
+\begin{ex}\exN{ex203}\label{ex203}
+A equação paramétrica do \textbf{cone} \index{Cone!equação paramétrica da|see{Equação paramétrica!cone}} \index{Equação!paramétrica!cone} é dada por
+
+\[
+\begin{gathered}
+  \left( {u\cos v,u\sin v,u} \right) \hfill \\
+   - 1 < u < 1 \hfill \\
+  0 < v < 2\pi  \hfill \\
+\end{gathered}
+\]
+
+
+%igual figConeSecC
+%
+%\begin{figure}[!htb]
+%  \centering
+%  \VText{\input{figurasGE/figConeSecC}}{figRev06Cone = figConeSecC}
+%  \caption{Cone}\label{figRev06Cone}
+%\end{figure}
+
+\end{ex}
+
+%NÃO MEXER
+\begin{figure}[!htb]
+  \begin{minipage}[t]{0.45\textwidth}
+  \centering
+  \VText{\input{figurasGE/figConeSecC}}{figRev06Cone = figConeSecC}
+  \caption{Cone}\label{figRev06Cone}
+  \end{minipage}
+  \begin{minipage}[t]{0.45\textwidth}
+  \centering
+  \VText{\input{figurasGE/figPlano}}{figPlano}
+  \caption{Plano}\label{figPlano}
+  \end{minipage}
+\end{figure}
+
+\begin{ex}\exN{ex204}\label{ex204}
+A equação paramétrica do \textbf{plano} \index{Plano!equação paramétrica da|see{Equação paramétrica!plano}} \index{Equação!paramétrica!plano} é
+
+\[
+\left( {0,u,v} \right)
+\]
+
+%\figGE{figPlano}{Plano}
+
+\end{ex}
+
+
+
+\begin{ex}\exN{ex205}\label{ex205}
+A \textbf{helicóide} \index{Helicóide} é uma superfície cuja parametrização é dada por
+
+$\mf(u,v) = (au \cos v,au \sin v,bv)$, com $a,b,u \in \R$ e $- 2 \pi < v < 2 \pi$.
+
+\figGE{figHelicoide}{Helicóide}
+\end{ex} 

@@ -1,0 +1,20 @@
+%\documentclass{article}
+%\usepackage{pst-solides3d,pst-eps}
+%\pagestyle{empty}
+%\begin{document}
+%\begin{TeXtoEPS}
+%%Toro
+\psset{lightsrc=30 30 20, viewpoint=100 30 30 rtp2xyz,Decran=50}
+\begin{pspicture*}(-2.5,-1.3)(2.5,1.3)
+\psSolid[r1=3,r0=1,ngrid=18 36,
+    object=tore,linewidth=0.1\pslinewidth,
+    fillcolor=yellow,
+    intersectionplan={[0 0 1 0] [0 1 0 0]},
+    intersectioncolor=(bleu),
+    intersectionlinewidth=0.7,
+    intersectiontype=0]
+\uput[225](1.5,-0.3){$S_1$}
+\uput[225](-0.8,-0.2){$S_2$}
+\end{pspicture*}
+%\end{TeXtoEPS}
+%\end{document} 

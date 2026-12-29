@@ -1,0 +1,16 @@
+%\documentclass[10pt]{article}
+%\usepackage[utf8]{inputenc}
+%\usepackage{pstricks,pstricks-add,pst-math,pst-xkey,pst-eps}
+%\pagestyle{empty}
+%\begin{document}
+%\begin{TeXtoEPS}
+\psset{xunit=1.0cm,yunit=1.0cm,algebraic,dotstyle=*,dotsize=3pt 0,linewidth=0.8pt,arrowsize=3pt 2,arrowinset=0.25}
+\begin{pspicture*}(-1,-1)(2,2)
+\psaxes[xAxis=true,yAxis=true,Dx=1,Dy=1,ticksize=-2pt 0]{->}(0,0)(-0.9,-0.9)(2,2)[$x$,-135][$y$,-45]
+\psline[linewidth=1.5pt]{->}(0,0)(1,1)
+\uput[225](0,0){$0$}
+\psdots(1,1)
+\uput[45](1,1){$(1,1)$}
+\end{pspicture*}
+%\end{TeXtoEPS}
+%\end{document} 

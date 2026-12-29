@@ -1,0 +1,26 @@
+%\documentclass[10pt]{article}
+%\usepackage{pstricks,pstricks-add,pst-math,pst-xkey,pst-eps,pst-eps}
+%\pagestyle{empty}
+%\begin{document}
+%\begin{TeXtoEPS}
+\psset{xunit=0.75cm,yunit=0.75cm,algebraic,dotstyle=*,dotsize=3pt 0,linewidth=0.8pt,arrowsize=3pt 2,arrowinset=0.25}
+\begin{pspicture*}(-3,-3)(3,3)
+\psaxes[labels=none,ticks=none]{->}(0,0)(-3,-3)(3,3)[$x$,-135][$y$,-45]
+\pscircle(0,0){1.5}
+\psline(0,0)(1.42,1.41)
+\psline[linestyle=dashed](0,1.41)(1.42,1.41)(1.42,0)
+\pscustom{\parametricplot{-0.0}{0.7792695299177549}{0.6*cos(t)+0|0.6*sin(t)+0}\lineto(0,0)\closepath}
+\pspolygon(1.42,0.28)(1.14,0.28)(1.14,0)(1.42,0)
+\psdots[linecolor=blue](0,0)
+\uput[225](0,0){\blue{$O$}}
+\psdots[linecolor=blue](1.42,1.41)
+\uput[45](1.42,1.41){\blue{$P$}}
+\psdots[linecolor=blue](0,1.41)
+\uput[180](0,1.41){\blue{$y$}}
+\psdots[linecolor=blue](1.42,0)
+\uput[-90](1.42,0){\blue{$x$}}
+\rput[bl](0.62,0.22){$\theta$}
+\rput[bl](0.58,0.9){$r$}
+\end{pspicture*}
+%\end{TeXtoEPS}
+%\end{document} 

@@ -1,0 +1,23 @@
+%\documentclass{article}
+%\usepackage{pst-solides3d,pst-eps}
+%\pagestyle{empty}
+%\begin{document}
+%\begin{TeXtoEPS}
+%Ellipsoid parametric surface
+\psset{unit=0.75}
+\begin{pspicture}(-4,-2)(4,3)
+\psset[pst-solides3d]{viewpoint=40 40 20 rtp2xyz,Decran=20}
+\psset{linewidth=0.5\pslinewidth}
+%Parametric Surfaces
+\defFunction[algebraic]{ellipsoid}(u,v)
+    {cos(u)*sin(v)}
+    {2*sin(u)*sin(v)}
+    {cos(v)}
+\psSolid[object=surfaceparametree,
+    base=0 2 pi mul 0.001 2 pi mul,hue=.3 0,incolor=yellow,
+    function=ellipsoid,
+    unit=3,ngrid=40]%
+\axesIIID(6,6,4)(8,8,5)
+\end{pspicture}
+%\end{TeXtoEPS}
+%\end{document} 

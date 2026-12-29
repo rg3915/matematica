@@ -1,0 +1,36 @@
+%definindo funcao sinus
+\makeatletter
+\pgfmathdeclarefunction{sinus}{1}{%
+\begingroup
+ \pgfmathparse{sin (#1 r)}
+ \pgfmath@smuggleone\pgfmathresult%
+\endgroup}
+\newcommand{\ponto}[1]{#1,{sinus(#1)}}
+\newcommand{\pontoc}[1]{#1,{sinus(#1+.5*pi)}}
+\newcommand{\projX}[1]{\ponto{#1} |- 0,0}
+\newcommand{\projY}[1]{\ponto{#1} -| 0,0}
+\newcommand{\projXc}[1]{\pontoc{#1} |- 0,0}
+\newcommand{\projYc}[1]{\pontoc{#1} -| 0,0}
+\begin{tikzpicture}[>=latex,scale=.7]
+	%eixos
+    \draw[->] (-.5,0) -- (2*pi+.5,0) node[below] {$x$};
+    \draw[->] (0,-2) -- (0,2) node[left] {$y$};
+	%cotas
+		\foreach \y in {-1,1}
+		\draw[shift={(0,\y)}] (2pt,0pt) -- (-2pt,0pt) node[left] 
+			{\footnotesize $\y$};
+    \draw[thick,blue,domain=0:1.6*pi,samples=200]
+		plot (\x,{sinus(\x)});
+    \draw[thick,blue,domain=0:1.6*pi,samples=200]
+		plot (\x,{sinus(\x+.5*pi)});
+	%pontos
+	\foreach \i in {2.2}{
+		\draw[red,dashed] (\projY{\i}) -- (\ponto{\i});
+		\fill[blue] (\ponto{\i}) circle (2pt) coordinate (A);
+		\draw[red,dashed] (\projYc{\i}) -- (\pontoc{\i});
+		\fill[blue] (\pontoc{\i}) circle (2pt) coordinate (B);
+	}
+	\node[above right] at (A) {$f$};
+	\node[below] at (B) {$g$};
+	\draw[<->] (A) -- node[right] {$d$} (B);
+\end{tikzpicture}

@@ -1,0 +1,43 @@
+% rubber: makeidx.style indexstyle.ist
+%Topologia Geral 2009. 08/08/09
+%impresso em Agosto de 2011
+\documentclass[a4paper]{book}
+\usepackage{preTop}
+\usepackage{capa/precapa}
+\usepackage{geometry}
+\geometry{paperwidth=18cm,paperheight=24cm}
+\usepackage[a4,center]{crop}
+\usepackage{hyperref}
+\hypersetup{pdfpagelayout=TwoPageLeft, %SinglePage
+  bookmarksopen=true,
+  colorlinks=true,
+  urlcolor=blue,
+  linkcolor=black,
+  pdftitle={Topologia 2011},
+  pdfauthor={R\'egis S. Santos}
+}
+%As paginas ficaram com 18 x 24 cm
+\setlength{\textheight}{18cm}
+%*******************************************************
+\title{Topologia Geral}
+\author{R\'egis da Silva Santos}
+\date{UFMT 2009}
+%*******************************************************
+\makeindex
+\begin{document}
+  \thispagestyle{empty}
+  \input{capa/topologia_capa}
+\newpage
+  \thispagestyle{empty}
+  \noprint
+\frontmatter   %for book
+\maketitle
+\pagestyle{fancy}
+\include{Topologia}
+
+\bibliographystyle{abbrv}
+\bibliography{refs}
+
+\printindex
+
+\end{document}

@@ -1,0 +1,31 @@
+\psset{unit=1cm}
+
+\begin{pspicture}(-.7,-.5)(4,4)
+\pnode(2,1){A}\pnode(1,2){B}
+%Eixo Ox e Oy
+\psaxes[labels=none,ticks=none]{->}(0,0)(-0.5,-0.5)(4,4)[$x$,-90][$y$,0]
+
+%Vetores
+\psline[linewidth=1.5pt]{->}(0,0)(A)
+\psline[linewidth=1.5pt]{->}(0,0)(B)
+
+%Pontos e projeções
+\psdot(A)
+\psline[linestyle=dashed](2,0)(A)(0,1)
+\psdot(B)
+\psline[linestyle=dashed](1,0)(B)(0,2)
+
+%Rótulos dos pontos
+\uput[0](A){$v=(x,y)$}
+\uput[45](B){$R_{\theta}(v)=(x',y')$}
+\uput[-90](1,0){$x'$}
+\uput[-90](2,0){$x$}
+\uput[180](0,1){$y$}
+\uput[180](0,2){$y'$}
+
+%Arco e ângulos
+\psarc[arcsepB=1pt]{->}{2.23}{30}{60}
+%requer o pacote pst-eucl
+\pstMarkAngle[linecolor=blue,arrows=->]{A}{0,0}{B}{$\theta$}
+\pstMarkAngle[linecolor=blue,arrows=->]{1,0}{0,0}{A}{$\alpha$}
+\end{pspicture} 

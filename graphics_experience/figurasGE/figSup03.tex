@@ -1,0 +1,21 @@
+%\documentclass{article}
+%\usepackage{pst-solides3d,pst-eps}
+%\pagestyle{empty}
+%\begin{document}
+%\begin{TeXtoEPS}
+\psset{unit=0.75}
+\psset{viewpoint=30 20 20 rtp2xyz,Decran=50}
+\begin{pspicture*}(-3,-2)(4.5,4.5)
+%Sphere
+%Parametric Surfaces
+\axesIIID(-1.5,-1.5,1)(2,2,2)
+\psset{linewidth=0.1\pslinewidth}
+\defFunction[algebraic]{sphere}(u,v){cos(u)*cos(v)}{cos(u)*sin(v)}{sin(-u)}
+\psSolid[object=surfaceparametree,
+    base=pi neg 2 div 0 0 2 pi mul,
+    hue=.3 0,%linecolor=darkgray!50,
+    function=sphere,
+    ngrid=25 40]
+\end{pspicture*}
+%\end{TeXtoEPS}
+%\end{document} 

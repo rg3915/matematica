@@ -1,0 +1,101 @@
+% Adaptado por Régis da Silva Santos.
+% Original by Tomasz M. Trzeciak.
+
+%\documentclass{article}
+%\usepackage{tikz,pst-eps}
+%\usetikzlibrary{calc,fadings,decorations.pathreplacing}
+
+%% helper macros
+
+\newcommand\pgfmathsinandcos[3]{%
+  \pgfmathsetmacro#1{sin(#3)}%
+  \pgfmathsetmacro#2{cos(#3)}%
+}
+\newcommand\LongitudePlane[3][current plane]{%
+  \pgfmathsinandcos\sinEl\cosEl{#2} % elevation
+  \pgfmathsinandcos\sint\cost{#3} % azimuth
+  \tikzset{#1/.estyle={cm={\cost,\sint*\sinEl,0,\cosEl,(0,0)}}}
+}
+\newcommand\LatitudePlane[3][current plane]{%
+  \pgfmathsinandcos\sinEl\cosEl{#2} % elevation
+  \pgfmathsinandcos\sint\cost{#3} % latitude
+  \pgfmathsetmacro\yshift{\cosEl*\sint}
+  \tikzset{#1/.estyle={cm={\cost,0,0,\cost*\sinEl,(0,\yshift)}}} %
+}
+\newcommand\DrawLongitudeCircle[2][1]{
+  \LongitudePlane{\angEl}{#2}
+  \tikzset{current plane/.prefix style={scale=#1}}
+   % angle of "visibility"
+  \pgfmathsetmacro\angVis{atan(sin(#2)*cos(\angEl)/sin(\angEl))} %
+  \draw[current plane] (\angVis:1) arc (\angVis:\angVis+180:1);
+  \draw[current plane,dashed] (\angVis-180:1) arc (\angVis-180:\angVis:1);
+}
+\newcommand\DrawLatitudeCircle[2][1]{
+  \LatitudePlane{\angEl}{#2}
+  \tikzset{current plane/.prefix style={scale=#1}}
+  \pgfmathsetmacro\sinVis{sin(#2)/cos(#2)*sin(\angEl)/cos(\angEl)}
+  % angle of "visibility"
+  \pgfmathsetmacro\angVis{asin(min(1,max(\sinVis,-1)))}
+  \draw[current plane] (\angVis:1) arc (\angVis:-\angVis-180:1);
+  \draw[current plane,dashed] (180-\angVis:1) arc (180-\angVis:\angVis:1);
+}
+
+%% document-wide tikz options and styles
+
+\tikzset{%
+  >=latex, % option for nice arrows
+  inner sep=0pt,%
+  outer sep=2pt,%
+  mark coordinate/.style={inner sep=0pt,outer sep=0pt,minimum size=3pt,
+    fill=black,circle}%
+}
+
+%\pagestyle{empty}
+
+%\begin{document}
+%\begin{TeXtoEPS}
+
+\begin{tikzpicture}
+
+%% some definitions
+\def\R{1} % sphere radius
+\def\angEl{20} % elevation angle
+\def\angAz{-105} % azimuth angle
+\def\angPhi{-35} % longitude of point P
+\def\angBeta{40} % latitude of point P
+
+%% draw sphere.
+\filldraw[ball color=yellow] (0,0) circle (\R); % 3D lighting effect
+%\DrawLatitudeCircle[\R]{0}
+%\draw (0,0) circle (\R);
+
+%% working planes
+\pgfmathsetmacro\H{\R*cos(\angEl)} % distance to north pole
+\pgfmathsetmacro\Pz{\R*sin(\angBeta)} % distância do ponto Pz
+\tikzset{xyplane/.estyle={cm={cos(\angAz),sin(\angAz)*sin(\angEl),-sin(\angAz),
+                              cos(\angAz)*sin(\angEl),(0,0)}}}
+\LongitudePlane[pzplane]{\angEl}{\angPhi}
+\tikzset{elevplane/.estyle={cm={cos(\angAz),sin(\angAz)*sin(\angEl),-sin(\angAz),
+                              cos(\angAz)*sin(\angEl),(0,\Pz)}}} % plano de elevação na altura de P
+
+%% characteristic points
+\coordinate(N) at (0,\H);
+\coordinate(S) at (0,-\H);
+
+%% draw xyz coordinate system
+
+\draw[xyplane,<->] (3*\R,0) node[below] {$x$} -- (0,0) -- (0,1.6*\R)
+    node[right] {$y$};
+\draw[->] (0,0) -- (0,1.6*\R) node[above] {$z$};
+\draw[dashed] (0,-1.6*\R) -- (0,0);
+
+%% draw lines and put labels
+\path (N) +(0.4ex,-0.4ex) node[above=12pt,right] {$1$};
+\path (S) +(0.4ex,-0.4ex) node[below=8pt,right] {$-1$};
+
+%% draw arcs
+\draw[pzplane] (0,-\H) arc (-90:90:\R);
+\draw[elevplane,->] (45:0.7) to[bend left=60] (-45:0.7);
+\end{tikzpicture}
+%\end{TeXtoEPS}
+%\end{document} 

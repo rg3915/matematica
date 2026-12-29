@@ -1,0 +1,266 @@
+%Preambulo
+%Topologia Geral 2009.
+\usepackage[utf8]{inputenc}           %acentua\c{c}\~ao.
+\usepackage[T1]{fontenc}
+\usepackage[brazil]{babel}
+\usepackage{amssymb,amsfonts,newlfont,indentfirst}
+\usepackage{enumerate,makeidx,cancel}
+\usepackage{exscale} %altera o tamanho das fontes matematicas.
+\usepackage[centertags]{amsmath}
+\usepackage[normalem]{ulem} % pacote para texto sublinhado
+%\usepackage{pstricks-add,pst-math,pst-xkey,pst-eucl}
+%\usepackage{pstricks,pst-plot,pst-solides3d}
+\usepackage{tikz}
+\usetikzlibrary{arrows,calc,fadings,decorations.pathreplacing,automata,patterns}
+\hyphenation{ou-tras cor-res-pon-d\^en-ci-a li-mi-ta-do sub-es-pa-\c co vi-zi-nhan-\c ca de-mons-tre}
+\usepackage{wasysym,mathrsfs,stmaryrd}    %fontes especiais
+
+%Cap\'itulo personalizado
+\usepackage[Sonny]{fncychap}
+%********************************************************************
+%Configura\c{c}\~oes de cabe\c{c}alho personalizado para book.
+\usepackage{fancyhdr}
+%\pagestyle{fancy}
+
+\renewcommand{\chaptermark}[1]{\markboth{#1}{}}
+\renewcommand{\sectionmark}[1]{\markright{\thesection\ #1}}
+
+\fancyhead{}
+\renewcommand{\chaptermark}[1]{%
+ \markboth{\thechapter.\ #1}{}}
+\fancyhead[LE]{\bfseries\leftmark}
+\fancyhead[RO]{\bfseries\rightmark}
+\fancyfoot{}
+\fancyfoot[LE,RO]{\bfseries\thepage}
+\fancyfoot[C]{\scriptsize{Topologia Geral}}
+\fancyfoot[LO,RE]{R\'egis {\Large \smiley} 2009}
+\renewcommand{\headrulewidth}{0.5pt}
+\renewcommand{\footrulewidth}{0.5pt}
+\addtolength{\headheight}{0.5pt}
+\fancypagestyle{plain}{%
+\fancyhead{}
+\renewcommand{\headrulewidth}{0pt}
+}
+%********************************************************************
+\usepackage{theorem}
+
+\newtheorem{teo}{Teorema}[chapter]
+\newtheorem{cor}[teo]{Corol\'ario}
+\newtheorem{lem}[teo]{Lema}
+\newtheorem{prop}[teo]{Proposi\c{c}\~ao}
+\newtheorem{axi}[teo]{Axioma}
+\newtheorem{fato}[teo]{Fato}
+\theorembodyfont{\normalfont\upshape}
+\newtheorem{defn}[teo]{Defini\c{c}\~ao}
+\newtheorem{ex}{Exemplo}[chapter]
+\newtheorem{Ex}[ex]{\smiley Exemplo}
+\newtheorem{exerc}{}[chapter]
+\newtheorem{Exerc}{}
+
+% Ambiente para demonstra\c{c}\~ao que coloca quadrado no final, usando \rule
+% Nota: \rule{largura}{altura} produz um retagulo preto.
+\newenvironment{dem}[1][Demonstra\c{c}\~ao]{\textbf{#1:}\
+
+}  {\hfill\rule{1ex}{1ex}}
+
+% Ambiente para resolu\c{c}\~ao de exerc\'icios. N\~ao juntar!
+\newenvironment{sol}[1][Solu\c{c}\~ao]{\uline{#1}:\
+
+}  {\hfill $\Box$}  %O espa\c{c}o provoca uma mudan\c{c}a de par\'agrafo no texto.
+%********************************************************************
+%Defini\c{c}\~ao de novos comandos.
+
+%Limpa p\'aginas em branco.
+
+\makeatletter
+\def\cleardoublepage{\clearpage\if@twoside \ifodd\c@page\else
+\hbox{}
+\vspace*{\fill}
+\vspace{\fill}
+\thispagestyle{empty}
+\newpage
+\if@twocolumn\hbox{}\newpage\fi\fi\fi}
+\makeatother
+
+%Defini\c{c}\~ao de \underbracket, bra\c{c}o inferior em express\~oes matem\'aticas.
+\makeatletter
+\def\underbracket {%
+\@ifnextchar [{\@underbracket }{\@underbracket [\@bracketheight ]}%
+}
+\def\@underbracket [#1]{ %
+\@ifnextchar [{\@under@bracket [#1]}{\@under@bracket [#1][0.4 em ]}%
+}
+\def\@under@bracket [#1][#2]#3{ %\message { Underbracket : #1 ,#2 ,#3}
+\mathop {\vtop {\m@th \ialign {##\crcr $\hfil \displaystyle {#3}\hfil $
+%
+\crcr \noalign {\kern 3\p@ \nointerlineskip }\upbracketfill {#1}{#2}
+\crcr \noalign {\kern 3\p@ }}}}\limits }
+\def\upbracketfill #1#2{$\m@th \setbox \z@ \hbox {$\braceld $}
+\edef \@bracketheight {\the\ht\z@ }\bracketend {#1}{#2}
+\leaders \vrule \@height #1 \@depth \z@ \hfill
+\leaders \vrule \@height #1 \@depth \z@ \hfill
+\bracketend {#1}{#2}$}
+\def\bracketend #1#2{\vrule height #2 width #1\relax}
+\makeatother
+
+\everymath{\displaystyle} %Mant\'em todas as fra\c{c}\~oes no tamanho padr\~ao.
+
+%Figuras
+\newcommand{\myfig}[2]{%
+    \begin{figure}[h]
+      \centering
+      \input{figuras/#1}
+      \caption{#2}\label{#1}
+    \end{figure}
+}
+
+%Figuras
+\newcommand{\figpdf}[2]{%
+    \begin{figure}[h]
+      \centering
+      \includegraphics{figuras/#1}
+      \caption{#2}\label{#1}
+    \end{figure}
+}
+
+%Minipage
+\newcommand{\mpage}[4]{%
+\begin{figure}[!htb]
+  \begin{minipage}[t]{0.45\textwidth}
+  \centering
+  \includegraphics{figuras/#1}
+  \caption{#2}\label{#1}
+  \end{minipage}
+  \begin{minipage}[t]{0.45\textwidth}
+  \centering
+  \includegraphics{figuras/#3}
+  \caption{#4}\label{#3}
+  \end{minipage}
+\end{figure}
+}
+
+%Defini\c{c}\~ao de novos comandos.
+\providecommand{\sin}{} \renewcommand{\sin}{\hspace{2pt}\textrm{sen}}
+\providecommand{\tan}{} \renewcommand{\tan}{\hspace{2pt}\textrm{tg}}
+\newcommand{\graus}{\textrm{\ensuremath{^\circ}}}
+\newcommand{\N}{\mathbb{N}}
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\Q}{\mathbb{Q}}
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\CC}{\mathbb{C}}
+\newcommand{\mei}{\leqslant} %menor ou igual
+\newcommand{\mai}{\geqslant} %maior ou igual
+\newcommand{\imp}{\Rightarrow} %implica
+\newcommand{\volta}{\Leftarrow} %volta
+\newcommand{\sse}{\Leftrightarrow} %se s\'o se
+\newcommand{\re}{\operatorname{Re}} %parte real
+\newcommand{\im}{\operatorname{Im}} %parte imagin\'aria
+\newcommand{\aut}{\operatorname{Aut}} %automorfismo
+\newcommand{\zb}[1][z]{\overline{ #1 }} %z barra
+\newcommand{\br}[1]{\overline{#1}} %barra geral
+\newcommand{\Int}[1]{\operatorname{int #1}} %interior de um conjunto
+\newcommand{\pint}[1]{\mathop #1\limits^ \circ} %interior de um conjunto
+\newcommand{\serieSoma}[2][n]{#2_1 + #2_2 + \ldots + #2_{#1}} %s\'erie 'a_1 + a_2 + ... + a_n'
+\newcommand{\serie}[2][1]{\sum\limits_{n = #1}^\infty  {#2}} %s\'erie de n = 1 a \infty.
+\newcommand{\mc}[1][U]{\mathcal{#1}}
+%requer o pacote mathrsfs. \fc significa fun\c{c}\~oes cont\'inuas, definida a partir da linha #224.
+\newcommand{\fc}[1][C]{\mathscr{#1}}
+%Polinômio
+\newcommand{\pol}[2][n]{#2_0  + #2_1 x + #2_2 x^2  +  \ldots  + #2_{#1} x^{#1}}
+
+%bola aberta. uma newcommand depende da outra. dois padr\~oes.
+\newcommand{\bola}[2][\varepsilon]{B_{#1} \left({#2}\right)}
+
+%sobrescrito em cima de algo (OverScript).
+\newcommand{\OS}[2]{\mathop {#1}\limits^{#2}}
+
+%Lower horizontal brace. Exemplo: n.n.n.n ->  n vezes.
+\newcommand{\ubrace}[2]{\underbrace {#1}_{#2}}
+
+%Define uma n-upla de 1 a n. Representa\c{c}\~ao de vetor em R^n.
+%Usar, por exemplo, \vet[n]{a}, onde {n} \'e opcional.
+\newcommand{\vet}[2][n]{{#2}_1,\ldots,{#2}_{#1}}
+
+%Vetor multiplicado por um escalar.
+\newcommand{\Evet}[3][n]{#2#3_1,\ldots,#2#3_{#1}}
+
+%Produto interno, nota\c{c}\~ao.
+\newcommand{\PI}[2]{\left\langle {#1,#2} \right\rangle}
+
+%Produto interno, defini\c{c}\~ao.
+\newcommand{\comb}[3][n]{#2_1#3_1 + \ldots + #2_{#1}#3_{#1}}
+
+%Define norma euclidiana, nota\c{c}\~ao.
+\newcommand{\norma}[1][x]{\left\| #1 \right\|}
+
+%Norma euclidiana, defini\c{c}\~ao.
+\newcommand{\Norma}[2][n]{\sqrt{#2_1^2  +  \ldots  + #2_{#1}^2}}
+
+%Anexo: qualquer nota\c{c}\~ao com um subscrito, similar a 'parte de baixo' de limite.
+%Exemplo, \mathop {\sup }\limits_{x \in N} x
+%O nome do comando sugere \'indice.
+\newcommand{\ind}[3]{\mathop {#1}\limits_{#2} {#3}}
+
+%Uni\~ao de conjuntos.
+\newcommand{\uniao}[3]{\bigcup\limits_{#2}^{#3} {#1}}
+
+%Uni\~ao de conjuntos.
+\newcommand{\Uniao}[2][n]{{#2}_1 \cup \ldots \cup {#2}_#1}
+
+%Interse\c{c}\~ao de conjuntos.
+\newcommand{\inter}[3]{\bigcap\limits_{#2}^{#3} {#1}}
+
+%Interse\c{c}\~ao de conjuntos.
+\newcommand{\Inter}[2][n]{{#2}_1 \cap \ldots \cap {#2}_#1}
+
+%Defini\c{c}\~ao de fun\c{c}\~ao.
+\newcommand{\myfunc}[5]{%
+\begin{alignat*}{3}
+  #1 \hspace{2pt} : \hspace{2pt} & #2 & \hspace{2pt} \to \hspace{2pt}  & #3  \hfill \\
+  & #4 & \hspace{2pt} \mapsto \hspace{2pt} & #5 \hfill \\
+\end{alignat*}
+}
+
+%Fun\c{c}\~ao de duas senten\c{c}as. Similar a defini\c{c}\~ao de m\'odulo.
+\newcommand{\myfuncS}[5]{%
+\begin{equation*}
+#1 = \left\{
+\begin{array}{cl}
+#2 & \textrm{, se } #3\\
+#4 & \textrm{, se } #5
+\end{array}\right.
+\end{equation*}
+}
+
+%Limite de #1 quando #2 tende a #3.
+\newcommand{\limite}[3]{%
+\mathop {\lim }\limits_{#2 \to #3 } #1
+}
+
+%Limite quando #1 tende a infinito.
+\newcommand{\limiteI}[1][n]{%
+\mathop {\lim }\limits_{#1 \to \infty }
+}
+
+%minifra\c{c}\~ao
+\newcommand{\minifrac}[2]{%
+{\raise0.5ex\hbox{$\scriptstyle #1$}
+\kern-0.1em/\kern-0.15em
+\lower0.25ex\hbox{$\scriptstyle #2$}}
+}
+
+%Teorema e Proposi\c{c}\~ao personalizados
+\newcommand{\tpN}[2][3.5cm]{%
+  \tikz[remember picture]
+    \node (tp1)
+      {\begin{tikzpicture}[remember picture,overlay]
+      \node[xshift=-#1] (tp) {\upshape\tiny #2};
+      \end{tikzpicture}
+    };
+}
+
+%Anel usual
+\newcommand{\anelDef}[1][+,\cdot]{#1}
+\newcommand{\anel}[2][\anelDef]{%
+  (#2,#1)
+}

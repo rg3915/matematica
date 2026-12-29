@@ -1,0 +1,38 @@
+%\documentclass[10pt]{article}
+%\usepackage{pstricks,pstricks-add,pst-math,pst-xkey,pst-eps}
+%\pagestyle{empty}
+%\begin{document}
+%\begin{TeXtoEPS}
+\psset{xunit=2.0cm,yunit=2.0cm,algebraic,dotstyle=*,dotsize=4pt 0,linewidth=0.8pt,arrowsize=3pt 2,arrowinset=0.25}
+\begin{pspicture*}(-0.5,-0.5)(2.3,2.3)
+\psaxes[ticks=none]{->}(0,0)(-0.5,-0.5)(2.3,2.3)[$x$,-135][$y$,-45]
+\pspolygon(1.1,0.69)(0.96,0.69)(0.96,0.55)(1.1,0.55)
+\pscircle(1.1,1){2}
+\parametricplot[plotstyle=curve]{0}{3.1416}{t-sin(t)|1-cos(t)}
+\psline(0.21,0.55)(1.1,1)
+\psline(1.1,1)(1.1,0)
+\psline[linestyle=dashed](0.21,0.55)(1.1,0.55)
+\psline[linestyle=dashed](0.21,0.55)(0.21,0)
+\psline{<->|}(0,-0.25)(1.1,-0.25)
+\rput*[c](0.55,-0.25){$r \theta$}
+\psarc(1.1,1){0.37}{206.8}{270}
+\uput{0.37}[235](1.1,1){$\theta$}
+\psdots(1.1,1)
+\uput[0](1.1,1){$C(r \theta,r)$}
+\psdots[linecolor=blue](0.21,0.55)
+\uput[180](0.21,0.55){\blue{$P$}}
+%\psdots[linecolor=darkgray](1.1,0)
+\uput[-90](1.1,0){$T$}
+%\psdots[linecolor=darkgray](1.1,0.55)
+\uput[0](1.1,0.55){$Q$}
+%\psdots[linecolor=xdxdff](0.65,0.77)
+\uput[135](0.65,0.77){$r$}
+%\psdots[linecolor=xdxdff](0.21,0.28)
+\uput[0](0.21,0.28){$y$}
+%\psdots[linecolor=xdxdff](0.09,0)
+\uput[90](0.09,0){$x$}
+%\psdots[linecolor=xdxdff](0,0)
+\uput[225](0,0){$O$}
+\end{pspicture*}
+%\end{TeXtoEPS}
+%\end{document} 

@@ -1,0 +1,181 @@
+%Preambulo
+%Variáveis Complexas 2009.
+\usepackage{amssymb,newlfont,indentfirst,amsfonts}
+\usepackage{enumerate,subfigure,caption}
+\usepackage[centertags]{amsmath}
+\usepackage[utf8]{inputenc}           %acentua\c{c}\~ao.
+\usepackage[brazil]{babel}
+\usepackage[T1]{fontenc}
+\usepackage[normalem]{ulem} % pacote para texto sublinhado
+%\usepackage{pstricks-add,pst-math,pst-xkey}
+%\usepackage{pstricks,pst-plot}%,pst-solides3d,pst-eucl}
+\usepackage{graphicx,tikz}
+\usetikzlibrary{arrows,calc,patterns}
+%\hyphenation{ou-tras cor-res-pon-dên-ci-a}
+\usepackage{hyperref}
+\usepackage{wasysym}
+\hypersetup{bookmarksopen=true,colorlinks=true,linkcolor=black,pdfcenterwindow=true}
+
+%Configura\c{c}ões de página.
+\usepackage[lmargin=2.5cm,rmargin=2.5cm,tmargin=3cm,bmargin=2cm]{geometry}
+%********************************************************************
+%Configura\c{c}ões de cabe\c{c}alho personalizado para report.
+
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+
+% com isto nós nos certificamos que o cabe\c{c}alho dos capítulos e
+% se\c{c}ões est\~ao em minúsculo.
+\renewcommand{\chaptermark}[1]{\markboth{#1}{}}
+\renewcommand{\sectionmark}[1]{\markright{\thesection\ #1}}
+
+\fancyhead{} % deleta a configura\c{c}\~ao atual para cabe\c{c}alho.
+\renewcommand{\chaptermark}[1]{%
+ \markboth{\thechapter.\ #1}{}} %redefine para que apare\c{c}a apenas o nº do capitulo.
+\fancyhead[L]{\bfseries\leftmark}   %capitulo do lado esquerdo.
+\fancyfoot{} % deleta a configura\c{c}\~ao atual para rodapé.
+\fancyfoot[R]{\bfseries\thepage}   %nº da pagina do lado direito e no rodapé.
+\fancyfoot[C]{\scriptsize{Variáveis Complexas}}
+\fancyfoot[L]{Régis {\Large \smiley} 2009}
+\renewcommand{\headrulewidth}{0.5pt}
+\renewcommand{\footrulewidth}{0.5pt}
+\addtolength{\headheight}{0.5pt} % cria espa\c{c}o para a linha
+\fancypagestyle{plain}{%
+\fancyhead{} % exibe o cabe\c{c}alho e o rodapé
+\renewcommand{\headrulewidth}{0pt} % e a linha
+}
+%********************************************************************
+\usepackage{theorem} % para configurar o teorema
+
+\newtheorem{teo}{Teorema}[chapter] % usar contador associado ao capítulo
+\newtheorem{cor}[teo]{Corol\'ario} % usar mesmo contador do teorem
+\newtheorem{lem}[teo]{Lema} % usar mesmo contador do teorem
+\newtheorem{prop}[teo]{Proposi\c{c}\~ao} % usar mesmo contador do teorem
+\newtheorem{axi}[teo]{Axioma} % usar mesmo contador do teorem
+\theorembodyfont{\normalfont\upshape} % agora, nao eh mais fonte italico
+\newtheorem{defn}[teo]{Defini\c{c}\~ao} % usar mesmo contador do teorem
+\newtheorem{ex}{Exemplo}[chapter] % usar contador associado ao capítulo
+\newtheorem{exerc}{}[chapter] % usar contador associado ao capítulo
+
+% Ambiente para demonstra\c{c}\~ao que coloca quadrado no final, usando \rule
+% Nota: \rule{largura}{altura} produz um retagulo preto.
+\newenvironment{dem}[1][Demonstra\c{c}\~ao]{\textbf{#1:}\
+
+}  {\hfill\rule{1ex}{1ex}}
+
+% Ambiente para resolu\c{c}\~ao de exercícios. N\~ao juntar!
+\newenvironment{sol}[1][Solu\c{c}\~ao]{\uline{#1}:\
+
+}  {\hfill $\Box$}  %O espa\c{c}o provoca uma mudan\c{c}a de parágrafo no texto.
+%********************************************************************
+%Defini\c{c}\~ao de novos comandos.
+
+\everymath{\displaystyle} %Mantém todas as fra\c{c}ões no tamanho padr\~ao.
+
+%Limpa páginas em branco.
+
+\makeatletter
+\def\cleardoublepage{\clearpage\if@twoside \ifodd\c@page\else
+\hbox{}
+\vspace*{\fill}
+\vspace{\fill}
+\thispagestyle{empty}
+\newpage
+\if@twocolumn\hbox{}\newpage\fi\fi\fi}
+\makeatother
+
+%Defini\c{c}\~ao de \underbracket, bra\c{c}o inferior em expressões matemáticas.
+\makeatletter
+\def\underbracket {%
+\@ifnextchar [{\@underbracket }{\@underbracket [\@bracketheight ]}%
+}
+\def\@underbracket [#1]{ %
+\@ifnextchar [{\@under@bracket [#1]}{\@under@bracket [#1][0.4 em ]}%
+}
+\def\@under@bracket [#1][#2]#3{ %\message { Underbracket : #1 ,#2 ,#3}
+\mathop {\vtop {\m@th \ialign {##\crcr $\hfil \displaystyle {#3}\hfil $
+%
+\crcr \noalign {\kern 3\p@ \nointerlineskip }\upbracketfill {#1}{#2}
+\crcr \noalign {\kern 3\p@ }}}}\limits }
+\def\upbracketfill #1#2{$\m@th \setbox \z@ \hbox {$\braceld $}
+\edef \@bracketheight {\the\ht\z@ }\bracketend {#1}{#2}
+\leaders \vrule \@height #1 \@depth \z@ \hfill
+\leaders \vrule \@height #1 \@depth \z@ \hfill
+\bracketend {#1}{#2}$}
+\def\bracketend #1#2{\vrule height #2 width #1\relax}
+\makeatother
+
+
+%Defini\c{c}\~ao de novos comandos.
+\providecommand{\sin}{} \renewcommand{\sin}{\hspace{2pt}\textrm{sen}}
+\providecommand{\tan}{} \renewcommand{\tan}{\hspace{2pt}\textrm{tg}}
+\newcommand{\graus}{\textrm{\ensuremath{^\circ}}}
+\newcommand{\N}{\mathbb{N}}
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\CC}{\mathbb{C}}
+\newcommand{\mei}{\leqslant} %menor ou igual
+\newcommand{\mai}{\geqslant} %maior ou igual
+\newcommand{\imp}{\Rightarrow} %implica
+\newcommand{\volta}{\Leftarrow} %volta
+\newcommand{\sse}{\Leftrightarrow} %se só se
+\newcommand{\re}{\operatorname{Re}} %parte real
+\newcommand{\im}{\operatorname{Im}} %parte imaginária
+\newcommand{\zb}[1][z]{\overline{ #1 }} %z barra
+\newcommand{\pint}[1]{\mathop #1\limits^ \circ} %interior de um conjunto
+\newcommand{\dvp}[2]{\frac{\partial #1}{\partial #2}} %Derivada parcial
+\newcommand{\serie}[2][1]{\sum\limits_{n = #1}^\infty  {#2}} %série de n = 1 a \infty.
+\newcommand{\mc}[1][U]{\mathcal{#1}}
+
+%Define uma sequencia de termos de 1 a n.
+%Usar, por exemplo, \seq[n]{a}, onde {n} é opcional, ou seja, pode deixar em branco ou %escrever n+1.
+\newcommand{\seq}[2][n]{#2_1,\ldots,\,#2_{#1}}
+
+%Define uma combina\c{c}\~ao linear de 1 a n.
+%Exemplo, \comb[n]{\alpha}{v}
+\newcommand{\comb}[3][n]{#2_1#3_1 + #2_2#3_2 + \ldots + #2_{#1}#3_{#1}}
+
+%Defini\c{c}\~ao de fun\c{c}\~ao.
+\newcommand{\myfunc}[5]{%
+\begin{alignat*}{3}
+  #1 \hspace{2pt} : \hspace{2pt} & #2 & \hspace{2pt} \to \hspace{2pt}  & #3  \hfill \\
+  & #4 & \hspace{2pt} \mapsto \hspace{2pt} & #5 \hfill \\
+\end{alignat*}
+}
+
+%Fun\c{c}\~ao de duas senten\c{c}as. Similar a defini\c{c}\~ao de módulo.
+\newcommand{\myfuncS}[5]{%
+\begin{equation*}
+#1 = \left\{
+\begin{array}{cl}
+#2 & \textrm{, se } #3\\
+#4 & \textrm{, se } #5
+\end{array}\right.
+\end{equation*}
+}
+
+%Limite de #1 quando #2 tende a #3.
+\newcommand{\limite}[3]{%
+\mathop {\lim }\limits_{#2 \to #3 } #1
+}
+
+%Limite quando #1 tende a infinito.
+\newcommand{\limiteI}[1][n]{%
+\mathop {\lim }\limits_{#1 \to \infty }
+}
+
+%minifra\c{c}\~ao
+\newcommand{\minifrac}[2]{%
+{\raise0.5ex\hbox{$\scriptstyle #1$}
+\kern-0.1em/\kern-0.15em
+\lower0.25ex\hbox{$\scriptstyle #2$}}
+}
+
+%Figuras
+\newcommand{\myfig}[2]{%
+    \begin{figure}[!htb]
+      \centering
+      \includegraphics{figuras/#1}
+      \caption{#2}\label{#1}
+    \end{figure}
+} 

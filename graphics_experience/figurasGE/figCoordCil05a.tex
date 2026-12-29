@@ -1,0 +1,21 @@
+%\documentclass{article}
+%\usepackage[utf8]{inputenc}
+%\usepackage{pst-eps}
+%\usepackage{pst-solides3d}
+%\pagestyle{empty}
+%\begin{document}
+%\begin{TeXtoEPS}
+\psset{unit=0.5,viewpoint=50 20 15 rtp2xyz,Decran=50}
+\begin{pspicture*}(-3.2,-4)(5.8,6)
+\psSolid[object=cylindrecreux,
+    h=5,r=2,mode=4,
+    fillcolor=white,incolor=yellow!50](0,0,-2.5)
+%Pontos
+\psPoint(0,0,2.5){K} % ponto em R^3.
+\psPoint(0,2,2.5){R}
+    \psline{<->}(K)(R)
+    \uput[0](R){$r=k$}
+\axesIIID(2,2,2)(7,5,5)
+\end{pspicture*}
+%\end{TeXtoEPS}
+%\end{document} 

@@ -1,0 +1,19 @@
+%\documentclass[10pt]{article}
+%\usepackage[utf8]{inputenc}
+%\usepackage{pstricks,pstricks-add,pst-math,pst-xkey,pst-eps}
+%\pagestyle{empty}
+%\begin{document}
+%\begin{TeXtoEPS}
+\psset{xunit=1.0cm,yunit=1.0cm,algebraic,dotstyle=*,dotsize=3pt 0,linewidth=0.8pt,arrowsize=3pt 2,arrowinset=0.25}
+\begin{pspicture*}(-2,-2)(2,2)
+\psaxes[ticks=none]{->}(0,0)(-2,-2)(2,2)[$x$,-135][$y$,-45]
+\pscircle(0,0){1}
+\psdots[linecolor=blue](1,0)
+\uput[-45](1,0){\blue{$A$}}
+\psdots[linecolor=blue](-0.72,0.7)
+\uput[135](-0.72,0.7){\blue{$P$}}
+\psdots[linecolor=blue](0.63,0.77)
+\uput[45](0.63,0.77){\blue{$Q$}}
+\end{pspicture*}
+%\end{TeXtoEPS}
+%\end{document} 

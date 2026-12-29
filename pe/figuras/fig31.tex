@@ -1,0 +1,30 @@
+%\documentclass[10pt]{article}
+%\usepackage[utf8]{inputenc}
+%\usepackage{pgf,tikz}
+%\usepackage[active,tightpage]{preview}
+%\PreviewEnvironment{tikzpicture}
+%\setlength\PreviewBorder{5pt}%
+%\usetikzlibrary{arrows}
+%\tikzset{>=stealth',inner sep=0pt,outer sep=2pt}
+%\begin{document}
+\begin{tikzpicture}[scale=1.5]
+\draw[->] (-3.5,0) -- (3.5,0) node[below] {$X$};
+\foreach \x in {-2.1,-1.4,...,2.8}
+\draw[shift={(\x,0)}] (0pt,1pt) -- (0pt,-1pt);
+\draw (0,0) -- (0,.75);
+%%Curva
+\draw[smooth,samples=100,domain=-3.5:3.5] plot(\x,{0.75*2.72^(-1*0.5*\x^2)});
+%%Linhas
+\newcommand{\vx}[1]{#1,{0.75*2.72^(-1*0.5*(#1)^2)}}
+\foreach \v in {-2.1,-1.4,...,2.8}
+\draw[dashed] (\v,0) -- (\vx{\v});
+%%Textos
+\draw (-2.1,0) node[below] {$\scriptscriptstyle \mu - 3 \sigma$};
+\draw (-1.4,0) node[below] {$\scriptscriptstyle \mu - 2 \sigma$};
+\draw (-0.7,0) node[below] {$\scriptscriptstyle \mu - \sigma$};
+\draw (0,0) node[below] {$\mu$};
+\draw (0.7,0) node[below] {$\scriptscriptstyle \mu + \sigma$};
+\draw (1.4,0) node[below] {$\scriptscriptstyle \mu + 2 \sigma$};
+\draw (2.1,0) node[below] {$\scriptscriptstyle \mu + 3 \sigma$};
+\end{tikzpicture}
+%\end{document} 

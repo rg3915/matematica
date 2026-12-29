@@ -1,0 +1,593 @@
+%Resolu\c c\~ao - Listas - An\'alise Real 2009.
+%2 ed - Exerc\'i­cios do livro do Elon.
+\chapter{Conjuntos e Fun\c c\~oes}
+\label{chap01}
+
+Os exerc\'i­cios referem-se ao livro de Elon, p\'ag. 28.
+
+\begin{exerc}\label{exerc1.01}
+Dados os conjuntos $A$ e $B$, seja $X$ um conjunto com as seguintes propriedades:
+
+$1 X \supset A$ e $X \supset B$,
+
+$2$ Se $Y \supset A$ e $Y \supset B$ ent\~ao $Y \supset X$.
+
+Prove que $X = A \cup B$.
+\end{exerc}
+
+\begin{sol}
+hip\'otese: $1 X \supset A$ e $X \supset B$, e $2$ Se $Y \supset A$ e $Y \supset B$ ent\~ao $Y \supset X$.
+
+tese: $X = A \cup B$.
+
+FIGURA
+
+Devemos fazer a dupla inclus\~ao.
+
+$\supset)$ Devemos mostrar que $A \cup B \subset X$.
+
+Se $x \in A \cup B \imp x \in A$ ou $x \in B$.
+
+$\imp x \in X \imp A \cup B \subset X$.
+
+\
+
+$\subset)$ Mostremos que $A \cup B \supset X$, equivalentemente, $X \subset A \cup B$.
+
+Note que $A \subset A \cup B$ e $B \subset A \cup B$, pela propriedade $2$, $\imp X \subset A \cup B$.
+\end{sol}
+
+\begin{exerc}\label{exerc1.02}
+Enuncie e demonstre um resultado an\'alogo ao anterior, caracterizando $A \cap B$.
+\end{exerc}
+
+\begin{sol}
+Para mostrar que $X = A \cap B$ devemos fazer:
+
+hip\'otese: $1 X \subset A$ e $X \subset B$, e $2$ Se $Y \subset A$ e $Y \subset B$ ent\~ao $Y \subset X$.
+
+tese: $X = A \cap B$.
+
+FIGURA
+
+$\subset)$ Devemos mostrar que $X \subset A \cap B$.
+
+Se $x \in X \imp x \in A$ e $x \in B$.
+
+$\imp x \in A \cap B$.
+
+\
+
+$\supset)$ Devemos mostrar que $A \cap B \subset X$.
+
+Pela $2$ propriedade, $A \cap B \subset A$, ou seja, $x \in A \cap B \imp x \in A$ e $x \in B \imp A \cap B \subset A$ e $A \cap B \subset B$, pela $(2)$, $A \cap B \subset X$.
+\end{sol}
+
+\
+
+\textbf{Dica}: Para o exerc\'i­cio \ref{exerc1.03} \'e sempre verdade que
+
+$A = \emptyset \sse A \subset \emptyset$ e $\emptyset \subset A$ \'e sempre verdade.
+
+E, $A = E \sse A \subset E$ (\'e sempre verdade) e $E \subset A$.
+
+\begin{exerc}\label{exerc1.03}
+Sejam $A, B \subset E$. Prove que $A \cap B = \emptyset$ se, e somente se, $A \subset B^c$. Prove tamb\'em que $A \cup B = E$ se, e somente se, $A^c \subset B$.
+\end{exerc}
+
+\begin{sol}
+\begin{enumerate}[i)]
+  \item Prove que $A \cap B = \emptyset \sse A \subset B^c$.
+
+FIGURA
+
+$\volta)$ Devemos mostrar que $A \subset B^c \imp A \cap B = \emptyset$.
+
+Seja $A \cap B = \{ x \in E: x \in A \text{ e } x \in B \}$.
+
+Se $A \subset B^c \imp$ se $x \in A$, ent\~ao $x \in B^c$.
+
+$\imp x \in A$ e $x \notin B \imp \nexists x \in E$ tal que $x \in A$ e $x \in B$.
+
+$\imp A \cap B = \emptyset$.
+
+\
+
+$\imp)$ Fa\c camos por contraposi\c c\~ao. (hip: $A \not\subset B^c$ \quad tese: $A \cap B \ne \emptyset$)
+
+Se $A \not\subset B^c \imp x \in A$ e $x \notin B^c$
+
+$\imp x \in A$ e $x \in B$
+
+$\imp x \in A \cap B \imp A \cap B \ne \emptyset$.
+
+Por contraposi\c c\~ao, se $A \cap B = \emptyset$, ent\~ao $A \subset B^c$.
+
+
+  \item Prove que $A \cup B = E \sse A^c \subset B$.
+
+FIGURA
+
+\textbf{Dica}: $A = E \sse A \subset E$ (sempre verdade) e $E \subset A$.
+
+E $x \in E \imp x \in A$ ou $x \in A^c \imp x \in A \cup A^c \imp E = A \cup A^c$.
+
+$\volta)$ Mostremos que $A^c \subset B \imp A \cup B = E$. (Neste caso, basta mostrar que $E \subset A \cup B$, pois a outra inclus\~ao \'e imediata.)
+
+Se $A^c \subset B \imp$ se $x \in A^C$, ent\~ao $x \in B$.
+
+Se $x \in E, x \in A$ ou $x \in A^c$.
+
+$\imp$ se $x \in A$ ou $x \in B \imp x \in A \cup B \imp E = A \cup B$.
+
+\
+
+$\imp)$ Fa\c camos por contraposi\c c\~ao. (hip: $A^c \not \subset B$ \quad tese: $A \cup B \ne E$)
+
+Se $A^c \not\subset B$, ent\~ao $x \in A^c$ e $x \notin B$.
+
+Lembre-se que $[A^c \cap B^c = (A \cup B)^c]$
+
+$\imp x \in (A \cup B)^c \imp x \notin A \cup B$
+
+$\imp x \in E$ e $x \notin A \cup B \imp E \not\subset A \cup B$.
+
+$\imp E \ne A \cup B$.
+
+Por contraposi\c c\~ao, se $A \cup B = E$, ent\~ao $A^c \subset B$.
+
+\end{enumerate}
+\end{sol}
+
+\begin{exerc}\label{exerc1.04}
+Dados $A,B \subset E$, prove que $A \subset B$ se, e somente se, $A \cap B^c = \emptyset$.
+\end{exerc}
+
+\begin{sol}
+$\imp)$ Se $x \in A$, ent\~ao $x \in B$.
+
+Logo, $x \notin B^c \imp \nexists x \in E$ tal que $x \in A$ e $x \in B$.
+
+Portanto, $A \cap B^c = \emptyset$.
+
+\
+
+$\volta)$ Por contraposi\c c\~ao, devemos mostrar que $A \not\subset B \imp A \cap B^c \ne \emptyset$.
+
+Se $A \not\subset B \imp x \in A$ e $x \notin B$.
+
+$\imp x \in A$ e $x \in B^c \imp x \in A \cap B^c$.
+
+$\therefore A \cap B^c \ne \emptyset$.
+
+Por contraposi\c c\~ao, se $A \cap B^c = \emptyset \imp A \subset B$.
+
+\end{sol}
+
+\begin{exerc}\label{exerc1.05}
+D\^e exemplos de conjuntos $A, B, C$ tais que $(A \cup B) \cap C \ne A \cup (B \cap C)$.
+\end{exerc}
+
+\begin{sol}
+Sejam $A = [0,1], B = [1,3]$ e $C = [2,3]$.
+
+FIGURA
+
+Temos que $A \cup B = [0,3] \imp I = (A \cup B) \cap C = [2,3]$.
+
+Por outro lado, $B \cap C = [2,3] \imp II = A \cup (B \cap C) = [0,1] \cup [2,3]$.
+
+Portanto, $I \ne II$.
+
+\end{sol}
+
+\begin{exerc}\label{exerc1.06}
+Se $A, X \subset E$ s\~ao tais que $A \cap X = \emptyset$ e $A \cup X = E$, prove que $X = A^c$.
+\end{exerc}
+
+\begin{sol}
+$\subset)$ Seja $x \in X$. Ent\~ao $x \in E = A \cup X$.
+
+$\imp x \in A$ ou $x \in X$. Como $A \cap X = \emptyset$, ent\~ao $x \notin A$.
+
+Logo, $x \in A^c$.
+
+$\supset)$ Seja $x \in A^c$. Ent\~ao $x \notin A$.
+
+Mas $x \in E = A \cup X \imp x \in A$ ou $x \in X$.
+
+Portanto, $x \in X$.
+\end{sol}
+
+\begin{exerc}\label{exerc1.07}
+Se $A \subset B$, ent\~ao, $B \cap (A \cup C) = (B \cap C) \cup A$ para todo conjunto $C$. Por outro lado, se existir $C$ de modo que a igualdade acima seja satisfeita, ent\~ao $A \subset B$.
+\end{exerc}
+
+\begin{sol}
+
+\end{sol}
+
+\begin{exerc}\label{exerc1.08}
+Prove que $A = B$ se, e somente se, $(A \cap B^c) \cup (A^c \cap B) = \emptyset$.
+\end{exerc}
+
+\begin{sol}
+$\imp)$ $A = B \imp A^c = B^c \imp A \cap B^c = \emptyset$ e $A^c \cap B = \emptyset$.
+
+$\imp (A \cap B^c) \cup (A^c \cap B) = \emptyset$.
+
+FIGURA
+
+Lembrete: $A \subset A \cup B$ e $B \subset A \cup B \imp A \cap B \subset A$ e $A \cap B \subset B$.
+
+\
+
+$\volta)$ Pela propriedade $U.7$, temos que
+
+\[
+\begin{gathered}
+  (A \cap B^c) \cup (A^c \cap B) = \emptyset \hfill \\
+  \sse ((A \cap B^c) \cup A^c) \cap ((A \cap B^c) \cup B) = \emptyset \hfill \\
+  \sse [(A^c \cup A) \cap (A^c \cup B^c)] \cap [(B \cup A) \cap (B \cup B^c)] = \emptyset \hfill \\
+  \sse [E \cap (A \cap B^c)] \cap [(A \cup B) \cap E] = \emptyset \hfill \\
+  \sse (A \cap B)^c \cap (A \cup B) = \emptyset \hfill \\
+  \sse (A \cup B) \cap (A \cap B)^c = \emptyset \hfill \\
+\end{gathered}
+\]
+
+Pelo Ex. \ref{exerc1.03}, $[A \cap B = \emptyset \sse A \subset B^c]$. Ent\~ao,
+
+$\sse A \subset (A \cup B) \subset (A \cap B) \subset B \imp A \subset B$ e
+
+$B \subset (A \cup B) \subset (A \cap B) \subset A \imp B \subset A$.
+
+Logo, $A = B$.
+
+\end{sol}
+
+\begin{exerc}\label{exerc1.09}
+Prove que $(A - B) \cup (B - A) = (A \cup B) - (A \cap B)$.
+\end{exerc}
+
+\begin{sol}
+
+\end{sol}
+
+\begin{exerc}\label{exerc1.10}
+Seja $A \Delta B = (A - B) \cup (B - A)$. Prove que $A \Delta B = A \Delta C$ implica $B = C$. Examine a validez de um resultado an\'alogo com $\cap, \cup$ ou $\times$ em vez de $\Delta$.
+\end{exerc}
+
+\begin{sol}
+
+\end{sol}
+
+\begin{exerc}\label{exerc1.11}
+Prove as seguintes afirma\c c\~oes:
+
+\begin{enumerate}[a)]
+  \item $(A \cup B) \times C = (A \times C) \cup (B \times C)$;
+  \item $(A \cap B) \times C = (A \times C) \cap (B \times C)$;
+  \item $(A - B) \times C = (A \times C) - (B \times C)$;
+  \item $A \subset A', B \subset B' \imp A \times B \subset A' \times B'$.
+\end{enumerate}
+\end{exerc}
+
+\begin{sol}
+\begin{enumerate}[a)]
+%a
+  \item $(A \cup B) \times C = (A \times C) \cup (B \times C)$;
+
+O produto cartesiano tamb\'em \'e um conjunto, e para igualdade de conjuntos devemos fazer dupla inclus\~ao.
+
+\
+
+$\subset)$ Seja $(x,y) \in (A \cup B) \times C$. Ent\~ao, $x \in A \cup B$ e $y \in C$.
+
+$\imp x \in A$ ou $x \in B$ e $y \in C$
+
+$\imp x \in A$ e $y \in C$ ou $x \in B$ e $y \in C$
+
+$\imp (x,y) \in A \times C$ ou $(x,y) \in B \times C$
+
+$\imp (x,y) \in (A \times C) \cup (B \times C)$.
+
+\
+
+$\supset)$ Seja $(x,y) \in (A \times C) \cup (B \times C)$. Ent\~ao, $(x,y) \in A \times C$ ou $(x,y) \in B \times C$.
+
+
+$\imp x \in A$ e $y \in C$ ou $x \in B$ e $y \in C$
+
+$\imp x \in A$ ou $x \in B$ e $y \in C$
+
+$\imp x \in A \cup B$ e $y \in C$
+
+$\imp (x,y) \in (A \cup B) \times C$.
+
+Portanto, $(A \cup B) \times C = (A \times C) \cup (B \times C)$.
+
+
+%b
+  \item $(A \cap B) \times C = (A \times C) \cap (B \times C)$;
+
+$\subset)$ Seja $x \in (A \cap B) \times C$. Ent\~ao $ x \in A \times B$ e $y \in C$.
+
+$\imp x \in A$ e $x \in B$ e $y \in C$
+
+$\imp x \in A$ e $y \in C$ e $x \in B$ e $y \in C$
+
+$\imp (x,y) \in A \times C$ e $(x,y) \in B \times C$
+
+$\imp (x,y) \in (A \times C) \cap (B \times C)$
+
+$\imp (A \cap B) \times C \subset (A \times C) \cap (B \times C)$.
+
+\
+
+$\supset)$ Devemos mostrar que $(A \times C) \cap (B \times C) \subset (A \cap B) \times C$.
+
+Seja $(x,y) \in (A \times C) \cap (B \times C)$. Ent\~ao $(x,y) \in A \times C$ e $(x,y) \in B \times C$.
+
+$\imp x \in A$ e $y \in C$ e $x \in B$ e $y \in C$
+
+$\imp x \in A$ e $x \in B$ e $y \in C$
+
+$\imp x \in A \cap B$ e $y \in C$
+
+$\imp x \in (A \cap B) \times C$.
+
+Portanto, $(A \cap B) \times C = (A \times C) \cap (B \times C)$.
+
+%c
+  \item $(A - B) \times C = (A \times C) - (B \times C)$;
+
+$\subset)$ Seja $(x,y) \in (A - B) \times C$. Ent\~ao $x \in A - B$ e $y \in C$.
+
+$\imp x \in A$ e $x \notin B$ e $y \in C$
+
+$\imp x \in A$ e $y \in C$ e $x \notin B$ e $y \in C$
+
+$\imp x \in A \times C$ e $x \notin B \times C$
+
+$\imp x \in (A \times C) - (B \times C)$
+
+$\imp (A - B) \times C \subset (A \times C) - (B \times C)$.
+
+
+\
+
+$\supset)$ Devemos mostrar que $(A \times C) - (B \times C) \subset (A - B) \times C$.
+
+Seja $(x,y) \in (A \times C) - (B \times C)$. Ent\~ao, $(x,y) \in A \times C$ e $(x,y) \notin B \times C$.
+
+$\imp x \in A$ e $y \in C$ e $x \notin B$ e $y \in C$
+
+$\imp x \in A$ e $x \notin B$ e $y \in C$
+
+$\imp x \in A - B$ e $y \in C$
+
+$\imp (x,y) \in (A - B) \times C$
+
+$\imp (A \times C) - (B \times C) \subset (A - B) \times C$.
+
+Portanto, $(A - B) \times C = (A \times C) - (B \times C)$.
+
+%d
+  \item $A \subset A', B \subset B' \imp A \times B \subset A' \times B'$.
+
+
+
+\end{enumerate}
+\end{sol}
+
+
+
+\chapter{Conjuntos Enumer\'aveis}
+\label{chap02}
+
+Os exerc\'i­cios referem-se ao livro de Elon, p\'ag. 54.
+
+
+\begin{exerc}\label{exerc2.28}
+$a_n = (1,-1,1,-1,\ldots)$ e $b_n = (1,2,1,2,3,1,2,3,4,1,2,3,4,5,\ldots)$
+\end{exerc}
+
+\begin{sol}
+\begin{enumerate}[a)]
+  \item subsequ\^encia
+
+$(a_j) = (1,1,1,\ldots) \to 1$
+
+$(a_k) = (-1,-1,-1,\ldots) \to -1$
+
+$(a_l) = (x_1,x_3,-1,-1,\ldots) \to -1$
+
+$(a_r) = (\text{quantidade finita de $1$, quantidade infinita de $-1$}) \to 1$
+
+  \item
+  \item
+\end{enumerate}
+\end{sol}
+
+\begin{exerc}\label{exerc2.32}
+Se $\limiteI{x_n} = a$, prove que $\limiteI \frac{\serieSoma{x}}{n} = a$.
+\end{exerc}
+
+\begin{sol}
+numerador: $\overbrace {(\serieSoma{x} )}^{a_n }$ qualquer
+
+denominador: $b_n = n$ \'e crescente e $\limiteI n =  + \infty$.
+
+\[
+\begin{gathered}
+  \limiteI \frac{{a_{n + 1}  - a_n }}{{b_{n + 1}  - b_n }} = \frac{({\serieSoma{x} + x_{n+1})} - (\serieSoma{x})}
+{{(n + 1) - n}} = \hfill \\
+   = \limiteI x_{n + 1}  = a \hfill \\
+  \imp \limiteI \frac{{\serieSoma{x}}}{n} = a \hfill \\
+\end{gathered}
+\]
+
+
+\end{sol}
+
+
+
+\chapter{Topologia, Limite e Continuidade}
+\label{chap03}
+
+\begin{exerc}\label{exerc3.01}
+Prove que $A \subset \R$ \'e um conjunto aberto se, e somente se, para qualquer sequ\^encia $(x_n)$ convergindo para $a \in A$, tem-se que $x_n \in A$ para $n$ suficientemente grande.
+\end{exerc}
+
+\begin{exerc}\label{exerc3.02}
+Seja $B \subset \R$ um conjunto aberto e $x \in \R$ fixado. Prove que \\
+$x + B = \{ x + y; y \in B \}$ \'e um conjunto aberto. Se $x \ne 0$, ent\~ao o conjunto $x.B = \{ xy; y \in B \}$ tamb\'em \'e um conjunto aberto.
+\end{exerc}
+
+\begin{exerc}\label{exerc3.03}
+Sejam $A,B$ conjuntos abertos. Prove que $A + B = \{ x + y; x \in A \text{ e } y \in B \}$ e $A.B = \{ xy; x \in A \text{ e } y \in B \}$ s\~ao conjuntos abertos.
+\end{exerc}
+
+\begin{exerc}\label{exerc3.04}
+Sejam $X,Y \subset \R$. Prove que
+
+\begin{enumerate}[a)]
+  \item $\Int(X \cup Y) \supset \Int X \cup \Int Y$
+  \item $\Int(X \cap Y) = \Int X \cap \Int Y$
+\end{enumerate}
+
+D\^e exemplos em que $\Int(X \cup Y) \not\subset \Int X \cup \Int Y$.
+\end{exerc}
+
+\begin{exerc}\label{exerc3.05}
+Prove que se $A$ \'e aberto, ent\~ao $A - \{a\}$ \'e aberto para todo $a \in A$.
+\end{exerc}
+
+\begin{exerc}\label{exerc3.06}
+Se $X \subset F$ e $F$ \'e fechado, ent\~ao $\br{X} \subset F$.
+\end{exerc}
+
+\newpage
+
+\begin{exerc}\label{exerc3.07}
+Sejam $X,Y \subset \R$. Prove que
+
+\begin{enumerate}[a)]
+  \item $\br{X \cup Y} = \br{X} \cup \br{Y}$
+  \item $\br{X \cap Y} \subset \br{X} \cap \br{Y}$
+\end{enumerate}
+
+D\^e um exemplo em que $\br{X \cap Y} \not\supset \br{X} \cap \br{Y}$.
+\end{exerc}
+
+\begin{exerc}\label{exerc3.08}
+Prove que um conjunto $A$ \'e aberto se, e somente se, $A \cap \br{X} \subset \br{A \cap X}$ para todo $X \subset \R$.
+\end{exerc}
+
+\begin{exerc}\label{exerc3.09}
+Sejam $F_1 \supset F_2 \supset \ldots \supset F_n \supset \ldots$ n\~ao vazios. D\^e exemplos mostrando que $\bigcap F_n$ pode ser vazio se os $F_n$ s\~ao apenas fechados ou apenas limitados.
+\end{exerc}
+
+\begin{exerc}\label{exerc3.10}
+Prove que se $F$ \'e fechado e $A$ \'e aberto, ent\~ao $F - A$ \'e fechado.
+\end{exerc}
+
+\begin{exerc}\label{exerc3.11}
+Prove que
+
+\begin{enumerate}[a)]
+  \item Se $A$ \'e compacto e $B$ fechado, ent\~ao $A + B$ \'e fechado.
+  \item Se $A$ e $B$ s\~ao compactos, ent\~ao $A + B$ e $A.B$ s\~ao compactos.
+  \item Se $A$ \'e fechado e $B$ \'e compacto, ent\~ao $A.B$ pode n\~ao ser fechado. (Basta dar um contra-exemplo.)
+\end{enumerate}
+\end{exerc}
+
+\begin{exerc}\label{exerc3.12}
+Mostre que a fun\c c\~ao $f(x) = |x|$ \'e cont\'i­nua para qualquer $x = a \in \R$.
+\end{exerc}
+
+\begin{exerc}\label{exerc3.13}
+Mostre que a fun\c c\~ao de Dirichlet $\varphi:\R \to \R$ dada por
+
+\myfuncS{\varphi(t)}{1}{t \in \Q}{0}{t \in \R \backslash \Q}
+
+\noindent \'e descont\'i­nua em qualquer ponto $t \in \R$.
+\end{exerc}
+
+\begin{exerc}\label{exerc3.14}
+Em cada caso, encontre $\delta > 0$ tal que $|f(x) - L| < \varepsilon$, para todo $x$ satisfazendo $0 < |x - a| < \delta$.
+
+\begin{enumerate}[a)]
+  \item $f(x) = \frac{1}{x}, a = 1$ e $L = 1$;
+  \item $f(x) = \frac{x}{x + 1}, a = 2$ e $L = \frac{2}{3}$.
+\end{enumerate}
+\end{exerc}
+
+\begin{exerc}\label{exerc3.15}
+Seja $p(x)$ um polin\'i´mio de grau $n$ na vari\'avel $x \in \R$. Prove que \\
+$\limite{p(x)}{x}{a} = p(a)$ qualquer que seja $a \in \R$. Desse modo, todo polin\'i´mio \'e uma fun\c c\~ao cont\'i­nua em $\R$.\footnote{soma de limites.}
+\end{exerc}
+
+\newpage
+
+\begin{exerc}\label{exerc3.16}
+Prove que a fun\c c\~ao $f(x) = \sqrt{x}$ \'e cont\'i­nua para todo $x \mai 0$.
+\end{exerc}
+
+\begin{exerc}\label{exerc3.17}
+Prove que $\limite{x \sin{\frac{1}{x}}}{x}{0} = 0$.
+\end{exerc}
+
+\begin{exerc}\label{exerc3.18}
+Se $\limite{f(x)}{x}{a} = L$, prove que $\limite{|f(x)|}{x}{a} = |\limite{f(x)}{x}{a}| = |L|$.
+\end{exerc}
+
+\begin{exerc}\label{exerc3.19}
+Seja $f$ uma fun\c c\~ao cont\'i­nua em toda reta que se anula nos racionais. Prove que $f \equiv 0$.
+\end{exerc}
+
+\begin{exerc}*\label{exerc3.20}
+Sejam $f,g:[0,1] \to \R$ fun\c c\~oes cont\'i­nuas tais que $f(0) = 1$,\\
+$f(1) = 0, g(0) = 0$ e $g(1) = 1$. Prove que existe $c \in (0,1)$ tal que $f(c) = g(c)$.\footnote{* use T.V.I.}
+\end{exerc}
+
+\begin{exerc}\label{exerc3.21}
+Seja $f:\R \to \R$ uma fun\c c\~ao aditiva, isto \'e, $f(x + y) = f(x) + f(y), \forall x,y \in \R$. Mostre que $f$ \'e cont\'i­nua se, e somente se, $f$ \'e cont\'i­nua em $x = 0$.
+\end{exerc}
+
+\begin{exerc}\label{exerc3.22}
+Seja $f:\R \to \R$ uma fun\c c\~ao aditiva cont\'i­nua. Mostre que existe $c \in \R$ tal que $f(x) = cx$.
+\end{exerc}
+
+\begin{exerc}\label{exerc3.23}
+Seja $g:\R \to \R$ uma fun\c c\~ao com a seguinte propriedade:\\
+$g(x + y) = g(x).g(y), \forall x,y \in \R$. Se $g(c) = 0$ para algum $c$, mostre que $g \equiv 0$. Mostre que $g$ \'e cont\'i­nua se, e somente se, $g$ \'e cont\'i­nua em $x = 0$.
+\end{exerc}
+
+\begin{exerc}\label{exerc3.24}
+Seja $f:\R \to \R$ cont\'i­nua. Se $\limiteI[x] f(x) = \limite{f(x)}{x}{-\infty} = +\infty$, ent\~ao existe $x_0 \in \R$ no qual $f$ assume seu valor m\'i­nimo.
+\end{exerc}
+
+\begin{exerc}\label{exerc3.25}
+D\^e exemplo de uma fun\c c\~ao $f:\R \to \R$ que seja cont\'i­nua em um \'unico ponto.
+\end{exerc}
+
+\begin{exerc}*\label{exerc3.26}
+Mostre que a equa\c c\~ao $x = \cos x$ tem uma solu\c c\~ao no intervalo $[0,\mfrac{\pi}{2}]$.
+\end{exerc}
+
+\begin{exerc}\label{exerc3.27}
+Mostre que o polin\'i´mio $p(x) = x^4 + 7x^3 - 9$ tem pelo menos duas ra\'i­zes reais.
+\end{exerc}
+
+\begin{exerc}\label{exerc3.28}
+Mostre que toda fun\c c\~ao $f:X \to \R$ lipschitiziana \'e uniformemente cont\'i­nua.
+\end{exerc}
+
+\begin{exerc}\label{exerc3.29}
+Mostre que a fun\c c\~ao $f:[0,+\infty) \to \R$ dada por $f(x) = \sqrt{x}$ \'e uniformemente cont\'i­nua.
+\end{exerc}
+
+\begin{exerc}*\label{exerc3.30}
+Prove que todo polin\'i´mio de grau \'i­mpar possui pelo menos uma raiz real.
+\end{exerc}

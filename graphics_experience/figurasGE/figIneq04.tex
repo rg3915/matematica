@@ -1,0 +1,26 @@
+%\documentclass[10pt]{article}
+%\usepackage{pstricks,pstricks-add,pst-math,pst-xkey,pst-coil,pst-eps}
+%\pagestyle{empty}
+%\begin{document}
+%\begin{TeXtoEPS}
+\psset{xunit=0.5cm,yunit=0.5cm,algebraic,dotstyle=*,dotsize=3pt 0,linewidth=0.8pt,arrowsize=3pt 2,arrowinset=0.25}
+\psset{labelFontSize=\footnotesize}
+\begin{pspicture*}(-6,-4)(3,5)
+\footnotesize%
+\psaxes[xAxis=true,yAxis=true,Dx=1,Dy=1,ticksize=-2pt 2pt]{->}(0,0)(-5.9,-3.9)(3,5)[$x$,-135][$y$,-45]
+\psplot[linewidth=1.5pt,linecolor=red]{-6}{3}{(-3-0*x)/1}
+\psplot[linewidth=1.5pt,linecolor=blue]{-6}{3}{(--2--1*x)/1}
+\psplot[linewidth=1.5pt]{-6}{3}{(--4-0*x)/1}
+\psline[linestyle=dashed](-5,0)(-5,-3)
+\psline[linestyle=dashed](2,4)(2,0)
+\uput[90](-3,-3){$f$}
+\uput[-45](-3,-1){$g$}
+\uput[-90](-5.8,4){$h$}
+\psdots[dotsize=4pt 0](2,4)
+\psdots[dotsize=4pt 0](-5,-3)
+\pszigzag[coilheight=0.5,coilwidth=0.5,coilarm=0,linearc=0.05](-5,0)(2,0)
+\psdots*[dotstyle=o,dotsize=8pt 0](-5,0)
+\psdots*[dotstyle=o,dotsize=8pt 0](2,0)
+\end{pspicture*}
+%\end{TeXtoEPS}
+%\end{document} 

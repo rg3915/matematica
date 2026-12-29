@@ -1,0 +1,47 @@
+%\documentclass[10pt]{article}
+%\usepackage[utf8]{inputenc}
+%\usepackage{pgf,tikz}
+%\usepackage[active,tightpage]{preview}
+%\PreviewEnvironment{tikzpicture}
+%\setlength\PreviewBorder{5pt}%
+%\usetikzlibrary{arrows}
+%\tikzset{>=stealth',inner sep=0pt,outer sep=2pt}
+%\begin{document}
+\begin{tikzpicture}[x=0.3cm,y=0.3cm]
+%%Eixos
+\draw[->] (-2,0) -- (32,0) node[below] {classes de sal\'{a}rios} coordinate (x axis);
+\foreach \x in {4,8,12,16,20,24}
+\draw[shift={(\x,0)}] (0pt,2pt) -- (0pt,-2pt) node[below] {\footnotesize $\x$};
+\draw[->] (0,-2) -- (0,17) node[left] {$n_i$};
+\foreach \y in {5,10,15}
+\draw[shift={(0,\y)}] (2pt,0pt) -- (-2pt,0pt) node[left] {\footnotesize $\y$};
+\draw [color=green] (4,0)-- (4,10);
+\draw [color=green] (4,10)-- (8,10);
+\draw [color=green] (8,0)-- (8,12);
+\draw [color=green] (8,12)-- (12,12);
+\draw [color=green] (12,12)-- (12,0);
+\draw [color=green] (12,8)-- (16,8);
+\draw [color=green] (16,8)-- (16,0);
+\draw [color=green] (16,5)-- (20,5);
+\draw [color=green] (20,5)-- (20,0);
+\draw [color=green] (20,1)-- (24,1);
+\draw [color=green] (24,1)-- (24,0);
+\draw (2,0)-- (6,10);
+\draw (6,10)-- (10,12);
+\draw (10,12)-- (14,8.04);
+\draw (14,8.04)-- (18,5.04);
+\draw (18,5.04)-- (22,1);
+\draw (22,1)-- (26,0);
+\fill [blue] (2,0) circle (1.5pt);
+\fill [blue] (6,10) circle (1.5pt);
+\fill [blue] (10,12) circle (1.5pt);
+\fill [blue] (14,8.04) circle (1.5pt);
+\fill [blue] (18,5.04) circle (1.5pt);
+\fill [blue] (22,1) circle (1.5pt);
+\fill[blue] (26,0) circle (1.5pt);
+
+\draw[<-] (12.93,9.09) to[out=45,in=180] (15,12) node[right] {pol\'{\i}gono de frequ\^{e}ncia};
+
+\draw[<-] (16,7.12) to[out=0,in=180] (20,9) node[right] {histograma};
+\end{tikzpicture}
+%\end{document} 

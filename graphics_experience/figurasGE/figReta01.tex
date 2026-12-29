@@ -1,0 +1,26 @@
+%\documentclass[10pt]{article}
+%\usepackage{pstricks-add,pst-eucl,pst-coil,pst-math,pst-xkey,pst-eps}
+%\usepackage{pstricks,pst-plot,pst-func,pst-solides3d,pst-eucl}
+%\usepackage{pst-3dplot}
+%\pagestyle{empty}
+%\begin{document}
+%\begin{TeXtoEPS}
+\psset{unit=0.5cm}
+\begin{pspicture*}(-3,-2)(6,6)
+\psset{Alpha=75,Beta=20}
+\pstThreeDCoor[linecolor=black,xMin=0,xMax=5,yMin=0,yMax=5,zMin=0,zMax=5]
+\pstThreeDPut(1.5,1,4.5){$A$}
+\pstThreeDPut(7.5,5,8.5){$P$}
+\pstThreeDPut(3,1.8,2.5){$\overrightarrow v$}
+\pstThreeDPut(9,6,8.5){$r$}
+%Pontos
+\pstThreeDDot(1.5,1,4)
+\pstThreeDDot(7.5,5,8)
+%função
+\parametricplotThreeD(-1,7){1.5 t mul t 3 t add}
+%vetor
+\pstThreeDLine[linewidth=1.5pt]{->}(0,0,0)(3,2,2)
+\pstThreeDLine[linewidth=1.5pt]{->}(1.5,1,4)(7.5,5,8)
+\end{pspicture*}
+%\end{TeXtoEPS}
+%\end{document} 

@@ -1,0 +1,483 @@
+\chapter{Sistemas de Coordenadas}
+\label{chap_Sistemas de Coordenadas}
+
+
+
+\section{Translação de Eixos}
+\label{sec_Translação de Eixos}
+
+\cite{munem}Se dois sistemas cartesianos de coordenadas têm eixos correspondentes que são paralelos e possuem as mesmas direções positivas, então dizemos que estes sistemas são obtidos de um outro por \textbf{translação} \index{Translação!de eixo}.
+
+\figGE{figTrans01}{Translação de eixos.}
+
+
+
+A Fig. \ref{figTrans01} mostra uma translação de um ``antigo'' sistema de coordenadas $xy$ para um ``novo'' sistema $\overline x$ $\overline y$ cuja origem $\overline O$ tem as coordenadas ``antigas'' $(h,k)$. Considere o ponto $P$ na Fig. \ref{figTrans01} tendo coordenadas antigas $(x,y)$, mas possuindo coordenadas novas $(\overline x,\overline y)$. Evidentemente, temos a seguinte \textit{regra para translação de \textbf{coordenadas cartesianas}}.
+
+\[
+\left\{ \begin{gathered}
+  x = h + \overline x \hfill \\
+  y = k + \overline y \hfill \\
+\end{gathered}  \right.{\textrm{ ou }}\left\{ \begin{gathered}
+ \overline x = x - h \hfill \\
+ \overline y = y - k \hfill \\
+\end{gathered}  \right.
+\]
+
+
+
+\begin{ex}\exN{ex76}\label{ex76}
+Seja $f(x)=(x-2)^2+1$. Seu gráfico está na Fig. \ref{figTrans02}.
+
+\figGE{figTrans02}{Gráfico de $f(x)$ obtido por translação.}
+
+
+
+\end{ex}
+
+
+\newpage
+
+\begin{ex}\exN{ex77}\label{ex77}
+Seja $f(x) = \dfrac{1}{{x + 1}} + 2$. Seu gráfico está na Fig. \ref{figTrans03}.
+
+\figGE{figTrans03}{$f(x) = \frac{1}{{x + 1}} + 2$}
+
+
+
+\end{ex}
+
+
+
+\section{Coordenadas Polares}
+\label{sec_Coordenadas Polares}
+
+%LIVRO - APOSTILA
+
+\subsection*{Coordenadas polares}
+\label{subsec26}
+
+Até agora temos usado as coordenadas cartesianas retangulares, que são distâncias dirigidas a partir de dois eixos perpendiculares. Descreveremos agora um sistema de coordenadas introduzido por Newton, denominado \textbf{sistema de coordenadas polares}\index{Coordenada(s)!polar(es)}, que é mais conveniente para muitos propósitos.
+
+Neste sistema as coordenadas consistem de uma distância e da medida de um ângulo em relação a um ponto fixo $O$ chamado de \textbf{pólo} e uma semi-reta fixa chamada de \textbf{eixo polar}. Conforme a Fig. \ref{figPolar01}.
+
+\figGE{figPolar01}{}
+
+
+
+O ponto $P$ fica bem determinado através do par ordenado $(r,\theta)$, onde $|r|$ representa a distância entre a origem e o ponto $P$, e $\theta$ representa a medida, em radianos, do ângulo orientado $A \widehat O P$.
+
+Usamos a convenção de que um ângulo é \textbf{positivo} se for medido no sentido \textbf{anti-horário} a partir do eixo polar e \textbf{negativo} se for medido no sentido \textbf{horário}. Se $P=0$, então $r=0$, e concordamos que $(0,\theta)$ representa o pólo para qualquer valor de $\theta$.
+
+Estendemos o significado de coordenadas polares para o caso no qual $r$ é negativo concordando que, como na Fig. \ref{figPolar02}, os pontos $(-r,\theta)$ e $(r,\theta)$ estão na mesma reta através de $O$ e estão à mesma distância $|r|$ a partir de $O$, mas em lados opostos de $O$. Se $r>0$, o ponto $(r,\theta)$ está no mesmo quadrante que $\theta$. Se $r<0$, ele está no quadrante do lado oposto ao pólo. Note que $(-r,\theta)$ representa o mesmo ponto que $(r,\theta + \pi)$.
+
+
+\figGE{figPolar02}{}
+
+
+\newpage
+
+\begin{ex}\exN{ex78}\label{ex78}
+Represente num sistema de coordenadas polares os seguintes pontos:
+\begin{enumerate}
+  \item $P_1 (2,\pi / 4)$, Fig. \ref{figPolar03}.
+
+%\figGE{figPolar03}{}
+
+
+
+  \item $P_2 (-2,\pi / 4)$, Fig. \ref{figPolar04}.
+
+%\figGE{figPolar04}{}
+
+\mpageGE{figPolar03}{}
+        {figPolar04}{}
+
+  \item $P_3 (-2,-\pi / 4)$, Fig. \ref{figPolar05}.
+
+%\figGE{figPolar05}{}
+
+
+
+  \item $P_4 (2,-\pi / 4)$, Fig. \ref{figPolar06}.
+
+%\figGE{figPolar06}{}
+
+\mpageGE{figPolar05}{}
+        {figPolar06}{}
+
+\end{enumerate}
+\end{ex}
+
+\subsection*{Relação entre coordenadas retangulares e coordenadas polares}
+\label{subsec27}
+
+A relação entre as coordenadas polares e cartesianas pode ser vista na Fig. \ref{figPolar07}, na qual o pólo corresponde à origem e o eixo polar coincide com o eixo $x$ positivo. Se o ponto $P$ tiver coordenadas cartesianas $(x,y)$ e coordenadas polares $(r,\theta)$, então, a partir da figura, temos
+
+
+\begin{eqnarray}[eq40] \hspace{2cm} \label{eq40}
+  \left\{ \begin{gathered}
+  \cos \theta  = \frac{x}
+{r} \hfill \\
+  \sin \theta  = \frac{y}
+{r} \hfill \\
+\end{gathered}  \right.  \hfill \nonumber \\
+  \boxed{%
+  \left\{ \begin{gathered}
+  x = r\cos \theta  \hfill \\
+  y = r\sin \theta  \hfill \\
+\end{gathered}  \right.
+  }
+\end{eqnarray}
+
+Embora as equações \ref{eq40} tenham sido deduzidas a partir da Fig. \ref{figPolar07}, que ilustra o caso onde $r>0$ e $0 < \theta < \pi/2$, essas equações são válidas para todos os valores de $r$ e $\theta$.
+As equações \ref{eq40} nos permitem encontrar as coordenadas cartesianas de um ponto quando as coordenadas polares são conhecidas. Para encontrar $r$ e $\theta$ onde $x$ e $y$ são conhecidos, usamos as equações \ref{eq41}.
+
+
+\eqGE{eq41}{%
+\boxed{%
+\begin{gathered}
+  r^2  = x^2  + y^2  \hfill \\
+  \tan \theta  = \frac{y}
+{x} \hfill \\
+\end{gathered}
+}
+}
+
+\figGE{figPolar07}{}
+
+
+
+
+\begin{ex}\exN{ex79}\label{ex79}
+Encontrar as coordenadas cartesianas do ponto $P$ cujas coordenadas polares são $(-4,7 \pi / 6)$.
+\end{ex}
+
+\begin{sol}
+Temos que
+
+\[
+\begin{gathered}
+  \begin{array}{*{20}c}
+   \begin{gathered}
+  x = r\cos \theta  \hfill \\
+  x =  - 4\cos \frac{{7\pi }}
+{6} \hfill \\
+  x =  - 4\left( { - \frac{{\sqrt 3 }}
+{2}} \right) \hfill \\
+  \boxed{x = 2\sqrt 3 } \hfill \\
+\end{gathered}  & \begin{gathered}
+  y = r\sin \theta  \hfill \\
+  y =  - 4\sin \frac{{7\pi }}
+{6} \hfill \\
+  y =  - 4\left( { - \frac{1}
+{2}} \right) \hfill \\
+  \boxed{y = 2} \hfill \\
+\end{gathered}   \\
+ \end{array}  \hfill \\
+  \therefore \left( { - 4,\frac{{7\pi }}
+{6}} \right) \to \left( {2\sqrt 3 ,2} \right) \hfill \\
+\end{gathered}
+\]
+
+%\figGE{figPolar08}{}
+
+
+
+A Fig. \ref{figPolar08} mostra as coordenadas do ponto $P$.
+
+\end{sol}
+
+
+\begin{ex}\exN{ex80}\label{ex80}
+Dada a equação cartesiana $x^2 + y^2 - 4y = 0$ obter a equação polar correspondente.
+\end{ex}
+
+\begin{sol}
+
+Aplicando o método de completar quadrados, temos:
+
+\[
+\begin{gathered}
+  x^2  + y^2  - 4y + 4 - 4 = 0 \hfill \\
+  \left( {x - 0} \right)^2  + \left( {y - 2} \right)^2  = 4 \hfill \\
+\end{gathered}
+\]
+
+Temos, então, uma circunferência de centro $(0,2)$ e raio $r=2$, conforme Fig. \ref{figPolar09}.
+
+%\figGE{figPolar09}{}
+
+\mpageGE{figPolar08}{}
+        {figPolar09}{}
+
+Convertendo para coordenadas polares, temos:
+
+Note que, $x^2 + y^2 = r^2$ e $y = r \sin \theta$, então:
+
+\[
+\begin{gathered}
+  x^2  + y^2  - 4y = 0 \hfill \\
+  r^2  - 4r\sin \theta  = 0 \hfill \\
+  r - 4\sin \theta  = 0 \hfill \\
+  \boxed{r = 4\sin \theta } \hfill \\
+\end{gathered}
+\]
+
+\end{sol}
+
+\begin{ex}\exN{ex81}\label{ex81}
+Encontre uma equação cartesiana correspondente à equação polar $r = 4\tan \theta \sec \theta$. Esboce o gráfico.
+\end{ex}
+
+\begin{sol}
+Temos
+
+\[
+r = 4\tan \theta \sec \theta  = 4\frac{{\sin \theta }}
+{{\cos \theta }}\frac{1}
+{{\cos \theta }}
+\]
+
+Portanto, $r\cos ^2 \theta  = 4\sin \theta$.
+
+Multiplicando por $r$, temos
+
+\[
+\begin{gathered}
+  r^2 \cos ^2 \theta  = 4r\sin \theta  \hfill \\
+  \left( {r\cos \theta } \right)^2  = 4r\sin \theta  \hfill \\
+\end{gathered}
+\]
+
+Utilizando as equações de conversão $x = r\cos \theta$ e $y = r\sin \theta$, obtemos
+
+\[
+x^2  = 4y
+\]
+
+E a Fig. \ref{figPolarex01}, nos mostra como é a curva.
+
+\figGE{figPolarex01}{}
+
+
+
+\end{sol}
+
+
+
+\section{Rotação de Eixos}
+\label{sec_Rotação de Eixos}
+\index{Rotação!de eixo}
+
+\cite{leithold}Suponha que um novo sistema coordenado $\overline{x}$ $\overline{y}$ tenha a mesma origem que o antigo sistema coordenado $xy$, mas que o novo eixo $\overline{x}$ seja obtido pela rotação do antigo eixo $x$ no sentido anti-horário em torno da origem de um ângulo $\theta$, conforme Fig. \ref{figRot01}.
+
+\figGE{figRot01}{}
+
+
+
+Vamos adotar dois sistemas de coordenadas polares com centro na origem. Então, o ponto $P$ terá duas coordenadas polares dadas por $(r,\alpha)$ e $(r,\overline{\alpha})$ onde
+
+
+\eqGE{eq42}{%
+\begin{array}{*{20}c}
+   {\overline r  = r} & {\text{e}} & {\overline \alpha   = \alpha  - \theta }  \\
+ \end{array}
+}
+
+Representando por $r$ a distância de $P$ a origem e lembrando das relações métricas no triângulo retângulo, temos que
+
+
+\eqGE{eq43}{%
+\left\{ \begin{gathered}
+  \overline x  = \overline r \cos \overline \alpha   \hfill \\
+  \overline y  = \overline r \sin \overline \alpha   \hfill \\
+\end{gathered}  \right.
+}
+
+conforme a Fig. \ref{figRot02}.
+
+\figGE{figRot02}{}
+
+
+
+substituindo (\ref{eq42}) em (\ref{eq43}), obtemos
+
+
+\eqGE{eq44}{%
+\left\{ \begin{gathered}
+  \overline x  = r\cos (\alpha  - \theta ) \hfill \\
+  \overline y  = r\sin (\alpha  - \theta ) \hfill \\
+\end{gathered}  \right.
+}
+
+Lembrando das relações trigonométricas para seno e cosseno da diferença de dois ângulos as Eq. (\ref{eq44}) transformam-se em
+
+\[
+\left\{ \begin{gathered}
+  \overline x  = r\cos \alpha \cos \theta  + r\sin \alpha \sin \theta  \hfill \\
+  \overline y  = r\sin \alpha \cos \theta  - r\sin \theta \cos \alpha  \hfill \\
+\end{gathered}  \right.
+\]
+
+Como $x = r \cos \alpha$ e $y = r \sin \alpha$, obtemos das equações anteriores
+
+
+\eqGE{eq45}{%
+\left\{ \begin{gathered}
+  \overline x  = x\cos \theta  + y\sin \theta  \hfill \\
+  \overline y  =  - x\sin \theta  + y\cos \theta  \hfill \\
+\end{gathered}  \right.
+}
+
+Multiplicando a primeira equação por $\cos \theta$ e a segunda por $- \sin \theta$, obtemos
+
+\[
+\left\{ \begin{gathered}
+  \overline x \cos \theta  = x\cos ^2 \theta  + y\sin \theta \cos \theta  \hfill \\
+   - \overline y \sin \theta  = x\sin ^2 \theta  - y\sin \theta \cos \theta  \hfill \\
+\end{gathered}  \right.
+\]
+
+Somando membro a membro e lembrando que $\sin ^2 \theta  + \cos ^2 \theta  = 1$, obtemos
+
+\[
+x = \overline x \cos \theta  - \overline y \sin \theta
+\]
+
+Voltando às Eqs. (\ref{eq45}), desta vez multiplicando a primeira por $\sin \theta$ e a segunda por $\cos \theta$, obtemos
+
+\[
+\left\{ \begin{gathered}
+  \overline x \sin \theta  = x\sin \theta \cos \theta  + y\sin ^2 \theta  \hfill \\
+  \overline y \cos \theta  =  - x\sin \theta \cos \theta  + y\cos ^2 \theta  \hfill \\
+\end{gathered}  \right.
+\]
+
+Então,
+
+\[
+y = \overline x \sin \theta  + \overline y \cos \theta
+\]
+
+Portanto, $x$ e $y$ em termos de $\overline{x}$ e $\overline{y}$ é dado por
+
+
+\eqGE{eq46}{%
+\boxed{%
+\left\{ \begin{gathered}
+  x = \overline x \cos \theta  - \overline y \sin \theta  \hfill \\
+  y = \overline x \sin \theta  + \overline y \cos \theta  \hfill \\
+\end{gathered}  \right.
+}
+}
+
+\begin{ex}\exN{ex82}\label{ex82}
+%MUNEM - pág. 557
+
+Aplica-se ao antigo sistema $xy$ uma rotação de ${\raise0.5ex\hbox{$\scriptstyle \pi $}
+\kern-0.1em/\kern-0.15em
+\lower0.25ex\hbox{$\scriptstyle 6$}}$ radianos a fim de obter um novo sistema de coordenadas $\overline{x} \overline{y}$ (Fig. \ref{figRot03}). Determine as antigas coordenadas $xy$ do ponto $P$ cujas novas coordenadas $\overline{x} \overline{y}$ são $(2,1)$.
+\end{ex}
+
+\begin{sol}
+Usando as equações associadas à rotação em coordenadas cartesianas com $\theta  = {\raise0.5ex\hbox{$\scriptstyle \pi $}
+\kern-0.1em/\kern-0.15em
+\lower0.25ex\hbox{$\scriptstyle 6$}}$, obtemos
+
+\[
+\begin{gathered}
+  x = \overline x \cos \theta  - \overline y \sin \theta  \hfill \\
+  x = 2\left( {\frac{{\sqrt 3 }}
+{2}} \right) - 1\left( {\frac{1}
+{2}} \right) = \sqrt 3  - \frac{1}
+{2} \hfill \\
+\end{gathered}
+\]
+
+e
+
+\[
+\begin{gathered}
+  y = \overline x \sin \theta  + \overline y \cos \theta  \hfill \\
+  y = 2\left( {\frac{1}
+{2}} \right) + 1\left( {\frac{{\sqrt 3 }}
+{2}} \right) = 1 + \frac{{\sqrt 3 }}
+{2} \hfill \\
+\end{gathered}
+\]
+
+
+%\figGE{figRot03}{}
+
+
+
+Portanto, as coordenadas antigas de $P$ são $\left( {\sqrt 3  - \dfrac{1}{2},1 + \dfrac{{\sqrt 3 }}{2}} \right)$.
+\end{sol}
+
+
+
+\begin{ex}\exN{ex83}\label{ex83}
+A reta $R$ tem equação $R: y = \sqrt{3} x$ no antigo sistema de coordenadas $xy$. Após uma rotação de $30^\circ$ (Fig. \ref{figRot04}) determine a equação de $R$ em relação ao novo sistema coordenado.
+
+%\figGE{figRot04}{}
+
+\mpageGE{figRot03}{}
+        {figRot04}{}
+
+
+\end{ex}
+
+\begin{sol}
+Da Eq. \ref{eq46}, temos
+
+\[
+\left\{ \begin{gathered}
+  x = \overline x \cos 30^ \circ   - \overline y \sin 30^ \circ   \hfill \\
+  y = \overline x \sin 30^ \circ   + \overline y \cos 30^ \circ   \hfill \\
+\end{gathered}  \right.
+\]
+
+então
+
+\[
+\left\{ \begin{gathered}
+  x = \overline x \frac{{\sqrt 3 }}
+{2} - \overline y \frac{1}
+{2} \hfill \\
+  y = \overline x \frac{1}
+{2} + \overline y \frac{{\sqrt 3 }}
+{2} \hfill \\
+\end{gathered}  \right.
+\]
+
+da equação $y = \sqrt{3} x$, obtemos
+
+\begin{eqnarray*}
+  \frac{1}
+{2}\overline x  + \frac{{\sqrt 3 }}
+{2}\overline y  &=& \sqrt 3 \left( {\frac{{\sqrt 3 }}
+{2}\overline x  - \frac{1}
+{2}\overline y } \right) \hfill \\
+  \frac{1}
+{2}\overline x  + \frac{{\sqrt 3 }}
+{2}\overline y  &=& \frac{3}
+{2}\overline x  - \frac{{\sqrt 3 }}
+{2}\overline y  \hfill \\
+  \frac{{\sqrt 3 }}
+{2}\overline y  + \frac{{\sqrt 3 }}
+{2}\overline y  &=& \frac{3}
+{2}\overline x  - \frac{1}
+{2}\overline x  \hfill \\
+  \sqrt 3 \overline y  &=& \overline x  \hfill \\
+  \overline y  &=& \frac{1}
+{{\sqrt 3 }}\overline x  \hfill \\
+\end{eqnarray*}
+
+\[
+\boxed{\overline y  = \frac{{\sqrt 3 }}
+{3}\overline x }
+\]
+
+
+\end{sol} 

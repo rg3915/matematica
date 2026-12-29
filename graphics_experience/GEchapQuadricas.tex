@@ -1,0 +1,506 @@
+\chapter{Quádricas}
+\label{chap_Quádricas}
+
+
+
+%%LIVRO - mencionar Stewart V.2
+
+\cite{boulos}, \cite{munem}Pelo nome genérico de \textit{quádrica} vamos designar algumas superfícies de $\R^3$ que podem ser consideradas a versão tridimensional das cônicas. Faremos uma breve descrição das principais superfícies quádricas a partir de suas equações reduzidas.
+
+\begin{defn}\label{defn64}
+Chama-se \textbf{quádrica} \index{Quádrica} qualquer subconjunto $\Omega$ de $\R^3$ que possa ser descrito, em relação a um sistema ortogonal de coordenadas, por uma equação de segundo grau
+
+\eqGE{eq55}{ax^2  + by^2  + cz^2  + dxy + exz + fyz + gx + hy + iz + j = 0}
+
+\end{defn}
+
+
+
+
+
+\section{Técnicas para o Estudo das Superfícies}
+\label{sec_Tecnicas para o Estudo das Superficies}
+
+\begin{wrapfigure}[20]{l}{9cm}
+    \centering
+    \VText{\input{figurasGE/figQuad01}}{figQuad01}
+    \caption{Seção transversal.}\label{figQuad01}
+\end{wrapfigure}
+
+\cite{munem}Algumas técnicas básicas serão importantes para visualizar e traçar os gráficos de superfícies no espaço.
+
+
+
+\subsection*{Seções transversais}
+\label{subsec42}
+\index{Seções transversais}
+
+A mais simples (porém em muitos casos a mais efetiva) para visualizar ou traçar gráficos de superfícies no espaço é achar as \textit{seções transversais} das superfícies. Esta técnica consiste em traçar planos perpendiculares aos eixos coordenados ou aos eixos de simetria da superfície. Por exemplo, a Fig. \ref{figQuad01} mostra o corte de uma seção transversal em uma superfície por um plano $y=a$, perpendicular ao eixo $y$. A equação da seção transversal \textit{no plano cortante} $y=a$ pode ser achada simplesmente substituindo $y=a$ na equação da superfície. A equação resultante, que irá envolver somente $x$ e $z$, é a equação da seção transversal relativa às reproduções dos eixos $x$ e $z$ no plano cortante, como na Fig. \ref{figQuad01}. A mesma idéia se aplica para as seções transversais dos outros eixos.
+
+%\figGE{figQuad01}{Seção transversal.}
+
+\subsection*{Traços e interceptos}
+\label{subsec43}
+\index{Intercepto(s)}
+
+Os cortes das seções transversais de superfícies por planos coordenados são chamados de \textbf{traços} da superfície. Por exemplo, fazendo $x=0$ obteremos o traço $YZ$, que é o corte da seção transversal da superfície pelo plano $YZ$.
+
+Os \textbf{interceptos} $x,y$ e $z$ da superfície são definidas como os pontos em que os eixos $x,y$ e $z$, respectivamente, interceptam a superfície. Por exemplo, para achar o intercepto $x$, fazemos $y=0$ e $z=0$ na equação da superfície.
+
+\newpage
+
+\subsection*{Simetrias}
+\label{subsec44}
+\index{Simetria(s)}
+
+As superfícies geralmente apresentam simetrias em relação a pontos, retas ou planos. Uma superfície é dita \textbf{totalmente simétrica em relação ao sistema de coordenadas} se sua equação for do tipo $ax^2 + by^2 + cz^2 + j = 0$. Nos demais casos ela poderá ser simétrica em relação a uma reta ou um plano. Por exemplo, se substituirmos $y$ por $-y$ e a equação permanecer a mesma, então a superfície será simétrica em relação ao plano $XZ$.
+
+
+
+
+
+
+\section{Classificação das Quádricas}
+\label{sec_Classificacao das Quadricas}
+
+\subsection*{Superfícies quádricas centrais}
+\label{subsec45}
+
+Uma \textit{superfície quádrica central} \index{Superfície(s)!quádrica central} é o gráfico em $\R^3$ de uma equação da forma
+
+\[
+ \pm \frac{{x^2 }}
+{{a^2 }} \pm \frac{{y^2 }}
+{{b^2 }} \pm \frac{{z^2 }}
+{{c^2 }} = 1
+\]
+
+onde $a,b$ e $c$ são constantes reais. Note que estas superfícies são totalmente simétricas em relação ao sistema de coordenadas.
+
+A superfície quádrica central é classificada da seguinte maneira:
+
+\begin{itemize}
+  \item Se todos os três sinais são positivos, a superfície é chamada de \textbf{elipsóide}.
+  \item Se dois sinais algébricos são positivos e um é negativo, a superfície é chamada de \textbf{hiperbolóide de uma folha}.
+  \item Se um sinal algébrico é positivo e os outros dois são negativos, a superfície é chamada de \textbf{hiperbolóide de duas folhas}.
+\end{itemize}
+
+
+
+\subsubsection{Elipsóide}
+
+Uma quádrica $\Omega$ é um \textbf{elipsóide} \index{Elipsóide} se existem números reais $a,b,c$, pelo menos dois deles distintos, tais que o elipsóide pode ser descrito pela equação
+
+\[
+\frac{{x^2 }}
+{{a^2 }} + \frac{{y^2 }}
+{{b^2 }} + \frac{{z^2 }}
+{{c^2 }} = 1
+\]
+
+chamada \textit{equação reduzida do elipsóide}. \index{Elipsóide!equação reduzida do} \index{Equação!reduzida!elipsóide}
+
+Nota: Se $a,b$ e $c$ fossem iguais, teríamos uma \textit{esfera} \index{Esfera} de centro $(0,0,0)$ e raio $a$.
+
+\figGE{figElipsoide}{Elipsóide}
+
+
+
+Os interceptos $x,y$ e $z$ do elipsóide são, respectivamente, $(\pm a,0,0),(0,\pm b,0)$ e $(0,0,\pm c)$, e os traços nos planos coordenados são elipses ou círculos. O gráfico está na Fig. \ref{figElipsoide}.
+
+\newpage
+
+\subsubsection{Hiperbolóide de uma folha}
+
+Uma quádrica $\Omega$ é um \textbf{hiperbolóide de uma folha} \index{Hiperbolóide!de uma folha} se existem números reais $a,b,c$, tais que $\Omega$ pode ser descrita pela equação reduzida \index{Hiperbolóide!de uma folha!equação reduzida do} \index{Equação!reduzida!hiperbolóide de uma folha}
+
+\[
+\frac{{x^2 }}
+{{a^2 }} + \frac{{y^2 }}
+{{b^2 }} - \frac{{z^2 }}
+{{c^2 }} = 1
+\]
+
+Os interceptos $x$ e $y$ são, respectivamente, $(\pm a,0,0)$ e $(0,\pm b,0)$, mas não existe o intercepto $z$, pois a equação $-\frac{z^2}{c^2} = 1$ não pode ser satisfeita para nenhum número real $z$.
+
+Os traços nos planos coordenados são os seguintes:
+
+\begin{enumerate}
+  \item O traço $XY$ é a elipse (ou círculo)
+
+\[
+\frac{{x^2 }}
+{{a^2 }} + \frac{{y^2 }}
+{{b^2 }} = 1
+\]
+
+  \item O traço $XZ$ é a hipérbole
+
+\[
+\frac{{x^2 }}
+{{a^2 }} - \frac{{z^2 }}
+{{c^2 }} = 1
+\]
+
+  \item O traço $YZ$ é a hipérbole
+
+\[
+\frac{{y^2 }}
+{{b^2 }} - \frac{{z^2 }}
+{{c^2 }} = 1
+\]
+\end{enumerate}
+
+A Fig. \ref{figHipSecABC} mostra o gráfico das seções no plano.
+
+
+\subfigGEc{figHipSecA}{Traço $XY$, elipse.}
+        {figHipSecB}{Traço $XZ$, hipérbole.}
+        {figHipSecC}{Traço $YZ$, hipérbole.}
+        {figHipSecABC}{Seções transversais do hiperbolóide de uma folha.}
+
+A Fig. \ref{figHip1folha} mostra o resultado das seções, que é o hiperbolóide de uma folha.
+
+%COMENTÁRIO: Falar sobre a ``escultura de linha''.
+
+\figGE{figHip1folha}{Hiperbolóide de uma folha.}
+
+
+
+\newpage
+
+\subsubsection{Hiperbolóide de duas folhas}
+
+Uma quádrica $\Omega$ é um \textbf{hiperbolóide de duas folhas} \index{Hiperbolóide!de duas folhas} se existem números reais $a,b,c$, tais que $\Omega$ pode ser descrita pela equação reduzida \index{Hiperbolóide!de duas folhas!equação reduzida do} \index{Equação!reduzida!hiperbolóide de duas folhas}
+
+\[
+\frac{{x^2 }}
+{{a^2 }} - \frac{{y^2 }}
+{{b^2 }} - \frac{{z^2 }}
+{{c^2 }} = 1
+\]
+
+Os interceptos $x$ são $(\pm a,0,0)$, porém não existem os interceptos $y$ e $z$. (Por quê?)
+
+Os traços nos planos coordenados são:
+
+\begin{enumerate}
+  \item O traço $XY$ é a hipérbole $\frac{{x^2 }}{{a^2 }} - \frac{{y^2 }}{{b^2 }} = 1$.
+
+  \item O traço $XZ$ é a hipérbole $\frac{{x^2 }}{{a^2 }} - \frac{{z^2 }}{{c^2 }} = 1$.
+
+  \item Não existe traço $YZ$.
+
+\end{enumerate}
+
+Embora o hiperbolóide de duas folhas não tenha traço no plano $YZ$, ele possui cortes de seções transversais feitos por planos $x=k$, paralelos ao plano $YZ$. Dessa maneira, o corte da seção transversal pelo plano $x=k$ tem a equação
+
+\[
+\frac{{k^2 }}
+{{a^2 }} - \frac{{y^2 }}
+{{b^2 }} - \frac{{z^2 }}
+{{c^2 }} = 1{\text{ ou }}\frac{{y^2 }}
+{{b^2 }} + \frac{{z^2 }}
+{{c^2 }} = \frac{{k^2 }}
+{{a^2 }} - 1
+\]
+
+contanto que $|k| > a$. A última equação pode ser reescrita como $\frac{{y^2 }}{{b^2 \left( {\frac{{k^2 }}{{a^2 }} - 1} \right)}} + \frac{{z^2 }}{{c^2 \left( {\frac{{k^2 }}{{a^2 }} - 1} \right)}} = 1$
+
+portanto, os cortes das seções transversais por planos perpendiculares ao eixo $x$ e que distam, no mínimo, de $a$ unidades da origem são elipses. A Fig. \ref{figHipSecABC2} mostra o gráfico das seções no plano.
+
+
+\subfigGEc{figHipSecA2}{Traço $XY$, hipérbole.}
+        {figHipSecB2}{Traço $XZ$, hipérbole.}
+        {figHipSecC2}{Elipses perpendiculares ao eixo $x$.}
+        {figHipSecABC2}{Seções transversais do hiperbolóide de duas folhas.}
+
+A Fig. \ref{figHip2folha} mostra o resultado das seções, que é o hiperbolóide de duas folhas.
+
+\figGE{figHip2folha}{Hiperbolóide de duas folhas.}
+
+
+
+\newpage
+
+\subsection*{Cones elípticos}
+\label{subsec46}
+
+O gráfico em $\R^3$ de uma equação da forma
+
+\[
+ \pm \frac{{x^2 }}
+{{a^2 }} \pm \frac{{y^2 }}
+{{b^2 }} \pm \frac{{z^2 }}
+{{c^2 }} = 0
+\]
+
+onde $a,b$ e $c$ são constantes reais e nem todos os três sinais algébricos são os mesmos, é chamado de \textbf{cone elíptico}. \index{Cone!elíptico}
+
+Suponha por definição que a equação tenha a forma
+
+\[
+\frac{{x^2 }}
+{{a^2 }} + \frac{{y^2 }}
+{{b^2 }} - \frac{{z^2 }}
+{{c^2 }} = 0
+\]
+
+Novamente temos uma superfície totalmente simétrica em relação ao sistema de coordenadas.
+
+Se duas variáveis são igualadas a zero na equação, então a terceira variável tem que ser zero; logo, a única intersecção $x,y$ ou $z$ do cone elíptico é a \textit{origem}.
+
+Os traços nos planos coordenados são:
+
+\begin{enumerate}
+  \item O traço $XY$ é $\frac{{x^2 }}{{a^2 }} + \frac{{y^2 }}{{b^2 }} = 0$, ou $(x,y) = (0,0)$, somente um ponto na origem.
+  \item O traço $XZ$ é $\frac{{x^2 }}{{a^2 }} - \frac{{z^2 }}{{c^2 }} = 0$, ou $z = \pm \frac{c}{a}x$, um par de retas concorrentes.
+  \item O traço $YZ$ é $\frac{{y^2 }}{{b^2 }} - \frac{{z^2 }}{{c^2 }} = 0$, ou $z = \pm \frac{c}{b}x$, um par de retas concorrentes.
+\end{enumerate}
+
+Cortes de seções transversais por planos perpendiculares ao eixo $x$ ou $y$ que não passam pela origem são hipérboles, enquanto cortes de seções transversais por planos horizontais que não passam pela origem são elipses (ou círculos).
+
+A Fig. \ref{figConeSecABC} mostra o gráfico das seções no plano e a Fig. \ref{figConeSecC} mostra a superfície resultante.
+
+\subfigGEc{figConeSecA}{Hipérboles perpendiculares ao eixo $y$.}
+        {figConeSecB}{Elipses perpendiculares ao eixo $z$.}
+        {figConeSecC}{Cone elíptico.}
+        {figConeSecABC}{Seções transversais e resultado final do cone elíptico.}
+
+
+\subsection*{Parabolóides elípticos e hiperbólicos}
+\label{subsec47}
+
+Consideremos o gráfico de uma equação em $\R^3$ descrita por uma das formas
+
+\[
+ \pm \frac{{x^2 }}
+{{a^2 }} \pm \frac{{y^2 }}
+{{b^2 }} = z{\text{ ou }} \pm \frac{{y^2 }}
+{{b^2 }} \pm \frac{{z^2 }}
+{{c^2 }} = x{\text{ ou }} \pm \frac{{z^2 }}
+{{c^2 }} \pm \frac{{x^2 }}
+{{a^2 }} = y
+\]
+
+onde $a,b$ e $c$ são constantes reais.
+
+
+
+\subsubsection{Parabolóide elíptico} \index{Parabolóide!elíptico}
+
+Se existem números reais $a$ e $b$ tais que uma quádrica $\Omega$ seja descrita pela equação reduzida
+
+\[
+\frac{{x^2 }}
+{{a^2 }} + \frac{{y^2 }}
+{{b^2 }} = z
+\]
+
+então:
+
+\begin{enumerate}[(a)]
+  \item Se $a \ne b$, $\Omega$ é um \textbf{parabolóide elíptico};
+  \item Se $a = b$, $\Omega$ é um \textbf{parabolóide de rotação ou revolução}.
+\end{enumerate}
+
+Temos que esta superfície intercepta o plano $XY$ somente na origem e se encontra acima do plano $XY$.
+
+É simétrica em relação ao plano $XZ$, ao plano $YZ$, ao eixo $Z$, pois somente os quadrados de $x$ e $y$ aparecem.
+
+Os traços nos planos $XZ$ e $YZ$ são parábolas $z = \frac{x^2}{a^2}$ e $z = \frac{y^2}{b^2}$, respectivamente. Os cortes das seções transversais por planos horizontais acima da origem são elipses (ou círculos).
+
+A Fig. \ref{figParSecABC} mostra o gráfico das seções no plano.
+
+
+\subfigGEc{figParSecA}{Traço $XZ$, parábola.}
+        {figParSecB}{Traço $YZ$, parábola.}
+        {figParSecC}{Elipses perpendiculares ao eixo $z$.}
+        {figParSecABC}{Seções transversais do parabolóide elíptico.}
+
+
+A Fig. \ref{figParaboloide} mostra o resultado das seções, que é um parabolóide elíptico.
+
+\figGE{figParaboloide}{Parabolóide elíptico.}
+
+
+
+\newpage
+
+\subsubsection{Parabolóide hiperbólico} \index{Parabolóide!hiperbólico}
+
+Uma quádrica $\Omega$ é um \textbf{parabolóide hiperbólico} se existem números reais $a$ e $b$ tais que $\Omega$ pode ser descrita pela equação reduzida \index{Equação!reduzida!parabolóide hiperbólico}
+
+\[
+ - \frac{{x^2 }}
+{{a^2 }} + \frac{{y^2 }}
+{{b^2 }} = z
+\]
+
+Os eixos coordenados interceptam esta superfície somente na origem e a superfície é simétrica em relação ao plano $XZ$, ao plano $YZ$ e ao eixo $Z$. Os traços são:
+
+\begin{enumerate}
+  \item O traço $\frac{{y^2 }}{{b^2 }} - \frac{{x^2 }}{{a^2 }} = 0$, ou $y =  \pm \frac{b}{a}x$, é um par de retas concorrentes.
+  \item O traço $XZ$ é $ - \frac{{x^2 }}{{a^2 }} = z$, uma parábola com concavidade para baixo.
+  \item O traço $YZ$ é $\frac{{y^2 }}{{b^2 }} = z$, uma parábola com concavidade para cima.
+\end{enumerate}
+
+A Fig. \ref{figParHSecABC} mostra o gráfico das seções no plano.
+
+%%Subfigure, Stewart, 834.
+
+
+\subfigGEc{figParHSecA}{Retas concorrentes.}
+        {figParHSecB}{Traço $XZ$, parábola concavidade para baixo.}
+        {figParHSecC}{Traço $YZ$, parábola concavidade para cima.}
+        {figParHSecABC}{Seções transversais do parabolóide hiperbólico.}
+
+
+A Fig. \ref{figParaboloideHiper} mostra o resultado das seções, que é um parabolóide hiperbólico.
+
+\figGE{figParaboloideHiper}{Parabolóide hiperbólico.}
+
+
+
+
+\newpage
+
+%Exemplos - FAZER ANIMAÇÕES
+Para as superfícies quádricas dadas (a) ache os interceptos, (b) discuta a simetria, (c) ache as seções perpendiculares aos eixos coordenados, (d) ache os traços (e) identifique a superfície e (f) esboce o gráfico.
+
+\begin{ex}\exN{ex156}\label{ex156}
+Seja a quádrica $x^2 - 9y^2 + z^2 = 81$.
+\end{ex}
+
+\begin{sol}
+Dividindo por $81$, vemos que a equação tem a forma $\frac{{x^2 }}{{a^2 }} - \frac{{y^2 }}{{b^2 }} + \frac{{z^2 }}{{c^2 }} = 1$, onde $a=9,b=3$ e $c=9$.
+
+\begin{enumerate}[(a)]
+  \item As interseções com $x$ são $(\pm 9,0,0)$. Não há interseções com $y$. As interseções com $z$ são $(0,0,\pm 9)$.
+
+  \item Todas as variáveis estão elevadas ao quadrado; logo, a superfície é simétrica em relação a todos os três planos coordenados, todos os eixos coordenados e à origem.
+
+  \item A interseção com o plano $x=k$ é a curva $z^2 - 9y^2 = 81 - k^2$, que é uma hipérbole exceto quando $k = \pm 9$. Quando $k = \pm 9$, a interseção com o plano $x = k$ é o par de retas concorrentes $z = \pm 3y$. A interseção com o plano $y=k$ é o círculo $x^2 + z^2 = 81 + 9k^2$ de raio $\sqrt{81 + 9k^2}$. A interseção com o plano $z=k$ é a curva $x^2  - 9y^2  = 81 - k^2$, que é uma hipérbole exceto quando $k = \pm 9$, que é o caso de duas retas concorrentes $x = \pm 3y$.
+
+  \item Os traços são achados fazendo $k=0$ em $(c)$. O traço $yz$ é a hipérbole $z^2  - 9y^2  = 81$. O traço $xz$ é o círculo $x^2  + z^2  = 81$. O traço $xy$ é a hipérbole $x^2  - 9y^2  = 81$.
+
+  \item A superfície é um hiperbolóide de uma folha - na verdade um hiperbolóide de revolução \index{Hiperbolóide!de revolução} em torno do eixo $y$.
+
+  \item O gráfico está representado na Fig. \ref{figHip1folha01}.
+\end{enumerate}
+
+
+\figGE{figHip1folha01}{Hiperbolóide de revolução.}
+
+
+\end{sol}
+
+\begin{ex}\exN{ex157}\label{ex157}
+Seja a quádrica $ - 9x^2  - 16y^2  + z^2  = 144$.
+\end{ex}
+
+\begin{sol}
+A equação tem a forma $ - \frac{{x^2 }}{{a^2 }} - \frac{{y^2 }}{{b^2 }} + \frac{{z^2 }}{{c^2 }} = 1$ com $a=4,b=3$ e $c=12$.
+
+\begin{enumerate}[(a)]
+  \item Não há interseções $x$ e nem $y$. As interseções $z$ são $(0,0,\pm 12)$.
+
+  \item Todas as variáveis estão elevadas ao quadrado; logo, a superfície é simétrica em relação a todos os três planos coordenados, todos os eixos coordenados e à origem.
+
+  \item A interseção com o plano $x=k$ é a hipérbole $z^2  - 16y^2  = 144 + 9k^2$. A interseção com o plano $y = k$ é a hipérbole $z^2  - 9x^2  = 144 + 16k^2$. Para $|k|>12$, a interseção com o plano $z=k$ é a elipse $9x^2  + 16y^2  = k^2  - 144$.
+
+  \item Fazendo $k=0$ em $(c)$ descobrimos que os traços $yz$ e $xz$ são hipérboles $z^2  - 16y^2  = 144$ e $z^2  - 9x^2  = 144$, respectivamente, enquanto não existe nenhum traço $xy$.
+
+  \item A superfície é um hiperbolóide de duas folhas.
+
+  \item O gráfico está representado na Fig. \ref{figHip2folha01}.
+\end{enumerate}
+
+
+%\figGE{figHip2folha01}{Hiperbolóide de duas folhas.}
+
+
+
+\end{sol}
+
+\begin{ex}\exN{ex158}\label{ex158}
+Seja a quádrica $\frac{{x^2 }}{{16}} - \frac{{y^2 }}{9} + \frac{{z^2 }}{4} = 0$.
+\end{ex}
+
+\begin{sol}
+\begin{enumerate}[(a)]
+  \item A única interseção ao longo dos eixos coordenados é a origem $(0,0,0)$.
+
+  \item A superfície possui simetria total.
+
+  \item Para $k \ne 0$, a interseção com o plano $x=k$ é a hipérbole $\frac{{y^2 }}{9} - \frac{{z^2 }}{4} = \frac{{k^2 }}{{16}}$. Para $k \ne 0$, a interseção com o plano $y=k$ é a elipse $\frac{{x^2 }}{{16}} + \frac{{z^2 }}{4} = \frac{{k^2 }}{9}$. Para $k \ne 0$, a interseção com o plano $z=k$ é a hipérbole $\frac{{y^2 }}{9} - \frac{{x^2 }}{16} = \frac{{k^2 }}{4}$.
+
+  \item O traço $yz$ consiste em duas retas concorrentes, $y = \pm \frac{3}{2} z$. O traço $xz$ é a origem $(0,0,0)$. O traço $xy$ fornece duas retas concorrentes $y = \pm \frac{3}{4} x$.
+
+  \item A superfície é um cone elíptico.
+
+  \item O gráfico está representado na Fig. \ref{figCone01}.
+
+\end{enumerate}
+
+%\figGE{figCone01}{Cone}
+
+\mpageGE{figHip2folha01}{Hiperbolóide de duas folhas.}
+        {figCone01}{Cone}
+\end{sol}
+
+\newpage
+
+\section{Exercícios Propostos}
+\label{sec_ExProp11}
+
+Nos problemas a seguir (a) ache os interceptos, (b) discuta a simetria, (c) ache as seções perpendiculares aos eixos coordenados, (d) ache os traços (e) identifique a superfície e (f) esboce o gráfico.
+
+\begin{multicols}{2}
+
+\begin{exerc}\label{exerc33}
+%elipsoide
+$x^2  + 3y^2  + 2z^2  = 6$
+\end{exerc}
+
+\begin{exerc}\label{exerc34}
+%elipsoide
+$144x^2  + 9y^2  + 16z^2  = 144$
+\end{exerc}
+
+\begin{exerc}\label{exerc35}
+%hiperboloide de uma folha
+$4x^2  - 9y^2  + 9z^2  = 36$
+\end{exerc}
+
+\begin{exerc}\label{exerc36}
+%hiperboloide de duas folhas
+$x^2  - 4y^2  - 4z^2  = 4$
+\end{exerc}
+
+\begin{exerc}\label{exerc37}
+%paraboloide hiperbolico
+$z^2  = 1 - 2x + y^2$
+\end{exerc}
+
+\begin{exerc}\label{exerc38}
+%esfera
+$x^2  + y^2  + z^2  - 2y + 2z = 0$
+\end{exerc}
+
+\begin{exerc}\label{exerc39}
+%paraboloide
+$3z = x^2  + y^2$
+\end{exerc}
+
+\begin{exerc}\label{exerc40}
+%paraboloide eliptico
+$4y = \frac{{x^2 }}{9} + z^2$
+\end{exerc}
+
+\begin{exerc}\label{exerc41}
+%paraboloide hiperbolico
+$\frac{{x^2 }}{{16}} - \frac{{y^2 }}{9} = 3z$
+\end{exerc}
+
+\end{multicols} 

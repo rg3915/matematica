@@ -1,0 +1,23 @@
+%\documentclass[10pt]{article}
+%\usepackage[utf8]{inputenc}
+%\usepackage{pstricks,pstricks-add,pst-math,pst-xkey,pst-eps}
+%\pagestyle{empty}
+%\begin{document}
+%\begin{TeXtoEPS}
+
+\newrgbcolor{qqwuqq}{0 0.39 0}
+\psset{xunit=0.5cm,yunit=0.5cm,algebraic,dotstyle=*,dotsize=3pt 0,linewidth=0.8pt,arrowsize=3pt 2,arrowinset=0.25}
+\begin{pspicture*}(-7,-1.5)(7,4.5)
+\psaxes[labels=none,ticks=none]{->}(0,0)(-7.06,-1.18)(6.84,4.32)[$x$,-90][$y$,0]
+\psline{->}(0,0)(-6,2)
+\psline[linestyle=dashed](-6,0)(-6,2)(0,2)
+\psdots[linecolor=blue](-6,2)
+\rput[bl](0.48,0.68){$\theta = \pi - \alpha$}
+\uput[0](0,2){$2$}
+\uput[-90](-6,0){$-6$}
+\pscustom[linecolor=qqwuqq,fillcolor=qqwuqq,fillstyle=solid,opacity=0.1]{%
+    \parametricplot{0.0}{2.819842099193151}{0.6*cos(t)+0|0.6*sin(t)+0}%
+    \lineto(0,0)\closepath}
+\end{pspicture*}
+%\end{TeXtoEPS}
+%\end{document} 

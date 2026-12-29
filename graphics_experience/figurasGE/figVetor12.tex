@@ -1,0 +1,39 @@
+%\documentclass[10pt]{article}
+%\usepackage{pstricks-add,pst-eucl,pst-math,pst-xkey,pst-eps}
+%\usepackage{pstricks,pst-plot,pst-func,pst-solides3d}
+%\usepackage{pst-3dplot}
+%\pagestyle{empty}
+%\begin{document}
+%\begin{TeXtoEPS}
+%Distância em R^3.
+\psset{unit=0.75cm}
+
+\begin{pspicture}(-1.5,-2)(4.2,3.2)
+\psset{Alpha=75,Beta=20}
+%Eixo 3D
+\pstThreeDCoor[linecolor=black,xMin=0,xMax=4,yMin=0,yMax=4,zMin=0,zMax=3]
+
+\psset{dotstyle=*,dotsize=3pt,drawCoor=true}
+%Ponto 3D
+\pstThreeDDot[linecolor=blue](1,2,2)
+\pstThreeDDot(2,0,0)
+\pstThreeDDot(0,1,0)
+\pstThreeDDot(0,0,1)
+
+%Texto 3D
+\pstThreeDPut(1,2.5,2){\blue{$P$}}
+\pstThreeDPut(1,0.25,-0.5){$P_1$}
+\pstThreeDPut(1,-0.5,0){$\vec{i}$}
+\pstThreeDPut(0,1,-0.5){$P_2$}
+\pstThreeDPut(0,1,0.5){$\vec{j}$}
+\pstThreeDPut(0,0.5,1){$P_3$}
+\pstThreeDPut(0,-0.5,1){$\vec{k}$}
+\pstThreeDPut(0,-0.25,0){$0$}
+
+%vetor
+\pstThreeDLine[linewidth=1.5pt]{->}(0,0,0)(2,0,0)
+\pstThreeDLine[linewidth=1.5pt]{->}(0,0,0)(0,1,0)
+\pstThreeDLine[linewidth=1.5pt]{->}(0,0,0)(0,0,1)
+\end{pspicture}
+%\end{TeXtoEPS}
+%\end{document} 

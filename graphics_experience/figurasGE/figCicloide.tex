@@ -1,0 +1,17 @@
+%\documentclass[10pt]{article}
+%\usepackage{pstricks,pstricks-add,pst-plot,pst-math,pst-xkey,pst-eps}
+%\pagestyle{empty}
+%\begin{document}
+%\begin{TeXtoEPS}
+%CICLOIDE
+\psset{xunit=0.5cm,yunit=0.5cm,algebraic,dotstyle=*,dotsize=3pt 0,linewidth=0.8pt,arrowsize=3pt 2,arrowinset=0.25}
+\begin{pspicture*}(-2,-2.5)(26,3)
+\psaxes[dx=\psPi,trigLabels,trigLabelBase=1,ticksize=-2pt 2pt,labelFontSize=\small]
+    {->}(0,0)(-2,-1.9)(26,3)[$x$,-135][$y$,-45]
+\parametricplot[linecolor=blue,linewidth=1.5pt,plotstyle=curve]
+    {-3.1416}{25.1327412287}{t-sin(t)|1-cos(t)}
+\pscircle[linecolor=red,linewidth=1pt](3.1416,1){0.5}
+\psdots[dotsize=4pt](3.1416,2)
+\end{pspicture*}
+%\end{TeXtoEPS}
+%\end{document} 

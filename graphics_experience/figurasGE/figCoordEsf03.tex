@@ -1,0 +1,110 @@
+%% Elementos do globo.
+%% Adaptado por Régis da Silva Santos.
+%% Original by Tomasz M. Trzeciak.
+%%
+%\documentclass{article}
+%\usepackage[latin1]{inputenc}			 %acentuação.
+%\usepackage[brazil]{babel}
+%\usepackage{tikz,pst-eps}
+%\usetikzlibrary{calc,fadings,decorations.pathreplacing}
+%
+%%% helper macros
+%
+\newcommand\pgfmathsinandcos[3]{%
+  \pgfmathsetmacro#1{sin(#3)}%
+  \pgfmathsetmacro#2{cos(#3)}%
+}
+\newcommand\LongitudePlane[3][current plane]{%
+  \pgfmathsinandcos\sinEl\cosEl{#2} % elevation
+  \pgfmathsinandcos\sint\cost{#3} % azimuth
+  \tikzset{#1/.estyle={cm={\cost,\sint*\sinEl,0,\cosEl,(0,0)}}}
+}
+\newcommand\LatitudePlane[3][current plane]{%
+  \pgfmathsinandcos\sinEl\cosEl{#2} % elevation
+  \pgfmathsinandcos\sint\cost{#3} % latitude
+  \pgfmathsetmacro\yshift{\cosEl*\sint}
+  \tikzset{#1/.estyle={cm={\cost,0,0,\cost*\sinEl,(0,\yshift)}}} %
+}
+\newcommand\DrawLongitudeCircle[2][1]{
+  \LongitudePlane{\angEl}{#2}
+  \tikzset{current plane/.prefix style={scale=#1}}
+   % angle of "visibility"
+  \pgfmathsetmacro\angVis{atan(sin(#2)*cos(\angEl)/sin(\angEl))} %
+  \draw[current plane] (\angVis:1) arc (\angVis:\angVis+180:1);
+  \draw[current plane,dashed] (\angVis-180:1) arc (\angVis-180:\angVis:1);
+}
+\newcommand\DrawLatitudeCircle[2][1]{
+  \LatitudePlane{\angEl}{#2}
+  \tikzset{current plane/.prefix style={scale=#1}}
+  \pgfmathsetmacro\sinVis{sin(#2)/cos(#2)*sin(\angEl)/cos(\angEl)}
+  % angle of "visibility"
+  \pgfmathsetmacro\angVis{asin(min(1,max(\sinVis,-1)))}
+  \draw[current plane] (\angVis:1) arc (\angVis:-\angVis-180:1);
+  \draw[current plane,dashed] (180-\angVis:1) arc (180-\angVis:\angVis:1);
+}
+
+%%% document-wide tikz options and styles
+
+\tikzset{%
+  >=latex, % option for nice arrows
+  inner sep=0pt,%
+  outer sep=2pt,%
+  mark coordinate/.style={inner sep=0pt,outer sep=0pt,minimum size=3pt,
+    fill=black,circle}%
+}
+
+%\pagestyle{empty}
+%
+%\begin{document}
+%\begin{TeXtoEPS}
+
+\begin{tikzpicture}[x=0.75cm,y=0.75cm]
+
+%% some definitions
+\def\R{2.5} % sphere radius
+\def\angEl{20} % elevation angle
+\def\angAz{-105} % azimuth angle
+\def\angPhi{-35} % longitude of point P
+\def\angBeta{40} % latitude of point P
+
+%% draw sphere.
+\filldraw[ball color=cyan] (0,0) circle (\R); % 3D lighting effect
+\foreach \t in {-80,-60,...,80} { \DrawLatitudeCircle[\R]{\t} }
+\foreach \t in {-5,-35,...,-175} { \DrawLongitudeCircle[\R]{\t} }
+\draw (0,0) circle (\R);
+
+%% working planes
+\pgfmathsetmacro\H{\R*cos(\angEl)} % distance to north pole
+\tikzset{xyplane/.estyle={cm={cos(\angAz),sin(\angAz)*sin(\angEl),-sin(\angAz),
+                              cos(\angAz)*sin(\angEl),(0,0)}}}
+\LongitudePlane[xzplane]{\angEl}{\angAz}
+\LongitudePlane[pzplane]{\angEl}{\angPhi}
+\LatitudePlane[equator]{\angEl}{0}
+
+%% characteristic points
+\coordinate (O) at (0,0);
+\coordinate[mark coordinate] (N) at (0,\H);
+\coordinate[mark coordinate] (S) at (0,-\H);
+\path[pzplane] (\angBeta:\R) coordinate[mark coordinate,color=blue] (P)
+    node[above right=7pt,color=blue] {$\mathbf{P}$};;
+
+%% draw lines and put labels
+\path (N) +(0.4ex,-0.4ex) node[above=12pt,right] {Pólo Norte};
+\path (S) +(0.4ex,-0.4ex) node[below=8pt,right] {Pólo Sul};
+
+%% draw arcs
+\draw[pzplane,<-,line width=1.5pt] (\angBeta:\R) to[bend right=20] (90:\R);
+\draw[pzplane,->,line width=1.5pt,color=blue] (0:\R) to[bend right=20]
+    node[pos=0.5,right=15pt] {$\frac{\pi}{2} - \phi$} (\angBeta:\R);
+
+%% draw arrows
+\draw[xyplane,->] (3,4) node[right] {Equador} -- (60:\R);
+\draw[pzplane,->] (3,3) node[right] {Colatitude} -- (60:\R);
+\draw (3.3,1.8) node {$\phi$};
+\draw[pzplane,->] (3,1.5) node[right] {Latitude} -- (25:\R);
+\draw[->] (-4,0) to[bend left=20] (-20:-\R);
+\draw[->] (-4,0) node[left] {Paralelos} -- (0:-\R);
+\draw[->] (-4,0) to[bend right=20] (20:-\R);
+\end{tikzpicture}
+%\end{TeXtoEPS}
+%\end{document} 

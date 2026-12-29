@@ -1,0 +1,22 @@
+%\documentclass{article}
+%\usepackage{pst-solides3d,pst-eps}
+%\pagestyle{empty}
+%\begin{document}
+%\begin{TeXtoEPS}
+%elliptic paraboloid
+\psset{unit=0.35}
+\begin{pspicture*}(-6,-2.7)(6,8.2)
+\psset[pst-solides3d]{viewpoint=50 40 30 rtp2xyz,Decran=50}
+\psset{ngrid=.25 .25,linewidth=0.5\pslinewidth}
+%Parametric surface
+\defFunction[algebraic]{Paraboloid}(u,v)
+    {u*sin(v)}
+    {1.5*u*cos(v)}
+    {0.5*u^2}
+\psSolid[object=surfaceparametree,
+    base=0.001 pi 0.001 2 pi mul,hue=0 .15,incolor=yellow,
+    function=Paraboloid]
+\axesIIID(0,0,3)(5,5,8)
+\end{pspicture*}
+%\end{TeXtoEPS}
+%\end{document} 

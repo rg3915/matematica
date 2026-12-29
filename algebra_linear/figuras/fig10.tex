@@ -1,0 +1,25 @@
+\psset{unit=1cm}
+
+\begin{pspicture}(-1,-1)(5,4.2)
+\pnode(2,1){A}\pnode(1.5,2){B}
+%Eixo Ox e Oy
+\psaxes[labels=none,ticks=none]{->}(0,0)(-1,-1)(4,4)[$x$,-90][$y$,0]
+
+%Vetores
+\psline[linewidth=1.5pt]{->}(0,0)(A)
+\psline[linewidth=1.5pt]{->}(0,0)(B)
+\psline(-1,-0.5)(4,2)
+
+%Projeções
+\psline[linestyle=dashed]{->}(A)(B)
+
+%Rótulos dos pontos
+\uput[0](3,1.5){$y=ax$}
+\uput[0](A){$P(v)=(x',ax')$}
+\uput[45](B){$\overrightarrow{v}=(x,y)$}
+
+%Ângulos
+%requer o pacote pst-eucl
+%\pstRightAngle[linecolor=blue]{1.5,2}{2,1}{0,0}
+\pspolygon(1.87,1.25)(1.62,1.13)(1.75,0.87)(2,1)
+\end{pspicture} 

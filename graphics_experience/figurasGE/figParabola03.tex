@@ -1,0 +1,30 @@
+%\documentclass[10pt]{article}
+%\usepackage{pstricks,pstricks-add,pst-math,pst-xkey,pst-eucl,pst-eps}
+%\pagestyle{empty}
+%\begin{document}
+%\begin{TeXtoEPS}
+%%REQUER O pacote pst-eucl.
+\psset{xunit=0.5cm,yunit=0.5cm,algebraic,dotstyle=*,dotsize=4pt 0,linewidth=0.8pt,arrowsize=3pt 2,arrowinset=0.25}
+\begin{pspicture*}(-6,-4)(8,6)
+\psaxes[ticks=none]{->}(0,0)(-6,-4)(8,6)[$x$,-135][$y$,-45]
+\pspolygon(5.5,-1.4)(5,-1.4)(5,-2)(5.5,-2)
+\pspolygon(0.6,-2)(0.6,-1.4)(0,-1.4)(0,-2)
+\psplot{-6}{8}{(-2-0*x)/1}
+\rput{0}(0,0){\psplot[linewidth=1.5pt]{-16}{16}{x^2/2/4}}
+\pstGeonode[PointName=none](5.5,-2){P'}(5.5,3.8){P}(0,2){F}
+\pstSegmentMark[linewidth=0.5pt,MarkAngle=90]{P'}{P}
+\pstSegmentMark[linewidth=0.5pt,MarkAngle=90]{P}{F}
+\rput[bl](-6,-1.7){$d$}
+\psdots[linecolor=blue](0,2)
+\uput[135](0,2){\blue{$(0,\frac{p}{2})F$}}
+\psdots[linecolor=blue](5.5,3.8)
+\uput[0](5.5,3.8){\blue{$P(x,y)$}}
+%\psdots(5.5,-2)
+\uput[-90](5.5,-2){$P'$}
+\psdots(0,0)
+\uput[-45](0,0){$V$}
+\psbrace[ref=lC,nodesepA=-15pt,rot=180](0,0)(0,-2){$p/2$}
+\psbrace[ref=lC,nodesepA=-15pt,rot=180](0,2)(0,0){$p/2$}
+\end{pspicture*}
+%\end{TeXtoEPS}
+%\end{document} 

@@ -1,0 +1,25 @@
+%\documentclass[10pt]{article}
+%\usepackage[utf8]{inputenc}
+%\usepackage{pstricks,pstricks-add,pst-math,pst-xkey}
+%\pagestyle{empty}
+%\begin{document}
+\psset{xunit=1.5cm,yunit=1.5cm,algebraic,dotstyle=*,dotsize=3pt 0,linewidth=0.8pt,arrowsize=3pt 2,arrowinset=0.25}
+\begin{pspicture*}(-1.2,-0.5)(2,3)
+\psgrid[subgriddiv=0,gridlabels=0,griddots=5]
+\psaxes[xAxis=true,yAxis=true,Dx=1,Dy=1,ticksize=-2pt 2pt]{->}(0,0)(-1.2,-0.5)(2,3)[$x$,-135][$y$,-45]
+\pspolygon[linewidth=1pt,fillstyle=hlines,hatchcolor=blue](0,1)(1,1)(1,2)(0,2)
+\pscircle[linestyle=dashed](0.31,0.55){0.37}
+\pnode(0.31,0.55){P}
+\psdots(P)
+\uput{2pt}[45](P){$P$}
+\psline[linestyle=dashed](0,0|P)(P)(P|0,0)
+\uput[-90](P|0,0){$x_0$}
+\uput[180](0,0|P){$y_0$}
+\psdots[linecolor=blue](1.48,1.44)
+\uput[0](1.48,1.44){\blue{$A_2$}}
+\psdots[linecolor=blue](0.4,2.62)
+\uput[0](0.4,2.62){\blue{$A_4$}}
+\psdots[linecolor=blue](-0.56,1.52)
+\uput[0](-0.56,1.52){\blue{$A_3$}}
+\end{pspicture*}
+%\end{document} 

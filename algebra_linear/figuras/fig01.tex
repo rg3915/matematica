@@ -1,0 +1,12 @@
+\psset{unit=0.5cm}
+
+\begin{pspicture}(-3,-3)(5,5)
+\psset{Alpha=60,Beta=20}
+\pstThreeDCoor[linecolor=black,xMin=0,xMax=5,yMin=0,yMax=5,zMin=0,zMax=5]
+\pstThreeDLine[linewidth=2pt]{->}(0,0,0)(4,0,0)
+\pstThreeDPut[origin=lB](4,0,0.5){$\overrightarrow u$}
+\pstThreeDPut[origin=lB](0,4.5,4.5){$W$}
+%função
+\parametricplotThreeD[plotstyle=line,drawStyle=xyLines,hiddenLine=true](0,4)(0,4){%
+	0 t u}
+\end{pspicture}

@@ -1,0 +1,47 @@
+%\documentclass[10pt]{article}
+%\usepackage[utf8]{inputenc}
+%\usepackage{pst-eps}
+%\usepackage{pst-solides3d}
+%\pagestyle{empty}
+%\begin{document}
+%\begin{TeXtoEPS}
+\psset{xunit=1.0cm,yunit=1.0cm,algebraic,dotstyle=*,dotsize=3pt 0,linewidth=0.8pt,arrowsize=3pt 2,arrowinset=0.25}
+\begin{pspicture*}(-2,-2)(2.3,2.5)
+\psset{viewpoint=70 25 20 rtp2xyz,Decran=40}
+
+\axesIIID(-3,-3.5,-3)(4,3.5,4)
+
+%Plano definido a partir da equação geral: ax + by + cz + d = 0.
+%Plano: z - 0.5 = 0.
+\psSolid[object=plan,definition=equation,
+    args={[0 0 1 -0.5]},base=-2 2 -2 2,
+    linewidth=0.5\pslinewidth,fillcolor=yellow,
+    fillstyle=solid,opacity=0.5]
+%Curva: circunferencia
+\defFunction{circulo01}(t){0.25*cos(t)}{0.25*sin(t)}{0.5}
+\psSolid[object=courbe,r=0.01,range=0 6.28,
+    linewidth=0.5\pslinewidth,linecolor=blue,
+    function=circulo01]
+%Plano: z - 1 = 0.
+\psSolid[object=plan,definition=equation,
+    args={[0 0 1 -1]},base=-2 2 -2 2,
+    linewidth=0.5\pslinewidth,fillcolor=yellow,
+    fillstyle=solid,opacity=0.5]
+%Curva: circunferencia
+\defFunction{circulo02}(t){cos(t)}{sin(t)}{1}
+\psSolid[object=courbe,r=0.01,range=0 6.28,
+    linewidth=0.5\pslinewidth,linecolor=blue,
+    function=circulo02]
+%Plano: z - 2 = 0.
+\psSolid[object=plan,definition=equation,
+    args={[0 0 1 -2]},base=-2 2 -2 2,
+    linewidth=0.5\pslinewidth,fillcolor=yellow,
+    fillstyle=solid,opacity=0.5]
+%Curva: circunferencia
+\defFunction{circulo03}(t){1.41*cos(t)}{1.41*sin(t)}{2}
+\psSolid[object=courbe,r=0.01,range=0 6.28,
+    linewidth=0.5\pslinewidth,linecolor=blue,
+    function=circulo03]
+\end{pspicture*}
+%\end{TeXtoEPS}
+%\end{document} 

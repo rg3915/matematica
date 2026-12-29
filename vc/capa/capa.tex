@@ -1,0 +1,28 @@
+\usetikzlibrary{positioning}
+
+\newcommand{\Folha}{folhaFinal}
+\newcommand{\txMedio}{Texto m\'edio}
+\newcommand{\txGrande}{Vari\'aveis Complexas}
+\newcommand{\ano}{2009}
+
+%Caminho das figuras.
+\graphicspath{{../figuras/}}
+
+%% Capa
+\begin{tikzpicture}[remember picture,overlay]
+  \node at (current page.south west) {
+    \begin{tikzpicture}[remember picture,overlay]
+      \node (nc1) at (current page.south west) {};
+      \node (nc2) at (0,.7\paperheight) {};
+      \node (nc3) at (current page.north east) {};
+      \fill[NavyBlue] (nc1) rectangle (nc3); %background
+      \fill[SteelBlue] (nc1) rectangle ++(.3\paperwidth,.75\paperheight);
+      \fill[MidnightBlue,opacity=.5] (nc2) rectangle (nc3);
+    \end{tikzpicture}
+  };
+    \node[white,yshift=.85\paperheight,
+      font={\sffamily\fontsize{20mm}{20mm}\selectfont}] at (current page.south) {\txGrande};
+    \node[white,xshift=.15\paperwidth,yshift=.06\paperheight] at (nc1) {\Large UFMT};
+    \node[white,xshift=.15\paperwidth,yshift=.04\paperheight] at (nc1) {\Large 2009};
+    \node[white,xshift=.65\paperwidth,yshift=.05\paperheight] at (nc1) {\Large Notas de aula};
+\end{tikzpicture}

@@ -1,0 +1,48 @@
+%\documentclass[10pt]{article}
+%\usepackage{pstricks,pstricks-add,pst-math,pst-xkey,pst-coil,pst-eps}
+%\pagestyle{empty}
+%\begin{document}
+%\begin{TeXtoEPS}
+\psset{xunit=1.0cm,yunit=1.0cm,algebraic,dotstyle=*,dotsize=3pt 0,linewidth=0.8pt,arrowsize=3pt 2,arrowinset=0.25}
+\begin{pspicture*}(-1.5,-0.5)(4,3)
+\psline(0,0)(4,0)
+\psline(0,1)(4,1)
+\psline(0,2)(4,2)
+\uput[180](0,2){$x$}
+\uput[180](0,1){$x-2$}
+\uput[180](0,0){$x(x-2)$}
+\psline(0.6,1.6)(1.4,2.4)
+\psline(2.6,0.6)(3.4,1.4)
+\psline(1,2)(1,0)
+\psline(3,2)(3,0)
+\pszigzag[coilheight=0.5,coilwidth=0.5,coilarm=0,linearc=0.05](0,0)(1,0)
+\pszigzag[coilheight=0.5,coilwidth=0.5,coilarm=0,linearc=0.05](3,0)(4,0)
+\psdots*[dotstyle=o,dotsize=8pt 0](1,0)
+\uput[-90](1,0){$0$}
+\psdots*[dotstyle=o,dotsize=8pt 0](3,0)
+\uput[-90](3,0){$2$}
+\psdots*[dotstyle=o,dotsize=8pt 0](3,1)
+\uput[-45](3,1){$2$}
+\psdots*[dotstyle=o,dotsize=8pt 0](1,2)
+\uput[-45](1,2){$0$}
+%\psdots[linecolor=blue](0.5,2.5)
+\rput[bl](0.5,2.5){$-$}
+%\psdots[linecolor=blue](2,2.5)
+\rput[bl](2,2.5){$+$}
+%\psdots[linecolor=blue](3.5,2.5)
+\rput[bl](3.5,2.5){$+$}
+%\psdots[linecolor=blue](0.5,1.5)
+\rput[bl](0.5,1.25){$-$}
+%\psdots[linecolor=blue](2,1.5)
+\rput[bl](2,1.5){$-$}
+%\psdots[linecolor=blue](3.5,1.5)
+\rput[bl](3.5,1.5){$+$}
+%\psdots[linecolor=blue](0.5,0.5)
+\rput[bl](0.5,0.5){$+$}
+%\psdots[linecolor=blue](2,0.5)
+\rput[bl](2,0.5){$-$}
+%\psdots[linecolor=blue](3.5,0.5)
+\rput[bl](3.5,0.5){$+$}
+\end{pspicture*}
+%\end{TeXtoEPS}
+%\end{document} 

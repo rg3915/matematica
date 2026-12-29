@@ -1,0 +1,31 @@
+%\documentclass[10pt]{article}
+%\usepackage[utf8]{inputenc}
+%\usepackage{pstricks,pstricks-add,pst-math,pst-xkey,pst-eps}
+%\pagestyle{empty}
+%\begin{document}
+%\begin{TeXtoEPS}
+\psset{xunit=1.0cm,yunit=1.0cm,algebraic,dotstyle=*,dotsize=3pt 0,linewidth=0.8pt,arrowsize=3pt 2,arrowinset=0.25}
+\begin{pspicture*}(-0.5,-0.5)(3.5,2.5)
+\psline{->}(0,0)(2,0)
+\psline{->}(0,0)(3,2)
+\psline{->}(0,0)(1,2)
+\psline[linestyle=dashed](1,2)(3,2)
+\psline[linestyle=dashed](3,2)(2,0)
+\psdots[linecolor=blue](0,0)
+\uput[225](0,0){\blue{$A$}}
+\psdots[linecolor=blue](2,0)
+\uput[-45](2,0){\blue{$B$}}
+\psdots[linecolor=blue](3,2)
+\uput[45](3,2){\blue{$C$}}
+\psdots[linecolor=blue](1,2)
+\uput[135](1,2){\blue{$D$}}
+%\psdots(1,0)
+\uput[-90](1,0){$\vec{u}$}
+%\psdots(2.5,1)
+\uput[0](2.5,1){$\vec{v}$}
+%\psdots(1.5,1)
+\uput{1pt}[120](1.5,1){$\vec{u} + \vec{v}$}
+\uput[180](0.5,1){$\vec{v}$}
+\end{pspicture*}
+%\end{TeXtoEPS}
+%\end{document} 

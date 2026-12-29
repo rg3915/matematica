@@ -1,0 +1,6 @@
+\begin{tikzpicture}[>=stealth,font=\tiny]
+	\draw[->] (-1,0) -- (1,0);
+	\draw[->] (0,-1) -- (0,1);
+	\draw (0,0) circle (.5);
+	\draw (0,0) -- (45:.5) node[left]{$1$};	
+\end{tikzpicture}

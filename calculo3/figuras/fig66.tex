@@ -1,0 +1,23 @@
+%\documentclass{article}
+%\usepackage{pst-solides3d}
+%%\usepackage{pst-3dplot}
+%\usepackage{pst-eps}
+%\pagestyle{empty}
+%\begin{document}
+%\begin{TeXtoEPS}
+\psset{unit=0.5}
+\psset{viewpoint=50 20 20 rtp2xyz,Decran=50}
+\begin{pspicture}(-3,-4)(6,6)
+\psSolid[object=grille,
+    base=0 5 0 4,RotX=90,RotZ=45,action=draw](0,0,0)
+\axesIIID(0,0,0)(5,5,5)
+\psLineIIID{->}(0,0,0)(5,5,0)
+\defFunction[algebraic]{f}(x){2*cos(x)}{2*sin(x)}{0}
+\psProjection[object=courbeR2,
+    range=0 0.785,
+    normal=0 0 1,
+    function=f]%
+\uput{12pt}[-75](0,0){$\theta$}
+\end{pspicture}
+%\end{TeXtoEPS}
+%\end{document} 

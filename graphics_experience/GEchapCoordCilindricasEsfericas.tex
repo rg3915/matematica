@@ -1,0 +1,477 @@
+\chapter{Coordenadas Cilíndricas e Esféricas}
+\label{chap_Coordenadas Cilíndricas e Esféricas}
+
+
+
+\section{Coordenadas Cilíndricas}
+\label{sec_Coordenadas Cilíndricas}
+
+Para determinar as coordenadas cilíndricas usaremos as coordenadas polares como ferramenta auxiliar.
+
+\begin{defn}\label{defn65}\cite{munem}
+Seja um ponto $Q$ no plano $\pi$ cujas coordenadas polares são $Q(|r|,\theta)$ e seja um ponto $P$ pertencente a reta que é perpendicular ao plano $\pi$ passando por $Q$, onde a distância de $P$ a $Q$ é $|z|$, conforme Fig. \ref{figCoordCil01}. Assim, as \textit{coordenadas cilíndricas} \index{Coordenada(s)!cilíndricas} do ponto $P$ são $(r,\theta,z)$.
+\end{defn}
+
+\figGE{figCoordCil01}{Ponto $P$ em coordenadas cilíndricas.}
+
+
+
+A Fig. \ref{figCoordCil02} mostra o ponto $P$ em relação ao sistema cartesiano e em relação ao sistema cilíndrico. Se as coordenadas polares de $Q$ (com o eixo $x$ como eixo polar) são $(r,\theta)$, então as coordenadas cartesianas de $Q$ são $x=r\cos \theta$ e $y=r\sin{\theta}$; logo, as coordenadas cartesianas de $P$ são dadas pelas equações
+
+\[
+\left\{ \begin{gathered}
+  x = r\cos \theta  \hfill \\
+  y = r\sin{\theta}  \hfill \\
+  z = z \hfill \\
+\end{gathered}  \right.
+\]
+
+\figGE{figCoordCil02}{Coordenadas cilíndricas num eixo coordenado de $\R^3$.}
+
+%\begin{figure}[!htb]
+%  \centering
+%  \VText{\input{figurasGE/figCoordCil02}}{figCoordCil02}
+%  \caption{Coordenadas cilíndricas num eixo coordenado de $\R^3$.}\label{figCoordCil02}
+%\end{figure}
+
+
+Se $P=(x,y,z)$ em coordenadas cartesianas, então as coordenadas cilíndricas de $P(r,\theta,z)$ devem satisfazer
+
+\[
+r =  \pm \sqrt {x^2  + y^2 }
+\]
+
+e, contanto que $x \ne 0$,
+
+\[
+\tan \theta  = \frac{y}
+{x}
+\]
+
+Se $x=0$, então $\theta=\pi/2$ quando $y>0$, e $\theta=3\pi/2$ quando $y<0$.
+
+
+\newpage
+
+\begin{ex}\exN{ex159}\label{ex159}
+Ache as coordenadas cartesianas do ponto $P$ cujas coordenadas cilíndricas são $(5,-\pi/3,3)$ e marque o ponto $P$, mostrando os dois sistemas coordenados.
+\end{ex}
+
+\begin{sol}
+Nesse caso,
+
+\[
+\begin{gathered}
+  x = r\cos \theta  = 5\cos \left( { - \frac{\pi }
+{3}} \right) = \frac{5}
+{2} \hfill \\
+  y = 5\sin \left( { - \frac{\pi }
+{3}} \right) =  - \frac{{5\sqrt 3 }}
+{2} \hfill \\
+  z = 3 \hfill \\
+\end{gathered}
+\]
+
+%%------------------------------------
+%minifração
+\newcommand{\minifracF}[2]{%
+{\raise0.5ex\hbox{$\scriptstyle #1$}
+\kern-0.1em/\kern-0.15em
+\lower0.25ex\hbox{$\scriptstyle #2$}}
+}
+%%------------------------------------
+
+
+%FIGURA, pag, 823, Munem
+
+\figGE{figCoordCil03}{}
+
+%\begin{figure}[!htb]
+%  \centering
+%  \VText{\input{figurasGE/figCoordCil03}}{figCoordCil03}
+%  \caption{}\label{figCoordCil03}
+%\end{figure}
+
+
+\end{sol}
+
+\newpage
+
+\begin{ex}\exN{ex160}\label{ex160}
+Ache as coordenadas cilíndricas do ponto $P$ cujas coordenadas cartesianas são $(-2,2\sqrt 3,4)$ e marque o ponto mostrando os dois sistemas coordenados.
+\end{ex}
+
+\begin{sol}
+Nesse caso,
+
+\[
+r =  \pm \sqrt {( { - 2} )^2  + ( {2\sqrt 3 } )^2 }  =  \pm \sqrt {16}  =  \pm 4
+\]
+
+e pegamos $r=4$. Como $x=-2<0$ e $y=2\sqrt 3>0$, temos que $\theta$ é um ângulo do segundo quadrante com
+
+\[
+\tan \theta  = \frac{y}
+{x} =  - \frac{{2\sqrt 3 }}
+{2} =  - \sqrt 3
+\]
+
+ficamos, então, com $\theta = 120º = 2 \pi /3$ radianos. Assim as coordenadas cilíndricas de $P$ são $(4,2 \pi /3,4)$. (Fig. \ref{figCoordCil04})
+
+\figGE{figCoordCil04}{}
+
+
+
+\end{sol}
+
+O gráfico de uma equação em coordenadas cilíndricas $r=k$ é um \textbf{cilindro circular} de raio $|k|$ com o eixo $z$ como eixo central (Fig. \ref{figCoordCil05a}). Da mesma forma, a condição $\theta=\theta_0$ representa um \textbf{plano} passando pelo eixo $z$, fazendo $\theta_0$ com o eixo positivo $x$ (Fig. \ref{figCoordCil05b}), enquanto a equação $z=z_0$ representa um \textbf{plano horizontal} interceptando o eixo $z$ no ponto $(0,0,z_0)$ (Fig. \ref{figCoordCil05c}). O ponto $P$ de coordenadas cilíndricas $P=(k,\theta_0,z_0)$ é um ponto em que o cilindro circular $r=k$, o plano $\theta=\theta_0$ e o plano $z=z_0$ se interceptam (Fig. \ref{figCoordCil06}).
+
+
+\subfigGEc{figCoordCil05a}{Cilindro}
+        {figCoordCil05b}{Plano}
+        {figCoordCil05c}{Plano horizontal.}
+        {figCoordCil05}{}
+
+\figGE{figCoordCil06}{}
+
+
+
+
+\begin{ex}\exN{ex161}\label{ex161}
+Escreva a equação em coordenadas cilíndricas do cilindro circular reto de raio $17$, com o eixo $z$ como eixo central.
+\end{ex}
+
+\begin{sol}
+A equação do cilindro circular reto é $r=17$.
+\end{sol}
+
+
+\begin{ex}\exN{ex162}\label{ex162}
+Ache a equação em coordenadas cilíndricas do parabolóide de revolução cuja equação cartesiana é
+
+\[
+x^2+y^2=z
+\]
+
+\end{ex}
+
+\begin{sol}
+Como $r^2=x^2+y^2$, a equação desejada é $r^2=z$.
+\end{sol}
+
+
+\begin{ex}\exN{ex163}\label{ex163}
+Ache a equação em coordenadas cartesianas da superfície cuja equação em coordenadas cilíndricas é $z=3r$, identifique a superfície e esboce o gráfico.
+\end{ex}
+
+\begin{sol}
+Elevando ao quadrado ambos os lados da equação, obtemos $z^2=9r^2$, ou, $z^2=9(x^2+y^2)$. Como os coeficientes de $x^2$ e $y^2$ são os mesmos, o gráfico é um cone circular (Fig. \ref{figCoordCil07}).
+
+%igual figConeSecC
+
+%\figGE{figCoordCil07}{}
+
+\begin{figure}[!htb]
+  \centering
+  \VText{\input{figurasGE/figConeSecC}}{figCoordCil07 = figConeSecC}
+  \caption{Cone}\label{figCoordCil07}
+\end{figure}
+
+\end{sol}
+
+\newpage
+
+\section{Coordenadas Esféricas}
+\label{sec_Coordenadas Esféricas}
+
+\cite{munem}No \textit{sistema de coordenadas esféricas}, o ângulo $\theta$ representa exatamente o mesmo ângulo do sistema cilíndrico coordenado. Assim, $\theta$ localiza um ponto $P$ em um plano contendo o eixo $z$ e fazendo um ângulo $\theta$ com o eixo positivo $x$ (Fig. \ref{figCoordEsf01}). A distância entre $P$ e a origem $O$ é representada pela letra grega $\rho$ (lê-se: ``rô''); assim $\rho=|\overline{OP}|$. Finalmente, o ângulo do eixo positivo $z$ ao segmento de reta $\overline{OP}$ é representado pela letra grega $\phi$ (lê-se: ``fi''). Estes são os elementos que compôem o sistema de coordenadas esféricas.
+
+\figGE{figCoordEsf01}{Coordenadas Esféricas.}
+
+
+
+
+\begin{defn}\label{defn66}
+Sejam um plano polar e um eixo perpendicular ao plano polar, com a origem do eixo $z$ na origem desse mesmo plano. Um ponto $P$ em \textbf{coordenadas esféricas} \index{Coordenada(s)!esféricas} é localizado pela representação da terna $(\rho,\theta,\phi)$, onde $\rho=|\overline{OP}|$, $\theta$ é a medida em radianos do ângulo polar da projeção de $P$ sobre o plano polar e $\phi$ é a medida não-negativa em radianos do menor ângulo medido entre o lado positivo do eixo $z$ e a reta $OP$ (Fig. \ref{figCoordEsf02}). Geralmente os valores são escolhidos de modo que
+
+\[
+\begin{array}{*{20}c}
+   {\rho  \mai 0,} & {0 \mei \theta  < 2\pi } & {\textrm{e}} & {0 \mei \phi  \mei \pi }  \\
+ \end{array}
+\]
+
+\end{defn}
+
+\figGE{figCoordEsf02}{}
+
+\newpage
+
+
+Veja na Fig. \ref{figCoordEsf03} O nome de alguns elementos importantes em uma esfera. \index{Esfera}
+
+\figGE{figCoordEsf03}{Elementos}
+
+\figGE{figCoordEsf04}{}
+
+
+
+Na Fig. \ref{figCoordEsf04}, suponha que o ponto $P$ tenha coordenadas cartesianas $(x,y,z)$ e coordenadas esféricas $(\rho,\theta,\phi)$. O segmento de reta $\overline{PQ}$ é paralelo ao eixo $z$, de modo que o ângulo $O\widehat{P}Q$ é igual a $\phi$. Como $OQP$ é um triângulo retângulo,
+
+\[
+\begin{array}{*{20}c}
+   {\sin \phi = \frac{{\left| {\overline {OQ} } \right|}}
+{{\left| {\overline {OP} } \right|}} = \frac{r}{\rho };} & {{\textrm{logo,}}} & {r = \rho \sin \phi}  \\
+ \end{array}
+\]
+
+Portanto, podemos reescrever as equações
+
+\[
+\begin{array}{*{20}c}
+   {x = r\cos \theta } & {\textrm{e}} & {y = r\sin \theta }  \\
+ \end{array}
+\]
+
+como
+
+\[
+\begin{array}{*{20}c}
+   {x = \rho \sin \phi \cos \theta } & {\textrm{e}} & {y = \rho \sin \phi \sin \theta }  \\
+ \end{array}
+\]
+
+O triângulo $ORP$ na Fig. \ref{figCoordEsf04} é um triângulo retângulo, de modo que
+
+\[
+\begin{array}{*{20}c}
+   {\cos \phi = \frac{{\left| {\overline {OR} } \right|}}
+{{\left| {\overline {OP} } \right|}} = \frac{z}
+{\rho };} & {{\textrm{logo,}}} & {z = \rho \cos \phi}  \\
+ \end{array}
+\]
+
+As equações que acabamos de deduzir
+
+\[
+\left\{ \begin{gathered}
+  x = \rho \sin \phi \cos \theta  \hfill \\
+  y = \rho \sin \phi \sin \theta  \hfill \\
+  z = \rho \cos \phi  \hfill \\
+\end{gathered}  \right.
+\]
+
+fornecem as coordenadas cartesianas de um ponto $P$ cujas coordenadas esféricas são $(\rho,\theta,\phi)$. Observe que estas equações também podem ser chamadas de \textit{\textbf{equações paramétricas} do sistema de coordenadas esféricas}.
+
+Como $\rho$ é a distância entre $P=(x,y,z)$ e a origem $O$,
+
+\[
+\rho^2 = x^2+y^2+z^2
+\]
+
+Também, se $x \ne 0$, temos
+
+\[
+\frac{y}
+{x} = \frac{{\sin \theta }}
+{{\cos \theta }} = \tan \theta
+\]
+
+Finalmente, se $\rho \ne 0$, então
+
+\[
+\frac{z}{\rho } = \cos \phi
+\]
+
+Portanto, se escolhermos as coordenadas esféricas $(\rho,\theta,\phi)$ de modo que $\rho \mai 0,0 \mei \theta  < 2\pi$ e $0 \mei \phi \mei \pi$, temos as fórmulas
+
+\[
+\rho  = \sqrt {x^2  + y^2  + z^2 } ,\tan \theta  = \frac{y}
+{x}{\textrm{ para }}x \ne 0
+\]
+
+e
+
+\[
+\phi = \cos ^{ - 1} \frac{z}
+{\rho } = \cos ^{ - 1} \frac{z}
+{{\sqrt {x^2  + y^2  + z^2 } }}{\textrm{ para }}\rho  \ne 0
+\]
+
+
+\begin{ex}\exN{ex164}\label{ex164}
+\label{exCoorEsf01}
+Ache as coordenadas cartesianas do ponto $P$ cujas coordenadas esféricas são $(2,\pi/3,2\pi/3)$ e marque o ponto $P$ mostrando os dois sistemas coordenados.
+\end{ex}
+
+\begin{sol}
+Nesse caso temos $\rho=2,\theta=\pi/3$ e $\phi=2\pi/3$, de modo que
+
+\begin{eqnarray*}
+  x &=& \rho \sin \phi\cos \theta  = 2\sin \frac{{2\pi }}
+{3}\cos \frac{\pi }
+{3} \hfill \\
+   &=& 2\left( {\frac{{\sqrt 3 }}
+{2}} \right)\left( {\frac{1}
+{2}} \right) = \frac{{\sqrt 3 }}
+{2} \hfill \\
+  y &=& \rho \sin \phi\sin \theta  = 2\sin \frac{{2\pi }}
+{3}\sin \frac{\pi }
+{3} \hfill \\
+   &=& 2\left( {\frac{{\sqrt 3 }}
+{2}} \right)\left( {\frac{{\sqrt 3 }}
+{2}} \right) = \frac{3}
+{2} \hfill \\
+  z &=& \rho \cos \phi = 2\cos \frac{{2\pi }}
+{3} = 2\left( { - \frac{1}
+{2}} \right) =  - 1 \hfill \\
+\end{eqnarray*}
+
+Assim as coordenadas cartesianas de $P$ são $( {\frac{{\sqrt 3 }}
+{2},\frac{3}{2}, - 1} )$ (Fig. \ref{figCoordEsf05}).
+
+%\figGE{figCoordEsf05}{}
+
+\end{sol}
+
+
+\begin{ex}\exN{ex165}\label{ex165}
+\label{exCoorEsf02}
+Ache as coordenadas esféricas do ponto $P$ cujas coordenadas cartesianas são $(\sqrt 3,-1,2)$ e marque o ponto $P$ mostrando os dois sistemas coordenados.
+\end{ex}
+
+\begin{sol}
+Como $\tan \theta = y/x$, temos
+
+\[
+\theta  = \tan ^{ - 1} \frac{{ - 1}}
+{{\sqrt 3 }} =  - \frac{\pi }
+{6} =  - 30º
+\]
+
+%\figGE{figCoordEsf06}{}
+
+\mpageGE{figCoordEsf05}{Exemplo \ref{exCoorEsf01}.}
+        {figCoordEsf06}{Exemplo \ref{exCoorEsf02}.}
+
+
+Se fizermos $0 \mei \theta  < 2\pi$, obtemos
+
+\[
+\theta  = 2\pi  + ( { - \pi /6} ) = 11\pi /6 = 330º
+\]
+
+Nesse caso,
+
+\[
+\rho  = \sqrt {( {\sqrt 3 } )^2  + ( { - 1} )^2  + 2^2 }  = \sqrt 8  = 2\sqrt 2
+\]
+
+e
+
+\[
+\phi = \cos ^{ - 1} \frac{z}
+{\rho } = \cos ^{ - 1} \frac{2}
+{{2\sqrt 2 }} = \cos ^{ - 1} \frac{{\sqrt 2 }}
+{2} = \frac{\pi }
+{4} = 45º
+\]
+
+Portanto, as coordenadas esféricas de $P$ são $({\sqrt 8 ,11\pi /6,\pi /4})$ (Fig. \ref{figCoordEsf06}).
+\end{sol}
+
+\begin{ex}\exN{ex166}\label{ex166}
+Esboce em coordenadas esféricas.
+
+\begin{enumerate}[a)]
+  \item $\rho = c$
+  \item $\theta = c$
+  \item $\phi = c$
+\end{enumerate}
+\end{ex}
+
+\begin{sol}
+\begin{enumerate}[a)]
+  \item Temos que $\theta$ é qualquer e $0 \mei \theta  \mei \pi$, então de $\rho = c$ temos uma \textbf{esfera} de raio $c$ e centro na origem.
+
+  \item Temos que $\rho$ é qualquer e $0 \mei \theta  \mei \pi$, então de $\theta = c$ temos um \textbf{semi-plano}, $x \mai 0$, do plano $xz$ de um ângulo $c{\text{ rad}}$ em torno do eixo $z$.
+
+  \item Temos que $\rho \mai 0$ e $\theta$ é qualquer, então de $\phi = c$ temos a \textbf{metade de um cone}, tendo seu vértice na origem e o eixo $z$ como eixo.
+\end{enumerate}
+
+%Subfigure4
+\begin{figure}[!htb]
+  \centering
+  \subfigure[$\rho = c$, uma esfera.]{\label{figCoordEsf07a}%
+  \VText{\input{figurasGE/figCoordEsf07a}}{figCoordEsf07a}}\quad
+  \subfigure[$\theta = c$, um semiplano.]{\label{figCoordEsf07b}%
+  \VText{\input{figurasGE/figCoordEsf07b}}{figCoordEsf07b}}\quad
+  \subfigure[$0 < c < \pi /2,\phi  = c$, um semicone.]{\label{figCoordEsf07c}%
+  \VText{\input{figurasGE/figCoordEsf07c}}{figCoordEsf07c}}\quad
+  \subfigure[$\pi /2 < c < \pi,\phi  = c$, um semicone.]{\label{figCoordEsf07d}%
+  \VText{\input{figurasGE/figCoordEsf07d}}{figCoordEsf07d}}
+  \caption{Exemplo de coordenadas esféricas.}\label{figCoordEsf07}
+\end{figure}
+
+\end{sol}
+
+\begin{ex}\exN{ex167}\label{ex167}
+Converta a equação $\phi = \pi /4$ de coordenadas esféricas para (a) coordenadas cartesianas e (b) coordenadas cilíndricas.
+\end{ex}
+
+\begin{sol}
+(a)
+
+\[
+\begin{gathered}
+  x = \rho \sin \phi \cos \theta  = ( {\sin \frac{\pi }
+{4}} )\rho \cos \theta  = \frac{{\sqrt 2 }}
+{2}\rho \cos \theta  \hfill \\
+  y = \rho \sin \phi \sin \theta  = ( {\sin \frac{\pi }
+{4}} )\rho \sin \theta  = \frac{{\sqrt 2 }}
+{2}\rho \sin \theta  \hfill \\
+  z = \rho \cos \phi  = \rho \cos \frac{\pi }
+{4} = \frac{{\sqrt 2 }}
+{2}\rho  \hfill \\
+\end{gathered}
+\]
+
+Como $z = ( {\sqrt 2 /2} )\rho$, podemos reescrever as duas primeiras equações como $x=z \cos \theta$ e $y=z \sin \theta$. Das duas últimas equações temos
+
+\[
+x^2  + y^2  = z^2 \cos ^2 \theta  + z^2 \sin ^2 \theta  = z^2 ( {\cos ^2 \theta  + \sin ^2 \theta } ) = z^2
+\]
+
+Assim, a equação em coordenadas cartesianas é $x^2 + y^2 = z^2$; temos então que o gráfico da equação é um cone circular reto.
+
+(b) Em coordenadas cilíndricas $r^2=x^2+y^2$; assim, a equação obtida no item (a) pode ser escrita como $r^2=z^2$.
+\end{sol}
+
+
+\begin{ex}\exN{ex168}\label{ex168}
+Reescreva a equação do parabolóide $x^2+y^2=z$ em coordenadas esféricas.
+\end{ex}
+
+\begin{sol}
+Nesse caso temos
+
+\[
+\begin{gathered}
+  x^2  + y^2  = ( {\rho \sin \phi \cos \theta } )^2  + ( {\rho \sin \phi \sin \theta } )^2  \hfill \\
+  x^2  + y^2  = \rho ^2 \sin ^2 \phi ( {\cos ^2 \theta  + \sin ^2 \theta } ) = \rho ^2 \sin ^2 \phi  \hfill \\
+\end{gathered}
+\]
+
+Assim, como $z=\rho \cos \phi$, a equação $x^2+y^2=z$ transforma-se em
+
+\[
+\rho ^2 \sin ^2 \phi  = \rho \cos \phi
+\]
+
+Não perdemos nenhum ponto do gráfico cancelando $\rho$, obtendo $\rho \sin ^2 \phi = \cos \phi$, pois a última equação é satisfeita para $\rho = 0$ e $\phi = \pi / 2$. Portanto, em coordenadas esféricas, o parabolóide tem a equação
+
+\[
+\rho \sin ^2 \phi  = \cos \phi
+\]
+
+
+\end{sol} 

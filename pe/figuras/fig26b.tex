@@ -1,0 +1,42 @@
+%\documentclass[10pt]{article}
+%\usepackage[utf8]{inputenc}
+%\usepackage{pgf,tikz}
+%\usepackage[active,tightpage]{preview}
+%\PreviewEnvironment{tikzpicture}
+%\usetikzlibrary{arrows}
+%\setlength\PreviewBorder{5pt}%
+%%minifração
+%\newcommand{\mfrac}[2]{%
+%{\raise0.5ex\hbox{$\scriptstyle #1$}
+%\kern-0.1em/\kern-0.15em
+%\lower0.25ex\hbox{$\scriptstyle #2$}}
+%}
+%\begin{document}
+
+\tikzset{>=stealth',inner sep=0pt,outer sep=2pt}
+\begin{tikzpicture}
+\footnotesize
+%%retângulos
+\draw[green] (.5,0) rectangle (1.5,.75);
+\draw[green] (1.5,0) rectangle (2.5,1.5);
+\draw[green] (2.5,0) rectangle (3.5,.75);
+%%linhas
+\draw (1,0) -- (1,.75);
+\fill[blue] (1,.75) circle (1.5pt);
+\draw (2,0) -- (2,1.5);
+\fill[blue] (2,1.5) circle (1.5pt);
+\draw (3,0) -- (3,.75);
+\fill[blue] (3,.75) circle (1.5pt);
+%%Eixos
+\draw[->] (-1,0) -- (4,0) node[below] {$y_j$};
+\draw[->] (0,-.5) -- (0,2) node[right] {$q_j$};
+\foreach \x in {1,2,3}{
+  \draw[shift={(\x,0)}] (0,-2pt) -- (0,2pt) node[below=4pt] {$\x$};
+}
+\draw (-2pt,.75) -- (2pt,.75) node[left=4pt] {$\mfrac{2}{8}$};
+\draw (-2pt,1.5) -- (2pt,1.5) node[left=4pt] {$\mfrac{4}{8}$};
+\draw (0,0) node[below left] {$0$};
+%%
+\draw[<-] (2.2,1.5) to [bend left] (2.5,2) node[right] {histograma};
+\end{tikzpicture}
+%\end{document} 

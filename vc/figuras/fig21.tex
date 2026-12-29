@@ -1,0 +1,27 @@
+%\documentclass[10pt]{article}
+%\usepackage[utf8]{inputenc}
+%\usepackage{pgf,tikz}
+%\usetikzlibrary{arrows}
+%\usepackage[active,tightpage]{preview}
+%\PreviewEnvironment{tikzpicture}
+%\setlength\PreviewBorder{5pt}%
+%\begin{document}
+\tikzset{%
+  >=stealth',inner sep=0pt,outer sep=2pt
+}
+\begin{tikzpicture}[line cap=round,line join=round,x=1.0cm,y=1.0cm]
+\draw[->] (-2.5,0) -- (3,0);
+\draw[->] (0,-1.5) -- (0,2);
+\draw (3,0) node[below] {\footnotesize $Re$};
+\draw (0,2) node[left] {\footnotesize $Im$};
+\draw [rotate around={0:(0,0)}] (0,0) ellipse (1cm and 0.71cm);
+\draw (-4.26,-1.02)-- (-3.28,1.36);
+\fill [color=blue] (1,0) circle (1.5pt) node[above right] {$a + 0i$};
+\fill [color=blue] (0,0.71) circle (1.5pt) node[above right] {$0 + bi$};
+\fill [color=blue] (-1,0) circle (1.5pt) node[above left] {$ - a + 0i$};
+\fill [color=blue] (0,-0.71) circle (1.5pt) node[below right] {$0 - bi$};
+\draw[|-|] (-3.97,-0.32) node[right] {$0$} -- (-3.56,0.67) node[right] {$2\pi$};
+%%draw arc
+\draw[->] (-3,1) to[bend left=20] node[above] {$z$} (-1,1);
+\end{tikzpicture}
+%\end{document} 

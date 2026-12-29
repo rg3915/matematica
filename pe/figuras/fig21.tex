@@ -1,0 +1,31 @@
+%\documentclass[10pt]{article}
+%\usepackage[utf8]{inputenc}
+%\usepackage{tikz}
+%\usetikzlibrary{arrows}
+%\usepackage[active,tightpage]{preview}
+%\PreviewEnvironment{tikzpicture}
+%\setlength\PreviewBorder{5pt}%
+%\begin{document}
+
+\tikzset{>=stealth',inner sep=0pt,outer sep=2pt}
+\tikzset{ecoord/.style={minimum size=3pt,fill=blue,circle}}
+\begin{tikzpicture}
+\draw[shift={(-4,.5)},smooth cycle,tension=1,thick] plot coordinates {
+(0,-1.52)(1.1,-0.8)(1.24,1.7)(-0.82,2)(-.5,.5)
+};
+\fill (-3.5,1.5) circle (1.5pt) node[left] {$s$};
+\draw (-3,2.8) node {$S$};
+%%draw arc
+\draw[->] (-3.4,1.5) to[bend left] (1,2);
+%%Eixos
+\draw[->] (-1,0) -- (3,0) coordinate (x axis) node[below] {$x$};
+\draw[->] (0,-1) -- (0,3) coordinate (y axis) node[left] {$y$};
+%%Projeção com coordenada
+\coordinate[ecoord] (A) at (1,2);
+\draw[blue,dashed] (A |- x axis) -- (A) -- (y axis |- A);
+%%Textos
+\draw (A |- x axis) node[below] {$x(s)$};
+\draw (y axis |- A) node[left] {$y(s)$};
+\draw (A) node[above right] {$(x(s),y(s))$};
+\end{tikzpicture}
+%\end{document} 

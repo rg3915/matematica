@@ -1,0 +1,176 @@
+\chapter{Funções Vetoriais}
+\label{chap_Funções Vetoriais}
+
+\section{Funções Vetoriais e Curvas Espaciais}
+\label{sec_Funções Vetoriais e Curvas Espaciais}
+\index{Curva(s)!espaciais}
+
+\cite{leithold}Suponha que uma partícula se movimenta de tal forma que as coordenadas $(x,y)$ de sua posição em qualquer instante $t$ sejam dadas pelas equações $x=f(t)$ e $y=g(t)$. Então, para todo número $t$ no domínio comum a $f$ e $g$ haverá um vetor $f(t)i+g(t)j$, e os pontos finais das representações posicionais desses vetores traçarão uma curva $C$ percorrida pela partícula. Isso nos leva a considerar uma função cujo domínio seja um conjunto de números reais e cuja imagem seja um conjunto de vetores. Tal função é chamada de \textbf{função vetorial} \index{Função(ões)!vetorial} ou \textit{função de uma variável real a valores em $\R^n$}. Mas trataremos aqui apenas de função de uma variável real a valores em $\R^2$ e $\R^3$.
+
+\begin{defn}\label{defn60}\cite{guidorizzi}
+Sejam $f$ e $g$ duas funções com valores reais de uma variável real $t$. Uma \textbf{função vetorial} em $\R^2$ é uma função $\gamma:A \subset \R \to \R^2$. Uma tal função associa a cada real $t \in A$, um único vetor definido por
+
+\[
+\gamma(t) = f(t)i + g(t)j
+\]
+
+onde $\gamma(t) \in \R^2$. Ou seja,
+
+\myfunc{\gamma}{A}{\R^2}{t}{\gamma(t)=(x,y)}
+
+onde $x=f(t)$ e $y=g(t)$.
+
+\end{defn}
+
+O conjunto $A$ é o domínio de $\gamma$ e será indicado por $D_\gamma$. Suporemos sempre que $A$ é um intervalo. O conjunto
+
+\[
+\operatorname{Im} \gamma = \{\gamma(t) \in \R^2: t \in D_\gamma\}
+\]
+
+é a \textit{imagem} ou \textit{trajetória} de $\gamma$. A imagem de $\gamma$ é o lugar geométrico, em $\R^2$, descrito por $\gamma(t)$ quando $t$ varia em $D_\gamma$. Ou seja, é o \textbf{traço} de $\gamma(t)$ em $\R^2$. Dizemos que a variável $t$ é o \textit{parâmetro} da curva.
+
+\begin{defn}\label{defn61}
+Analogamente, temos uma função vetorial em $\R^3$, $\gamma: A \subset \R \to \R^3$ tal que
+
+\[
+\gamma(t) = f(t)i + g(t)j + h(t)k
+\]
+
+ou seja, $t \to \gamma(t)=(x,y,z)$, onde $x=f(t),y=g(t)$ e $z=h(t)$.
+\end{defn}
+
+\begin{defn}[Derivada]\label{defn62}\cite{carmo} \index{Derivada}
+Uma \textit{\textbf{curva diferenciável} parametrizada} \index{Curva(s)!paramétrica} é uma aplicação diferenciável $\gamma: I \to \R^3$ de um intervalo aberto $I=(a,b)$ da reta real $\R$ em $\R^3$.
+
+\myfunc{\gamma}{I \subset \R}{\R^3}{t}{\gamma(t)}
+\end{defn}
+
+A palavra \textbf{diferenciável} na definição acima significa que $\gamma$ é uma correspondência que leva a cada $t \in I$ em um ponto $\gamma (t) = \left( {x(t),y(t),z(t)} \right) \in \R^3$, de tal modo que as funções reais $x(t),y(t)$ e $z(t)$ são diferenciáveis.
+
+Denotando por $x'(t)$ a derivada primeira de $x(t)$ em um ponto $t$, e utilizando notações análogas para as funções $y$ e $z$, o vetor
+
+\[
+\left( {x'(t),y'(t),z'(t)} \right) = \gamma '(t) \in \R^3
+\]
+
+é chamado \textbf{vetor tangente} \index{Vetor(es)!tangente} (ou \textit{vetor velocidade}) da curva $\gamma(t)$ em $t$.
+
+A imagem $\gamma (I) \subset \R^3$ é chamada o \textit{traço} da curva $\gamma$. Convém distinguir cuidadosamente, como no Exemplo \ref{exCurva}, uma curva parametrizada que é uma aplicação diferenciável, de seu traço, que é um subconjunto de $\R^3$.
+
+\begin{defn}[Norma]\label{defn63}\index{Norma de vetor}
+A norma de um vetor $\gamma(t) = f(t)i + g(t)j + h(t)k$ é definida por
+
+\[
+\left\| {\gamma (t)} \right\| = \sqrt {f(t)^2  + g(t)^2  + h(t)^2 }
+\]
+
+\end{defn}
+
+\begin{ex}\exN{ex151}\label{ex151}
+\label{exCurva}
+As duas curvas parametrizadas distintas
+
+\[
+\begin{gathered}
+  \gamma (t) = (\cos t,\sin t) \hfill \\
+  \beta (t) = (\cos 2t,\sin 2t) \hfill \\
+\end{gathered}
+\]
+
+onde $t \in [0,2 \pi]$, possuem o mesmo traço.
+
+Para esboçar o traço de $\gamma (t)$ podemos calcular sua norma, então
+
+\[
+\left\| {\gamma (t)} \right\| = \sqrt {\cos ^2 t + \sin ^2 t}  = 1
+\]
+
+O traço que apresenta tal característica é a circunferência de centro na origem e raio unitário.
+
+Os vetores tangentes de $\gamma (t)$ e $\beta (t)$ são, respectivamente,
+
+\[
+\begin{gathered}
+  \gamma '(t) = ( - \sin t,\cos t) \hfill \\
+  \beta '(t) = ( - 2\sin t,2\cos t) = 2( - \sin t,\cos t) \hfill \\
+\end{gathered}
+\]
+
+\figGE{figVetor16}{}
+
+
+
+Observe na Fig. \ref{figVetor16} que o vetor tangente de $\beta (t)$ é o dobro do de $\gamma (t)$.
+
+\end{ex}
+
+\textbf{Nota}: Por que uma circunferência dada por $(\cos t, \sin t)$ começa em $(1,0)$?
+
+\begin{ex}\exN{ex152}\label{ex152}
+A curva diferenciável parametrizada dada por
+
+\[
+\gamma (t) = (a\cos t,a\sin t,bt),t \in \R
+\]
+
+tem por traço uma \textbf{hélice} \index{Hélice} (Fig. \ref{figHelice}) de passo $2 \pi b$ sobre o cilindro $x^2 + y^2 = a^2$.
+
+\figGE{figHelice}{Hélice}
+
+\end{ex}
+
+\begin{ex}\exN{ex153}\label{ex153}
+Seja $f:\R \to \R$ tal que $f(x)=x^2$. Parametrize a curva $\gamma (t)$ e desenhe seu gráfico.
+\end{ex}
+
+\begin{sol}
+Temos que $y=x^2$, então $\gamma (t) = \left( {t,t^2 } \right)$.
+
+Seu gráfico encontra-se na Fig. \ref{figVetor17}.
+
+
+\subfigGE{figVetor17}{$(t,t^2)$}
+        {figVetor18}{$(t^2,t)$}
+        {figVetor17e03}{}
+
+\end{sol}
+
+
+\begin{ex}\exN{ex154}\label{ex154}
+Esboce a curva definida por $\gamma (t) = \left( {t^2 ,t} \right)$.
+\end{ex}
+
+\begin{sol}
+O gráfico encontra-se na Fig. \ref{figVetor18}.
+\end{sol}
+
+
+\begin{ex}\exN{ex155}\label{ex155}
+Esboce o traço de
+
+\[
+\gamma (t) = \left( {t\cos t,t\sin t,t} \right),t \mai 0
+\]
+
+\end{ex}
+
+\begin{sol}
+
+\begin{eqnarray*}
+  \left\| {\gamma (t)} \right\| &=& \sqrt {t^2 \cos ^2 t + t^2 \sin ^2 t + t^2 }  \hfill \\
+   &=& t\sqrt {1 + 1}  \hfill \\
+   &=& t\sqrt 2  \hfill \\
+\end{eqnarray*}
+
+Isto significa que a norma vai crescendo conforme $t$ aumenta, então o traço descreve o formato aproximado de um cone, conforme Fig. \ref{figVetCone}.
+
+%\figGE{figVetCone}{}
+
+\begin{figure}[!h]
+  \centering
+  \VText{\input{figurasGE/figVetCone}}{figVetCone}
+  \caption{}\label{figVetCone}
+\end{figure}
+
+\end{sol} 

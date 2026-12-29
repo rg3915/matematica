@@ -1,0 +1,10 @@
+\begin{tikzpicture}[>=stealth,font=\footnotesize]
+	\coordinate (A) at (30:1.5);
+	\draw[<->] (A) node[left=2mm] {$\vec x$} -- (0,0) -- (0,0 -| A) node[below] {$\alpha \vec y$};
+	\fill[green!50,opacity=.5] (0,0) -- ++(.5,0) arc (0:30:.5) -- cycle;
+	\draw[->] (0,0) ++(.5,0) arc (0:30:.5);
+	\node[shift={(30/2:.7)}] {$\alpha$};
+	\draw[->] (0,0 -| A) -- (A) node[right] {$\vec x - \alpha \vec y$};
+	\draw (0,0 -| A) rectangle ++(-.2,.2);
+	\draw[->] (0,0 -| A) -- (3,0) node[below] {$\vec y$};
+\end{tikzpicture}

@@ -1,0 +1,37 @@
+%\documentclass{article}
+%\usepackage[utf8]{inputenc}
+%\usepackage{pst-solides3d,pst-eps}
+%\pagestyle{empty}
+%\begin{document}
+%\begin{TeXtoEPS}
+\begin{pspicture*}(-2.5,-1.5)(1.5,1.5)
+\psset{viewpoint=50 30 20 rtp2xyz,Decran=30}
+\psset{algebraic,linewidth=0.1\pslinewidth}
+\footnotesize%
+%Parametric surface
+\defFunction{mysurf}(u,v)
+    {2*u+3}
+    {cos(u)*sin(v)}
+    {cos(u)*cos(v)}
+\psSolid[object=surfaceparametree,
+    base=-1.2 1 0 2 pi mul,ngrid=.2 .2,
+    hue=.5 .6,incolor=cyan,
+    function=mysurf]
+%Curva
+\defFunction{circulo}(t){3}{cos(t)}{sin(t)}
+\psSolid[object=courbe,r=0.01,range=-0.5 2,
+    linecolor=red,
+    function=circulo]
+%Pontos
+\psPoint(3,0,0){A}%ponto em R^3.
+    \psdots(A)
+\psPoint(3,-0.7,0.7){B}
+    \psdots(B)
+    \uput[135](B){$(x,y,z)$}
+\psline[linestyle=dashed](A)(B)
+\psline{<-}(A)(0,-1)
+\uput[0](0,-1){$(x,0,0)$}
+\axesIIID(4.5,0,0)(6,2,2)
+\end{pspicture*}
+%\end{TeXtoEPS}
+%\end{document} 

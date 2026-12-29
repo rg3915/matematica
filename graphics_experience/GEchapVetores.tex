@@ -1,0 +1,1282 @@
+\chapter{Vetores}
+\label{chap_Vetores}
+
+
+
+Existem livros de Cálculo que começam abordando o assunto de Geometria Analítica e outros que começam abordando as Funções. Porém, para que possamos obter um melhor proveito dos assuntos abordados nesta apostila vamos iniciar nosso estudo com uma breve introdução a Vetores e Geometria Analítica.
+
+
+
+\section{Vetores em $\R^3$}
+\label{sec_Vetores}
+
+\begin{defn}\label{defn01}\cite{winterle}
+Sejam $A$ e $B$ dois pontos distintos. Um \textbf{vetor} \index{Vetor(es)} é um segmento orientado definido pelos pontos $A$ e $B$, de tal forma que $A$ é a \textit{origem} e $B$ é a \textit{extremidade} do segmento orientado $AB$.
+\end{defn}
+
+Temos que um vetor $\overrightarrow{AB} = B - A$, Fig. \ref{figVetor01}.
+
+\figGE{figVetor01}{Vetor}
+
+Um vetor possui módulo ou comprimento, direção e sentido. Na Fig. \ref{figVetor01}, o \textit{módulo} ou \textit{norma} do vetor $\overrightarrow{AB}$ é a distância do ponto $A$ ao ponto $B$. A \textit{direção} é a mesma do segmento $\overline{AB}$ e o \textit{sentido} é do ponto $A$ para o ponto $B$.
+
+\textbf{Obs}: É conveniente definir o \textit{vetor nulo} $\overrightarrow{AA}$, que tem comprimento $0$, e que se reduz a um ponto.
+
+Dado um vetor $\vec{v} = \overrightarrow{AB}$ seu \textit{simétrico} \index{Vetor(es)!simétrico} ou \textit{oposto} \index{Vetor(es)!oposto|see{Vetor(es)!simétrico}} é o vetor $-\vec{v} = \overrightarrow{BA}$.
+
+
+
+\begin{defn}[Base canônica]\label{defn02}
+Seja $Oxyz$ um sistema de coordenadas retangulares no espaço e sejam $P_1,P_2,P_3$ pontos com as seguintes coordenadas:
+
+\[
+P_1 = (1,0,0) , P_2 = (0,1,0) , P_3 = (0,0,1)
+\]
+
+nessas condições, definem-se os vetores $\vec{i},\vec{j},\vec{k}$ do seguinte modo (ver Fig. \ref{figVetor12})
+
+\[
+\begin{gathered}
+  \vec i  = \overrightarrow {OP_1 }  = (1,0,0) \hfill \\
+  \vec j  = \overrightarrow {OP_2 }  = (0,1,0) \hfill \\
+  \vec k  = \overrightarrow {OP_3 }  = (0,0,1) \hfill \\
+\end{gathered}
+\]
+
+A tripla $\vec{i},\vec{j},\vec{k}$ chamaremos de \textit{base canônica} \index{Base canônica} de $\R^3$.
+\end{defn}
+
+
+\figGE{figVetor12}{Vetores da base canônica.}
+
+
+Todo vetor $\vec{v} = (x_0,y_0,z_0)$ em $\R^3$ pode ser escrito como
+
+\[
+\vec{v} = x_0 \vec{i} + y_0 \vec{j} + z_0 \vec{k}
+\]
+
+\textbf{Obs}: É comum chamar $\vec{i} = e_1, \vec{j} = e_2$ e $\vec{k} = e_3$.
+
+Note que a norma de $e_1 = e_2 = e_3 = 1$ e que os vetores são dois a dois ortogonais. Podemos, então, chamar de vetores \textit{ortonormais} \index{Vetor(es)!ortonormal}.
+
+\subsubsection{Vetores em coordenadas cartesianas de $\R^3$}
+
+Sejam $A(x_1,y_1,z_1)$ e $B(x_2,y_2,z_2)$ dois pontos distintos de $\R^3$. Um vetor $\vec{v} \in \R^3$ é obtido fazendo-se
+
+\[
+\begin{gathered}
+  \vec{v}  = \overrightarrow {AB}  = B - A \hfill \\
+  \vec{v}  = (x_2 ,y_2 ,z_2 ) - (x_1 ,y_1 ,z_1 ) = (x_2  - x_1 ,y_2  - y_1 ,z_2  - z_1 ) \hfill \\
+\end{gathered}
+\]
+
+conforme Fig. \ref{figVetor02}.
+
+
+\figGE{figVetor02}{Vetor no espaço.}
+
+
+O vetor $\vec{v}$ pode ser representado por um vetor \textit{equipolente}\footnote{Dois vetores são ditos equipolentes se forem de mesma direção, comprimento e sentido.} \index{Vetor(es)!equipolente} a ele cuja origem coincide com a origem do eixo cartesiano e a extremidade é a diferença entre os pontos $A$ e $B$.
+
+Então, $\vec{v}  = (x_0 ,y_0 ,z_0 ) \in \R^3$, conforme Fig. \ref{figVetor03}, onde $x_0 ,y_0$ e $z_0$ são as \textit{coordenadas} de $\vec{v} \in \R^3$.
+
+\textbf{Obs}: Um vetor nulo em $\R^3$ é representado por $\vec{0} = (x_0,y_0,z_0)$ (um ponto no espaço).
+
+Um vetor representado por $-\vec{v}$ significa que possui o mesmo comprimento, mesma direção, porém, sentido contrário ao do vetor $\vec{v}$. Veja a Fig. \ref{figVetor04}.
+
+\figGE{figVetor04}{$-v$ é chamado \textbf{vetor oposto} a $v$.}
+
+
+
+
+\figGE{figVetor03}{Vetor equipolente.}
+
+\subsubsection{Norma de um vetor}
+
+\begin{defn}\label{defn03}
+\textit{Norma} \index{Norma de vetor} (ou \textit{módulo} ou \textit{comprimento}) de um vetor é o comprimento de qualquer um de seus representantes. A norma do vetor $\vec{v}$ é indicada por $\left\| {\vec{v} } \right\|$. Um vetor é \textit{unitário} \index{Vetor(es)!unitário} se sua norma é $1$.
+\end{defn}
+
+\textbf{Obs}: Se $\vec{v} = (x,y,z) \in \R^3$ (um vetor em coordenadas cartesianas), então a norma de $\vec{v}$ é dada por
+
+
+\eqGE{eq01}{\left\| {\vec{v} } \right\| = \sqrt {x^2  + y^2  + z^2 }}
+
+
+
+\subsection*{Operações entre vetores}
+\label{subsec01}
+
+%LIVRO - Kaplan (mencionar Winterle e G.A.A.L. Elon e Boulos)
+
+\subsubsection{Soma de vetores \cite{kaplan}}
+
+A \textit{soma} \index{Vetor(es)!soma de} de dois vetores $\vec{u}$ e $\vec{v}$ pode ser definida de duas maneiras equivalentes:
+
+\begin{itemize}
+  \item Modo triangular
+
+Tomemos $\vec{u}  = \overrightarrow {AB}$ e $\vec{v}  = \overrightarrow {B'C}$ de tal maneira que a origem de $B'$ de $\vec{v}$ coincida com a extremidade $B$ de $\vec{u}$. Naturalmente $B'=B$ (Fig. \ref{figVetor05}). Então, definimos a \textbf{soma}
+
+\[
+\vec{u}  + \vec{v}  = \overrightarrow {AC}
+\]
+
+ou seja, $\overrightarrow {AB}  + \overrightarrow {BC}  = \overrightarrow {AC}$.
+
+
+\mpageGE{figVetor05}{Soma triangular.}
+        {figVetor06}{Método do paralelogramo.}
+
+
+
+  \item Método do paralelogramo
+
+Se um ponto $D$ for escolhido de modo tal que $\overrightarrow {AD}  = \overrightarrow {BC}  = \vec{v}$ (Fig. \ref{figVetor06}), teremos então que $\vec{u}$ e $\vec{v}$ possuem a mesma origem. Então, $\vec{u}  + \vec{v}  = \overrightarrow {AB}  + \overrightarrow {AD}  = \overrightarrow {AB}  + \overrightarrow {BC}  = \overrightarrow {AC}$.
+
+Neste caso, $\vec{u} + \vec{v}$ pode ser interpretado como uma diagonal do paralelogramo $ABCD$.
+
+A primeira definição funciona mesmo que os segmentos $\overrightarrow {AB}$ e $\overrightarrow {B'C}$ sejam colineares. A segunda só faz sentido quando os pontos $A,B$ e $C$ não estão sobre a mesma reta.
+
+\end{itemize}
+
+Dados os vetores $\vec{u}$ e $\vec{w}$, a partir da definição de soma temos que existe sempre um único vetor $\vec{v}$ tal que $\vec{u} + \vec{v} = \vec{w}$. Sendo assim, podemos definir a \textit{subtração} \index{Vetor(es)!subtração de} de vetores como
+
+\[
+\vec{v} = \vec{w} - \vec{u}
+\]
+
+\newpage
+
+Nestas condições, a adição e a subtração possuem as seguintes propriedades:
+
+\begin{itemize}
+  \item comutatividade: $\vec{u} + \vec{v} = \vec{v} + \vec{u}$
+  \item associatividade: $(\vec{u} + \vec{v}) + \vec{w} = \vec{u} + (\vec{v} + \vec{w})$
+  \item elemento neutro: $\vec{v} + \vec{0} = \vec{0} + \vec{v} = \vec{v}$ ($\vec{0}$ é o vetor nulo)
+  \item inverso aditivo: $\vec{v} + (-\vec{v}) = -\vec{v} + \vec{v} = \vec{0}$ ($-\vec{v}$ é o vetor oposto a $\vec{v}$)
+\end{itemize}
+
+Podemos escrever
+
+\[
+\vec{v} = \vec{w} - \vec{u} = \vec{w} + (- \vec{u})
+\]
+
+e na Fig. \ref{figVetor07} vemos a representação da soma do vetor $\vec{w}$ com o vetor $-\vec{v}$.
+
+\figGE{figVetor07}{Subtração de vetores.}
+
+
+
+\begin{defn}[em coordenadas]\label{defn04}
+Dados dois vetores $\vec{u} = (x_1,y_1,z_1)$ e $\vec{v} = (x_2,y_2,z_2)$ de $\R^3$, a \textit{soma} de $\vec{u}$ e $\vec{v}$ é o vetor dado por
+
+\[
+\vec{u}  + \vec{v}  = \left( {x_1  + x_2 ,y_1  + y_2 ,z_1  + z_2 } \right)
+\]
+\end{defn}
+
+\subsubsection{Multiplicação de um vetor por um escalar}
+
+Se $\alpha$ é um número real e $\vec{v}$ um vetor, define-se a expressão $\alpha \vec{v}$ como sendo um vetor cujo comprimento é $|\alpha|$ vezes o comprimento de $\vec{v}$. Portanto, temos
+
+\begin{enumerate}[a)]
+  \item módulo: $|\alpha \vec{v}|=|\alpha||\vec{v}|$;
+  \item direção: $\alpha \vec{v}$ é paralelo a $\vec{v}$;
+  \item sentido: $\alpha \vec{v}$ e $\vec{v}$ têm o mesmo sentido se $\alpha > 0$, e sentido contrário se $\alpha < 0$.
+\end{enumerate}
+
+Na Fig. \ref{figVetor08}, podemos ver o que acontece com $\alpha \vec{v}$ dependendo do valor de $\alpha$ (Considere $\vec{v} = \overrightarrow{AB}$ e $\alpha \vec{v} = \overrightarrow{AC}$).
+
+\figGE{figVetor08}{O produto do número real $\alpha$ pelo vetor $v$.}
+
+\newpage
+
+As propriedades de multiplicação de um vetor por um escalar são:
+
+Sejam $\alpha,\beta \in \R$ e $\vec{u},\vec{v}$ vetores quaisquer
+
+\begin{enumerate}[i)]
+  \item $1.\vec{v} = \vec{v}$
+  \item $(\alpha \beta)\vec{v} = \alpha (\beta \vec{v})$
+  \item $(\alpha + \beta) \vec{v} = \alpha \vec{v} + \beta \vec{v}$
+  \item $\alpha (\vec{u} + \vec{v}) = \alpha \vec{u} + \alpha \vec{v}$
+  \item $\vec{u} + (-\vec{v}) = \vec{u} - \vec{v}$
+\end{enumerate}
+
+\begin{defn}[em coordenadas]\label{defn05}
+Dados $\alpha \in \R$ e $\vec{v} = (x_0,y_0,z_0) \in \R^3$, definimos
+
+\[
+\alpha \vec{v} = (\alpha x_0,\alpha y_0,\alpha z_0)
+\]
+\end{defn}
+
+Os exemplos que se seguem ilustram o emprego de vetores na demonstração de resultados geométricos.
+
+\begin{ex}\exN{ex01}\label{ex01}
+%exercicios00_vga.tex
+Demonstrar que o ponto de interseção das diagonais de um paralelogramo é o ponto médio das diagonais.
+\end{ex}
+
+\begin{sol}
+Sejam $A,B,C,D$ os vértices do paralelogramo, conforme e Fig. \ref{figVetor09}. Seja $M$ o ponto médio de $\overrightarrow{AC}$, e seja $N$ o ponto médio de $\overrightarrow{BD}$. Escrevamos $b = \overrightarrow{AB}$ e $d = \overrightarrow{AD}$. Nessas condições, temos
+
+\begin{eqnarray*}
+  \overrightarrow {AN}  &=& \overrightarrow {AB}  + \overrightarrow {BN}  = \overrightarrow {AB}  + \frac{1}
+{2}\overrightarrow {BD}  \hfill \\
+   &=& b + \frac{1}
+{2}(d - b) = \frac{1}
+{2}b + \frac{1}
+{2}d; \hfill \\
+  \overrightarrow {AM}  &=& \frac{1}
+{2}\overrightarrow {AC}  = \frac{1}
+{2}(b + d) = \frac{1}
+{2}b + \frac{1}
+{2}d = \overrightarrow {AN}  \hfill \\
+\end{eqnarray*}
+Logo, $M$ e $N$ coincidem, e as diagonais $AC,BD$ se interceptam nos seus pontos médios.
+
+
+
+\mpageGE{figVetor09}{}
+        {figVetor10}{}
+
+\end{sol}
+
+\begin{ex}\exN{ex02}\label{ex02}
+Demonstrar que o segmento de reta que une os pontos médios de dois lados de um triângulo é paralelo ao terceiro lado e que seu comprimento é igual a metade do comprimento do terceiro lado.
+\end{ex}
+
+\begin{sol}
+Sejam $A,B,C$ os vértices do triângulo, conforme e Fig. \ref{figVetor10}. Sejam $M$ o ponto médio de $\overrightarrow{AC}$, e $N$ o ponto médio de $\overrightarrow{BC}$. Escrevamos $a = \overrightarrow{CA}$ e $b = \overrightarrow{CB}$. Nessas condições, temos
+
+\[
+\begin{gathered}
+  \overrightarrow {AB}  = \overrightarrow {CB}  - \overrightarrow {CA}  = b - a; \hfill \\
+  \overrightarrow {MN}  = \overrightarrow {CN}  - \overrightarrow {CM}  = \frac{1}
+{2}\overrightarrow {CB}  - \frac{1}
+{2}\overrightarrow {CA}  \hfill \\
+   = \frac{1}
+{2}b - \frac{1}
+{2}a = \frac{1}
+{2}(b - a) = \frac{1}
+{2}\overrightarrow {AB}  \hfill \\
+\end{gathered}
+\]
+
+Portanto, $\overrightarrow{MN}$ é paralelo a $\overrightarrow{AB}$ e o comprimento de $\overrightarrow{MN}$ é a metade do comprimento de $\overrightarrow{AB}$.
+\end{sol}
+
+Em ambos os exercícios foram usados estes dois princípios:
+
+\begin{itemize}
+  \item se $P$ é um ponto conhecido, a posição de um ponto $Q$ pode ser especificada dando-se o vetor $\overrightarrow{PQ}$;
+
+  \item é possível estabelecer a igualdade de dois vetores mostrando que ambos são expressos por uma mesma combinação linear de outros vetores.
+\end{itemize}
+
+\section{Dependência Linear}
+\label{sec_Dependência Linear}
+
+Diz-se que os vetores não-nulos $\vec{u}$ e $\vec{v}$ são \textbf{colineares}  \index{Vetor(es)!colinear(es)} \index{colinear|see{Vetor(es)!colinear(es)}} quando, ao serem representados na forma $\vec{u} = \overrightarrow{AB},\vec{v} = \overrightarrow{AC}$, por segmentos orientados com a mesma origem, os pontos $A,B$ e $C$ são colineares. Isto equivale a dizer que um desses vetores é múltiplo do outro, ou seja, $\vec{v} = \alpha \vec{u}$ para algum $\alpha \in \R$.
+
+Dois vetores $\vec{u}$ e $\vec{v}$ são \textbf{linearmente dependentes} (L.D.) quando são \textit{colineares} (ou paralelos), ou seja, quando um é múltiplo do outro. Caso contrário, são \textbf{linearmente independentes} (L.I.) quando são \textit{não-colineares}.
+
+Se os vetores $\vec{u}$ e $\vec{v}$ são L.I. então qualquer vetor $\vec{w}$ se escreve, de modo único, como \textit{combinação linear} \index{Combinação linear} de $\vec{u}$ e $\vec{v}$, ou seja, existem escalares reais $\alpha$ e $\beta$ tais que
+
+\[
+\vec{w} = \alpha \vec{u} + \beta \vec{v}
+\]
+
+A Fig. \ref{figVetor11} mostra a situação de dois vetores L.I. Note que existe um ângulo entre os vetores. Na próxima seção veremos como calcular este ângulo.
+
+\figGE{figVetor11}{Escrevendo $w$ como soma de um múltiplo de $u$ com um múltiplo de $v$.}
+
+
+
+\begin{defn}\label{defn06}
+Dizemos que os vetores $\vec{v_1},\vec{v_2},\ldots,\vec{v_n}$ são \textit{linearmente independentes} (L.I.) \index{L.I.} quando para $\alpha _i \in \R, i=1,2,\ldots,n$ a equação
+
+\[
+\comb[n]{\alpha}{v} = 0
+\]
+
+implica $\alpha_1 = \alpha_2 = \ldots = \alpha_n = 0$. Ou seja, todos escalares são iguais a zero. Caso contrário, os vetores são \textit{linearmente dependentes} (L.D.) \index{L.D.}.
+\end{defn}
+
+\textbf{Obs}: É suficiente que pelo menos um escalar seja diferente de zero para que os vetores sejam L.D.
+
+\begin{ex}\exN{ex03}\label{ex03}
+Sejam $\vec{u} = (1,1)$ e $\vec{v} = (2,2)$. Afirmamos que $\vec{u}$ e $\vec{v}$ são L.D. pois,
+
+\[
+\begin{gathered}
+  (2,2) = 2(1,1) \hfill \\
+  \vec v  = 2\vec u  \hfill \\
+  \vec v  - 2\vec u  = 0 \hfill \\
+\end{gathered}
+\]
+
+\end{ex}
+
+\begin{ex}\exN{ex04}\label{ex04}
+Qualquer vetor do plano se exprime como combinação linear dos vetores $\vec{u} = (2,-1)$ e $\vec{v} = (-3,2)$. Se quisermos, por exemplo, escrever o vetor $\vec{w} = (1,1)$ como combinação linear $\vec{w} = \alpha \vec{u} + \beta \vec{v}$, devemos ter
+
+\begin{eqnarray*}
+  (1,1) &=& \alpha (2, - 1) + \beta ( - 3,2) \\
+   &=& (2\alpha , - \alpha ) + ( - 3\beta ,2\beta ) \\
+  (1,1) &=& \left( {2\alpha  - 3\beta , - \alpha  + 2\beta } \right) \\
+\end{eqnarray*}
+
+ou seja
+
+\[
+\left\{ \begin{gathered}
+  2\alpha  - 3\beta  = 1 \hfill \\
+   - \alpha  + 2\beta  = 1 \hfill \\
+\end{gathered}  \right.
+\]
+
+Resolvendo este sistema, obtemos $\alpha = 5$ e $\beta = 3$. Portanto,
+
+\[
+\vec{w} = 5 \vec{u} + 3 \vec{v}
+\]
+
+Para verificar se $\vec{u}$ e $\vec{v}$ são L.I. ou não, façamos
+
+\[
+\begin{gathered}
+  \alpha \vec u  + \beta \vec v  = 0 \hfill \\
+  \alpha (2, - 1) + \beta ( - 3,2) = (0,0) \hfill \\
+  (2\alpha , - \alpha ) + ( - 3\beta ,2\beta ) = (0,0) \hfill \\
+  \left( {2\alpha  - 3\beta , - \alpha  + 2\beta } \right) = (0,0) \hfill \\
+  \left\{ \begin{gathered}
+  2\alpha  - 3\beta  = 0 \hfill \\
+   - \alpha  + 2\beta  = 0 \hfill \\
+\end{gathered}  \right. \hfill \\
+\end{gathered}
+\]
+
+A solução do sistema é $\alpha = \beta = 0$, portanto, $\vec{u}$ e $\vec{v}$ são L.I.
+\end{ex}
+
+\textbf{Obs}: $\{ \vec{v} \}$ é L.D. se $\vec{v} = \vec{0}$ e é L.I. se $\vec{v} \ne \vec{0}$.
+
+De fato, se $\alpha \vec{v} = \vec{0}$. $\alpha = 0$ ou $\vec{v} = \vec{0}$.
+
+
+
+\section{Produto Escalar}
+\label{sec_Produto Escalar}
+
+\begin{defn}[geométrica]\label{defn07}
+Se $\vec{u}$ e $\vec{v}$ são vetores não-nulos e $\theta$ é o ângulo entre eles, então o \textbf{produto escalar} \index{Produto escalar|see{Produto interno}} ou \textit{produto interno} \index{Produto interno} é o número
+
+
+\eqGE{eq02}{\left\langle {\vec{u},\vec{v}} \right\rangle  = \left| \vec{u} \right|\left| \vec{v} \right|\cos \theta}
+
+\end{defn}
+
+Notação: Podemos escrever $\left\langle {\vec{u},\vec{v}} \right\rangle  =
+\vec{u}.\vec{v}$ e se lê ``$\vec{u}$ escalar $\vec{v}$''.
+
+Para calcular o ângulo $\theta$ basta fazer
+
+\eqGE{eq03}{\cos \theta  = \frac{{\vec{u}.\vec{v}}}{{\left| \vec{u} \right|\left| \vec{v} \right|}}}
+
+já que $\vec{u} \ne 0$ e $\vec{v} \ne 0$. (Fig. \ref{figVetor13}).
+
+\figGE{figVetor13}{Ângulo entre $u$ e $v$.}
+
+
+
+O produto escalar $\vec{u}.\vec{v} = \left| \vec{u} \right|\left| \vec{v} \right|\cos \theta$ será igual a zero se $|\vec{u}|$ ou $|\vec{v}|$ ou $\cos \theta$ for $0$. Se $\cos \theta = 0$, então $\vec{u}$ e $\vec{v}$ são \textit{perpendiculares} \index{Vetor(es)!perpendicular(es)}. No caso geral
+
+\[
+\vec{u}.\vec{v} = 0 \Leftrightarrow \vec{u} \bot \vec{v}
+\]
+
+\begin{defn}[algébrica]\label{defn08}
+Sejam $\vec{u} = (x_1,y_1,z_1)$ e $\vec{v} = (x_2,y_2,z_2)$ em $\R^3$. Define-se \textbf{produto escalar} \index{Produto escalar|see{Produto interno}} ou \textit{produto interno} \index{Produto interno} como o número dado por
+
+
+\eqGE{eq04}{\vec{u}.\vec{v} = x_1 x_2 + y_1 y_2 + z_1 z_2}
+
+\end{defn}
+
+\begin{ex}\exN{ex05}\label{ex05}
+Calcule o ângulo entre os vetores $\vec{u} = (3,0)$ e $\vec{v} = (2,2)$.
+\end{ex}
+
+\begin{sol}
+Temos que
+
+\[
+\begin{gathered}
+  \left| {\vec u } \right| = \sqrt {3^2  + 0}  = 3 \hfill \\
+  \left| {\vec v } \right| = \sqrt {2^2  + 2^2 }  = \sqrt 8  = \sqrt {4.2}  = 2\sqrt 2  \hfill \\
+  \vec u .\vec v  = 3.2 + 0.2 = 6 \hfill \\
+\end{gathered}
+\]
+
+Então, a partir da Eq. \ref{eq03}, temos
+
+\[
+\cos \theta  = \frac{{\vec u .\vec v }}
+{{\left| {\vec u } \right|\left| {\vec v } \right|}} = \frac{6}
+{{3.2\sqrt 2 }} = \frac{1}
+{{\sqrt 2 }} = \frac{{\sqrt 2 }}
+{2}
+\]
+
+Portanto, $\theta = 45^\circ$.
+\end{sol}
+
+\begin{ex}\exN{ex06}\label{ex06}
+Mostre que os vetores $e_1 = (1,0)$ e $e_2 = (0,1)$ são ortogonais.
+\end{ex}
+
+\begin{sol}
+Usando a Eq. \ref{eq04}, temos
+
+\[
+\vec{u}.\vec{v} = 1.0 + 0.1 = 0
+\]
+
+Daí, concluímos que $\cos \theta = 0$; então $\theta = 90^\circ$.
+
+Portanto, $e_1 \bot e_2$.
+
+\end{sol}
+
+
+
+
+
+
+\section{Produto Vetorial}
+\label{sec_Produto Vetorial}
+
+\begin{defn}[geométrica]\label{defn09}\cite{winterle}
+Sejam $\vec{u}$ e $\vec{v}$ vetores não-nulos. O \textbf{produto vetorial} \index{Produto vetorial} de $\vec{u}$ por $\vec{v}$, nessa ordem, é o vetor
+
+
+\eqGE{eq05}{\pv{u}{v} = |\vec{u}| \times |\vec{v}| \sin \theta}
+
+\end{defn}
+
+Notação: Podemos escrever $\vec{u} \times \vec{v} = \vec{u} \wedge \vec{v}$ e se lê ``$\vec{u}$ vetorial $\vec{v}$''.
+
+Note que $\pv{u}{v} = 0 \Leftrightarrow \vec{u}$ e $\vec{v}$ são colineares.
+
+
+\subsection*{Características do vetor $u  \times v$}
+\label{subsec02}
+
+\begin{enumerate}[a)]
+  \item Direção de $\pv{u}{v}$.
+
+Seja $\vec{w} = \pv{u}{v}$. Na Fig. \ref{figVetor14} vemos que o vetor $\vec{w}$ é simultaneamente ortogonal a $\vec{u}$ e $\vec{v}$.
+
+Tendo em vista que dois vetores são ortogonais quando o produto escalar deles é zero, basta mostrar que $\vec{w}.\vec{u} = 0$ e $\vec{w}.\vec{v} = 0$
+
+ou seja
+
+\[
+(\pv{u}{v}).\vec{u} = 0{\text{ e }}(\pv{u}{v}).\vec{v} = 0
+\]
+
+\figGE{figVetor14}{Direção de $u \times v$.}
+
+
+
+
+
+  \item Sentido de $\pv{u}{v}$.
+
+O sentido de $\pv{u}{v}$ pode ser determinado utilizando a ``regra da mão direita''. (Veja mais detalhes no livro do Winterle e Boulos).
+
+Na Fig. \ref{figVetor14} podemos ver que
+
+\[
+\vec{w} = \pv{u}{v} {\text{ e }} - \vec{w} = \pv{v}{u}
+\]
+
+portanto, vale a propriedade anticomutativa, onde
+
+\[
+\pv{u}{v} = - (\pv{v}{u})
+\]
+
+  \item Comprimento de $\pv{u}{v}$.
+
+Se $\theta$ é o ângulo entre os vetores $\vec{u}$ e $\vec{v}$ não-nulos, então
+
+
+\eqGE{eq06}{|\pv{u}{v}| = |\vec{u}||\vec{v}| \sin \theta}
+
+\end{enumerate}
+
+Como consequência da Eq. \ref{eq06} temos que $|\pv{u}{v}| =$ área do paralelogramo de lados $|\vec{u}|$ e $|\vec{v}|$.
+
+\begin{defn}[algébrica]\label{defn10}
+Sejam $\vec{u} = (x_1,y_1,z_1)$ e $\vec{v} = (x_2,y_2,z_2)$ em $\R^3$. Define-se o \textit{produto vetorial} \index{Produto vetorial} de $\vec{u}$ por $\vec{v}$, nessa ordem, como o vetor dado por
+
+
+\eqGE{eq07}{%
+\pv{u}{v} = \left| {\begin{array}{*{20}c}
+   i & j & k  \\
+   {x_1 } & {y_1 } & {z_1 }  \\
+   {x_2 } & {y_2 } & {z_2 }  \\
+ \end{array} } \right|
+}
+
+\end{defn}
+
+Uma regra prática para calcular tal determinante é repetindo as duas primeiras colunas e agrupando os determinantes como indicado na Fig. \ref{figVetor15}. Seja $\vec{w} = \pv{u}{v}$.
+
+
+\figGE{figVetor15}{}
+
+
+
+
+
+Temos, então, que as componentes $a,b,c$ do vetor $\vec{w}$ são
+
+\[
+\begin{gathered}
+  a = \left( {y_1 z_2  - y_2 z_1 } \right)\vec{i} \hfill \\
+  b = \left( {z_1 x_2  - z_2 x_1 } \right)\vec{j} \hfill \\
+  c = \left( {x_1 y_2  - x_2 y_1 } \right)\vec{k} \hfill \\
+\end{gathered}
+\]
+
+Então, $\vec{w} = (a,b,c)$ é
+
+\[
+\vec{w} = \left( {y_1 z_2  - y_2 z_1 ,z_1 x_2  - z_2 x_1 ,x_1 y_2  - x_2 y_1 } \right)
+\]
+
+\begin{ex}\exN{ex07}\label{ex07}
+Calcule $\pv{u}{v}$ para $\vec{u} = (5,4,3)$ e $\vec{v} = (1,0,1)$.
+\end{ex}
+
+\begin{sol}
+
+\begin{eqnarray*}
+  \pv{u}{v}  &=& \begin{array}{|rrr|rr}
+   \vec{i} & \vec{j} & \vec{k} & \vec{i} & \vec{j}  \\
+   5 & 4 & 3 & 5 & 4  \\
+   1 & 0 & 1 & 1 & 0  \end{array}  \hfill \\
+   \therefore \pv{u}{v} &=& (4,-2,-4)
+\end{eqnarray*}
+
+\end{sol}
+
+\begin{ex}\exN{ex08}\label{ex08}
+Calcule em $\R^3$.
+
+\begin{enumerate}[a)]
+  \item $\pv{i}{j}$
+  \item $\pv{j}{k}$
+  \item $\pv{k}{i}$
+\end{enumerate}
+
+\end{ex}
+
+
+
+
+\section{Equações de Retas e Planos}
+\label{sec_Equações de Retas e Planos}
+
+
+
+\subsection*{Resumo sobre Retas}
+\label{subsec03}
+
+\subsubsection{Distância entre dois pontos \cite{kaplan}}
+
+A distância \index{Distância!entre dois pontos} $d$ entre os pontos $P_1 (x_1 ,y_1 )$ e $P_2 (x_2 ,y_2 )$ é dada pela fórmula
+
+
+\eqGE{eq08}{d = \sqrt {(x_2  - x_1 )^2  + (y_2  - y_1 )^2 }}
+
+que decorre do teorema de Pitágoras.
+
+\subsubsection{Equação geral da reta} \index{Reta(s)!equação geral da} \index{Equação!geral!reta}
+
+O lugar geométrico dos pontos que verificam a equação linear
+
+
+\eqGE{eq09}{Ax + By + C = 0}
+
+($A$,$B$,$C$ são números reais quaisquer, com $A$ ou $B \ne 0$) é uma \textbf{reta} \index{Reta} (vamos chamar de reta $r$), e toda reta pode ser representada por tal equação.
+
+\subsubsection{Coeficiente angular}
+
+Define-se o \textit{coeficiente angular} \index{Coeficiente angular} ou \textit{inclinação} de uma reta como sendo
+
+
+\eqGE{eq10}{m = \tan \alpha}
+
+onde $\alpha$ é o ângulo entre o eixo positivo $x$ e a reta $r$, como indica a Fig. \ref{figInclinacaoReta}; não se define o coeficiente angular (igual a $\infty$) de retas paralelas ao eixo $y$. Se $A(x_1,y_1)$ e $B(x_2,y_2)$ são dois pontos distintos sobre uma reta, então o coeficiente angular dessa reta é dado por
+
+
+\eqGE{eq11}{m = \frac{{y_2  - y_1 }}{{x_2  - x_1 }}}
+
+\figGE{figInclinacaoReta}{Coeficiente angular.}
+
+
+
+Sejam $r$ e $s$ duas retas. $r$ e $s$ são \textit{paralelas} \index{Reta(s)!paralela(s)} quando seus coeficientes angulares são iguais; $r$ e $s$ serão \textit{perpendiculares} \index{Reta(s)!perpendicular(es)} se o produto de seus coeficientes angulares for igual a $-1$.
+
+
+
+\eqGE{eq12}{m_r .m_s  =  - 1}
+
+\subsubsection{Equação fundamental da reta} \index{Reta(s)!equação fundamental da} \index{Equação!fundamental!}
+
+A reta que passa por $(x_0,y_0)$ e tendo coeficiente angular $m$ é representada pela equação
+
+
+
+\eqGE{eq13}{y - y_0  = m(x - x_0 )}
+
+%
+
+\subsubsection{Equação reduzida da reta} \index{Reta(s)!equação reduzida da} \index{Equação!reduzida!reta}
+
+Dada a equação geral da reta $r$, $ax+by+c=0$, se $b \ne 0$, temos
+
+\[
+\begin{gathered}
+  by =  - ax - c \hfill \\
+   \Rightarrow y = \underbrace {\left( { - \frac{a}
+{b}} \right)}_mx + \underbrace {\left( { - \frac{c}
+{d}} \right)}_q \hfill \\
+\end{gathered}
+\]
+
+
+\eqGE{eq14}{%
+\boxed{%
+y = mx + q
+}
+}
+
+onde $m$ é o coeficiente angular e $q$ é o coeficiente linear e aonde a reta intercepta o eixo $y$ (Fig. \ref{figInclinacaoReta}).
+
+
+\begin{ex}\exN{ex09}\label{ex09}
+(a) Encontre os interceptos, (b) esboce o gráfico, (c) escreva a equação reduzida e (d) calcule a inclinação da reta $r$ dada por $2x + 3y -6 = 0$.
+\end{ex}
+
+\newpage
+
+\begin{sol}
+\begin{enumerate}[(a)]
+  \item A maneira mais simples de esboçar uma reta é encontrando seus inteceptos, então, fazendo
+
+$x=0$ temos $3y - 6 = 0 \Rightarrow y=2$. E
+
+$y=0$ temos $2x - 6 = 0 \Rightarrow x=3$.
+
+Então, os pontos $(0,2)$ e $(3,0)$ são os interceptos da reta $r.$
+
+  \item Seu gráfico está na Fig. \ref{figReta02}.
+
+\figGE{figReta02}{}
+
+
+
+  \item Para encontrar a equação reduzida basta isolar $y$ na equação dada.
+
+\[
+\begin{gathered}
+  2x + 3y - 6 = 0 \hfill \\
+  3y =  - 2x + 6 \hfill \\
+  y =  - \frac{2}
+{3}x + 2 \hfill \\
+\end{gathered}
+\]
+
+  \item E a inclinação de $r$ é $m = -\frac{2}{3}$.
+
+\end{enumerate}
+
+\end{sol}
+
+
+\begin{ex}\exN{ex10}\label{ex10}
+Esboce o gráfico e escreva todas as formas da equação da reta $r$ que passa pelos pontos $A(-2,2)$ e $B(1,4)$.
+\end{ex}
+
+\begin{sol}
+A inclinação da reta $r$ é dada pela Eq. \ref{eq11}.
+
+\[
+\begin{gathered}
+  m = \frac{{y_2  - y_1 }}
+{{x_2  - x_1 }} \hfill \\
+  m = \frac{{ - 2 - 4}}
+{{ - 2 - 1}} \hfill \\
+  \boxed{m = 2} \hfill \\
+\end{gathered}
+\]
+
+A equação fundamental de $r$ é
+
+\[
+\begin{gathered}
+  y - y_0  = m\left( {x - x_0 } \right) \hfill \\
+   \Rightarrow y - 4 = 2(x - 1) \hfill \\
+\end{gathered}
+\]
+
+A equação geral de $r$ é
+
+\[
+\begin{gathered}
+  2x - 2 - y + 4 = 0 \hfill \\
+   \Rightarrow 2x - y + 2 = 0 \hfill \\
+\end{gathered}
+\]
+
+A equação reduzida de $r$ é
+
+\[
+y = 2x + 2
+\]
+
+O gráfico encontra-se na Fig. \ref{figReta04}.
+
+\figGE{figReta04}{Reta passando pelos pontos $A$ e $B$.}
+\end{sol}
+
+\newpage
+
+\begin{ex}\exN{ex11}\label{ex11}
+Esboce o gráfico das retas $r: 2x - 4 = 0$ e $s: 3y + 6 = 0$.
+\end{ex}
+
+\begin{sol}
+Note que em $r$ o valor $y$ é qualquer, pois $r: 2x + 0y - 4 = 0$, então $2x = 4 \Rightarrow x = 2$ e um par ordenado de $r$ é $(2,y)$. Significa que a reta $r$ é paralela ao eixo $y$.
+
+Analogamente, para $s$ temos o par $(x,-2)$. Os gráficos estão na Fig. \ref{figReta03}.
+
+\figGE{figReta03}{Retas paralelas aos eixos ordenados.}
+
+\end{sol}
+
+
+
+\subsection*{Retas, tratamento vetorial}
+\label{subsec04}
+
+\subsubsection{Equação vetorial da reta \cite{winterle}} \index{Reta(s)!equação vetorial da} \index{Equação!vetorial!reta}
+
+Consideremos um ponto $A(x_0,y_0,z_0)$ e um vetor não-nulo $\vec{v} = (a,b,c)$. Só existe uma reta $r$ que passa por $A$ e tem direção de $\vec{v}$. Um ponto $P(x,y,z)$ pertence a $r$ se, e somente se, o vetor $\overrightarrow{AP}$ é paralelo a $\vec{v}$, Fig. \ref{figReta01}, isto é,
+
+
+\eqGE{eq15}{\overrightarrow {AP}  = t\vec{v}}
+
+para algum real $t$.
+
+\figGE{figReta01}{Reta e vetor diretor.}
+
+
+
+De (\ref{eq15}), vem
+
+\[
+P - A = t\vec{v}
+\]
+
+ou
+
+
+\eqGE{eq16}{P = A + t\vec{v}}
+
+ou, em coordenadas
+
+
+\eqGE{eq17}{%
+\boxed{%
+(x,y,z) = (x_0 ,y_0 ,z_0 ) + t(a,b,c)
+}
+}
+
+Qualquer uma das equações (\ref{eq15}),(\ref{eq16}) ou (\ref{eq17}) é denominada \textbf{equação vetorial} da reta $r$.
+
+O vetor $\vec{v}$ é chamado \textit{vetor diretor} \index{Vetor(es)!diretor} da reta $r$ e $t$ é denominado \textit{parâmetro}.
+
+
+\begin{ex}\exN{ex12}\label{ex12}
+A reta $r$ passa por $A(1,-1,4)$ e tem a direção de $\vec{v} = (2,3,2)$, tem equação vetorial, de acordo com (\ref{eq17}):
+
+\[
+r:(x,y,z) = (1, - 1,4) + t(2,3,2)
+\]
+
+onde $(x,y,z)$ representa um ponto qualquer de $r$.
+\end{ex}
+
+\subsubsection{Reta definida por dois pontos} \index{Reta(s)!definida por dois pontos}
+
+A reta definida pelos pontos $A$ e $B$ é a reta que passa por $A$ (ou $B$) e tem direção do vetor $\vec{v} = \overrightarrow{AB}$.
+
+
+
+
+
+\subsection*{Planos, tratamento vetorial}
+\label{subsec05}
+
+\subsubsection{Equação geral do plano}
+
+Seja $A(x_0,y_0,z_0)$ um ponto pertencente a um plano $\pi$ e $\vec{n} = (a,b,c), \vec{n} \ne \vec{0}$, um vetor normal \index{Vetor(es)!normal} (ortogonal) ao plano, Fig. \ref{figPlano01}.
+
+\figGE{figPlano01}{Plano determinado por um ponto e um vetor normal.}
+
+
+
+Como $\vec{n} \bot \pi,\vec{n}$ é ortogonal a todo vetor representado em $\pi$. Então, um ponto $P(x,y,z)$ pertence a $\pi$ se, e somente se, o vetor $\overrightarrow{AP}$ é ortogonal a $\vec{n}$, isto é,
+
+\[
+\vec n  \cdot (P - A) = 0
+\]
+
+ou
+
+\[
+(a,b,c) \cdot (x - x_0 ,y - y_0 ,z - z_0 ) = 0
+\]
+
+ou, ainda
+
+\[
+a(x - x_0 ) + b(y - y_0 ) + c(z - z_0 ) = 0
+\]
+
+Fazendo $- ax_0  - by_0  - cz_0  = d$, obtemos
+
+
+\eqGE{eq18}{%
+\boxed{%
+ax + by + cz + d = 0
+}
+}
+
+Esta é a \textbf{equação geral} \index{Plano(s)!equação geral do} \index{Equação!geral!plano} do plano $\pi$.
+
+
+\begin{ex}\exN{ex13}\label{ex13}
+Obter uma equação geral do plano $\pi$ que passa pelo ponto $A(2,-1,3)$ e tem $\vec{n} = (3,2,-4)$ como um vetor normal.
+\end{ex}
+
+\begin{sol}
+Como $\vec{n}$ é normal a $\pi$, sua equação é do tipo
+
+\[
+3x + 2y - 4z + d = 0
+\]
+
+e sendo $A$ um ponto do plano, suas coordenadas devem verificar a equação, isto é,
+
+\[
+\begin{gathered}
+  \hfill 3(2) + 2( - 1) - 4(3) + d = 0 \\
+  \hfill 6 - 2 - 12 + d = 0 \\
+  \hfill d = 8 \\
+\end{gathered}
+\]
+
+Logo, uma equação geral do plano $\pi$ é
+
+\[
+3x + 2y - 4z + 8 = 0
+\]
+
+\end{sol}
+
+\begin{ex}\exN{ex14}\label{ex14}
+Dado a equação geral do plano $3x + 2y + z - 6 = 0$ esboce o gráfico.
+\end{ex}
+
+\begin{sol}
+A maneira mais simples de esboçar o gráfico de um plano a partir de sua equação geral é zerando duas incógnitas por vez, então
+
+se $y=z=0$, temos $x=2$;
+
+se $x=z=0$, temos $y=3$;
+
+se $x=y=0$, temos $z=6$.
+
+Assim, obtemos os pontos $A(2,0,0),B(0,3,0)$ e $C(0,0,6)$.
+
+A Fig. \ref{figPlano02} mostra um trecho do plano.
+
+\figGE{figPlano02}{Representação dos interceptos de um plano.}
+
+\end{sol}
+
+\newpage
+
+\begin{ex}\exN{ex15}\label{ex15}
+Esboce os planos $\pi _1 :x = 2,\pi _2 :y = 3$ e $\pi _3 :z = 4$.
+\end{ex}
+
+\begin{sol}
+Note que em $\pi _1$, temos
+
+\[
+x + 0y + 0z - 2 = 0
+\]
+
+Então, todos os pontos do tipo $(2,y,z)$ satisfazem tal equação. Se todos os pontos deste plano têm abscissa $2$, significa que todos estão $2$ unidades afastadas do plano $yOz$. Portanto, o plano $\pi _1$ é paralelo a $yOz$ e intercepta o eixo $Ox$ perpendicularmente em $(2,0,0)$.
+
+Assim, concluímos que toda equação de forma $x = k (k \in \R)$ representa um plano paralelo ao plano $yOz$ e intercepta o eixo $Ox$ em $(k,0,0)$.
+
+Analogamente,
+
+$\pi _2: y = 3$ é um plano paralelo a $xOz$ e
+
+$\pi _3: z = 4$ é um plano paralelo a $xOy$.
+
+Nas Fig. \ref{figPlano03} estão representados os respectivos planos.
+
+
+\subfigGEc{figPlano03a}{$x=2$}
+        {figPlano03b}{$y=3$}
+        {figPlano03c}{$z=4$}
+        {figPlano03}{Planos paralelos aos planos dos eixos.}
+
+\end{sol}
+
+\subsubsection{Equação vetorial do plano}
+
+Seja $A(x_0,y_0,z_0)$ um ponto pertencente a um plano $\pi$ e $\vec{u} = (a_1,b_1,c_1)$ e $\vec{v} = (a_2,b_2,c_2)$ dois vetores paralelos a $\pi$, Fig. \ref{figPlanoVetorial}, porém, $\vec{u}$ e $\vec{v}$ não paralelos.
+
+\figGE{figPlanoVetorial}{Plano determinado por dois vetores.}
+
+
+
+Para todo ponto $P$ do plano, os vetores $\overrightarrow{AP},\vec{u}$ e $\vec{v}$ são coplanares. Um ponto $P(x,y,z)$ pertence a $\pi$ se, e somente se, existem números reais $h$ e $t$ tais que
+
+\[
+P - A = h\vec{u}  + t\vec{v}
+\]
+
+ou
+
+\[
+P = A + h\vec{u}  + t\vec{v}
+\]
+
+ou, em coordenadas
+
+
+\eqGE{eq19}{%
+\boxed{%
+(x,y,z) = (x_0 ,y_0 ,z_0 ) + h(a_1 ,b_1 ,c_1 ) + t(a_2 ,b_2 ,c_2 ),h,t \in \R
+}
+}
+
+Esta equação é denominada \textbf{equação vetorial} \index{Plano(s)!equação vetorial do} \index{Equação!vetorial!plano} do plano $\pi$. Os vetores $\vec{u}$ e $\vec{v}$ são \textit{vetores diretores} \index{Vetor(es)!diretor} de $\pi$.
+
+\begin{ex}\exN{ex16}\label{ex16}
+Seja o plano $\pi$ que passa por $A(2,2,-1)$ e é paralelo aos vetores $\vec{u} = (2,-3,1)$ e $\vec{v} = (-1,5,-3)$. Obter uma equação vetorial e uma geral de $\pi$.
+\end{ex}
+
+\begin{sol}
+Equação vetorial: $(x,y,z) = (2,2, - 1) + h(2, - 3,1) + t( - 1,5, - 3)$
+
+Equação geral: Como o vetor
+
+\[
+\pv{u}{v} = \left| {\begin{array}{*{20}c}
+   \vec{i} & \vec{j} & \vec{k}  \\
+   2 & { - 3} & 1  \\
+   { - 1} & 5 & { - 3}  \\
+ \end{array} } \right| = (4,5,7)
+\]
+
+é simultaneamente ortogonal a $\vec{u}$ e $\vec{v}$, ele é um vetor $\vec{n}$ normal ao plano $\pi$ (Fig. \ref{figPlano04}).
+
+Então, uma equação geral de $\pi$ é da forma
+
+\[
+4x + 5y + 7z + d = 0
+\]
+
+e, como $A \in \pi$ tem-se
+
+\[
+4(2) + 5(2) + 7(-1) + d = 0
+\]
+
+e $d = -11$. Portanto,
+
+\[
+4x + 5y + 7z - 11 = 0
+\]
+
+é uma equação geral de $\pi$.
+\end{sol}
+
+\section{Equações Paramétricas de Retas e Planos}
+\label{sec_Equações Paramétricas de Retas e Planos}
+
+Veremos agora as equações paramétricas de retas e planos. No Cap. (\ref{chap_Equações Paramétricas}) estudaremos equações paramétricas com mais detalhes.
+
+
+
+\subsection*{Equações paramétricas da reta}
+\label{subsec06}
+\index{Reta(s)!equação paramétrica da|see{Equação paramétrica!reta}}
+\index{Equação!paramétrica!reta}
+
+Da equação vetorial da reta $r$
+
+\[
+(x,y,z) = (x_0,y_0,z_0) + t(a,b,c), t \in \R
+\]
+
+ou ainda
+
+\[
+(x,y,z) = (x_0 + at,y_0 + bt,z_0 + tc)
+\]
+
+obtemos as equações paramétricas da reta.
+
+
+\eqGE{eq20}{%
+\left\{ \begin{gathered}
+  x = x_0  + at \hfill \\
+  y = y_0  + bt \hfill \\
+  z = z_0  + ct \hfill \\
+\end{gathered}  \right.
+}
+
+Note que $A(x_0,y_0,z_0) \in r$ e $\vec{v} = (a,b,c)$ é o vetor diretor da reta $r$.
+
+
+
+\begin{ex}\exN{ex17}\label{ex17}
+Determine as equações paramétricas da reta $r$ que passa pelo ponto $A(3,-4,2)$ e é paralela ao vetor $\vec{v} = (2,1,-3)$.
+\end{ex}
+
+\begin{sol}
+Imediatamente da Eq. \ref{eq20}, temos
+
+\[
+r:\left\{ \begin{gathered}
+  x = 3 + 2t \hfill \\
+  y =  - 4 + t \hfill \\
+  z = 2 - 3t \hfill \\
+\end{gathered}  \right.
+\]
+
+\end{sol}
+
+
+
+\subsection*{Equações paramétricas do plano}
+\label{subsec07}
+\index{Plano(s)!equação paramétrica da|see{Equação paramétrica!plano}}
+\index{Equação!paramétrica!plano}
+
+Da equação vetorial do plano $\pi$
+
+\[
+(x,y,z) = (x_0,y_0,z_0) + h(a_1,b_1,c_1) + t(a_2,b_2,c_2),h,t \in \R
+\]
+
+ou ainda
+
+\[
+(x,y,z) = (x_0 + a_1 h + a_2 t,y_0 + b_1 h + b_2 t,z_0 + c_1 h + c_2 t)
+\]
+
+obtemos as equações paramétricas do plano.
+
+
+\eqGE{eq21}{%
+\left\{ \begin{gathered}
+  x = x_0 + a_1 h + a_2 t \hfill \\
+  y = y_0 + b_1 h + b_2 t \hfill \\
+  z = z_0 + c_1 h + c_2 t \hfill \\
+\end{gathered}  \right.
+}
+
+Note que, conforme a Fig. \ref{figPlanoVetorial} $A(x_0,y_0,z_0) \in \pi$ e $\vec{u} = (a_1,b_1,c_1)$ e $\vec{v} = (a_2,b_2,c_2)$ são dois vetores paralelos a $\pi$.
+
+\begin{ex}\exN{ex18}\label{ex18}
+Dado o plano $\pi$ determinado pelos pontos $A(1,-1,2),B(2,1,-3)$ e $C(-1,-2,6)$, obter um sistema de equações paramétricas e uma equação geral de $\pi$.
+\end{ex}
+
+\begin{sol}
+\begin{enumerate}[a)]
+  \item \textit{Equações paramétricas}:
+
+Sabe-se que existe apenas um plano que contém três pontos não-colineares. Os vetores não-paralelos $\vec{u}  = \overrightarrow {AB}  = (1,2, - 5)$ e $\vec{v}  = \overrightarrow {AC}  = (-2,-1,4)$ são vetores diretores de $\pi$ (Fig. \ref{figPlano04}) e, portanto, as equações (utilizando o ponto $A$)
+
+\[
+\pi :\left\{ \begin{gathered}
+  x = 1 + h - 2t \hfill \\
+  y =  - 1 + 2h - t \hfill \\
+  z = 2 - 5h + 4t \hfill \\
+\end{gathered}  \right.
+\]
+
+são equações paramétricas do plano $\pi$.
+
+\figGE{figPlano04}{}
+
+
+
+  \item \textit{Equação geral}:
+
+Como os vetores $\vec{u}$ e $\vec{v}$ pertencem a $\pi$, o vetor
+
+\[
+\vec n  = \vec{u}  \times \vec{v}  = \left| {\begin{array}{*{20}r}
+   {\vec i } & {\vec j } & {\vec k }  \\
+   1 & 2 & { - 5}  \\
+   { - 2} & { - 1} & 4  \\
+ \end{array} } \right| = (3,6,3)
+\]
+
+é um vetor normal a $\pi$ (Fig. \ref{figPlano04}).
+
+Então, uma equação geral é da forma
+
+\[
+3x + 6y + 3z + d = 0
+\]
+
+Como $A \in \pi$ (poderíamos tomar $B$ ou $C$):
+
+\[
+3(1) + 6( - 1) + 3(2) + d = 0
+\]
+
+e $d=-3$; portanto, uma equação geral de $\pi$ é
+
+\[
+3x + 6y + 3z - 3 = 0
+\]
+
+ou, dividindo ambos os membros da equação por $3$:
+
+\[
+x + 2y + z - 1 = 0
+\]
+
+\end{enumerate}
+\end{sol}
+
+
+\begin{ex}\exN{ex19}\label{ex19}
+Dado o plano $\pi$ de equação $2x - y - z + 4 = 0$, determinar um sistema de equações paramétricas de $\pi$.
+\end{ex}
+
+\begin{sol}
+Basta tomarmos três pontos $A,B$ e $C$ não-colineares de $\pi$ e proceder da seguinte maneira.
+
+Fazendo
+
+$x=y=0$ vem, $z=4$, então, $A(0,0,4) \in \pi$
+
+$x=1$ e $y=0$ vem, $z=6$, então, $B(1,0,6) \in \pi$
+
+$x=0$ e $y=1$ vem, $z=3$, então, $C(0,1,3) \in \pi$
+
+Como $\overrightarrow{AB} = (1,0,2)$ e $\overrightarrow{AC} = (0,1,-1)$ são vetores diretores de $\pi$, as equações
+
+\[
+\pi :\left\{ \begin{gathered}
+  x = 0 + 1h + 0t \hfill \\
+  y = 0 + 0h + 1t \hfill \\
+  z = 4 + 2h - 1t \hfill \\
+\end{gathered}  \right.{\text{ ou }}\left\{ \begin{gathered}
+  x = h \hfill \\
+  y = t \hfill \\
+  z = 4 + 2h - t \hfill \\
+\end{gathered}  \right.
+\]
+
+são equações paramétricas de $\pi$.
+
+\end{sol}
+
+\section{Exercícios Propostos}
+\label{sec_ExProp01}
+
+\begin{exerc}\label{exerc01}
+Determine a equação reduzida da reta que passa pelo ponto dado e que seja paralela à reta dada. E esboce o gráfico.
+
+\begin{enumerate}[a)]
+  \item $y = 2x + 3$ e $(1,3)$
+  \item $2x + 3y = 1$ e $(0,1)$
+  \item $x - y = 2$ e $(-1,2)$
+  \item $x + 2y = 3$ e $(0,0)$
+\end{enumerate}
+\end{exerc}
+
+\begin{exerc}\label{exerc02}
+Determine a equação da reta que passa pelo ponto dado e que seja perpendicular à reta dada. E esboce o gráfico.
+
+\begin{enumerate}[a)]
+  \item $y = x$ e $(1,2)$
+  \item $2x + 3y = 1$ e $(1,1)$
+  \item $y = 3x + 2$ e $(0,0)$
+  \item $3x - 2y = 0$ e $(0,0)$
+  \item $y = -3x + 1$ e $(-1,1)$
+  \item $5x + y = 2$ e $(0,1)$
+\end{enumerate}
+\end{exerc}
+
+%LIVRO - winterle - pag. 118 - ex. 1,3,6.
+\begin{exerc}\label{exerc03}
+Determinar uma equação vetorial da reta $r$ definida pelos pontos $A(2,-3,4)$ e $B(1,-1,2)$ e verificar se os pontos $C\left( {\frac{5}{2}, - 4,5} \right)$ e $D(-1,3,4)$ pertencem a $r$.
+\end{exerc}
+
+\begin{exerc}\label{exerc04}
+Escrever equações paramétricas da reta que passa por $A(1,2,3)$ e é paralela à reta $r:(x,y,z)=(1,4,3)+t(0,0,1)$.
+\end{exerc}
+
+\begin{exerc}\label{exerc05}
+Determinar equações paramétricas da reta que passa pelos pontos $A(1,-1,2)$ e $B(2,1,0)$.
+\end{exerc}
+
+
+%LIVRO - winterle - pag. 141 - ex. 5,6,7.
+\begin{exerc}\label{exerc06}
+Dada a equação geral do plano $\pi: 3x-2y-z-6=0$, determinar um sistema de equações paramétricas de $\pi$.
+\end{exerc}
+
+\begin{exerc}\label{exerc07}
+Sendo
+
+\[
+\pi :\left\{ \begin{gathered}
+  x = 1 + h - 2t \hfill \\
+  y = 1 - t \hfill \\
+  z = 4 + 2h - 2t \hfill \\
+\end{gathered}  \right.
+\]
+
+equações paramétricas de um plano $\pi$, obter uma equação geral.
+\end{exerc}
+
+\begin{exerc}\label{exerc08}
+Escrever uma equação geral e um sistema de equações paramétricas do plano determinado pelos pontos $A(1,0,2),B(-1,2,-1)$ e $C(1,1,-1)$.
+\end{exerc}

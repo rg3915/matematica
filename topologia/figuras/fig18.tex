@@ -1,0 +1,35 @@
+%\documentclass{article}
+%\usepackage{tikz,pst-eps}
+%\usetikzlibrary{arrows,calc,fadings,decorations.pathreplacing}
+%% document-wide tikz options and styles
+
+\tikzset{%
+  >=latex, % option for nice arrows
+  inner sep=0pt,%
+  outer sep=2pt,%
+  mark coordinate/.style={inner sep=0pt,outer sep=0pt,minimum size=3pt,
+    fill=black,circle}%
+}
+
+%\pagestyle{empty}
+
+%\begin{document}
+%\begin{TeXtoEPS}
+
+\begin{tikzpicture}[x=0.55cm,y=0.55cm,thick]
+
+%% draw segment
+%\usetikzlibrary{arrows} required
+\draw[|-o] (-7,-0.08) node[below right] {$0$} -- (-5,1.46) node[right] {$2\pi$};
+
+%%draw arc
+\draw[->] (-4,0.75) to[bend left=20] node[above] {$f$} (-2,0.75);
+
+%% draw left axis and circle
+\draw[->] (-2,0) -- (2,0);
+\draw[->] (0,-2) -- (0,2);
+\draw (0,0) circle (1);
+\draw (1.16,1.28) node {$S^1$};
+\end{tikzpicture}
+%\end{TeXtoEPS}
+%\end{document} 

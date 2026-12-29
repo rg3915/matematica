@@ -1,0 +1,22 @@
+%\documentclass{article}
+%\usepackage{pst-solides3d,pst-eps}
+%\pagestyle{empty}
+%\begin{document}
+%\begin{TeXtoEPS}
+%Pseudo-esfera
+%\psset{unit=0.5}
+\begin{pspicture}(-3,-3)(3,3.5)
+\psset{viewpoint=50 40 20 rtp2xyz,Decran=50}
+\psset{ngrid=.25 .25,linewidth=0.5\pslinewidth}
+%Parametric surface
+\defFunction[algebraic]{PseudoEsfera}(u,v)
+    {1.5*cos(u)*sin(v)}
+    {1.5*sin(u)*sin(v)}
+    {cos(v)+3*log(tan(0.5*v))}
+\psSolid[object=surfaceparametree,
+    base=0 2 pi mul 0.1 3,hue=0 1,incolor=yellow,
+    function=PseudoEsfera]
+\axesIIID(1.5,1.5,2)(3,3,3)
+\end{pspicture}
+%\end{TeXtoEPS}
+%\end{document} 

@@ -1,0 +1,3552 @@
+%Vari\'aveis Complexas 2009.
+\documentclass[a4paper,svgnames]{report}
+\usepackage{preambuloVC}
+\usepackage{capa/precapa}
+
+% Layout da p\'agina: Duas colunas
+\hypersetup{pdfpagelayout=TwoPageLeft}
+
+\title{Vari\'aveis Complexas}
+\author{R\'egis da Silva Santos\\
+UFMT 2009}
+\date{ }    %Oculta a data
+%*******************************************************
+\begin{document}
+  \thispagestyle{empty}
+  \input{capa/capa}
+\newpage
+  \thispagestyle{empty}
+  \noprint
+\maketitle
+\pagestyle{fancy}
+
+
+\chapter*{Pref\'acio}
+
+Esta apostila foi criada a partir de notas de aula do curso regular de Vari\'aveis Complexas em 2009.
+
+\'E permitida a reprodu\c{c}\~ao total ou parcial desta apostila desde que indicada a autoria.
+
+Esta apostila foi criada para uso pessoal, portanto, adaptada para tal fim, podendo posteriormente ser adaptada para uso coletivo. E est\'a sujeito a conter erros, portanto, s\~ao aceitas sugest\~oes e cr\'iticas construtivas para melhoria do mesmo.
+
+\vfill
+
+\begin{flushright}
+\textit{R\'egis da Silva Santos}
+
+Universidade Federal de Mato Grosso, 2009.
+\end{flushright}
+%*******************************************************
+\tableofcontents
+
+\chapter{N\'umeros Complexos}
+\label{chap01}
+
+\section{N\'umeros Complexos}
+\label{sec01}
+
+\subsection*{Equa\c{c}\~ao do Segundo Grau}
+
+A equa\c{c}\~ao do segundo grau \'e dada por
+
+\begin{equation}\label{eq01}
+ax^2 + bx + c = 0,a,b,c \in \R
+\end{equation}
+
+As ra\'izes s\~ao
+
+\[
+x = \frac{{ - b \pm \sqrt {b^2  - 4ac} }}{{2a}}
+\]
+
+Discriminante: $\Delta = b^2 - 4ac$
+
+Se $\Delta > 0$, ent\~ao a Eq. \ref{eq01} tem duas ra\'izes reais, $x_1 \ne x_2$.
+
+Se $\Delta = 0$, ent\~ao a Eq. \ref{eq01} tem uma raiz real, $x_1 = x_2$.
+
+Se $\Delta < 0$, ent\~ao a Eq. \ref{eq01} n\~ao tem raiz real.
+
+\begin{ex}
+Seja $x^2 - 6x + 13 = 0$.
+
+Note que $\Delta = 36 - 4.13 = -16$, ou seja, $\Delta < 0$.
+
+As ra\'izes s\~ao
+
+\[
+\begin{gathered}
+  x = \frac{{6 \pm \sqrt {36 - 4.13} }}
+{2} = \frac{{6 \pm \sqrt { - 16} }}
+{2} = \frac{{6 \pm \sqrt {16} \sqrt { - 1} }}
+{2} \hfill \\
+  x_1  = 3 + 2\sqrt { - 1} ;x_2  = 3 - 2\sqrt { - 1}  \hfill \\
+\end{gathered}
+\]
+
+\end{ex}
+
+\begin{defn}
+\textbf{N\'umero complexo} \'e um n\'umero da forma $z = a + bi$
+
+\[
+\CC = \left\{ {z = a + bi:a,b \in \R} \right\}
+\]
+
+onde $\re(z) = a$ e $\im(z) = b$.
+\end{defn}
+
+Por defini\c{c}\~ao $i = \sqrt{-1}$ \'e a unidade imagin\'aria de $z$.
+
+Note que $i^2 = -1$.
+
+
+\newpage
+
+\subsection*{Opera\c{c}\~oes com N\'umeros Complexos}
+
+
+\textbf{Propriedades}
+
+\begin{itemize}
+  \item Igualdade de dois complexos
+
+Sejam $z_1 = a_1 + b_1 i$ e $z_2 = a_2 + b_2 i$.
+
+\[
+z_1 = z_2 \sse a_1 = a_2 \text{ e } b_1 = b_2
+\]
+
+  \item Adi\c{c}\~ao
+
+\[
+(a + bi) + (c + di): = (a + c) + (b + d)i
+\]
+
+  \item Multiplica\c{c}\~ao
+
+\[
+(a+bi).(c+di) := (ac - bd) + (bc + ad)i
+\]
+
+  \item Oposto aditivo
+
+\[
+z = a + bi \imp -z = -a - bi
+\]
+
+  \item Neutro aditivo
+
+\[
+z + 0 = (a + 0) + (b + 0)i = a + bi
+\]
+
+  \item Comutatividade: $a.i = i.a, \forall a \in \R$
+
+\end{itemize}
+
+\textbf{Obs}:
+
+\begin{alignat*}{3}
+  \R & \hspace{2pt} \to \hspace{2pt}  & \CC  \hfill \\
+  a & \hspace{2pt} \mapsto \hspace{2pt} & a + 0i \hfill \\
+\end{alignat*}
+
+\[
+\R \subsetneq \CC
+\]
+
+O n\'umero $z = a + bi$ chama-se n\'umero imagin\'ario.
+
+$z = bi$ chama-se imagin\'ario puro.
+
+$z = a$ chama-se real.
+
+
+
+
+\subsection*{O Plano Complexo}
+
+
+Sejam $z = a + bi,z_1 = a_1 + b_1 i$ e $z_2 = a_2 + b_2 i$, ent\~ao um ponto no plano complexo \'e dado por $P = (a,b),P_1 = (a_1,b_1)$ e $P_2 = (a_2,b_2)$. E ainda,
+
+\[
+\begin{gathered}
+  z_1 = z_2 \sse a_1 = a_2 \text{ e } b_1 = b_2  \hfill \\
+  P_1  = P_2  \sse a_1  = a_2 \text{ e } b_1  = b_2  \hfill \\
+\end{gathered}
+\]
+
+\[
+(a,b).(c,d) = (ac - bd,ad + bc)
+\]
+
+Temos que $i = 0 +1.i, i = (0,1)$.
+
+Seja $a \in \R$, ent\~ao $a=(a,0),a=a+0i$.
+
+A Fig. \ref{fig01b} mostra a representa\c{c}\~ao de um ponto $P(a,b)$ no plano complexo.
+
+%Subfigure
+\begin{figure}[!htb]
+  \centering
+  \subfigure[Plano real.]{\label{fig01a}%
+  \includegraphics{figuras/fig01a}}\quad \quad
+  \subfigure[Plano complexo.]{\label{fig01b}%
+  \includegraphics{figuras/fig01b}}
+  \captionsetup{labelsep=none}
+  \caption{}\label{fig01}
+\end{figure}
+
+\newpage
+
+\textbf{Regra do paralelogramo} (Fig. \ref{fig02})
+
+\myfig{fig02}{Soma de complexos.}
+
+
+\subsection*{M\'odulo e complexo conjugado}
+
+Seja $z = a + bi \in \CC$
+
+\begin{itemize}
+  \item M\'odulo de $z$
+
+Tamb\'em chamado de \textit{valor absoluto} ou \textit{norma} \'e dado por
+
+\[
+|z| = \sqrt{a^2 + b^2}
+\]
+
+\'e a dist\^ancia do ponto $z$ a origem. (Fig. \ref{fig03})
+
+\myfig{fig03}{Norma de $z$.}
+
+  \item Conjugado
+
+O conjugado de $z = a + bi$ \'e $\overline z = a - bi$.
+\end{itemize}
+
+Temos que
+
+\[
+z + \zb = 2a \text{ e } z.\zb = a^2 + b^2 = |z|^2
+\]
+
+Se $z \ne 0 + 0i$, ent\~ao $a \ne 0$ ou $b \ne 0 \imp |z|^2 \ne 0$.
+
+\[
+\imp (z.\zb).\frac{1}{|z|^2} = 1 \imp z \left( \frac{\zb}{|z|^2} \right) = 1
+\]
+
+\begin{defn}
+\[
+z^{-1} = \frac{\zb}{|z|^2}
+\]
+\end{defn}
+
+Seja $z = a + bi$, ent\~ao $z^{-1} = \dfrac{a - bi}{a^2 + b^2}$.
+
+\begin{itemize}
+  \item Divis\~ao de complexos
+\end{itemize}
+
+Sejam $z_1 = a_1 + b_1 i$ e $z_2 = a_2 + b_2 i$. Ent\~ao
+
+\[
+\begin{gathered}
+  \frac{{z_1 }}
+{{z_2 }} = z_1 .z_2^{ - 1}  = z_1 \left( {\frac{{\overline {z_2 } }}
+{{|z_2 |^2 }}} \right) \hfill \\
+  \frac{{z_1 }}
+{{z_2 }} = \frac{{z_1 .\overline {z_2 } }}
+{{|z_2 |^2 }} \hfill \\
+\end{gathered}
+\]
+
+\begin{ex}
+Sejam $z_1 = 1 + i$ e $z_2 = 3 + 4i$.
+
+\[
+\frac{{z_1 }}
+{{z_2 }} = \frac{{1 + i}}
+{{3 + 4i}} = \frac{{(1 + i)(3 - 4i)}}
+{{6 + 16}} = \frac{{(3 + 4) + ( - 4 + 3)i}}
+{{25}} = \frac{7}
+{{25}} - \frac{1}
+{{25}}i
+\]
+
+\end{ex}
+
+\section{Representa\c{c}\~ao Polar}
+\label{sec02}
+
+
+A partir da Fig. \ref{fig04} temos que $a = |z| \cos \theta$ e $b = |z| \sin \theta$, onde $\theta$ \'e o argumento de $z$.
+
+\myfig{fig04}{Representa\c{c}\~ao polar.}
+
+\begin{eqnarray*}
+  z &=& a + bi \hfill \\
+   &=& |z|\cos \theta  + i|z|\sin \theta  \hfill \\
+   &=& |z|\left( {\cos \theta  + i\sin \theta } \right) \hfill \\
+\end{eqnarray*}
+
+
+\begin{equation}\label{eq02}
+\boxed{z = r\left( {\cos \theta  + i\sin \theta } \right);r = \sqrt {a^2  + b^2 } } \hfill \\
+\end{equation}
+
+
+
+Esta \'e a representa\c{c}\~ao polar de $z = a + bi$, ou representa\c{c}\~ao trigonom\'etrica.
+
+\newpage
+
+\begin{prop}\label{prop01}
+Sejam $z_1  = r_1 \left( {\cos \theta _1  + i\sin \theta _1 } \right)$ e $z_2  = r_2 \left( {\cos \theta _2  + i\sin \theta _2 } \right)$. Ent\~ao
+
+\begin{enumerate}[i)]
+  \item $z_1 .z_2  = r_1 .r_2 \left( {\cos (\theta _1  + \theta _2 ) + i\sin (\theta _1  + \theta _2 )} \right)$
+
+  \item $z_2  \ne 0;\dfrac{{z_1 }}
+{{z_2 }} = \dfrac{{r_1 }}
+{{r_2 }}\left( {\cos (\theta _1  - \theta _2) + i\sin (\theta _1  - \theta _2)} \right)$
+\end{enumerate}
+\end{prop}
+
+\begin{dem}
+Lembremos que
+
+\[
+\begin{gathered}
+  \sin ^2 x + \cos ^2 x = 1 \hfill \\
+  \sin (a + b) = \sin a\cos b + \cos a\sin b \hfill \\
+  \cos (a + b) = \cos a\cos b - \sin a\sin b \hfill \\
+\end{gathered}
+\]
+
+\begin{enumerate}
+  \item Ent\~ao
+
+
+\begin{eqnarray*}
+  z_1 .z_2  &=& \left( {r_1 \left( {\cos \theta _1  + i\sin \theta _1 } \right)} \right)\left( {r_2 \left( {\cos \theta _2  + i\sin \theta _2 } \right)} \right) \hfill \\
+   &=& r_1 .r_2 \left( {\cos \theta _1 \cos \theta _2  - \sin \theta _1 \sin \theta _2  + \left( {\sin \theta _1 \cos \theta _2  + \cos \theta _1 \sin \theta _2 } \right)i} \right) \hfill \\
+   &=& r_1 .r_2 \left( {\cos (\theta _1  + \theta _2 ) + i\sin (\theta _1  + \theta _2 )} \right) \hfill \\
+\end{eqnarray*}
+
+
+  \item Temos que
+
+\begin{equation}\label{eq03}
+\frac{1}{{\cos \theta  + i\sin \theta }} = \frac{{\cos \theta  - i\sin \theta }}
+{{\cos ^2 \theta  + \sin ^2 \theta }} = \cos \theta  - i\sin \theta
+\end{equation}
+
+Ent\~ao
+
+\[
+\begin{gathered}
+  \frac{{z_1 }}
+{{z_2 }} = \frac{{r_1 }}
+{{r_2 }}\left( {\frac{{\cos \theta _1  + i\sin \theta _1 }}
+{{\cos \theta _2  + i\sin \theta _2 }}} \right)\mathop  = \limits^{(\ref{eq03})} \frac{{r_1 }}
+{{r_2 }}\left( {\cos \theta _1  + i\sin \theta _1 } \right)\left( {\cos \theta _2  - i\sin \theta _2 } \right) \hfill \\
+   = \frac{{r_1 }}
+{{r_2 }}\left( {\cos \theta _1 \cos \theta _2  + \sin \theta _1 \sin \theta _2  + \left( {\sin \theta _1 \cos \theta _2  - \sin \theta _2 \cos \theta _1 } \right)i} \right) \hfill \\
+   = \frac{{r_1 }}
+{{r_2 }}\left( {\cos (\theta _1  - \theta _2 ) + i\sin (\theta _1  - \theta _2 )} \right) \hfill \\
+\end{gathered}
+\]
+
+
+\end{enumerate}
+\end{dem}
+
+\begin{cor}\label{cor01}
+Sejam $z_j  = r_j \left( {\cos \theta _j  + i\sin \theta _j } \right),j=1,2,\ldots,n$. Ent\~ao
+
+\begin{enumerate}[i)]
+  \item $\seq{z} = \prod\limits_{j = 1}^n {z_j }  = \seq{r} \left( {\cos \left( {\seq{\theta}} \right) + i\sin \left( {\seq{\theta}} \right)} \right)$
+
+Em particular, $z_1 = \ldots = z_n \imp r_1 = \ldots = r_n$ e $\theta _1 = \ldots = \theta _n$.
+
+Tomemos, ent\~ao, $z,r$ e $\theta$.
+
+\begin{equation}\label{eq04}
+\boxed{%
+z^n = r^n \left( \cos (n \theta) + i \sin (n \theta) \right)
+}
+\end{equation}
+
+  \item E ainda
+
+\[
+z^{-n} = r^{-n} \left( \cos (-n \theta) + i \sin (-n \theta) \right)
+\]
+
+\end{enumerate}
+\end{cor}
+
+\newpage
+
+\begin{dem}
+\begin{enumerate}[i)]
+  \item Basta aplica o item $(a)$ da Prop. \ref{prop01}.
+
+  \item Seja $z \ne 0$.
+
+\[
+\begin{gathered}
+  z^{ - n}  = \left( {r\left( {\cos \theta  + i\sin \theta } \right)} \right)^{ - n}  \hfill \\
+   = r^{ - n} \left( {\cos \theta  + i\sin \theta } \right)^{ - n}  \hfill \\
+   = \frac{1}
+{{r^n }}\left( {\frac{1}
+{{\left( {\cos \theta  + i\sin \theta } \right)^n }}} \right) \hfill \\
+  \mathop  = \limits^{(\ref{eq04})} \frac{1}
+{{r^n }}\left( {\frac{1}
+{{\cos (n\theta ) + i\sin (n\theta )}}} \right) \hfill \\
+   = \frac{1}
+{{r^n }}\left( {\cos (n\theta ) - i\sin (n\theta )} \right) \hfill \\
+  z^{ - n}  = r^{ - n} \left( {\cos ( - n\theta ) + i\sin ( - n\theta )} \right) \hfill \\
+\end{gathered}
+\]
+
+\end{enumerate}
+\end{dem}
+
+\section{F\'ormula de De Moivre}
+\label{sec03}
+
+\begin{equation}\label{eq05}
+\boxed{%
+\left( {\cos \theta  + i\sin \theta } \right)^n  = \cos (n\theta ) + i\sin (n\theta )
+}
+\end{equation}
+
+\begin{prop}\label{prop02}
+Seja $z \in \CC$.
+
+\begin{enumerate}[i)]
+  \item $|z| \mai 0$
+  \item $|z| = 0 \sse z = 0$
+  \item $|z| = |-z|$
+  \item $|z| = |\zb|$
+  \item $|\re(z)| \mei |z|$
+  \item $|\im(z)| \mei |z|$
+\end{enumerate}
+\end{prop}
+
+\begin{dem}
+Seja $z = x + yi$.
+
+\begin{enumerate}
+  \item $|z| = \sqrt{x^2 + y^2} \mai 0$, pois $x^2 + y^2 \mai 0, \forall x,y \in \R$.
+
+  \item $|z| = 0 \sse \sqrt{x^2 + y^2} = 0 \sse x^2 + y^2 = 0 \sse x = y = 0$
+
+  \item $|z| = \sqrt{x^2 + y^2} = \sqrt{(-x)^2 + (-y)^2} = |-z|$
+
+  \item $|z| = \sqrt{x^2 + y^2} = \sqrt{x^2 + (-y)^2} = |\zb|$
+
+  \item $\re(z) = x$, ent\~ao $|\re(z)| = |x| = \sqrt{x^2} \mei \sqrt{x^2 + y^2} = |z|$
+
+  \item $\im(z) = y$, ent\~ao $|\im(z)| = |y| = \sqrt{y^2} \mei \sqrt{x^2 + y^2} = |z|$
+
+\end{enumerate}
+\end{dem}
+
+\begin{prop}\label{prop03}
+Sejam $z_1,z_2 \in \CC$.
+
+\begin{enumerate}[i)]
+  \item $|z_1 z_2| = |z_1||z_2|$
+  \item $|z_1 + z_2| \mei |z_1| + |z_2|$
+\end{enumerate}
+\end{prop}
+
+\begin{dem}
+\begin{enumerate}[i)]
+  \item Temos que
+
+\begin{eqnarray*}
+  \left| {z_1 z_2 } \right|^2  &=& (z_1 z_2 )\left( {\overline {z_1 z_2 } } \right) \hfill \\
+   &=& \left( {z_1 z_2 } \right)\left( {\overline {z_1 } .\overline {z_2 } } \right) \hfill \\
+   &=& \left( {z_1 \overline {z_1 } } \right)\left( {z_2 \overline {z_2 } } \right) \hfill \\
+   &=& \left| {z_1 } \right|^2 \left| {z_2 } \right|^2  \hfill \\
+  \left| {z_1 z_2 } \right|^2  &=& \left( {\left| {z_1 } \right|\left| {z_2 } \right|} \right)^2  \hfill \\
+   \imp \left| {z_1 z_2 } \right| &=& \left| {z_1 } \right|\left| {z_2 } \right| \hfill \\
+\end{eqnarray*}
+
+
+  \item Temos que
+
+\begin{eqnarray*}
+  \left| {z_1  + z_2 } \right|^2  &=& \left( {z_1  + z_2 } \right)\left( {\overline {z_1  + z_2 } } \right) \hfill \\
+   &=& \left( {z_1  + z_2 } \right)\left( {\overline {z_1 }  + \overline {z_2 } } \right) \hfill \\
+   &=& z_1 \overline {z_1 }  + z_1 \overline {z_2 }  + z_2 \overline {z_1 }  + z_2 \overline {z_2 }  \hfill \\
+   &=& \left| {z_1 } \right|^2  + \left| {z_2 } \right|^2  + 2\re\left( {\overline {z_1 } z_2 } \right) \hfill \\
+   \mei \left| {z_1 } \right|^2  + \left| {z_2 } \right|^2  + 2\left| {\overline {z_1 } z_2 } \right| \hfill \\
+   &=& \left| {z_1 } \right|^2  + \left| {z_2 } \right|^2  + 2\left| {z_1 } \right|\left| {z_2 } \right| \hfill \\
+   \imp \left| {z_1  + z_2 } \right|^2  \mei \left( {|z_1 | + |z_2 |} \right)^2  \hfill \\
+   \imp \left| {z_1  + z_2 } \right| \mei |z_1 | + |z_2 | \hfill \\
+\end{eqnarray*}
+
+\end{enumerate}
+\end{dem}
+
+\begin{cor}\label{cor02}
+Sejam $z_1,z_2 \in \CC$.
+
+\begin{enumerate}[i)]
+  \item $|z_1 - z_2| \mei |z_1| + |z_2|$
+  \item $\left| {|z_1 | - |z_2 |} \right| \mei \left| {z_1  + z_2 } \right|$ desigualdade triangular inversa.
+\end{enumerate}
+\end{cor}
+
+
+
+\begin{dem}
+\begin{enumerate}[i)]
+  \item Temos que
+
+\[
+\left| {z_1  - z_2 } \right| = \left| {z_1  + ( - z_2 )} \right|\mathop  \mei \limits_{(b)}^{\ref{prop03}} |z_1 | + | - z_2 | = |z_1 | + |z_2 |
+\]
+
+  \item Temos que
+
+\[
+\begin{gathered}
+  |z_1 | = \left| {(z_1  + z_2 ) - z_2 } \right|\mei|z_1  + z_2 | + |z_2 | \hfill \\
+   \imp |z_1 | - |z_2 |\mei|z_1  + z_2 |(*) \hfill \\
+  |z_2 | = \left| {z_2  - z_1  + z_1 } \right|\mei|z_1  + z_2 | + |z_1 | \hfill \\
+   \imp |z_2 | - |z_1 |\mei|z_1  + z_2 | \hfill \\
+   \imp  - |z_1  + z_2 |\mei|z_1 | - |z_2 |(**) \hfill \\
+   \imp  - |z_1  + z_2 |\mei|z_1 | - |z_2 |\mei|z_1  + z_2 | \hfill \\
+   \imp \left| {|z_1 | - |z_2 |} \right|\mei|z_1  + z_2 | \hfill \\
+\end{gathered}
+\]
+
+\end{enumerate}
+\end{dem}
+%-------------------------------------------------------
+\section{Exerc\'icios Propostos}
+\label{secExP01}
+%Exerc\'icios propostos em sala.
+
+\begin{exerc}\label{exp01}
+Mostre que
+
+\begin{enumerate}[i)]
+  \item $\re(z) = \dfrac{z + \zb}{2}$
+  \item $\im(z) = \dfrac{z - \zb}{2i}$
+\end{enumerate}
+
+\end{exerc}
+
+\begin{exerc}\label{exp02}
+Sejam $z_1,z_2 \in \CC$. Mostre que
+
+\begin{enumerate}[a)]
+  \item $\zb[z_1 + z_2] = \zb[z_1] + \zb[z_2]$
+  \item $\zb[z_1 . z_2] = \zb{z_1}.\zb[z_2]$
+  \item Se $z_2 \ne 0$, ent\~ao $\zb [\left( {\dfrac{{z_1 }}
+{{z_2 }}} \right)]  = \dfrac{{\zb[z_1] }}
+{{\zb[z_2] }}$
+  \item $\zb[{\zb[z_1]}]  = z_1$
+\end{enumerate}
+\end{exerc}
+%-------------------------------------------------------
+\section{Ra\'izes n-\'esimas}
+\label{sec04}
+
+\begin{defn}
+Um n\'umero $z \in \CC$ \'e uma \textit{raiz n-\'esima} de $a \in C, a \ne 0$, se $z^n = a$. ($\underbrace {z.z \ldots z}_{n{\text{ vezes}}} = a$)
+\end{defn}
+
+Nota\c{c}\~ao: $z = \sqrt[n]{a}$
+
+\textbf{Obs}: $z$ \'e raiz n-\'esima de $a \in \CC \sse z$ \'e raiz do polin\^omio $P(x) = x^n -a$.
+
+$P(x) \in C[x] = \{$polin\^omios com coeficientes em $\CC \}$.
+
+\[
+0 = p(z) = z^n - a \imp z^n = a
+\]
+
+\begin{teo}\label{teo01}
+Seja $z,a \in \CC$ e $a \ne 0$. Denotando por
+
+\[
+z = \rho (\cos \tau  + i\sin \tau ){\text{ e }}a = r(\cos \theta  + i\sin \theta ).
+\]
+
+Ent\~ao, $z$ \'e raiz n-\'esima de $a$ se, e somente se,
+
+\[
+\rho ^n  = r{\text{ e }}\tau  = \frac{{\theta  + 2k\pi }}
+{n}
+\]
+
+para algum $k \in \Z$.
+\end{teo}
+
+\begin{dem}
+$\imp)$ Suponha que $z^n  = a,z = \rho (\cos \tau  + i\sin \tau )$ e $a = r(\cos \theta  + i\sin \theta )$.
+
+\[
+\begin{gathered}
+  z^n  = \left[ {\rho (\cos \tau  + i\sin \tau )} \right]^n  = \rho ^n (\cos n\tau  + i\sin n\tau ) = a = r(\cos \theta  + i\sin \theta ) \hfill \\
+   \imp \left\{ \begin{gathered}
+  \rho ^n \cos n\tau  = r\cos \theta (*) \hfill \\
+  \rho ^n \sin n\tau  = r\sin \theta  \hfill \\
+\end{gathered}  \right. \imp \left\{ \begin{gathered}
+  \left( {\rho ^n } \right)^2 \cos ^2 n\tau  = r^2 \cos ^2 \theta  \hfill \\
+  \left( {\rho ^n } \right)^2 \sin ^2 n\tau  = r^2 \sin ^2 \theta  \hfill \\
+\end{gathered}  \right. \hfill \\
+   \imp \left( {\rho ^n } \right)^2 \left( {\cos ^2 n\tau  + \sin ^2 n\tau } \right) = r^2 \left( {\cos ^2 \theta  + \sin ^2 \theta } \right) \hfill \\
+   \imp \left( {\rho ^n } \right)^2  = r^2  \imp \rho ^n  = r \hfill \\
+\end{gathered}
+\]
+
+Substituindo em $(*)$, temos
+
+\[
+\begin{gathered}
+  \left\{ \begin{gathered}
+  \cos n\tau  = \cos \theta  \hfill \\
+  \sin n\tau  = \sin \theta  \hfill \\
+\end{gathered}  \right. \hfill \\
+   \imp \exists k \in Z:n\tau  = \theta  + 2k\pi  \imp \tau  = \frac{{\theta + 2k\pi }}{n} \hfill \\
+\end{gathered}
+\]
+
+$\Leftarrow)$ Suponha $z = \rho (\cos \tau  + i\sin \tau ){\text{ e }}a = r(\cos \theta  + i\sin \theta )$.
+
+\[
+z^n  = \left( {\rho (\cos \tau  + i\sin \tau )} \right)^n  = \underbrace {\rho ^n }_r\left( {\cos n\tau  + i\sin n\tau } \right) = (**)
+\]
+
+e
+
+\[
+\left\{ \begin{gathered}
+  \cos n\tau  = \cos (\theta  + 2k\pi ) = \cos \theta  \hfill \\
+  \sin n\tau  = \sin (\theta  + 2k\pi ) = \sin \theta  \hfill \\
+\end{gathered}  \right.
+\]
+
+Ent\~ao
+
+\[
+(**) = r(\cos \theta  + i\sin \theta ) = a \imp z^n  = a
+\]
+
+\end{dem}
+
+Podemos escrever
+
+\begin{equation}\label{eq06}
+\boxed{%
+z = \sqrt[n]{a} = \sqrt[n]{r}\left( {\cos \left( {\frac{{\theta  + 2k\pi }}
+{n}} \right) + i\sin \left( {\frac{{\theta  + 2k\pi }}
+{n}} \right)} \right)
+}
+\end{equation}
+
+\textbf{Obs}: $z^n  = a \sse z = \sqrt[n]{r}\left( {\cos \left( {\dfrac{{\theta  + 2k\pi }}{n}} \right) + i\sin \left( {\dfrac{{\theta  + 2k\pi }}
+{n}} \right)} \right)$
+
+Se $k = 0,z_0  = \sqrt[n]{r}\left( {\cos \left( {\dfrac{\theta }
+{n}} \right) + i\sin \left( {\dfrac{\theta }
+{n}} \right)} \right)$
+
+Se $k = 1,z_1  = \sqrt[n]{r}\left( {\cos \left( {\dfrac{{\theta  + 2\pi }}
+{n}} \right) + i\sin \left( {\dfrac{{\theta  + 2\pi }}
+{n}} \right)} \right)$
+
+$\vdots$
+
+Se $k = n - 1,z_{n - 1}  = \sqrt[n]{r}\left( {\cos \left( {\dfrac{{\theta  + 2\pi (n - 1)}}
+{n}} \right) + i\sin \left( {\dfrac{{\theta  + 2\pi (n - 1)}}
+{n}} \right)} \right)$
+
+Se $k = n,z_n  = \sqrt[n]{r}\left( {\cos \left( {\dfrac{\theta }
+{n}} \right) + i\sin \left( {\dfrac{\theta }
+{n}} \right)} \right) = z_0$
+
+Se $k = n + 1,z_{n + 1}  = z_1$
+
+Ent\~ao, as raizes n-\'esimas de $a$ s\~ao $z_0,z_1,\ldots,z_{n-1}$.
+
+Com m\'odulo $\sqrt[n]{r} = \sqrt[n]{{|a|}}$ e argumento $\tau _k  = \dfrac{{\theta  + 2k\pi }}{n},k = 0,1, \ldots ,n - 1$.
+
+\begin{ex}
+Calcule as ra\'izes de $x^3 - 2$ em $\CC$.
+\end{ex}
+
+\begin{sol}
+Devemos encontrar $z \in \CC$ tal que $z^3 = 2$. Note que $n = 3$.
+
+Escrevendo $2$ na forma polar, temos
+
+\[
+\begin{gathered}
+  2 = 2(\cos 0 + i\sin 0) \hfill \\
+  \imp 2 = 2 + 0i,r\sqrt {2^2  + 0^2 }  = 2 \hfill \\
+  z_0  = \sqrt[3]{2}\left( {\cos 0 + i\sin 0} \right) = \sqrt[3]{2} \in R \hfill \\
+  z_1  = \sqrt[3]{2}\left( {\cos \left( {\frac{{2\pi }}
+{3}} \right) + i\sin \left( {\frac{{2\pi }}
+{3}} \right)} \right) = \sqrt[3]{2}\left( { - \frac{1}
+{2} + \frac{{i\sqrt 3 }}
+{2}} \right) \hfill \\
+  z_2  = \sqrt[3]{2}\left( {\cos \left( {\frac{{4\pi }}
+{3}} \right) + i\sin \left( {\frac{{4\pi }}
+{3}} \right)} \right) = \sqrt[3]{2}\left( { - \frac{1}
+{2} - \frac{{i\sqrt 3 }}
+{2}} \right) \hfill \\
+\end{gathered}
+\]
+
+\end{sol}
+
+\subsection*{Raizes da unidade}
+
+Lembrando que $z = \sqrt[n]{a} = \sqrt[n]{r}\left( {\cos \left( {\dfrac{{\theta  + 2k\pi }}{n}} \right) + i\sin \left( {\dfrac{{\theta  + 2k\pi }}
+{n}} \right)} \right)$.
+
+\begin{defn}
+Se $z \in \CC$ e $z^n = 1$, ent\~ao dizemos que $z$ \'e uma \textit{raiz n-\'esima da unidade}.
+\end{defn}
+
+Se $a=1$, temos $r=1$ e $\theta=0$. Ent\~ao
+
+\[
+\boxed{%
+z_k  = \cos \left( {\frac{{2k\pi }}
+{n}} \right) + i\sin \left( {\frac{{2k\pi }}
+{n}} \right)
+}
+\]
+
+$z_k$ \'e raiz da unidade. Logo, se
+
+\[
+\begin{gathered}
+  k = 0 \imp z_0  = \cos 0 + i\sin 0 = 1 \hfill \\
+  k = 1 \imp z_1  = \cos \left( {\frac{{2\pi }}
+{n}} \right) + i\sin \left( {\frac{{2\pi }}
+{n}} \right) = z_0 . \omega  \hfill \\
+  k = 2 \imp z_2  = \cos \left( {\frac{{4\pi }}
+{n}} \right) + i\sin \left( {\frac{{4\pi }}
+{n}} \right) = z_0 . \omega^2 \hfill \\
+  k = n - 1 \imp z_{n - 1}  = \cos \left( {\frac{{2(n - 1)\pi }}
+{n}} \right) + i\sin \left( {\frac{{2(n - 1)\pi }}
+{n}} \right) \hfill \\
+  k = n \imp z_n  = \cos (2\pi ) + i\sin (2\pi ) = 1 \hfill \\
+  k = n + 1 \imp z_{n + 1}  = \cos \left( {\frac{{2\pi }}
+{n}} \right) + i\sin \left( {\frac{{2\pi }}
+{n}} \right) = z_1  \hfill \\
+   \vdots  \hfill \\
+\end{gathered}
+\]
+
+Ent\~ao, as ra\'izes da unidade s\~ao $\left\{ {1,z_1  = \omega ,z_2  = \omega ^2 , \ldots ,z_{n - 1}  = \omega ^{n - 1} } \right\}$.
+
+Veja a interpreta\c{c}\~ao geom\'etrica no livro do Geraldo Ávila.
+
+\[
+z_k  = \sqrt[n]{r}\left( {\cos \left( {\frac{{\theta  + 2k\pi }}
+{n}} \right) + i\sin \left( {\frac{{\theta  + 2k\pi }}
+{n}} \right)} \right)
+\]
+
+usando soma de arcos para seno e cosseno, obtemos
+
+\[
+z_k  = \sqrt[n]{r}\underbrace {\left( {\cos \left( {\frac{\theta }
+{n}} \right) + i\sin \left( {\frac{\theta }
+{n}} \right)} \right)}_{z_0 }\underbrace {\left( {\cos \left( {\frac{{2k\pi }}
+{n}} \right) + i\sin \left( {\frac{{2k\pi }}
+{n}} \right)} \right)}_{\omega ^k }
+\]
+
+\begin{ex}
+Calcule as raizes do polin\^omio $P(x) = x^3 - 8$.
+\end{ex}
+
+\begin{sol}
+$z \in \CC$ tal que $z^3 = 8$. Seja $z_0 = 2$. Como as ra\'izes da unidade s\~ao $1,\omega,\omega^2$, ent\~ao
+
+\[
+\begin{gathered}
+  \omega  = \cos \left( {\frac{{2\pi }}
+{3}} \right) + i\sin \left( {\frac{{2\pi }}
+{3}} \right) =  - \frac{1}
+{2} + i\frac{{\sqrt 3 }}
+{2} \hfill \\
+  \omega ^2  = \overline \omega   =  - \frac{1}
+{2} - i\frac{{\sqrt 3 }}
+{2} \hfill \\
+\end{gathered}
+\]
+
+Ent\~ao, as raizes de $P(x)$ s\~ao $\boxed{2 = z_0}, 2 \omega = z_1 = \omega$ e $2 \omega^2 = z_2 = z_0 \omega^2$, ou seja,
+
+\[
+\begin{gathered}
+  2\omega  = 2\left( { - \frac{1}
+{2} + \frac{{i\sqrt 3 }}
+{2}} \right) = \boxed{1 + i\sqrt 3 }{\text{ e}} \hfill \\
+  2\omega ^2  = 2\left( { - \frac{1}
+{2} - \frac{{i\sqrt 3 }}
+{2}} \right) = \boxed{ - 1 - i\sqrt 3 }. \hfill \\
+\end{gathered}
+\]
+
+\end{sol}
+
+\subsection*{Raizes primitivas}
+
+\begin{defn}
+Uma \textit{raiz n-\'esima primitiva da unidade} \'e uma raiz n-\'esima $z \ne 1$ tal que $n$ \'e o menor positivo tal que $z^n = 1$.
+\end{defn}
+
+\begin{ex}
+Considere $\omega  = \cos \left( {\dfrac{{2\pi }}{n}} \right) + i\sin \left( {\dfrac{{2\pi }}{n}} \right),\omega$ \'e raiz primitiva para qualquer $n$.
+\end{ex}
+
+
+
+
+\section{A Exponencial}
+\label{sec05}
+
+\begin{defn}
+Dado $z \in \CC, z = c + iy$, definimos
+
+\begin{equation}\label{eq07}
+\boxed{e^z  = e^x (\cos y + i\sin y)}
+\end{equation}
+
+de onde
+
+\begin{equation}\label{eq08}
+\boxed{e^{iy}  = \cos y + i\sin y}
+\end{equation}
+
+\end{defn}
+
+\begin{teo}[propriedades]\label{teo02}
+Sejam $z,z_1,z_2 \in \CC$.
+
+\begin{enumerate}[i)]
+  \item $e^{z_1  + z_2 }  = e^{z_1 } .e^{z_2 }$
+  \item $e^{ - z}  = \dfrac{1}{{e^z }}$
+  \item $\left( {e^z } \right)^n  = e^{nz} ,\forall n \in \Z$
+  \item $e^z  \ne 0$
+  \item $|e^z | = e^{\re (z)}$
+  \item $e^z  = 1 \sse z = 2k\pi i,{\text{ para algum }}k \in \Z$
+\end{enumerate}
+\end{teo}
+
+\begin{dem}
+Os itens de $i)$ a $iii)$ encontram-se resolvidos em Geraldo Ávila, p\'ag. 23.
+
+\begin{enumerate}[i)] \setcounter{enumi}{3} %inicia o contador a partir do 4.
+%iv
+  \item Suponha, por absurdo, que para $z = x + iy$ tenhamos $e^z = 0$. Ent\~ao $e^x (\cos y + i \sin y) = 0$.
+
+Logo, $e^x = 0$ ou $\cos y + i \sin y = 0$.
+
+Mas $e^x \ne 0, \forall x \in \R$. Logo $\cos y + i \sin y = 0 + 0i$, ou seja, $0 = \cos y = \sin y$. Absurdo.
+
+%v
+  \item Note que
+
+\begin{eqnarray*}
+  |e^z | &=& \left| {e^x (\cos y + i\sin y)} \right| \hfill \\
+   &=& \left| {e^x \cos y + i\left( {e^x \sin y} \right)} \right| \hfill \\
+   &=& \sqrt {\left( {e^x \cos y} \right)^2  + \left( {e^x \sin y} \right)^2 }  \hfill \\
+   &=& \sqrt {(e^x )^2 \left( {\cos ^2 y + \sin ^2 y} \right)}  \hfill \\
+   &=& e^x  \hfill \\
+  |e^z | &=& e^{\re(z)}  \hfill \\
+\end{eqnarray*}
+
+%vi
+  \item Note que
+
+\[
+\begin{gathered}
+  e^z  = 1 \sse e^x (\cos y + i\sin y) = 1 \hfill \\
+   \sse e^x \cos y + i\left( {e^x \sin y} \right) = 1 + 0i \hfill \\
+   \sse \left\{ \begin{gathered}
+  e^x \cos y = 1 \hfill \\
+  e^x \sin y = 0 \sse \sin y = 0 \sse y = 2k\pi ,{\text{ para algum }}k \in \Z{\text{ ou }}y = \alpha \pi ,\alpha {\text{ \'i mpar}} \hfill \\
+\end{gathered}  \right. \hfill \\
+\end{gathered}
+\]
+
+Temos $e^x \cos y = 1$. N\~ao ocorre $y = \alpha \pi, \alpha$ \'impar.
+
+Pois nesse caso, $\cos y = -1 \imp -e^x = 1$, absurdo.
+
+Logo, $y = 2k\pi \imp \cos y = 1 \imp e^x = 1 \imp x = 0$.
+
+Ent\~ao, $z = \underbrace x_0 + i\underbrace y_{2k\pi },z = 2k\pi i$.
+\end{enumerate}
+\end{dem}
+
+
+
+
+\section{Conjuntos de Pontos no Plano}
+\label{sec06}
+
+\begin{defn}
+Seja $r \in \Z,r > 0$ e $z_0 \in \CC$. A \textbf{bola aberta} com centro $z_0$ e raio $r$ \'e o conjunto
+
+\[
+B_r (z_0 ) = \left\{ {z \in \CC:|z - z_0 | < r} \right\}
+\]
+
+de todos os n\'umeros complexos cuja dist\^ancia a $z_0$ \'e menor do que $r$.
+\end{defn}
+
+\myfig{fig05}{Bola aberta e vizinhan\c{c}a.}
+
+\begin{defn}
+A \textbf{bola fechada} com centro $z_0$ e raio $r$ \'e o conjunto
+
+\[
+B_r [z_0 ] = \overline {B_r (z_0 )}  = \left\{ {z \in \CC:|z - z_0 | \mei r} \right\}
+\]
+
+que inclui a fronteira, isto \'e, o c\'irculo $\left\{ {z \in \CC:|z - z_0 | = r} \right\}$.
+\end{defn}
+
+\begin{defn}
+Uma \textbf{vizinhan\c{c}a} de $z_0 \in \CC$ \'e um conjunto $V \subset \CC$ que cont\'em uma bola de centro $z_0$.
+\end{defn}
+
+\begin{ex}
+$B_r (z_0)$ \'e vizinhan\c{c}a de $z_0$ e $\overline{B_r (z_0)}$ tambem \'e vizinhan\c{c}a de $z_0$.
+\end{ex}
+
+\begin{defn}
+Dizemos que $z_0 \in \CC$ \'e um \textbf{ponto interior} de $\Omega \in \CC$ se $\Omega$ \'e vizinhan\c{c}a de $z_0$. Ou seja, existe uma bola aberta de centro $z_0$ contida em $\Omega$.
+
+\[
+\text{interior de $A$}: \operatorname{int}A = \{ z \in \CC; \exists r > 0 : D_r (z) \subset A \}
+\]
+\end{defn}
+
+\begin{defn}
+Dizemos que $\Omega$ \'e um conjunto \textbf{aberto}, se todos os seus pontos s\~ao interiores.
+\end{defn}
+
+\begin{prop}\label{prop04}
+Uma bola aberta $B_r (z_0)$ \'e um conjunto aberto.
+\end{prop}
+
+\begin{dem}
+Precisamos provar que dado $\omega \in B_r (z_0)$ existe $\varepsilon > 0$ tal que $B_\varepsilon (\omega) \subset B_r (z_0)$.
+
+Seja $z \in B_\varepsilon (\omega)$. Provar que $z \in B_r (z_0)$, ou seja, $|z - z_0| < r$.
+
+
+\myfig{fig06}{}
+
+Seja $B_\varepsilon (\omega)$ (Fig. \ref{fig06}).
+
+Seja $\delta = |\omega - z_0|$, ent\~ao $\delta < r$.
+
+Ent\~ao, $|z - z_0 | = |z - \omega  + \omega  - z_0 | \mei |z - \omega | + |\omega  - z_0 |$.
+
+Seja $\varepsilon < r - \delta$. Ent\~ao,
+
+\[
+\begin{gathered}
+  \underbrace {|z - \omega |}_{ < \varepsilon } + \underbrace {|\omega  - z_0 |}_{ = \delta } < \varepsilon  + \delta  < r - \delta  + \delta  = r \hfill \\
+   \imp |z - z_0 | < r \hfill \\
+\end{gathered}
+\]
+
+Portanto, $z \in B_r (z_0)$.
+\end{dem}
+
+\begin{defn}
+Seja $F \subset \CC$. Dizemos que $F$ \'e \textbf{fechado} se, e somente se, o seu complemento $F \backslash \CC$ for aberto. Ou seja, $F \backslash \CC = \left\{ {z \in \CC;z \notin F} \right\}$.
+\end{defn}
+
+\begin{ex}
+Seja $\Omega  = \left\{ {z \in \CC:3 \mei |z| < 5} \right\}$.
+
+
+
+\myfig{fig07}{$\Omega$ n\~ao \'e aberto e nem fechado.}
+
+\end{ex}
+
+\begin{defn}
+Seja $\Omega \subset \CC$. A \textbf{fronteira} de $\Omega$ \'e o conjunto $\partial \Omega  = \{ z \in \CC:$toda bola com centro $z$ intercepta $\Omega$ e $\Omega \backslash \CC$, ou seja, $z \in \partial \Omega \sse \forall r > 0, B_r (z) \cap \Omega \ne \emptyset$ e $B_r (z) \cap \Omega \backslash \CC \ne \emptyset$.
+\end{defn}
+
+\begin{ex}
+Um ponto de $\Omega$ \textit{pode ou n\~ao} pertencer a $\partial \Omega$. Seja $\Omega  = \left\{ {z \in \CC:3 \mei |z| < 5} \right\}$.
+
+Note que $\partial \Omega  = \left\{ {z \in \CC:|z| = 3{\text{ ou }}|z| = 5} \right\}$, ent\~ao $\partial \Omega \not\subset \Omega$.
+\end{ex}
+
+Nota\c{c}\~ao:
+
+$\pint{\Omega} =$ interior de $\Omega$;
+
+$\Omega$ aberto $\sse \pint{\Omega} = \Omega$;
+
+$\widehat{\Omega} =$ exterior de $\Omega = \{$ pontos interiores de $\Omega \backslash \CC \}$;
+
+$\CC = \pint{\Omega} \cup \partial \Omega \cup \widehat{\Omega}$;
+
+$\zb[\Omega] =$ fecho de $\Omega = \Omega \cup \partial \Omega$.
+
+\subsection*{Conjuntos Conexos}
+
+\begin{defn}
+Um conjunto $\Omega \subset \CC$ \'e \textbf{conexo} se para quaisquer dois pontos $z_1$ e $z_2$ em $\Omega$, existir uma aplica\c{c}\~ao $\varphi:[t_1,t_2] \subset \R \to \CC$ tal que
+
+\[
+\varphi (t_1 ) = z_1 ,\varphi (t_2 ) = z_2 {\text{ e }}\varphi (t) \in \Omega ,\forall t \in (t_1 ,t_2 ),
+\]
+
+e ainda, $\varphi (t) = (\alpha(t),\beta(t))$, com $\alpha$ e $\beta$ cont\'inuas em $[t_1,t_2] \to \R$.
+\end{defn}
+
+%Subfigure
+\begin{figure}[!htb]
+  \centering
+  \subfigure[Conjunto conexo.]{\label{fig08a}%
+  \includegraphics{figuras/fig08a}}\quad
+  \subfigure[Conjunto desconexo.]{\label{fig08b}%
+  \includegraphics{figuras/fig08b}}
+  \caption{Conjuntos conexo e desconexo.}\label{fig08}
+\end{figure}
+
+
+
+\begin{defn}
+Um conjunto $\Omega \subset \CC$ \'e \textbf{limitado} se existe um n\'umero real $M > 0$ tal que $|z| \mei M, \forall z \in \Omega$. Ou seja, $\exists M > 0$ tal que $B_M [0] \supset \Omega$.
+\end{defn}
+
+\myfig{fig09}{$\Omega$ \'e limitado.}
+
+\begin{defn}
+Um conjunto $\Omega \subset \CC$ \'e \textbf{compacto} se \'e limitado e fechado.
+\end{defn}
+
+\subsection*{Bola aberta em representa\c{c}\~ao polar}
+
+\[
+\begin{gathered}
+  |\omega | = r \hfill \\
+  \omega  = r(\cos \theta  + i\sin \theta ) \hfill \\
+  \omega  = re^{i\theta }  \hfill \\
+\end{gathered}
+\]
+
+\begin{equation}\label{eq09}
+\boxed{z = z_0  + re^{i\theta } }
+\end{equation}
+
+\myfig{fig10}{Fronteira da bola $B_r (z_0)$.}
+
+
+
+
+\subsection*{Parametriza\c{c}\~ao da Reta}
+
+A parametriza\c{c}\~ao do segmento de reta $\overline{\alpha \beta}$ \'e $\gamma (t) = \alpha + (\beta - \alpha) t$.
+
+Note que $\gamma(0) = \alpha$ e $\gamma(1) = \beta$.
+
+\begin{ex}
+Descreva $\Omega  = \left\{ {z \in \CC: \re \left( {z^2 } \right) < 0} \right\}$
+
+Seja $z = x + iy, \re (z) = x$.
+
+\[
+\begin{gathered}
+  \re(z^2 ) = x^2  - y^2  \hfill \\
+  \re(z^2 ) < 0 \sse x^2  - y^2  < 0 \hfill \\
+   \sse y^2  - x^2  > 0 \hfill \\
+   \sse (y - x)(y + x) > 0 \hfill \\
+  \left\{ \begin{gathered}
+  y - x > 0{\text{ e }}y + x > 0{\text{ ou}} \hfill \\
+  y - x < 0{\text{ e }}y + x < 0 \hfill \\
+\end{gathered}  \right. \hfill \\
+  \left\{ \begin{gathered}
+  y > x{\text{ e }}y >  - x{\text{ ou}} \hfill \\
+  y < x{\text{ e }}y <  - x \hfill \\
+\end{gathered}  \right. \hfill \\
+  \left\{ \begin{gathered}
+  |y| > x{\text{ ou}} \hfill \\
+  |y| < x \hfill \\
+\end{gathered}  \right. \hfill \\
+\end{gathered}
+\]
+
+
+\myfig{fig11}{}
+
+$\Omega = \Omega_1 \cup \Omega_2$, onde
+
+\[
+\begin{gathered}
+  \Omega _1  = \left\{ {z = re^{i\theta } :{\raise0.5ex\hbox{$\scriptstyle \pi $}
+\kern-0.1em/\kern-0.15em
+\lower0.25ex\hbox{$\scriptstyle 4$}} < \theta  < {\raise0.5ex\hbox{$\scriptstyle {3\pi }$}
+\kern-0.1em/\kern-0.15em
+\lower0.25ex\hbox{$\scriptstyle 4$}}} \right\} \hfill \\
+  \Omega _2  = \left\{ {z = re^{i\theta } :{\raise0.5ex\hbox{$\scriptstyle { - 3\pi }$}
+\kern-0.1em/\kern-0.15em
+\lower0.25ex\hbox{$\scriptstyle 4$}} < \theta  < {\raise0.5ex\hbox{$\scriptstyle { - \pi }$}
+\kern-0.1em/\kern-0.15em
+\lower0.25ex\hbox{$\scriptstyle 4$}}} \right\} \hfill \\
+\end{gathered}
+\]
+
+\end{ex}
+
+
+
+
+%-------------------------------------------------------
+\section{Exerc\'icios Propostos}
+\label{secExP02}
+%Exerc\'icios propostos em sala.
+
+\begin{exerc}\label{exp03}
+Mostre que $\Omega$ \'e aberto $\sse \Omega \cap \partial \Omega = \emptyset$.
+\end{exerc}
+
+\begin{sol}
+$\imp)$ Suponha $\Omega$ aberto. Dado $z_0 \in \Omega, \exists r > 0$ tal que $B_r (z_0) \subset \Omega \imp B_r (z_0) \cap \Omega \backslash \CC = \emptyset$.
+
+Implica $z_0 \notin \partial \Omega \imp \Omega \cap \partial \Omega = \emptyset$.
+
+$\Leftarrow)$ Suponha $\Omega \cap \partial \Omega \imp \exists x \in \Omega$ e $x \in \partial \Omega$.
+
+$\imp \forall r > 0, B_r (x) \cap \Omega \backslash \CC \ne \emptyset$
+
+$\imp \forall r > 0, B_r (x) \not\subset \Omega$.
+
+Portanto, $\Omega$ n\~ao \'e aberto. (Contradiz com a defini\c{c}\~ao de aberto).
+\end{sol}
+
+\begin{exerc}\label{exp04}
+Mostre que $\Omega$ \'e fechado $\sse \Omega = \overline{\Omega}$.
+\end{exerc}
+
+
+
+\chapter{Fun\c{c}\~oes Anal\'iticas}
+\label{chap02}
+
+
+\section{Fun\c{c}\~oes de uma Vari\'avel Complexa}
+\label{sec07}
+
+\subsection*{Introdu\c{c}\~ao}
+
+Iremos estudar fun\c{c}\~oes do tipo $f: \Omega \subset \CC \to \CC$.
+
+
+\myfig{fig12}{}
+
+$\Omega = D(f) =$ dom\'inio de $f$.
+
+$I = \im (f) = \{ {f(z):z \in \Omega} \}$
+
+Nota\c{c}\~ao: $\omega = f(z)$ chamamos de \textit{fun\c{c}\~ao complexa} ou \textit{fun\c{c}\~ao de uma vari\'avel complexa}.
+
+\begin{ex}
+$f(z) = \dfrac{3z - 5i}{(z-i)(z+7)}$ n\~ao est\'a espec\'ifico o dom\'inio de $f$.
+
+Convencionamos ent\~ao que o dom\'inio de $f$ \'e o conjunto $\Omega \subset \CC$ tal que $f$ esteja bem definida para todo $z \in \Omega$.
+
+Neste caso, o dom\'inio de $f$ \'e $\Omega = \{ z \in \CC: z \ne i \text{ e } z \ne -7 \}$.
+\end{ex}
+
+
+
+
+\subsection*{Fun\c{c}\~oes Associadas}
+
+Seja $f: \Omega \subset \CC \to \CC$ tal que $\omega = f(z)$. $z = x + iy$, ent\~ao $\omega = f(x + iy)$, e ainda,
+
+\[
+\omega = f(x + iy) = u(x,y) + iv(x,y)
+\]
+
+onde $u,v$ podem ser vistas como fun\c{c}\~oes de $\Omega \subset \R^2$ para $\R$. E $u(x,y) = \re(f(z))$ \'e a parte real de $f$ e $v(x,y) = \im (f(z))$ \'e a parte imagin\'aria de $f$.
+
+\begin{ex}
+Seja $f(z) = z^2 + 3z - 5$.
+\end{ex}
+
+\begin{sol}
+Seja $z = x + iy$. Ent\~ao
+
+\begin{eqnarray*}
+  f(z) = f(x + iy) &=& (x + iy)^2 + 3 (x + iy) - 5 \hfill \\
+   &=& x^2 - y^2 + 2ixy + 3x + 3iy - 5 \hfill \\
+   \imp f(x + iy) &=& x^2 - y^2 + 3x - 5 + i(2xy + 3y) \hfill \\
+   &\imp& \left\{ \begin{gathered}
+  u(x,y) = x^2 - y^2 + 3x - 5 \hfill \\
+  v(x,y) = 2xy + 3y \hfill \\
+\end{gathered}  \right. \hfill \\
+\end{eqnarray*}
+
+\end{sol}
+
+\begin{ex}
+Seja $f(z) = \exp(z^2 + 4z)$.
+\end{ex}
+
+\begin{sol}
+Seja $z = x + iy$.
+
+\[
+\begin{gathered}
+  f(z) = f(x + iy) = \exp(x^2 - y^2 + 4x + i(2xy + 4y)) \hfill \\
+  z^2 + 4z = (x + iy)^2 + 4(x + iy) = x^2 - y^2 + 2ixy + 4x + 4iy \hfill \\
+  = e^{x^2 - y^2 + 4x}.\left( {\cos(2xy + 4y) + i \sin (2xy +4y)} \right) \hfill \\
+  = \underbrace {e^{x^2 - y^2 + 4x} \cos (2xy + 4y)}_{u(x,y)} + \underbrace {i \left( {e^{x^2 - y^2 + 4x} \sin (2xy + 4y)} \right)}_{v(x,y)} \hfill \\
+\end{gathered}
+\]
+\end{sol}
+
+\textbf{Obs}: A imagem de uma fun\c{c}\~ao complexa pode ser toda de n\'umeros reais.
+
+\begin{ex}
+Seja $f: \CC \to \R$ tal que $f(z) = |z|$. Esta \'e a \textbf{fun\c{c}\~ao m\'odulo}. Note que para $z = x + iy$, temos
+\[
+f(z) = f(x + iy) = |x + iy| = \sqrt{x^2 + y^2}
+\]
+
+se $y = 0, f(z) = f(x) = \sqrt{x^2} = |x|$.
+\end{ex}
+
+\begin{defn}
+Sejam $f: \Omega \subset \CC \to \CC$ e $f(x + iy) = u(x,y) + iv(x,y)$. A \textbf{fun\c{c}\~ao conjugada} \'e a fun\c{c}\~ao dada por
+
+\[
+\zb[f](x + iy) = u(x,y) - iv(x,y)
+\]
+\end{defn}
+
+\begin{defn}
+Sejam $f$ e $g$ fun\c{c}\~oes complexas e seja $D_1 = D(f)$ o dom\'inio de $f$ e $D_2 = D(g)$ o dom\'inio de $g$.
+
+Definimos
+
+\begin{enumerate}[i)]
+  \item $(f \pm g)(z) = f(z) \pm g(z)$
+  \item $(fg)(z) = f(z)g(z)$
+
+Note que \'e o produto de n\'umeros complexos.
+
+  \item Se $g(z) \ne 0, \forall z \in D(g)$, ent\~ao $\left( {\dfrac{f}{g}} \right)(z) = \dfrac{f(z)}{g(z)}$.
+\end{enumerate}
+
+O dom\'inio de $f \pm g$ e $fg$ \'e $D_1 \cap D_2$ e o dom\'inio de $\dfrac{f}{g} = D_1 \cap \Omega$, onde $\Omega = \left\{ {z \in D_2: f_2(z) \ne 0} \right\}$
+\end{defn}
+
+\begin{defn}
+Seja $f: \Omega \subset \to \CC$. Dizemos que $f$ \'e uma \textit{fun\c{c}\~ao limitada} em $\Omega$ se existe um n\'umero real $M > 0$ tal que $|f(z)| \mei M, \forall z \in \Omega$.
+\end{defn}
+
+\section{Limite e Continuidade}
+
+\begin{defn}[ponto de acumula\c{c}\~ao]
+Dizemos que um ponto $z_0 \in \CC$ \'e o ponto de acumula\c{c}\~ao de um conjunto $\Omega \subset \CC$ se qualquer vizinhan\c{c}a de $z_0$ contiver infinitos pontos de $\Omega$.
+\end{defn}
+
+\textbf{Obs}: $\Omega \cup \{$pontos de acumula\c{c}\~ao de $\Omega \} = \zb[\Omega]$ (fecho)
+
+\begin{defn}[limite]
+Seja $\Omega \subset \CC$ e $z_0$ um ponto de acumula\c{c}\~ao de $\Omega$. Dizemos que a fun\c{c}\~ao $f:\Omega \to \CC$ tem limite $L$ quando $z$ tende a $z_0$ se dado $\varepsilon > 0, \exists \delta = \delta_{z_0} (\varepsilon)$ tal que $|f(z) - L| < \varepsilon$, sempre que $0 < |z - z_0| < \delta$, ou seja, $0 < |z - z_0| < \delta \imp |f(z) - L| < \varepsilon$.
+
+Ainda, $z \in \Omega \cap V'_{\delta} (z_0) \imp f(z) \in V_{\varepsilon} (L)$.
+\end{defn}
+
+\myfig{fig13}{}
+
+Nota\c{c}\~ao: $\limite{f(z)}{z}{z_0} = L$.
+
+\begin{ex}
+Seja $f(z) = \dfrac{z + 3i}{2}$ e $z_0 = 2 - i$. Ent\~ao, $\limite{f(z)}{z}{z_0} = i + 1$.
+\end{ex}
+
+\begin{sol}
+Rascunho
+
+\[
+\left| {f(z) - L} \right| = \left| {\frac{{z + 3i}}
+{2} - (i + 1)} \right| = \left| {\frac{{z - (2 - i)}}
+{2}} \right|
+\]
+
+Dado $\varepsilon > 0$, temos $\delta = 2 \varepsilon$.
+
+Assim, $0 < |z - (2 - i)| < \delta = 2 \varepsilon$, temos
+
+\[
+\begin{gathered}
+  \left| {\frac{{z - (2 - i)}}
+{2}} \right| < \varepsilon  \hfill \\
+   \imp |f(z) - L| < \varepsilon  \hfill \\
+\end{gathered}
+\]
+
+\end{sol}
+
+\begin{defn}[Continuidade]
+Seja $\Omega \subset \CC$ e $z_0 \in \Omega$. Dizemos que a fun\c{c}\~ao $f:\Omega \to \CC$ \'e \textit{cont\'inua} em $z_0$ se $\limite{f(z)}{z}{z_0} = f(z_0)$.
+\end{defn}
+
+\begin{ex}
+Seja $f(z) = \dfrac{z + 3i}{2}$ e $z_0 = 2 - i$.
+\end{ex}
+
+\begin{sol}
+\[
+\begin{gathered}
+  \limite{f(z)}{z}{z_0} = 1 + i \hfill \\
+  f(z_0) = f(2 - i) = \dfrac{(2 - i) + 3i}{2} = \dfrac{2i + 2}{2} = i + 1 \hfill \\
+\end{gathered}
+\]
+
+Logo, $\limite{f(z)}{z}{z_0} = f(z_0)$, ou seja, $f$ \'e cont\'inua em $z_0$.
+\end{sol}
+
+\begin{ex}
+Verifique se $g(z)$ \'e cont\'inua, onde
+
+\myfuncS{g(z)}{0}{z = 2 - i}{\dfrac{z + 3i}{2}}{z \ne 2 - i}
+\end{ex}
+
+\begin{sol}
+\[
+\limite{g(z)}{z}{2 - i} = 1 + i \ne 0 = g(2 - i)
+\]
+
+Logo, $g$ n\~ao \'e cont\'inua em $2 - i$.
+\end{sol}
+
+\begin{ex}
+Mostre que $\limite{(z^2 + 3z)}{z}{2i} = -4 + 6i$
+\end{ex}
+
+\begin{sol}
+Rascunho
+
+\begin{eqnarray*}
+  |f(x) - L| &=& |z^2  + 3z - ( - 4 + 6i)| \hfill \\
+   &=& |z^2  + 3z + 4 - 6i| \hfill \\
+   &=& |z^2  + 4 + 3(z - 2i)| \hfill \\
+   &=& |(z - 2i)(z + 2i) + 3(z - 2i)| \hfill \\
+   &=& |(z - 2i)(z + 2i + 3)| \hfill \\
+   &=& |z - 2i||z + 2i + 3| \mei |z - 2i|\left( {|z| + |2i| + 3} \right) \hfill \\
+   &\imp & |z - 2i|\left( {|z| + 5} \right) < |z - 2i|(3 + 5) \hfill \\
+\end{eqnarray*}
+
+Podemos assumir que $|z|<3$.
+
+Logo, $|z^2 + 3z - (-4 + 6i)| < 8 |z - 2i|$.
+
+Resolvendo o exerc\'icio temos.
+
+Dado $\varepsilon > 0$, tome $\delta = \min \{ {\raise0.5ex\hbox{$\scriptstyle \varepsilon $}
+\kern-0.1em/\kern-0.15em
+\lower0.25ex\hbox{$\scriptstyle 8$}},1 \}$. Ent\~ao, $0 < |z - 2i| < \delta \mei {\raise0.5ex\hbox{$\scriptstyle \varepsilon $}
+\kern-0.1em/\kern-0.15em
+\lower0.25ex\hbox{$\scriptstyle 8$}}$.
+
+\[
+\begin{gathered}
+   \imp 0 < 8|z - 2i| < \varepsilon  \hfill \\
+   \imp 0 < |z^2  + 3z - ( - 4 + 6i)| < 8|z - 2i| < \varepsilon  \hfill \\
+   \imp |f(z) - L| < \varepsilon  \hfill \\
+\end{gathered}
+\]
+
+Resta mostrar que $|z| < 3$, para o $\delta$ escolhido
+
+\[
+\begin{gathered}
+  |z| = |z - 2i + 2i| \mei |z - 2i| + 2 < \delta + 2 \mei 1 + 2 \hfill \\
+   \imp |z| < 3 \hfill \\
+\end{gathered}
+\]
+
+\end{sol}
+
+\begin{defn}
+Seja $\Omega \subset \CC$ e $f:\Omega \to \CC$. Dizemos que $L$ \'e o limite de $f(z)$ quando $z$ tende a infinito, se dado $\varepsilon > 0$, existe um n\'umero real $M > 0$ tal que $|f(z) - L| < \varepsilon, \forall z \in \Omega$ tal que $|z| > M$.
+\end{defn}
+
+Nota\c{c}\~ao: $\limiteI[z]{f(z)} = L$
+
+\begin{defn}
+Seja $f:\Omega \subset \CC \to \CC$. Dizemos que o limite de $f(z)$ \'e infinito quando $z$ tende para $z_0$ se dado $K > 0$, existe $\delta > 0$ tal que $|f(z)| > K, \forall z \in \Omega \cap B_{\delta} (z_0)$.
+
+Dizemos que o limite de $f(z)$ \'e infinito quando $z$ tende a infinito se dado $K>0, \exists M>0$ tal que $|f(z)| > K, \forall z \in \Omega$ tal que $|z| > M$.
+
+\[
+\limite{f(z)}{z}{z_0} = \infty \text{ e } \limiteI[z]{f(z)} = \infty
+\]
+
+\end{defn}
+
+\begin{teo}\label{teo03}
+Sejam $f = u + iv$ com dom\'inio $D \subset \CC$ e $L = a + bi$. Ent\~ao $\limite{f(z)}{z}{z_0} = L$ se, e somente se,
+
+\[
+\limite{u(z)}{z}{z_0} = a \text{ e } \limite{v(z)}{z}{z_0} = b.
+\]
+
+Isto significa que se $f(z) = u(x,y) + iv(x,y)$, ent\~ao
+
+\[
+\limite{f(z)}{z}{z_0} = \limite{u(x,y)}{z}{z_0} + i \limite{v(x,y)}{z}{z_0}
+\]
+
+quando tais limites existirem.
+\end{teo}
+
+\begin{dem}
+$\imp)$ $\limite{f(z)}{z}{z_0} = L = a + bi$.
+
+Dado $\varepsilon > 0, \exists \delta > 0$ tal que $0 < |z - z_0| < \delta \imp |f(z) - L| < \varepsilon$.
+
+Fazendo $z = x + iy$ e $f(z) = u(x,y) + iv(x,y)$, obtemos
+
+\[
+\begin{gathered}
+  |u(x,y) + iv(x,y) - a - bi| < \varepsilon  \hfill \\
+   \imp |\underbrace {u(x,y) - a}_{\re(f(z) - L)} + i\underbrace {(v(x,y) - b)}_{\im(f(z) - L)}| < \varepsilon  \hfill \\
+\end{gathered}
+\]
+
+Lembrando que $|\im(z)| < |z|$ e $|\re(z)| < |z|$, temos
+
+\[
+\begin{gathered}
+  \left\{ \begin{gathered}
+  |u(x,y) - a| < |f(x) - L| < \varepsilon  \hfill \\
+  |v(x,y) - b| < |f(x) - L| < \varepsilon  \hfill \\
+\end{gathered}  \right. \hfill \\
+   \imp \limite{u(x,y)}{z}{z_0} = a{\text{ e }}\limite{v(x,y)}{z}{z_0} = b. \hfill \\
+\end{gathered}
+\]
+
+
+$\volta)$ Dado $\varepsilon > 0, \exists \delta > 0$ tal que $0 < |z - z_0| < \delta$
+
+\[
+|u(x,y) - a| < \frac{\varepsilon }
+{2}{\text{ e }}|v(x,y) - b| < \frac{\varepsilon }
+{2}
+\]
+
+Como $z = x + iy$ e $L = a + bi$, temos
+
+\begin{eqnarray*}
+  |f(z) - L| &=& |u(x,y) + i v(x,y) - a - bi| \\
+  &=& |u(x,y) - a + i(v(x,y) - b)| \\
+  &\mei& |u(x,y) - a| + |v(x,y) - b| < \frac{\varepsilon}{2} + \frac{\varepsilon}{2} = \varepsilon
+\end{eqnarray*}
+
+Portanto, $\limite{f(z)}{z}{z_0} = L = a + bi$.
+\end{dem}
+
+\begin{cor}\label{cor03}
+A fun\c{c}\~ao $f(z) = u(x,y) + iv(x,y)$ \'e cont\'inua no ponto $z_0 = x_0 + i y_0 \in D(f)$ se, e somente se, $u(x,y)$ e $v(x,y)$ s\~ao cont\'inuas em $z_0$.
+\end{cor}
+
+\begin{dem}
+$f(z)$ \'e cont\'inua em $z_0 \in D(f) \sse \limite{f(z)}{z}{z_0} = f(z_0)$.
+
+Pelo Teo. \ref{teo03} $\sse \limite{u(x,y)}{z}{z_0} = u(x_0,y_0)$ e $\limite{v(x,y)}{z}{z_0} = v(x_0,y_0)$.
+
+$\sse u(x,y)$ \'e cont\'inua em $(x_0,y_0)$ e $v(x,y)$ \'e cont\'inua em $(x_0,y_0)$.
+\end{dem}
+
+
+
+
+\subsection*{Revis\~ao sobre limites (reescrito)}
+
+\begin{defn}
+Seja $f: D \subset \CC \to \CC$.
+
+\begin{enumerate}
+  \item $\limiteI[z]{f(z)} = L \sse$ dado $\varepsilon > 0, \exists M = M_{\varepsilon} > 0$ tal que $\forall z \in D$, com $|z| > M$, tivermos $|f(z) - L| < \varepsilon$.
+
+  \item $\limite{f(z)}{z}{z_0} = \infty \sse$ dado $K > 0, \exists \delta = \delta_K > 0$ tal que $\forall z \in D$ e $|z - z_0| < \delta$, tivermos $|f(z)| > K$.
+
+  \item $\limite{f(z)}{z}{\infty} = \infty \sse$ dado $K > 0, \exists M = M_K > 0$ tal que $\forall z \in D$ e $|z| > M$, tivermos $|f(z)| > K$.
+\end{enumerate}
+\end{defn}
+
+\subsubsection{Resultados que ser\~ao usados.}
+
+\begin{enumerate}[a)]
+  \item Desigualdade triangular inversa: $\forall z_1, z_2 \in \CC$, $\left| {|z_1| - |z_2|} \right| \mei |z_1 + z_2|$.
+  \item Se $z_1,z_2 \in \CC$ e $|z_1| > |z_2|$, ent\~ao
+
+  \begin{enumerate}[i)]
+    \item $|z_1| - |z_2| < |z_1 + z_2|$
+    \item $\dfrac{1}{|z_1| - |z_2|} > \dfrac{1}{|z_1 + z_2|}$
+  \end{enumerate}
+\end{enumerate}
+
+\begin{ex}
+Mostre que $\limiteI[z]{f(z)} = \dfrac{3i}{2}$, onde $f(z) = \dfrac{3iz + 5}{2z - i}$.
+\end{ex}
+
+\begin{sol}
+Afirma\c{c}\~ao: Se $|z| > \frac{1}{2}$, ent\~ao $|f(z) - \frac{3i}{2}| < \dfrac{7}{2(2|z| - 1)}$. De fato,
+
+\[
+\left| {f(z) - \frac{{3i}}
+{2}} \right| = \left| {\frac{{3iz + 5}}
+{{2z - i}} - \frac{{3i}}
+{2}} \right| = \left| {\frac{{6iz + 10 - 6iz - 3}}
+{{2|2z - i|}}} \right| = \frac{7}
+{{2|2z - i|}}
+\]
+
+Como $|z| > {\raise0.5ex\hbox{$\scriptstyle 1$}\kern-0.1em/\kern-0.15em\lower0.25ex\hbox{$\scriptstyle 2$}}$, temos $2|z| > 1$, ou seja, $|2z| > |i|$. Por $(b.ii)$, $\dfrac{7}{2|2z - i|} < \dfrac{7}{2(2|z| - 1)}$.
+
+\
+
+\
+
+\textbf{Obs}: $\dfrac{7}{2(2|z| - 1)} < \varepsilon \sse \dfrac{2(2|z| - 1)}{7} > \dfrac{1}{\varepsilon} \sse 2|z| - 1 > \dfrac{7}{{2\varepsilon }} \sse |z| > \dfrac{1}{2}\left( {\dfrac{7}{{2\varepsilon }} + 1} \right)$.
+
+\
+
+\
+
+Ent\~ao, pela defini\c{c}ao $(1)$, dado $\varepsilon > 0$ precisamos encontrar $M > 0$ tal que se $z \in D$ e $|z| > M$, ent\~ao $|f(z) - L| < \varepsilon$. Assim, dado $\varepsilon > 0$, tomemos
+
+\[
+\max \left( {\frac{1}{2}\left( {\frac{7}{{2\varepsilon }} + 1} \right),\frac{1}{2}} \right)
+\]
+
+e $z \in D$ tal que $|z| > M$.
+
+Ent\~ao $|z| > {\raise0.5ex\hbox{$\scriptstyle 1$}\kern-0.1em/\kern-0.15em\lower0.25ex\hbox{$\scriptstyle 2$}}$. Pela afirma\c{c}\~ao, temos
+
+\[
+\left| {f(z) - \frac{{3i}}
+{2}} \right| < \frac{7}
+{{2(2|z| - 1)}}.
+\]
+
+Pela escolha de $M$, temos
+
+\[
+|z| > \frac{1}
+{2}\left( {\frac{7}
+{{2\varepsilon }} + 1} \right).
+\]
+
+Mas pela observa\c{c}\~ao, temos
+
+\[
+\dfrac{7}{{2(2|z| - 1)}} < \varepsilon.
+\]
+
+Ent\~ao,
+
+\[
+\left| {f(z) - \frac{{3i}}
+{2}} \right| < \varepsilon.
+\]
+
+Portanto, $\limiteI[z]{\dfrac{3iz + 5}{2z - i}} = \dfrac{3i}{2}$.
+\end{sol}
+
+\begin{ex}
+Mostre que $\limite{f(z)}{z}{4i} = \infty$, onde $f(z) = \dfrac{5z}{2z - 8i}$.
+\end{ex}
+
+\begin{sol}
+Note que $|f(z)| = \dfrac{5|z|}{2|z - 4i|}$.
+
+
+\myfig{fig14}{}
+
+Se $|z| > r$, algum $r: 0 < r < 4$, ent\~ao
+
+\[
+\frac{5|z|}{2|z - 4i|} > \frac{5r}{2|z - 4i|}.
+\]
+
+Observe que $\frac{5r}{2|z - 4i|} > K \sse |z - 4i| < \dfrac{5r}{2K}$.
+
+Assim, dado $K > 0$, obter $\delta > 0$ tal que se $z \in D(f)$ e $|z - 4i| < \delta$, tivermos $|f(z)| > K$.
+
+Ent\~ao, dado $K > 0$, tome
+
+\[
+\delta  = \min \left\{ {\frac{{5r}}
+{{2K}},4 - r} \right\}
+\]
+
+e $z \in D(f)$ tal que $|z - 4i| < \delta$.
+
+Da\'i, $|z| = |z - 4i + 4i| \mathop  > \limits^{(b.i)} 4 - |z - 4i| > 4 - \delta > 4 + r - 4 = r$.
+
+Pelo rascunho, $\dfrac{5r}{2|z - 4i|} > K$.
+
+Logo, $|f(z)| > K$.
+\end{sol}
+
+\begin{ex}
+Mostre que $\limiteI[z]{f(z)} = \infty$, onde $f(z) = \dfrac{z^2 - i}{3z + 5}$.
+\end{ex}
+
+\begin{sol}
+Afirma\c{c}\~ao: Se $|z| > 5$, ent\~ao $|f(z)| > \frac{1}{8}|z|$.
+
+Dado $K > 0$, obter $M > 0$ tal que se $z \in D$ e $|z| > M$, ent\~ao $|f(z)| > K$.
+
+Assim, dado $K > 0$, tome $M = \max \left\{ {8K,5} \right\}$ e $z \in D$ tal que $|z| > M$. Logo, $|z| > 5$, pela afirma\c{c}\~ao $|f(z)| > \frac{1}{8}|z|$.
+
+Tamb\'em $|z| > 8K$, logo $|f(z)| > \frac{1}{8}|z| > \frac{1}{8}(8K) = K$.
+
+Portanto, $|f(z)| > K$, sempre que $z \in D$ e $|z| > M = \max \{ 8K,5 \}$.
+
+\
+
+Resta demonstrar a afirma\c{c}\~ao.
+
+Note que $|3z + 5| \mei 3|z| + 5 \imp \dfrac{1}{{|3z + 5|}} \mai \dfrac{1}{{3|z| + 5}}$, ent\~ao
+
+\[
+|f(z)| = \frac{{|z^2  - i|}}
+{{|3z + 5|}} \mai \frac{{|z^2  - i|}}
+{{3|z| + 5}} > \frac{{|z^2  - i|}}
+{{4|z|}}
+\]
+
+Sendo $|z| > 5$, temos $3|z| + 5 < 3 |z| + |z| = 4 |z|$.
+
+\[
+(*) \imp \dfrac{1}{3|z| + 5} > \frac{1}{4|z|}
+\]
+
+usando a desigualdade triangular inversa
+
+\[
+\begin{gathered}
+  (**)|z^2  - i| \mai ||z|^2  - |i|| = |z|^2  - 1 \hfill \\
+   \imp \frac{{|z^2  - i|}}{{4|z|}} \mai \frac{{|z|^2  - 1}}{{4|z|}} \hfill \\
+\end{gathered}
+\]
+
+Note que $-1 > -\dfrac{|z|^2}{2} \sse -2 > - |z|^2 \sse 2 < |z|^2$.
+
+\[
+\imp \frac{{|z|^2  - 1}}
+{{4|z|}} > \frac{{|z|^2  - \frac{{|z|^2 }}
+{2}}}
+{{4|z|}} = \frac{{\frac{{2|z|^2  - |z|^2 }}
+{2}}}
+{{4|z|}} = \frac{{|z|^2 }}
+{{8|z|}} = \frac{1}
+{8}|z|
+\]
+
+\end{sol}
+
+
+
+\begin{ex}
+Mostre que $\limite{\frac{z + 3i}{2}}{z}{2 - i} = 1 + i$.
+\end{ex}
+
+\begin{sol}
+Sejam $f(x) = \frac{z + 3i}{2}$ e $z = x + iy$.
+
+\[
+f(z) = \frac{x + iy + 3i}{2} = \underbrace{\frac{x}{2}}_{U(x,y)} + \underbrace{\left( {\frac{y + 3}{2}} \right)}_{V(x,y)} i
+\]
+
+Note que $\limite{\frac{x}{2}}{(x,y)}{(2,-1)} = 1$ e $\limite{\frac{y + 3}{2}}{(x,y)}{(2,-1)}$.
+
+\end{sol}
+
+\begin{teo}\label{teo04}
+Suponha $a = \limite{f(z)}{z}{z_0}$ e $b = \limite{g(z)}{z}{z_0}$, com $a$ e $b$ finitos. Ent\~ao.
+
+\begin{enumerate}[i)]
+  \item $\limite{[f(z) + g(z)]}{z}{z_0} = \limite{f(z)}{z}{z_0} + \limite{g(z)}{z}{z_0} = a + b$
+  \item $\limite{[f(z)g(z)]}{z}{z_0} = \limite{f(z)}{z}{z_0}.\limite{g(z)}{z}{z_0} = a.b$
+  \item $\limite{\frac{f(z)}{g(z)}}{z}{z_0} = \frac{\limite{f(z)}{z}{z_0}}{\limite{g(z)}{z}{z_0}} = \frac{a}{b}$, se $b \ne 0$.
+\end{enumerate}
+\end{teo}
+
+\begin{dem}
+\begin{enumerate}[i)]
+  \item Sejam $f(x + iy) = u(x,y) + i v(x,y)$ e $g(x + iy) = \widetilde{u}(x,y) + i \widetilde{v}(x,y)$.
+
+\[
+\limite{f(z)}{z}{z_0} = a = a_1 + i a_2 \text{ e } \limite{g(z)}{z}{z_0} = b = b_1 + i b_2
+\]
+
+Pelo \ref{teo03}, $\limite{u(x,y)}{(x,y)}{(x_0,y_0)} = a_1,\limite{v(x,y)}{(x,y)}{(x_0,y_0)} = a_2$ e \\
+$\limite{\widetilde{u}(x,y)}{(x,y)}{(x_0,y_0)} = b_1, \limite{\widetilde{v}(x,y)}{(x,y)}{(x_0,y_0)} = b_2$.
+
+Lembrando do C\'alculo, temos que
+
+\[
+\limite{\underbrace{[u(x,y) + \widetilde{u}(x,y)]}_{\re{[f(z) + g(z)]}}}{(x,y)}{(x_0,y_0)} = a_1 + b_1 \text{ e } \limite{\underbrace{[v(x,y) + \widetilde{v}(x,y)]}_{\im{[f(z) + g(z)]}}}{(x,y)}{(x_0,y_0)} = a_2 + b_2
+\]
+
+Da\'i, $\limite{[f(z) + g(z)]}{z}{z_0} = a_1 + b_1 + i(a_2 + b_2) = a_1 + i a_2 + b_1 + i b_2 = \limite{f(z)}{z}{z_0} + \limite{g(z)}{z}{z_0}$.
+
+\end{enumerate}
+\end{dem}
+
+\textbf{Obs}: Esta demonstra\c{c}\~ao pode ser feita diretamente como no caso de fun\c{c}\~oes do tipo $f:I \subseteq \R \to \R$. Os outros itens ficam como exerc\'icio.
+
+
+
+
+
+\section{Fun\c{c}\~oes Anal\'iticas}
+\label{sec09}
+
+\begin{defn}
+Seja $\Omega \subset \CC$, $\Omega$ aberto e conexo. Dado $z \in \Omega$, dizemos que $f$ \'e \textit{deriv\'avel} em $z$ se existir o limite
+
+\[
+\limite{\frac{f(w) - f(z)}{w - z}}{w}{z}
+\]
+
+se tal limite existir, denotamos
+
+\[
+\frac{df(z)}{dz} = f'(z) = \limite{\frac{f(w) - f(z)}{w - z}}{w}{z}
+\]
+
+$f'(z)$ \'e a derivada de $f$ no ponto $z$. Se $w - z = \Delta z$, quando $w$ tende a $z$, $\Delta z$ tende a zero, ent\~ao
+
+\[
+f'(z) = \limite{\frac{f(z + \Delta z) - f(z)}{\Delta z}}{\Delta z}{0}
+\]
+\end{defn}
+
+\textbf{Obs}:
+
+\begin{enumerate}[i)]
+  \item A derivada define uma nova fun\c{c}\~ao denominada ``fun\c{c}\~ao derivada'' $z \mapsto f'(z)$ com dom\'inio igual a $\{ z \in \Omega: \exists f'(z) \}$.
+
+  \item O limite $\limite{\frac{f(w) - f(z)}{w - z}}{w}{z}$ n\~ao depende do modo como $w$ tende a $z$, isto \'e, da dire\c{c}\~ao com que $w$ tende a $z$.
+\end{enumerate}
+
+\begin{ex}
+Seja
+
+\myfuncS{f(z)}{\frac{[\re (z)]^2}{\zb}}{z \ne 0}{0}{z = 0}
+
+Se $z = x + iy, f(z) = \frac{x^2}{x - iy}$, qual o $\limite{\frac{f(w) - f(z)}{w - z}}{w}{z}$?
+
+Se $z = 0$, ent\~ao
+
+\[
+\frac{{f(w) - f(z)}}
+{{w - z}} = \frac{{f(w)}}
+{w} = \frac{{\frac{{[\re(w)]^2 }}
+{{\zb[w]}}}}
+{w} = \frac{{[\re(w)]^2 }}
+{{|w|^2 }}
+\]
+
+Ent\~ao, se $z = 0$
+
+\[
+\limite{\frac{f(w) - f(z)}{w - z}}{w}{z} = \limite{\frac{[\re(w)]^2}{|w|^2}}{w}{0} = \limite{\frac{x^2}{x~2 + y^2}}{x + iy}{0 + i0}, \text{ para } w = x + iy.
+\]
+
+Temos, ent\~ao, uma fun\c{c}\~ao real de duas vari\'aveis, calculando o limite na dire\c{c}\~ao de $(t,0)$, temos
+
+\[
+\limite{\frac{x^2}{x^2 + y^2}}{x + iy}{0 + i0} = \limite{\frac{t^2}{t^2}}{t}{0} = 1
+\]
+
+e na dire\c{c}\~ao de $(0,t)$, temos
+
+\[
+\limite{\frac{x^2}{x^2 + y^2}}{x + iy}{0 + i0} = \limite{\frac{0}{t}}{t}{0} = 0
+\]
+
+como obtemos limites diferentes, ent\~ao $f'(0)$ n\~ao existe.
+\end{ex}
+
+\begin{defn}
+Se $f$ \'e deriv\'avel em todo $a \in D(f) = \Omega$, $\Omega$ aberto e conexo, ent\~ao dizemos que $f$ \'e \textit{anal\'itica} em $\Omega$. Se $f$ for anal\'itica em $\Omega = \CC$, ent\~ao $f$ \'e chamada fun\c{c}\~ao \textit{inteira}.
+\end{defn}
+
+\begin{ex}
+Seja $f(z) = c, \forall z \in \CC$ (constante.)
+
+$\imp f$ inteira e $f'(z) = 0, \forall z \in \CC$.
+
+\[
+\limite{\frac{f(z + \Delta z) - f(z)}{\Delta z}}{\Delta z}{0} = \limite{\frac{c - c}{\Delta z}}{\Delta z}{0} = \limite{\frac{0}{\Delta z}}{\Delta z}{0} = 0
+\]
+\end{ex}
+
+\begin{ex}
+Seja $f(z) = z^2, \forall z \in \CC$.
+
+$\imp f$ inteira e $f'(z) = 2z, \forall z \in \CC$.
+
+\[
+\begin{gathered}
+\limite{\frac{f(z + \Delta z) - f(z)}{\Delta z}}{\Delta z}{0} = \limite{\frac{(z + \Delta z)^2 - z^2}{\Delta z}}{\Delta z}{0} = \limite{\frac{z^2 + 2z \Delta z + (\Delta z)^2 - z^2}{\Delta z}}{\Delta z}{0} = \limite{\frac{2z \Delta z + (\Delta z)^2}{\Delta z}}{\Delta z}{0} = \hfill \\
+= \limite{(2z + \Delta z)}{\Delta z}{0} = 2z \hfill \\
+\end{gathered}
+\]
+\end{ex}
+
+\begin{teo}\label{teo05}
+Se $f:\Omega \to \CC$ \'e deriv\'avel em $z_0$, ent\~ao $f$ \'e cont\'inua em $z_0$.
+\end{teo}
+
+\begin{dem}
+Queremos mostrar que
+
+\[
+\limite{f(z)}{z}{z_0} = f(z_0), \text{ ou seja, } \limite{[f(z) - f(z_0)]}{z}{z_0} = 0
+\]
+
+Temos que
+
+\[
+\limite{\left[{(z - z_0)\left({\frac{f(z) - f(z_0)}{z - z_0}}\right)}\right]}{z}{z_0} = \left(\limite{(z - z_0)}{z}{z_0}\right)\left(\limite{\frac{f(z) - f(z_0)}{z - z_0}}{z}{z_0}\right) = 0. f'(z) = 0
+\]
+
+Portanto, $\limite{f(z)}{z}{z_0} = f(z_0)$.
+\end{dem}
+
+
+
+\begin{teo}\label{teo06}
+Se $f$ e $g$ s\~ao fun\c{c}\~oes deriv\'aveis em $z \in \CC$, ent\~ao $f+g,fg,\frac{1}{g}$ (se $g(z) \ne 0$) s\~ao deriv\'aveis em $z$ e
+
+\begin{enumerate}[i)]
+  \item $(f+g)'(z) = f'(z) + g'(z)$
+  \item $(fg)'(z) = f(z)g'(z) + f'(z)g(z)$
+  \item $\left( {\frac{f}{g}} \right)'(z) = \frac{{f(z)g'(z) - f'(z)g(z)}}{{[g(z)]^2}}$
+\end{enumerate}
+\end{teo}
+
+\begin{teo}[Regra da Cadeia]\label{teo07}
+Se $g$ \'e deriv\'avel em $z \in \CC$ e $f$ deriv\'avel em $g(z)$, ent\~ao $\frac{d}{{dz}}\left( {f(g(z))} \right) = f'\left( {g(z)} \right)g'(z)$.
+\end{teo}
+
+
+
+
+
+
+\section{Condi\c{c}\~oes de Cauchy-Riemann}
+\label{sec10}
+
+Seja $f:\Omega \to \CC,\Omega \subset \CC$ e $f$ deriv\'avel em $z_0 = x_0 + i y_0$, com $f(x + iy) = u(x,y) + iv(x,y)$.
+
+Dizemos que $f$ satisfaz as condi\c{c}\~oes de Cauchy-Riemann, no ponto $x_0 + i y_0$, se
+
+\begin{equation}\label{eq10}
+\frac{{\partial u}}
+{{\partial x}} = \frac{{\partial v}}
+{{\partial y}}{\text{ e }}\frac{{\partial u}}
+{{\partial y}} =  - \frac{{\partial v}}
+{{\partial x}}
+\end{equation}
+
+\noindent sendo estas derivadas parciais calculadas em $(x_0,y_0)$.
+
+Nota\c{c}\~ao: $u_x = v_y$ e $u_y =  - v_x$
+
+\begin{ex}
+Seja $f:\CC \to \CC$ tal que $f(x + iy) = \underbrace {x^2  - xy - y^2 }_{u(x,y)} + i\underbrace {\left( {\frac{{x^2 }}
+{2} + 2xy - \frac{{y^2 }}{2}} \right)}_{v(x,y)}$
+
+As derivadas parciais s\~ao
+
+\[
+\begin{gathered}
+  \frac{{\partial u}}
+{{\partial x}} = 2x - y;\frac{{\partial v}}
+{{\partial y}} = 2x - y \imp \frac{{\partial u}}
+{{\partial x}} = \frac{{\partial v}}
+{{\partial y}} \hfill \\
+  \frac{{\partial u}}
+{{\partial y}} =  - x - 2y;\frac{{\partial v}}
+{{\partial x}} = x + 2y \imp \frac{{\partial u}}
+{{\partial y}} =  - \frac{{\partial v}}
+{{\partial x}} \hfill \\
+\end{gathered}
+\]
+
+Logo, $f$ satisfaz as condi\c{c}\~oes de Cauchy-Riemann em todo ponto de $\CC$.
+
+Lembrando o C\'alculo, temos que se $g:U \to \R$, $U$ aberto de $\R^2$. Ent\~ao,
+
+\[
+\begin{gathered}
+  \frac{{\partial g}}
+{{\partial x}}(x,y) = \mathop {\lim }\limits_{h \to 0} \frac{{g(x + h,y) - g(x,y)}}
+{h} \hfill \\
+  \frac{{\partial g}}
+{{\partial y}}(x,y) = \mathop {\lim }\limits_{h \to 0} \frac{{g(x,y + h) - g(x,y)}}
+{h} \hfill \\
+\end{gathered}
+\]
+
+\end{ex}
+
+\begin{teo}\label{teo08}
+Seja $f:\Omega \to \CC$, $\Omega \subset \CC$ aberto, deriv\'avel em $z_0 = x_0 + i y_0 \in \Omega$, \\
+com $f(x + iy) = u(x,y) + iv(x,y)$. Ent\~ao,
+
+\[
+\frac{{\partial u}}
+{{\partial x}} = \frac{{\partial v}}
+{{\partial y}}{\text{ e }}\frac{{\partial u}}
+{{\partial y}} =  - \frac{{\partial v}}
+{{\partial x}}
+\]
+
+\end{teo}
+
+\textbf{Obs}: A validade das condi\c{c}\~oes de Cauchy-Riemann em $(x_0,y_0)$ \'e necess\'aria para a diferenciabilidade de $f$ em $z_0$.
+
+\begin{dem}
+Da hip\'otese, existe $f'(z_0)$ e $f'(z_0 ) = \mathop {\lim }\limits_{h \to 0} \frac{{f(z_0  + h) - f(z_0 )}}{h}$, com $h = h_1 + ih_2$.
+
+Da\'i, existe o limite $h = k + 0i$
+
+\[
+\begin{gathered}
+  \mathop {\lim }\limits_{k \to 0} \frac{{f(z_0  + k) - f(z_0 )}}
+{k} = \mathop {\lim }\limits_{k \to 0} \frac{{u(x_0  + k,y_0 ) + iv(x_0  + k,y_0 ) - u(x_0 ,y_0 ) - iv(x_0 ,y_0 )}}
+{k} =  \hfill \\
+  {\text{pois }}f(z_0  + k) = f(x_0  + iy_0  + k) = f(x_0  + k + iy_0 ) = u(x_0  + k,y_0 ) + iv(x_0  + k,y_0 ) \hfill \\
+   = \mathop {\lim }\limits_{k \to 0} \frac{{u(x_0  + k,y_0 ) - u(x_0 ,y_0 )}}
+{k} + i\mathop {\lim }\limits_{k \to 0} \frac{{v(x_0  + k,y_0 ) - v(x_0 ,y_0 )}}
+{k} =  \hfill \\
+   = \frac{{\partial u}}
+{{\partial x}}(x_0 ,y_0 ) + i\frac{{\partial v}}
+{{\partial x}}(x_0 ,y_0 ) \hfill \\
+\end{gathered}
+\]
+
+Tamb\'em existe, e \'e igual a $f'(z_0)$, o limite $(*) \mathop {\lim }\limits_{t \to 0} \frac{{f(z_0  + ti) - f(z_0 )}}{{ti}}$, com $h = 0 + ti$.
+
+\[
+f(z_0  + ti) = f(x_0  + iy_0  + it) = u(x_0 ,y_0  + t) + iv(x_0 ,y_0  + t)
+\]
+
+substituindo, temos que $(*)$ \'e igual a
+
+\[
+\begin{gathered}
+  \mathop {\lim }\limits_{t \to 0} \frac{{u(x_0 ,y_0  + t) + iv(x_0 ,y_0  + t) - u(x_0 ,y_0 ) - iv(x_0 ,y_0 )}}
+{{ti}} =  \hfill \\
+   = \mathop {\lim }\limits_{t \to 0} \frac{{i\left( {v(x_0 ,y_0  + t) - v(x_0 ,y_0 )} \right)}}
+{{ti}} + \mathop {\lim }\limits_{t \to 0} \frac{{u(x_0 ,y_0  + t) - u(x_0 ,y_0 )}}
+{{ti}} =  \hfill \\
+   = \mathop {\lim }\limits_{t \to 0} \frac{{v(x_0 ,y_0  + t) - v(x_0 ,y_0 )}}
+{t} - i\mathop {\lim }\limits_{t \to 0} \frac{{u(x_0 ,y_0  + t) - u(x_0 ,y_0 )}}
+{t} =  \hfill \\
+   = \frac{{\partial v}}
+{{\partial y}} - i\frac{{\partial u}}
+{{\partial y}} \hfill \\
+\end{gathered}
+\]
+
+Conclus\~ao: $f'(z_0) = u_x + iv_x$ e $f'(z_0) = v_y - iu_y$, ent\~ao $u_x = v_y$ e $v_x =  - u_y$.
+\end{dem}
+
+\begin{ex}
+Seja $f:\Omega \to \CC$ anal\'itica em $\Omega$ (aberto), $f(x + iy) = x^2 - xy - y^2 + iv(x,y)$.
+
+Para quais fun\c{c}\~oes $v = v(x,y), f$ satisfaz as condi\c{c}\~oes de Cauchy-Riemann?
+\end{ex}
+
+\begin{sol}
+Temos que $u(x,y) = x^2 - xy - y^2$
+
+\[
+\begin{gathered}
+   \imp \frac{{\partial u}}
+{{\partial x}} = \frac{{\partial v}}
+{{\partial y}} \imp 2x - y = \frac{{\partial v}}
+{{\partial y}} \hfill \\
+   \imp v(x,y) = 2xy - \frac{{y^2 }}
+{2} + k(x) \hfill \\
+  \frac{{\partial u}}
+{{\partial y}} =  - \frac{{\partial v}}
+{{\partial x}} \imp  - x - 2y =  - (2y + k'(x)) \hfill \\
+   \imp k'(x) = x \hfill \\
+   \imp \int {k'(x)dx}  = \int {xdx}  \hfill \\
+   \imp k(x) = \frac{{x^2 }}
+{2} + c \hfill \\
+   \imp v(x,y) = 2xy - \frac{{y^2 }}
+{2} + \frac{{x^2 }}
+{2} + c \hfill \\
+\end{gathered}
+\]
+
+\end{sol}
+
+\textbf{Obs}: As condi\c{c}\~oes de Cauchy-Riemann n\~ao s\~ao suficientes para a diferenciabilidade.
+
+
+
+\begin{ex}
+Seja $f: \CC \to \CC$ tal que $f(z) = \sqrt{|xy|}$, onde $z = x + yi$.
+
+\
+
+Note que $u(x,y) = \sqrt{|xy|}$ e $v(x,y) = 0$.
+
+\[
+\dvp{v}{x} = 0 = \dvp{v}{y}
+\]
+
+E, no ponto $z_0 = 0 + 0i$, temos
+
+\[
+\dvp{u}{x}(0,0) = \limite{\frac{u(0 + h,0) - u(0,0)}{h}}{h}{0} = \limite{\frac{u(h,0)}{h}}{h}{0} = 0
+\]
+
+Analogamente
+
+\[
+\dvp{u}{y}(0,0) = 0
+\]
+
+Logo, $u_x (0,0) = 0 = v_y (0,0) = 0$ e $u_y (0,0) = 0 =  - 0 =  - v_x(0,0)$.
+
+Portanto, satisfaz as condi\c{c}\~oes de Cauchy-Riemann.
+
+\
+
+Al\'em disso, $f(x + iy) = \sqrt{|xy|}$. Mas $f$ n\~ao \'e deriv\'avel em $z_0 = 0 + 0i$: $h = re^{i \theta} = r(\cos \theta + i \sin \theta)$.
+
+\[
+\limite{\frac{f(z_0 + h) - f(z)}{h}}{h}{0} = \limite{\frac{f(h)}{h}}{h}{0}
+\]
+
+Mas $\frac{f(h)}{h} = \frac{\sqrt{|r \cos \theta.r \sin \theta|}}{re^{i \theta}} = \frac{r \sqrt{\cos \theta . \sin \theta}}{re^{i \theta}}$
+
+O limite depende de $\theta$. N\~ao existe tal limite...
+
+Por outro lado
+
+\[
+\limite{\frac{f(0 + h) - f(0)}{h}}{h}{0} = \limite{\frac{f(h)}{h}}{h}{0}
+\]
+
+\[
+h = x + ix \to \limite{\frac{f(x + ix)}{x + ix}}{x}{0} = \limite{\frac{\sqrt{|x.x|}}{x + ix}}{x}{0} = \limite{\frac{|x|}{x + ix}}{x}{0} = \limite{\frac{x}{x + ix}}{x}{0} = \limite{\frac{x(x - ix)}{2x^2}}{x}{0} =
+\]
+
+\[
+= \limite{\left({\frac{1}{2} - \frac{i}{2}}\right)}{x}{0} = \frac{1}{2} - \frac{i}{2}
+\]
+
+Por $L_2$, o limite ser\'a $ - \frac{1}{2} + \frac{i}{2}$. $\imp \nexists \limite{\frac{f(0 + h) - f(0)}{h}}{h}{0} \imp \nexists f'(0)$.
+
+\myfig{fig15}{}
+\end{ex}
+
+
+
+\textbf{Obs}: Da demonstra\c{c}\~ao do \'ultimo teorema obtemos ${\text{(*)}}f'(z_0 ) = \dvp{u}{x}(z_0 ) + i\dvp{v}{x}(z_0 )$ e \\
+$(**)f'(z_0 ) = \dvp{v}{y}(z_0 ) - i\dvp{u}{y}(z_0 )$ donde conclu\'imos as condi\c{c}\~oes de Cauchy-Riemann.
+
+A express\~ao $(*)$ \'e definida como $\dvp{f}{x}(z_0 )$ e podemos definir $\dvp{f}{y}(z_0 ) = \dvp{u}{y}(z_0 ) + i\dvp{v}{y}(z_0 )$.
+
+Assim, sendo $f$ deriv\'avel em $z$, obtemos
+
+\[
+\boxed{f'(z_0 ) = \dvp{f}{x}(z_0 ) =  - i\dvp{f}{y}(z_0 )}
+\]
+
+
+\subsection{Revis\~ao de C\'alculo}
+
+\begin{teo}[do Valor M\'edio]\label{teo09}
+Seja $f:[a,b] \to \R$ cont\'inua e deriv\'avel em $(a,b)$. Ent\~ao existe $c \in (a,b)$ tal que $f(b) - f(a) = f'(c)(b - a)$.
+\end{teo}
+
+\begin{cor}\label{cor04}
+Se $f$ \'e cont\'inua em $[a,b]$ e deriv\'avel em $(a,b)$, e $f'(x) = 0, \forall x \in (a,b)$, ent\~ao $f$ \'e constante em $[a,b]$.
+\end{cor}
+
+\begin{teo}\label{teo10}
+Seja $\Omega \subset \CC$ aberto e $f: \Omega \to \CC$, $f(x + iy) = u(x,y) + iv(x,y)$ tal que $u_x, u_y, v_x, v_y$ existam para todo ponto de $\Omega$. Se $u_x, u_y, v_x, v_y$ s\~ao cont\'inuas em $z_0 \in \Omega$ e valem as condi\c{c}\~oes de Cauchy-Riemann em $z_0$, ent\~ao $f$ \'e deriv\'avel em $z_0$.
+\end{teo}
+
+\begin{dem}
+Seja $c = \dvp{f}{x}(z_0) = a + bi$. Logo, $a = \dvp{u}{x}(z_0) = \frac{\partial v}{\partial y}(z_0)$ e $b = \dvp{v}{x}(z_0 ) =  - \dvp{u}{y}(z_0 )$.
+
+Vamos mostrar que $\limite{\left( {\frac{f(z) - f(z_0)}{z - z_0} - c} \right)}{z}{z_0} = 0$.
+
+Como $\Omega$ \'e aberto, $\exists \varepsilon > 0$ tal que $B_\varepsilon (z_0) \subset \Omega,z_0 = x_0 + i y_0$.
+
+
+
+\myfig{fig16}{}
+
+Seja $z = x + iy \in B_\varepsilon (z_0)$.
+
+$I_1 = $ segmento que une $x_0 + iy$ a $x + iy = z$.
+
+$I_2 = $ segmento que une $x_0 + iy$ a $x_0 + iy_0 = z_0$.
+
+Sobre $I_1, u$ e $v$ s\~ao fun\c{c}\~oes cont\'inuas na vari\'avel $x$, ou seja, $I_1 \to \R$ tal que $x \mapsto u(x,y)$ e $x \mapsto v(x,y)$ cujas derivadas s\~ao, respectivamente, $\dvp{u}{x}$ e $\dvp{v}{x}$.
+
+
+
+Pelo TVM, existem $\alpha _z$ e $\beta _z$ tal que
+
+\begin{equation}\label{eq11}
+u(x,y) - u(x_0,y) = \dvp{u}{x} (\alpha _z)(x - x_0) \text{ e}
+\end{equation}
+
+\begin{equation}\label{eq12}
+v(x,y) - v(x_0,y) = \dvp{v}{x} (\beta _z)(x - x_0)
+\end{equation}
+
+Sobre $I_2,u$ e $v$ s\~ao cont\'inuas na vari\'avel $y$ com derivadas $\dvp{u}{y}$ e $\dvp{v}{y}$. E
+
+\begin{equation}\label{eq13}
+u(x_0,y) - u(x_0,y_0) = \dvp{u}{y}(\gamma _z)(y - y_0)
+\end{equation}
+
+\begin{equation}\label{eq14}
+v(x_0,y) - v(x_0,y_0) = \dvp{v}{y}(\delta _z)(y - y_0)
+\end{equation}
+
+Note que
+
+\[
+u(z) - u(z_0)\mathop  = \limits^{\ref{eq11}} \left( {u(x,y) - u(x_0 ,y)} \right) + \left( {u(x_0 ,y) - u(x_0 ,y_0 )} \right)\mathop  = \limits^{\ref{eq13}} \dvp{u}{x}(\alpha _z )(x - x_0 ) + \dvp{u}{y}(\gamma _z )(y - y_0 )
+\]
+
+\[
+v(z) - v(z_0)\mathop  = \limits^{\ref{eq12}} \left( {v(x,y) - v(x_0 ,y)} \right) + \left( {v(x_0 ,y) - v(x_0 ,y_0 )} \right)\mathop  = \limits^{\ref{eq14}} \dvp{v}{x}(\beta _z )(x - x_0 ) + \dvp{v}{y}(\delta _z )(y - y_0 )
+\]
+
+\[
+\begin{gathered}
+  f(z) - f(z_0 ) = u(z) - u(z_0 ) + i\left( {v(z) - v(z_0 )} \right) \hfill \\
+  f(z) - f(z_0 ) - \underbrace {(a + bi)}_c(z - z_0 ) = u(z) - u(z_0 ) + i\left( {v(z) - v(z_0 )} \right) - (a + bi)(z - z_0 ) \hfill \\
+   = u_x (\alpha _z )(x - x_0 ) + u_y (\gamma _z )(y - y_0 ) + i\left( {v_x (\beta _z )(x - x_0 ) + v_y (\delta _z )(y - y_0 )} \right) - \left( {u_x (z_0 ) + v_x (z_0 )i} \right)\left( {x + iy - x_0  - iy_0 } \right) \hfill \\
+   = (x - x_0 )\left( {u_x (\alpha _z ) - u_x (z_0 ) + i\left( {v_x (\beta _z ) - v_x (z_0 )} \right)} \right) + (y - y_0 )\left( {u_y (\gamma _z ) - u_y (z_0 ) + i\left( {v_y (\delta _z ) - v_y (z_0 )} \right)} \right) \hfill \\
+\end{gathered}
+\]
+
+Divida tudo por $z - z_0$ e coloque tudo no m\'odulo.
+\end{dem}
+
+
+
+
+\subsection*{Exemplos de fun\c{c}\~oes inteiras}
+
+\begin{ex}
+Seja $\omega:\CC \to \CC, \omega(z)=e^z, z = x + iy$.
+
+\[
+e^z := e^x.e^{iy} = e^x (\cos y + i \sin y) = \underbrace {e^x \cos y}_{u(x,y)} + i\underbrace {(e^x \sin y)}_{v(x,y)}
+\]
+
+Assim
+
+\[
+\begin{gathered}
+  u_x  = e^x \cos y \hfill \\
+  u_y  =  - e^x \sin y \hfill \\
+  v_x  = e^x \sin y \hfill \\
+  v_y  = e^x \cos y \hfill \\
+   \imp u_x  = v_y {\text{ e }}u_y  =  - v_x  \hfill \\
+\end{gathered}
+\]
+
+Ainda, todas estas derivadas parciais s\~ao cont\'inuas (pois s\~ao produto de fun\c{c}\~oes cont\'inuas). Utilizando o Teorema anterior, como as derivadas parciais s\~ao cont\'inuas e satisfazem as condi\c{c}\~oes de Cauchy-Riemann em todo ponto de $\CC$, conclu\'imos que $\omega(z) = e^z$ \'e deriv\'avel em todo ponto de $\CC$. J\'a vimos (a partir da defini\c{c}\~ao de derivada num ponto) que $\omega'(z) = e^z = \omega(z), \forall z \in \CC$.
+
+
+
+Vimos ainda que
+
+\begin{eqnarray*}
+  \frac{d}{{dz}}(\omega ) = \omega '(z) = \frac{{\partial \omega }}
+{{\partial x}}(z) &=& u_x (z) + iv_x (z) \hfill \\
+   &=& e^x \cos y + ie^x \sin y \hfill \\
+   &=& e^x (\cos y + i\sin y) \hfill \\
+   &=& e^x .e^{iy}  \hfill \\
+   &=& e^z  \hfill \\
+\end{eqnarray*}
+
+\end{ex}
+
+\textbf{Obs}: Em $\R$ a fun\c{c}\~ao exponencial \'e injetora, logo $e^x = e^y \imp x = y$.
+
+Mas em $\CC$, pode ocorrer $e^z = e^w$, com $z \ne w$. Por exemplo, $e^0 = 1$ e $e^{2\pi i}  = \cos 2\pi  + \underbrace {i\sin 2\pi }_0 = 1$.
+
+\begin{prop}\label{prop05}
+$e^z = e^w \sse z = w + i 2 k \pi$, para algum $k \in \Z$.
+\end{prop}
+
+\begin{dem}
+Sejam $z = x + iy$ e $w = a + ib$.
+
+\[
+\begin{gathered}
+  e^z  = e^w  \hfill \\
+  \sse e^{x + iy}  = e^{a + ib}  \hfill \\
+  \sse e^x .e^{iy}  = e^a .e^{ib}  \hfill \\
+  \sse e^x (\cos y + i\sin y) = e^a (\cos b + i\sin b) \hfill \\
+  \sse \left\{ \begin{gathered}
+  e^x \cos y = e^a \cos b \hfill \\
+  e^x \sin y = e^a \sin b \hfill \\
+\end{gathered}  \right. \hfill \\
+\end{gathered}
+\]
+
+$(\imp)$ $e^x  = e^a \mathop  \imp \limits^{\R} \boxed{x = a}$
+
+\[
+\begin{gathered}
+  \imp \left\{ \begin{gathered}
+  \cos y = \cos b \hfill \\
+  \sin y = \sin b \hfill \\
+\end{gathered}  \right. \hfill \\
+  y = b + 2k\pi ,{\text{ para algum }} k \in \Z \hfill \\
+\end{gathered}
+\]
+
+
+\begin{eqnarray*}
+  \imp z &=& x + iy \\
+   &=& a + i(b + 2k\pi ) \\
+   &=& a + ib + i2k\pi \\
+   &=& w + i2k\pi
+\end{eqnarray*}
+
+\
+
+$(\volta)$ $z = w + i2k\pi$
+
+\[
+\begin{gathered}
+  \imp x + iy = a + ib + i2k\pi  \hfill \\
+  \imp e^{x + iy}  = e^{a + i(b + 2k\pi )}  \hfill \\
+  \imp e^z  = e^a (\cos (b + 2k\pi ) + i\sin (b + 2k\pi )) \hfill \\
+  \imp e^z  = e^a (\cos b + i\sin b) \hfill \\
+  \imp e^z  = e^w  \hfill \\
+\end{gathered}
+\]
+
+\end{dem}
+
+
+
+\begin{lem}\label{lem01}
+$e^{z + w}  = e^z .e^w ,\forall z,w \in \CC$.
+\end{lem}
+
+\begin{dem}
+Sejam $z = x + iy$ e $w = a + ib$.
+
+\begin{eqnarray*}
+  e^z .e^w  &=& e^{(x + iy)} .e^{(a + ib)}  \hfill \\
+   &=& e^x (\cos y + i\sin y).e^a (\cos b + i\sin b) \hfill \\
+   &=& e^{x + a} \left( {\cos y\cos b - \sin y\sin b + i(\sin y\cos b + \sin b\cos y)} \right) \hfill \\
+   &=& e^{x + a} \left( {\cos (y + b) + i\sin (y + b)} \right) \hfill \\
+  e^z e^w  &=& e^{z + w}  \hfill \\
+\end{eqnarray*}
+
+\end{dem}
+
+\textbf{Obs}: Seja $\omega(z) = e^z$. $x + iy \mapsto \omega = u + iv$.
+
+$\omega  = e^z  = e^x .e^{iy}$, coord. polares, $\omega  = \rho e^{i\theta } ,\rho  = e^x {\text{ e }}\theta  = y$.
+
+
+\myfig{fig17}{}
+
+$x$ varia de $0$ a $+\infty \imp e^x$ varia de $1$ a $+\infty$.
+
+$x$ varia de $0$ a $-\infty \imp e^x$ varia de $1$ a $0$, exceto $0$.
+
+
+
+
+
+
+
+\section{Fun\c{c}\~oes Trigonom\'etricas}
+\label{sec_Fun\c{c}\~oes Trigonom\'etricas}
+
+\textbf{Lembre}: $\forall y \in \R, e^{iy} = \cos y + i \sin y, e^{-iy} = \cos y - i \sin y, \cos y = \frac{{e^{iy}  + e^{ - iy} }}{2}{\text{ e }}\sin y = \frac{{e^{iy}  - e^{ - iy} }}{{2i}}$.
+
+\textbf{Define-se}: $\cos z = \frac{{e^{iz}  + e^{ - iz} }}{2}{\text{ e }}\sin z = \frac{{e^{iz}  - e^{ - iz} }}{{2i}}$ fun\c{c}\~oes trigonom\'etricas complexas.
+
+\[
+\begin{gathered}
+  \tan z = \frac{{\sin z}}
+{{\cos z}},\cos z \ne 0 \hfill \\
+  \sec z = \frac{1}
+{{\cos z}},\cos z \ne 0 \hfill \\
+  \cot z = \frac{{\cos z}}
+{{\sin z}},\sin z \ne 0 \hfill \\
+  \csc z = \frac{1}
+{{\sin z}},\sin z \ne 0 \hfill \\
+\end{gathered}
+\]
+
+
+
+
+\begin{prop}\label{prop06}
+$\cos z = 0 \sse z = \frac{\pi }{2} + k\pi ,{\text{ para algum }}k \in \Z{\text{ e }}\sin z = 0 \sse z = k\pi ,{\text{ para algum }}k \in \Z$.
+\end{prop}
+
+\begin{dem}
+Seja $z = x + iy \in \CC$.
+
+\[
+\begin{gathered}
+  \cos z = \cos (x + iy) = \frac{{e^{i(x + iy)}  + e^{ - i(x + iy)} }}
+{2} = \frac{{e^{ - y + ix}  + e^{y - ix} }}
+{2} \hfill \\
+   = \frac{{e^{ - y} (\cos x + i\sin x) + e^y (\cos x - i\sin x)}}
+{2} \hfill \\
+   = \cos x\left( {\frac{{e^y  + e^{ - y} }}
+{2}} \right) - i\sin x\left( {\frac{{e^{ - y}  - e^y }}
+{2}} \right) \hfill \\
+   = \cos x\cosh y - i\sin x\sinh y \hfill \\
+   \imp \cos z = 0 \Leftrightarrow \left\{ \begin{gathered}
+  \cos x\cosh y = 0 \hfill \\
+  \sin x\sinh y = 0 \hfill \\
+\end{gathered}  \right. \hfill \\
+   \imp \left\{ \begin{gathered}
+  \sin x\sinh y = 0 \Leftrightarrow \sin x = 0{\text{ ou }}\sinh y = 0 \hfill \\
+  \cos x\underbrace {\cosh y}_{ > 0} = 0 \Leftrightarrow \cos x = 0 \Leftrightarrow \boxed{x = \frac{\pi }
+{2} + k\pi }{\text{, para algum }}k \in \Z \hfill \\
+\end{gathered}  \right. \hfill \\
+\end{gathered}
+\]
+
+Logo, $\sinh y = 0 \imp \boxed{y = 0}$. $\imp z = \frac{\pi}{2} + k\pi$.
+\end{dem}
+
+
+
+
+
+
+\section{Logaritmos}
+\label{sec_Logaritmos}
+
+\begin{defn}
+Dizemos que $w \in \CC$ \'e um \textit{logaritmo} de $z \in \CC$ quando $e^w = z$.
+\end{defn}
+
+Sabemos que $z = r(\cos \theta  + i\sin \theta ) = re^{i\theta }$.
+
+Considere $\theta  = Arg(z),0 \mei \theta \mei 2\pi$.
+
+Seja $\arg (Z) = \{ \theta + 2k\pi, k \in \Z \} = \{ Arg(z) + 2k\pi, k \in \Z \}$.
+
+Temos que $z = re^{i\gamma } ,\forall \gamma  \in \arg (z)$.
+
+De fato, $z = r(\cos \theta  + i\sin \theta )$, como $r = \theta + 2k\pi$, para algum $k \in \Z$, ent\~ao
+
+\[
+\begin{gathered}
+  z = r\left( {\cos (\theta  + 2k\pi ) + i\sin (\theta  + 2k\pi )} \right) \hfill \\
+  z = r(\cos \gamma  + i\sin \gamma ) \hfill \\
+  z = re^{i\gamma }  \hfill \\
+\end{gathered}
+\]
+
+
+
+\begin{lem}\label{lem02}
+$w \in \CC$ \'e logaritmo de $z \in \CC$ se, e somente se, $w = \{ \ln |z| + i \theta: \theta \in \arg(z) \}$.
+\end{lem}
+
+\begin{dem}
+$(\imp)$ Seja $w = a + ib$, com $w$ um logaritmo de $z$.
+
+\[
+\begin{gathered}
+  \left\{ \begin{gathered}
+  z = re^{i\theta }  \hfill \\
+  z = e^w  = e^a .e^{ib}  \hfill \\
+\end{gathered}  \right. \hfill \\
+   \imp re^{i\theta }  = e^a .e^{ib}  \hfill \\
+   \imp e^a  = r = |z|{\text{e }}\boxed{b = \theta } \hfill \\
+   \imp \ln e^a  = \ln |z| \hfill \\
+   \imp \boxed{a = \ln |z|} \hfill \\
+   \imp w = \ln |z| + \theta i \hfill \\
+\end{gathered}
+\]
+
+
+
+$(\volta)$ Se $w = \ln |z| + i \theta$, para algum $\theta \in \arg(z)$, ent\~ao
+
+\[
+\begin{gathered}
+  e^w  = e^{\ln |z| + i\theta }  \hfill \\
+  e^w  = e^{\ln |z|} .e^{i\theta }  \hfill \\
+  e^w  = |z|.e^{i\theta }  \hfill \\
+  e^w  = z \hfill \\
+\end{gathered}
+\]
+
+
+\end{dem}
+
+\begin{defn}
+Definimos $\log z = \left\{ {\ln |z| + i\theta :\theta  \in \arg (z)} \right\}$, onde $\arg (z) = \left\{ {Arg(z) + 2k\pi ;k \in \Z} \right\}$.
+
+Assim, $\log z = \left\{ {\ln |z| + i\left( {Arg(z) + 2k\pi } \right);k \in \Z} \right\}$.
+
+Tomando $k = 0$, obtem-se a defini\c{c}\~ao da fun\c{c}\~ao logar\'itmica em $Z$:
+
+\begin{equation}\label{eq15}
+\boxed{Logz: = \ln |z| + i Arg(z)}
+\end{equation}
+
+\[
+\log z = \left\{ {Logz + i2k\pi ;k \in \Z} \right\}
+\]
+
+\end{defn}
+
+\begin{ex}
+\[
+\begin{gathered}
+   - 1 = 1(\cos \pi  + i\sin \pi ) = e^{i\pi }  \hfill \\
+   \imp Log( - 1) = i\pi  \hfill \\
+\end{gathered}
+\]
+\end{ex}
+
+\begin{ex}
+\[
+\begin{gathered}
+  i = 1(\cos \minifrac{\pi}{2}  + i\sin \minifrac{\pi}{2} ) = e^{i{\minifrac{\pi}{2}} }  \hfill \\
+   \imp Log(i) = \underbrace {\ln |z|}_0 + i\frac{\pi }
+{2} = \frac{{i\pi }}
+{2} \hfill \\
+\end{gathered}
+\]
+
+\end{ex}
+
+\begin{ex}
+\[
+\begin{gathered}
+  1 + i = \sqrt 2 \left( {\cos \minifrac{\pi}{4}  + i\sin \minifrac{\pi}{4}} \right) = \sqrt 2 e^{i{\minifrac{\pi}{4}}}  \hfill \\
+   \imp Log(1 + i) = \ln \sqrt 2  + i\frac{\pi }
+{4} \hfill \\
+\end{gathered}
+\]
+
+\end{ex}
+
+\begin{prop}\label{prop07}
+Sejam $z_1,z_2 \in \CC$. Ent\~ao
+
+\begin{enumerate}[i)]
+  \item $\log (z_1 z_2 ) = \log z_1  + \log z_2$
+  \item $\log \left( {\frac{{z_1 }}{{z_2 }}} \right) = \log z_1  - \log z_2 ,z_2  \ne 0$
+  \item $\log \left( {z_1^m } \right) = m\log z_1 ,\forall m \in \Z$
+\end{enumerate}
+
+onde $\log z_1  + \log z_2  = \left\{ {a + b;a \in \log z_1 ;b \in \log z_2 } \right\}$ e $m\log z_1  = \left\{ {m\alpha ;\alpha  \in \log z_1 } \right\}$.
+\end{prop}
+
+\begin{dem}
+\begin{enumerate}[i)]
+  \item Seja $w \in \log z_1  + \log z_2$, ent\~ao $w = w_1  + w_2 ,w_1  \in \log z_1$ e $w_2  \in \log z_2$.
+
+\[
+\begin{gathered}
+   \imp e^w  = e^{w_1  + w_2 }  = e^{w_1 } .e^{w_2 }  = z_1 z_2  \hfill \\
+   \imp w \in \log (z_1 z_2 ). \hfill \\
+\end{gathered}
+\]
+
+Seja $w \in \log (z_1 z_2 )$, ent\~ao $w = Log|z_1 z_2 | + i\theta$, para algum $\theta  \in \arg (z_1 z_2 )$.
+
+$\theta  \in \arg (z_1 z_2 ) \imp \theta  = \theta _1  + \theta _2$, com $\theta _1  \in \arg (z_1 )$ e $\theta _2  \in \arg (z_2 )$. Ent\~ao,
+
+\[
+\begin{gathered}
+  w = \ln |z_1 z_2 | + i(\theta _1  + \theta _2 ) \hfill \\
+  w = \ln |z_1 | + \ln |z_2 | + i\theta _1  + i\theta _2  \hfill \\
+  w = \underbrace {\ln |z_1 | + i\theta _1 }_{ \in \log (z_1 )} + \underbrace {\ln |z_2 | + i\theta _2 }_{ \in \log (z_2 )} \hfill \\
+   \imp w \in \log z_1  + \log z_2  \hfill \\
+\end{gathered}
+\]
+
+
+
+  \item Exerc\'icio.
+  \item Exerc\'icio.
+\end{enumerate}
+\end{dem}
+
+\section{Exerc\'icios Resolvidos}
+\label{sec_Exerc\'icios Resolvidos}
+
+
+
+\begin{exerc}[32.3]\label{exerc32.3}
+Prove que qualquer uni\~ao de conjuntos abertos \'e um conjunto aberto.
+\end{exerc}
+
+\begin{sol}
+Seja $\{ U_i \}_{i \in I}, U_i \subseteq \CC$ aberto. Seja $\mc = \bigcup\limits_{i \in I} {{U_i}}$.
+
+Dado $x \in \mc$, $\exists i_0 \in I$ tal que $x \in U_{i_0}$, que \'e aberto. Ent\~ao, $\exists \varepsilon > 0$ tal que $B_\varepsilon (x) \subset U_{i_0}$.
+
+Mas $U_{i_0} \subset \mc \imp B_\varepsilon (x) \subset \mc \imp \mc$ aberto.
+\end{sol}
+
+\begin{exerc}[32.4]\label{exerc32.4}
+Dê um contra-exemplo para mostrar que uma uni\~ao de conjuntos fechados pode n\~ao ser um conjunto fechado.
+\end{exerc}
+
+\begin{sol}
+
+
+\myfig{fig18}{}
+
+\[
+I_z = \{ w \in \CC \text{ tal que } -z \mei \re w \mei z \text{ e } \im w = 0 \}
+\]
+
+$A = \bigcup {{I_z}}$ \'e aberto.
+\end{sol}
+
+\newpage
+
+\begin{exerc}[32.5]\label{exerc32.5}
+Prove que a intersec\c{c}\~ao de um n\'umero finito de conjuntos abertos \'e um conjunto aberto.
+\end{exerc}
+
+\begin{sol}
+Seja $u \in \mc$. $u \in U_i, i = 1, \ldots, n$.
+
+$U_i$ \'e aberto $\imp \exists \varepsilon _i > 0$ tal que $B_{\varepsilon _i}(u) \subset U_i$, para $i = 1, \ldots, n$.
+
+Seja $\varepsilon = \min \left\{ \varepsilon _i \right\}$. Ent\~ao, ${B_\varepsilon }(u) \subset \bigcap\limits_{i = 1}^n {{U_i}}  = \mc$
+
+$\imp \mc$ \'e aberto.
+\end{sol}
+
+\begin{exerc}[32.21]\label{exerc32.21}
+$\left| {z - 2} \right| = \left| {z - 3i} \right|$
+\end{exerc}
+
+\begin{sol}
+Seja $z = x + iy \in A$
+
+\[\begin{gathered}
+  |x + iy - 2| = |x + iy - 3i| \hfill \\
+  |(x - 2) + iy| = |x + i(y - 3)| \hfill \\
+  \sqrt {{{(x - 2)}^2} + {y^2}}  = \sqrt {{x^2} + {{(y - 3)}^2}}  \hfill \\
+  {(x - 2)^2} + {y^2} = {x^2} + {(y - 3)^2} \hfill \\
+  {x^2} - 4x + 4 + {y^2} = {x^2} + {y^2} - 6y + 9 \hfill \\
+  6y = 4x + 5 \hfill \\
+  y = \frac{2}
+{3}x + \frac{5}
+{6} \hfill \\
+\end{gathered} \]
+
+\end{sol}
+
+
+\begin{exerc}[43.1]\label{exerc43.1}
+Prove que $\mathop {\lim }\limits_{z \to  - 3i} \underbrace {\left( {{z^2} - 5z} \right)}_{f(z)} = \underbrace { - 9 + 15i}_L$.
+\end{exerc}
+
+\begin{sol}
+Def: Dado $\varepsilon > 0$, encontrar $\delta > 0$ tal que se $0 < |z + 3i| < \delta $, ent\~ao $|f(z) - L| < \varepsilon$.
+
+\
+
+Rascunho:
+
+\begin{eqnarray*}
+  |f(z) - L| &=& |{z^2} - 5z + 9 - 15i| \hfill \\
+   &=& |{z^2} + 9 - 5\left( {z + 3i} \right)| \hfill \\
+   &=& |(z + 3i)(z - 3i) - 5(z + 3i)| \hfill \\
+   &=& |(z + 3i)(z - 3i - 5)| \hfill \\
+   &=& |z + 3i||z - 3i - 5| \hfill \\
+  &\mei& |z + 3i|\left( {|z| + \underbrace {| - 3i|}_3 + \underbrace {| - 5|}_8} \right) \hfill \\
+   &=& |z + 3i|{\left( {|z| + 8} \right)^3} \hfill \\
+\end{eqnarray*}
+
+
+\myfig{fig19}{}
+
+
+Resolu\c{c}\~ao:
+
+Dado $\varepsilon > 0$, escolhemos $\delta  = \min \left\{ {1,\frac{\varepsilon }{{12}}} \right\}$.
+
+Se $0 < |z + 3i| < \delta, |z| = |z + 3i - 3i| \mei |z + 3i| + 3 < 1 + 3 = 4$. Logo,
+
+\begin{eqnarray*}
+  |f(z) - L| &\mei& |z + 3i|(|z| + 8) \hfill \\
+   &<& |z + 3i|.12 \hfill \\
+   &<& \delta .12 \hfill \\
+  &\mei& \frac{\varepsilon }{{12}}.12 \hfill \\
+  &\mei& \varepsilon  \hfill \\
+\end{eqnarray*}
+
+\end{sol}
+
+\begin{exerc}[extra]
+Prove que $\mathop {\lim }\limits_{z \to i} ({z^2} + 7z) =  - 1 + 7i$.
+\end{exerc}
+
+\begin{sol}
+\begin{eqnarray*}
+  |{z^2} + 7z + 1 - 7i| &=& |(z + i)(z - i) + 7(z - i)| \hfill \\
+   &=& |z - i||z + i + 7| \hfill \\
+  &\mei& |z - i|(|z| + 8) \hfill \\
+  |z| = |z - i + i| &\mei& |z - i| + 1 \hfill \\
+\end{eqnarray*}
+
+Assim, dado $\varepsilon > 0$, escolha $\delta  = \min \left\{ {1,\frac{\varepsilon }{{10}}} \right\}$.
+
+Se $0 < |z - i| < \delta $, ent\~ao $|z| < 2$ e $|f(z) - L| \mei |z - i|(|z| + 8) < 10|z - i| \mei 10 \delta  < \varepsilon$.
+\end{sol}
+
+\begin{exerc}[43.3]\label{exerc43.3}
+Estabele\c{c}a a partir da defini\c{c}\~ao o limite de $\limite{\frac{4z + i}{z + 1}}{z}{i} = \frac{5i}{1 + i}$.
+\end{exerc}
+
+\begin{sol}
+\[\begin{gathered}
+  \mathop {\lim }\limits_{z \to i} \underbrace {\frac{{4z + i}}
+{{z + 1}}}_{f(z)} = \underbrace {\frac{{5i}}
+{{1 + i}}}_L \hfill \\
+  \left| {f(z) - L} \right| = \frac{{\left| {z - i} \right|\left| {4 - i} \right|}}
+{{\left| {z + 1} \right|\left| {1 + i} \right|}} = \frac{{\left| {z - i} \right|\sqrt {17} }}
+{{\left| {z + 1} \right|\sqrt 2 }} = \frac{{\sqrt {17} }}
+{{\sqrt 2 }}\left| {z - i} \right|\frac{1}
+{{\left| {z + 1} \right|}} \hfill \\
+\end{gathered} \]
+
+Dado $\varepsilon > 0$, tome $\delta = \min \left\{ \frac{\sqrt{2}}{2},\frac{\varepsilon}{\sqrt{17}} \right\}, 0 < |z - i| < \delta$.
+
+\[
+\frac{{\sqrt {17} }}
+{{\sqrt 2 }}\left| {z - i} \right|\frac{1}
+{{\left| {z + 1} \right|}} < \frac{\sqrt{17}}{\sqrt{2}} \delta \frac{2}{\sqrt{2}} = \sqrt{17} \delta < \varepsilon
+\]
+
+\end{sol}
+
+\begin{exerc}[43.7]\label{exerc43.7}
+Prove que $\mathop {\lim }\limits_{z \to \infty } \frac{{z + 1}}{{{z^2} - 7}} = 0$.
+\end{exerc}
+
+\begin{sol}
+\[
+\begin{gathered}
+  |f(z) - L| = \frac{{|z + 1|}}{{|{z^2} - 7|}} \hfill \\
+  |z + 1| = \left| {z\left( {1 + \tfrac{1}{z}} \right)} \right| = |z|\left| {1 + \tfrac{1}{z}} \right| \mei |z|\left( {1 + \tfrac{1}{{|z|}}} \right) \hfill \\
+  |{z^2} - 7| \mai ||z{|^2} - 7|{\text{desig. triang. inversa}} \hfill \\
+\end{gathered}
+\]
+
+Se $|z|^2 > 7$, ent\~ao $||z|^2 - 7| = |z|^2 - 7 = |z| \left( {|z| - \frac{7}{{|z|}}} \right)$
+
+\[
+\imp \frac{{|z + 1|}}{{|{z^2} - 7|}} \mei \frac{{|z|\left( {1 + \frac{1}{{|z|}}} \right)}}
+{{|z|\left( {|z| - \frac{7}{{|z|}}} \right)}} = \frac{{1 + \frac{1}{{|z|}}}}{{|z| - \frac{7}{{|z|}}}}
+\]
+
+Assim, dado $\varepsilon > 0$ tome $k = \max \{ \sqrt{7}, \quad \}$.
+
+Ent\~ao, se $|z| > k$ tal que $\frac{1}{|z|} < \frac{1}{k} \imp \frac{-7}{|z|} > \frac{-7}{k}$.
+
+Dai, $|f(z) - L| \mei \frac{{1 + \frac{1}{{|z|}}}}{{|z| - \frac{7}{{|z|}}}} < \frac{{1 + \frac{1}
+{k}}}{{|z| - \frac{7}{k}}}$.
+\end{sol}
+
+\begin{exerc}[43.10]\label{exerc43.10}
+Prove que $\mathop {\lim }\limits_{z \to {z_0}} az + b = a{z_0} + b,a \ne 0$.
+\end{exerc}
+
+\begin{sol}
+Dado $\varepsilon > 0$, tome $\delta  = \frac{\varepsilon}{|a|}$.
+
+Se $0 < |z - z_0| < \delta$, ent\~ao
+
+\[
+\begin{gathered}
+  |f(z) - f({z_0})| = |az + b - a{z_0} - b| \hfill \\
+   = |a(z - {z_0})| \hfill \\
+   = |a||z - {z_0}| < |a|\delta  = |a|\frac{\varepsilon }
+{{|a|}} = \varepsilon  \hfill \\
+\end{gathered}
+\]
+
+\end{sol}
+
+
+
+\begin{exerc}[43.15]\label{exerc43.15}
+$w = \frac{1}{z}$, \'e cont\'inua $\forall z \ne 0$.
+\end{exerc}
+
+\begin{sol}
+Devemos provar que $\mathop {\lim }\limits_{z \to {z_0}} \frac{1}{z} = \frac{1}{{{z_0}}},{z_0} \ne 0$.
+
+\[
+|f(z) - f({z_0})| = \left| {\frac{1}
+{z} - \frac{1}
+{{{z_0}}}} \right| = \frac{{|{z_0} - z|}}
+{{|z - {z_0}|}} = \frac{{|z - {z_0}|}}
+{{|z||{z_0}|}}
+\]
+
+Dado $\varepsilon > 0$, tome $\delta  = \min \left\{ {\frac{{|{z_0}|}}{2},\frac{{|{z_0}{|^2}}}{2}\varepsilon } \right\}$.
+
+Se $0 < |z - z_0| < \delta \imp |z - z_0| < \frac{|z_0|}{2} < |z_0|$
+
+\[
+\begin{gathered}
+  |z| = |z - {z_0} + {z_0}| \mai \left| {\underbrace {|z - {z_0}| - |{z_0}|}_{ < 0}} \right| \hfill \\
+   = |{z_0}| - |z - {z_0}| > |{z_0}| - \frac{{|{z_0}|}}
+{2} = \frac{{|{z_0}|}}
+{2} \hfill \\
+\end{gathered}
+\]
+
+Logo, $|f(z) - f(z_0)| = \frac{|z - z_0|}{|z_0|}\left( \frac{1}{|z|} \right) < \frac{|z - z_0|}{|z_0|}.\frac{2}{|z_0|} = $
+
+\[
+\begin{gathered}
+   = \frac{2}
+{{|{z_0}{|^2}}}|z - {z_0}| \hfill \\
+   < \frac{2}
+{{|{z_0}{|^2}}}\delta  \hfill \\
+   < \frac{2}
+{{|{z_0}{|^2}}}\frac{{|{z_0}{|^2}}}
+{2}\varepsilon  = \varepsilon  \hfill \\
+\end{gathered}
+\]
+
+\end{sol}
+
+
+
+
+\chapter{Integra\c{c}\~ao Complexa}
+\label{chap_Integra\c{c}\~ao Complexa}
+
+\begin{defn}
+Um \textbf{arco} ou \textbf{curva} em $\CC$ \'e a \textit{imagem da fun\c{c}\~ao}
+
+\myfunc{z}{[a,b]}{\CC}{t}{x(t) + iy(t) = z(t)}
+
+onde $x:[a,b] \to \R$ e $y:[a,b] \to \R$ s\~ao fun\c{c}\~oes \textit{cont\'inuas}.
+\end{defn}
+
+
+\myfig{fig20}{arco $C = \{ z(t) = x(t) + iy(t); a \mei t \mei b \}$}
+
+\begin{ex}
+Considere a figura \ref{fig21}.
+
+\myfig{fig21}{$z(t) = a \cos t + i b \sin t$}
+
+Note que
+
+\[\begin{gathered}
+  z(0) = a\cos 0 + ib\sin 0 = a \hfill \\
+  z\left( {\tfrac{\pi }
+{2}} \right) = ib \hfill \\
+  z(\pi ) =  - a \hfill \\
+  z\left( {\tfrac{{3\pi }}
+{2}} \right) =  - ib \hfill \\
+\end{gathered} \]
+
+Em particular, se $a = b$, o arco $C$ passa a ser a circunferência de raio $a$.
+
+\textbf{Obs}: $z$ \'e a \textit{parametriza\c{c}\~ao} do arco $C$.
+\end{ex}
+
+\subsubsection{Orienta\c{c}\~ao positiva}
+
+\myfig{fig22}{Orienta\c{c}\~ao positiva}
+
+$z = z(t)$ ``orienta'' os pontos de $C$ de acordo com os valores crescente.
+
+\subsubsection{Orienta\c{c}\~ao negativa}
+
+O mesmo $C$ com orienta\c{c}\~ao oposta (negativa) \'e o arco
+
+\[
+- C = \left\{ {\underbrace {z( - t)}_{{z_1}(t)} = x( - t) + iy( - t); - b \mei t \mei - a} \right\}
+\]
+
+\myfig{fig23}{Orienta\c{c}\~ao negativa}
+
+\begin{defn}
+$C$ \'e um \textit{arco simples} ou \textit{arco de Jordan} se $t_1 \ne t_2 \imp z(t_1) \ne z(t_2), \forall t_1, t_2 \in [a,b]$. Quer dizer que o arco n\~ao tem auto-intersec\c{c}\~ao.
+\end{defn}
+
+\begin{defn}
+O arco $C = \{ z(t) = x(t) + i y(t); a \mei t \mei b \}$ \'e um \textit{arco fechado} se $z(a) = z(b)$.
+
+E uma \textit{curva fechada simples} (curva de Jordan) \'e um arco fechado cujos pontos, exceto as extremidades, s\~ao pontos simples (n\~ao m\'ultiplos).
+\end{defn}
+
+\begin{teo}[de Jordan]\label{teo12}
+Uma curva fechada simples $C$ (curva de Jordan) divide o plano complexo em duas regi\~oes\footnote{regi\~ao $=$ aberto conexo de $\CC$}, tendo $C$ como fronteira comum, uma das quais, chamada de ``interior de $C$'' \'e limitada e simplesmente conexa\footnote{Uma regi\~ao $\Omega \subset \CC$ \'e simplesmente conexa quando qualquer curva fechada simples contida em $\Omega$ pode ser ``continuamente deformada'' at\'e reduzir-se a um ponto, sem sair de $\Omega$.}.
+\end{teo}
+
+%Subfigure
+\begin{figure}[!htb]
+  \centering
+  \subfigure[Simplesmente conexa.]{\label{fig24a}%
+  \includegraphics{figuras/fig24a}}\quad \quad
+  \subfigure[N\~ao simplesmente conexa.]{\label{fig24b}%
+  \includegraphics{figuras/fig24b}}
+  \captionsetup{labelsep=none}
+  \caption{}\label{fig24}
+\end{figure}
+
+\begin{defn}
+O arco $C = \{ z(t) = x(t) + iy(t);a \mei t \mei b \}$ \'e \textit{regular} ou \textit{suave} se a derivada
+
+\[
+z'(t) = x'(t) + iy'(t)
+\]
+
+existe $(\sse \text{ existem } x'(t) \text{ e } y'(t), \forall t \in (a,b))$ e \'e cont\'inua em todo $t \in [a,b]$, e ainda,  $z'(t) \ne 0, \forall t \in [a,b]$.
+\end{defn}
+
+\begin{defn}
+Um \textit{contorno} ou \textit{caminho} \'e um arco cont\'inuo ``formado'' por um n\'umero finito de arcos regulares.
+\end{defn}
+
+\myfig{fig25}{$C = C_1 \cup C_2 \cup C_3$}
+
+\begin{defn}[Integral]
+Seja $f:[a,b] \to \CC$ uma fun\c{c}\~ao complexa de uma vari\'avel real e $f = u + iv$, isto \'e, $f(t) = u(t) + iv(t), \forall t \in [a,b]$. Dizemos que $f$ \'e \textit{integr\'avel} em $[a,b]$ se as fun\c{c}\~oes reais $u$ e $v$ s\~ao integr\'aveis em $[a,b]$ e definimos a integral de $f$ em $[a,b]$ por
+
+\begin{equation}\label{eq16}
+\int_a^b {f(t)dt}  = \int_a^b {u(t)dt}  + i\int_a^b {v(t)dt}
+\end{equation}
+\end{defn}
+
+\textbf{Obs}:
+
+\[
+\begin{gathered}
+  \re \int_a^b {f(t)dt}  = \int_a^b {\re \left( {f(t)} \right)dt}  \hfill \\
+  \im \int_a^b {f(t)dt}  = \int_a^b {\im \left( {f(t)} \right)dt}  \hfill \\
+\end{gathered}
+\]
+
+\begin{teo}\label{teo13}
+Sejam $f,g:[a,b] \to \CC$ fun\c{c}\~oes integr\'aveis $\mu \in \CC$ e $c \in (a,b)$. Ent\~ao:
+
+\begin{enumerate}[a)]
+  \item $f + g$ \'e integr\'avel em $[a,b]$ e
+
+\[
+\int_a^b {\left( {f(t) + g(t)} \right)dt}  = \int_a^b {f(t)dt}  + \int_a^b {g(t)dt}
+\]
+
+  \item $\mu f$ \'e integr\'avel em $[a,b]$ e $\int_a^b {\mu f(t)dt}  = \mu \int_a^b {f(t)dt}$
+  \item $\int_a^b {f(t)dt}  = \int_a^c {f(t)dt}  + \int_c^b {f(t)dt} $
+  \item $|f|$ \'e integr\'avel em $[a,b]$ e $\left| {\int_a^b {f(t)dt} } \right| \mei \int_a^b {|f(t)|dt}$.
+\end{enumerate}
+\end{teo}
+
+
+
+\begin{dem}
+Sejam $f(t) = u(t) + i v(t)$ e $g(t) = \tilde{u}(t) + i \tilde{v} t$.
+
+\begin{enumerate}[a)]
+  \item $\int_a^b {\left( {f(t) + g(t)} \right)dt}  = $
+
+\[
+\begin{gathered}
+   = \int_a^b {\left[ {\left( {u(t) + iv(t)} \right) + \left( {\tilde{u}(t) + i\tilde{v}(t)} \right)} \right]dt}  \hfill \\
+   = \int_a^b {\left[ {\left( {u(t) + \tilde{u}(t)} \right) + i\left( {v(t) + \tilde{v}(t)} \right)} \right]dt}  \hfill \\
+  \mathop  = \limits^{{\text{def}}} \int_a^b {\left( {u(t) + \tilde{u}(t)} \right)dt}  + i\int_a^b {\left( {v(t) + \tilde{v}(t)} \right)dt}  \hfill \\
+   = \int_a^b {u(t)dt}  + \int_a^b {\tilde{u}(t)dt}  + i\int_a^b {v(t)dt}  + i\int_a^b {\tilde{v}(t)dt}  \hfill \\
+   = \int_a^b {u(t)dt}  + i\int_a^b {v(t)dt}  + \int_a^b {\tilde{u}(t)dt}  + i\int_a^b {\tilde{v}(t)dt}  \hfill \\
+  \mathop  = \limits^{{\text{def}}} \int_a^b {ftdt}  + \int_a^b {gtdt}  \hfill \\
+\end{gathered}
+\]
+
+\end{enumerate}
+
+Os demais ficam como exerc\'icio. Cabe observar que $f$ e $g$ s\~ao integr\'aveis em $[a,b] \imp u,v,\tilde{u}$ e $\tilde{v}$ s\~ao integr\'aveis em $[a,b] \imp u + \tilde{u}$ e $v + \tilde{v}$ s\~ao integr\'aveis em $[a,b]$.
+\end{dem}
+
+\begin{teo}\label{teo14}
+\begin{enumerate}[i)]
+  \item Se $f:[a,b] \to \CC$ \'e integr\'avel, ent\~ao a fun\c{c}\~ao $F:[a,b] \to \CC$, dado por $F(x) = \int_a^x {f(t)dt}$ \'e cont\'inua em $[a,b]$ e se $f$ \'e cont\'inua em $c \in [a,b]$, ent\~ao $F$ \'e diferenci\'avel em $c$ e $F'(c) = f(c)$.
+
+Sendo $f$ cont\'inua em $[a,b]$, ent\~ao $F$ \'e diferenci\'avel em $(a,b)$ e $F'(x) = f(x), \forall x \in [a,b]$, ou seja,
+
+\[
+\frac{d}{{dx}}\int_a^x {f(t)dt}  = f(x)
+\]
+
+  \item Se $f:[a,b] \to \CC$ \'e deriv\'avel e $f'$ \'e integr\'avel em $[a,b]$, ent\~ao $\int_a^b {f'(t)dt} = f(b) - f(a)$.
+\end{enumerate}
+\end{teo}
+
+
+
+
+\section{Integral Curvil\'inea ou de Contorno}
+\label{sec_Integral Curvil\'inea ou de Contorno}
+
+\begin{defn}
+Seja $C$ um arco suave, parametrizado pela curva $\gamma :[a,b] \to \CC$, isto \'e, \\
+$C = \{ \gamma (t) = x(t) + iy(t); a \mei t \mei b \}$.
+
+Seja $f = u + iv$ fun\c{c}\~ao complexa tal que $C \subseteq D(f) = $ dom\'inio de $f$ e $f$ cont\'inua sobre $C$. A \textit{integral} (\textit{curvil\'inea} ou \textit{de contorno}) de $f$ sobre $C$ \'e definida como
+
+\[
+\int_C {f(z)dz} : = \int_a^b {f\left( {\gamma (t)} \right)\gamma '(t)dt}
+\]
+
+onde $\gamma '(t) = x'(t) + iy'(t)$. \textbf{Obs}: Como $f(\gamma (t))\gamma '(t)$ \'e cont\'inua em $[a,b]$, a integral do lado direito existe.
+\end{defn}
+
+\begin{ex}
+Seja $f(z) = |z|^3$ e considere $C$ o segmento de reta que liga o ponto $0 = 0 + 0i$ ao ponto $i$.
+
+\myfig{fig26}{}
+\end{ex}
+
+\begin{ex}
+Calcule $\int_C {f(z)dz}$.
+\end{ex}
+
+\begin{sol}
+\textbf{Obs}: A fun\c{c}\~ao $\gamma :[0,1] \to \CC$ tal que $\gamma (t) = (1 - t)z_1 + tz_2; z_1, z_2 \in \CC$ fixados
+
+\myfig{fig27}{}
+
+$\gamma (0) = z_1$ e $\gamma (1) = z_2$. Ent\~ao, $\gamma$ parametriza $C$ pelo segmento de reta $\zb[z_1 z_2]$.
+
+Voltando ao exemplo, escolhemos $\gamma : [0,1] \to \CC$ dada por $\gamma (t) = it$. Ent\~ao, $\gamma '(t) = i, \forall t. \imp C = \{ it; t \in [0,1] \}$. Ent\~ao,
+
+\[
+\begin{gathered}
+  \int_C {f(z)dz}  = \int_0^1 {f(\gamma (t))\gamma '(t)dt}  \hfill \\
+   = \int_0^1 {f(it)idt}  = i\int_0^1 {f(it)dt}  \hfill \\
+   = i\int_0^1 {|it|^3 dt}  = i\int_0^1 {t^3 dt}  \hfill \\
+   = i\left( {\left. {\frac{{t^4 }}
+{4}} \right|_0^1 } \right) = \boxed{\frac{i}
+{4}} \hfill \\
+\end{gathered}
+\]
+
+\end{sol}
+
+\begin{ex}
+Calcule $\int_C {\bar z dz}$, onde $C$ \'e a circunferência de centro $\omega$ e raio $r$, orientada positivamente.
+\end{ex}
+
+\begin{sol}
+Seja $\gamma : [0,2 \pi] \to \CC$ onde $t \mapsto \omega  + re^{it} = x_0 + iy_0 + r(\cos t + i \sin t) = r \cos t + x_0 + i(r \sin t + y_0)$.
+
+Temos $\gamma (t) = \omega  + re^{it}$ parametriza\c{c}\~ao para $C$. Temos que $\gamma$ \'e suave, $\gamma '(t) = i r e^{it}$.
+
+\begin{eqnarray*}
+  \int_C {f(z)dz}  &=& \int_a^b {f(\gamma (t))\gamma '(t)dt}  \hfill \\
+  \int_C {\bar zdz}  &=& \int_0^{2\pi } {\bar \gamma (t)\left( {ire^{it} } \right)dt}  \hfill \\
+   &=& \int_0^{2\pi } {\left( {\bar \omega  + re^{ - it} } \right)\left( {ire^{it} } \right)dt}  \hfill \\
+   &=& ir\left( {\int_0^{2\pi } {\bar \omega e^{it} dt + \int_0^{2\pi } {rdt} } } \right) \hfill \\
+   &=& ir\left( {\bar \omega \int_0^{2\pi } {e^{it} dt}  + \int_0^{2\pi } {rdt} } \right) \hfill \\
+\end{eqnarray*}
+
+Seja $u = it; du = idt \imp dt = \frac{du}{i} = -i du$ e $t = 0 \imp u = 0; t = 2 \pi \imp u = 2 \pi i$
+
+\begin{eqnarray*}
+  \imp &=& ir\left( { - i \bar \omega \int_0^{2\pi i} {e^u du}  + r2\pi } \right) \hfill \\
+   &=& ir\left( { - i \bar \omega \underbrace {\left( {e^{2\pi i}  - e^0 } \right)}_0 + r2\pi } \right) \hfill \\
+   &=& ir^2 2\pi  \hfill \\
+\end{eqnarray*}
+
+\end{sol}
+
+\newpage
+
+\begin{ex}
+Considere a Fig. \ref{fig28}.
+
+\myfig{fig28}{}
+\end{ex}
+
+\begin{sol}
+\[
+\int_C {f(z)dz}  = \int_0^{2\pi } {f(\gamma (t))\gamma '(t)dt} \mathop  = \limits^? \int_0^\pi  {f(\gamma _1 (u))\gamma '_1 (u)du}
+\]
+
+Seja
+
+\myfunc{\varphi}{[0,\pi]}{[0,2\pi]}{u}{2u}
+
+$t = 2u = \varphi (u)$
+
+$t = 2u \imp dt = 2du$
+
+\[
+\begin{gathered}
+  \gamma _1 (u) = \gamma _1 \left( {\frac{t}{2}} \right) = \cos t + i\sin t = \gamma (t) = \gamma (2u) = \gamma (\varphi (u)) \hfill \\
+  \imp \gamma _1  = \gamma  \circ \varphi  \hfill \\
+  \imp \gamma '_1 (u) = \gamma '(\varphi (u)).\varphi '(u) = 2\gamma '(\underbrace {\varphi (u)}_t) = 2\gamma '(t) \hfill \\
+  \imp \gamma '_1 (u) = 2\gamma '(t) \hfill \\
+  \imp \int_0^\pi  {f(\underbrace {\gamma _1 (u)}_{\gamma (t)})\underbrace {\gamma '_1 (u)}_{2\gamma '(t)}\underbrace {du}_{\frac{{dt}}
+{2}}}  = \int_0^{2\pi } {f(\gamma (t))\gamma '(t)dt}  = \int_C {f(z)dz}  \hfill \\
+\end{gathered}
+\]
+
+\end{sol}
+
+\begin{defn}
+O caminho $C = \{ \gamma (t); t \in [a,b] \}$ \'e \textit{suave por partes} se existe uma parti\c{c}\~ao de $[a,b]$, dada por $a = t_0 < t_1 < \ldots < t_{n-1} < t_n = b$ tal que $C = C_1 \cup \ldots \cup C_n$, onde $C_i = \{ \gamma (t); t \in [t_{i-1},t_i] \}$ e cada $C_i$ \'e suave. Definimos
+
+\[
+\int_C {f(z)dz}  = \int_a^b {f\left( {\gamma (t)} \right)\gamma '(t)dt}  = \int_{C_1 } {f(z)dz}  +  \ldots  + \int_{C_n } {f(z)dz}
+\]
+
+\end{defn}
+
+\newpage
+
+\begin{ex}
+Seja $C$ o tri\^angulo
+
+\myfig{fig29}{}
+
+$C = C_1 \cup C_2 \cup C_3$. Seja $f(z) = \re(z)$. Ent\~ao, $\int_C {f(z)dz}  = \int_{C_1 } {f(z)dz}  + \int_{C_2 } {f(z)dz}  + \int_{C_3 } {f(z)dz}$.
+\end{ex}
+
+\begin{sol}
+Sejam
+
+\[
+\begin{gathered}
+  C_1  = \left\{ {\gamma _1 (t) = (1 - t)p + tq;t \in [0,1]} \right\} \hfill \\
+  C_2  = \left\{ {\gamma _2 (t) = (1 - t)q + tw;t \in [0,1]} \right\} \hfill \\
+  C_3  = \left\{ {\gamma _3 (t) = (1 - t)w + tp;t \in [0,1]} \right\} \hfill \\
+  \int_{C_1 } {f(z)dz}  = \int_0^1 {\re \left( {\gamma _1 (t)} \right)\gamma _1 '(t)dt} (*) \hfill \\
+  \gamma _1 '(t) = q - p \ne 0 \hfill \\
+\end{gathered}
+\]
+
+Sejam $p = p_0 + ip_1; q = q_0 + iq_0$.
+
+\[
+\begin{gathered}
+  \gamma _1 (t) = (1 - t)(p_0  + ip_1 ) + t(q_0  + iq_1 ) \hfill \\
+  \gamma _1 (t) = \underbrace {p_0  - tp_0  + tq_0 }_{\re \left( {\gamma _1 (t)} \right)} + i\left( {p_1  - tp_1  + q_1 } \right) \hfill \\
+  \imp (*) = \int_0^1 {\left[ {p_0  + t(q_0  - p_0 )} \right](q - p)dt}  \hfill \\
+\end{gathered}
+\]
+
+\end{sol}
+
+\textbf{Revis\~ao}: Seja $C = \{ \gamma (t) = x(t) + iy(t); t \in [a,b] \}$ um caminho suave por partes tal que $C \subset D(f)$. $f: \Omega \to \CC$, $f$ cont\'inua. Vimos que
+
+\[
+\int_C {f(z)dz}  = \int_a^b {f(\gamma (t))\gamma '(t)dt}
+\]
+
+\textbf{Quest\~ao}: Sendo $f(x + iy) = u(x,y) + iv(x,y)$ como expressar $\int_C {f(z)dz}$ em termos de $u$ e $v$?
+
+Note que $f(\gamma (t)) = f(x(t) + iy(t)) = u(x(t),y(t)) + iv(x(t),y(t))$.
+
+\[
+\begin{gathered}
+  \imp \int_C {f(z)dz}  = \int_a^b {f(\gamma (t))\gamma '(t)dt} = \int_a^b {\left[ {u\left( {x(t),y(t)} \right) + iv\left( {x(t),y(t)} \right)} \right]\left( {x'(t) + iy'(t)} \right)dt}  \hfill \\
+   = \int_a^b {\left[ {\underbrace {u\left( {x(t),y(t)} \right)}_ux'(t) - \underbrace {v\left( {x(t),y(t)} \right)}_vy'(t)} \right]dt}  + i\int_a^b {\left[ {\underbrace {u\left( {x(t),y(t)} \right)}_uy'(t) - \underbrace {v\left( {x(t),y(t)} \right)}_vx'(t)} \right]dt}  \hfill \\
+  \boxed{\int_C {f(z)dz}  = \int_a^b {udx - vdy}  + i\int_a^b {udy + vdx} } \hfill \\
+\end{gathered}
+\]
+
+\begin{ex}
+Calcule $\int_C {z^2 dz}, C = \{ t + ie^t; t \in [0,1] \}$ usando a f\'ormula anterior.
+\end{ex}
+
+\begin{sol}
+Seja $f(z) = z^2$.
+
+\[
+\begin{gathered}
+  f(x + iy) = (x + iy)^2  = \underbrace {x^2  - y^2 }_{u(x,y)} + i\underbrace {2xy}_{v(x,y)} \hfill \\
+  u\left( {x(t),y(t)} \right) = u\left( {t,e^t } \right) = t^2  - e^{2t}  \hfill \\
+  v\left( {x(t),y(t)} \right) = v\left( {t,e^t } \right) = 2te^t  \hfill \\
+  x(t) = t \imp dx = \underbrace {x'(t)}_1dt = dt \hfill \\
+  y(t) = e^t  \imp dy = e^t dt \hfill \\
+\end{gathered}
+\]
+
+Ent\~ao,
+
+\[
+\begin{gathered}
+  \int_C {z^2 dz}  = \int_0^1 {udx - vdy}  + i\int_0^1 {udy + vdx}  \hfill \\
+   = \int_0^1 {\left( {t^2  - e^{2t} } \right)dt - 2te^t e^t dt}  + i\int_0^1 {\left( {t^2  - e^{2t} } \right)e^t dt + 2te^t dt}  \hfill \\
+   = \int_0^1 {\left( {t^2  - e^{2t}  - 2te^{2t} } \right)dt}  + i\int_0^1 {\left( {t^2 e^t  - e^{3t}  + 2te^t } \right)dt}  \hfill \\
+   \vdots  \hfill \\
+   = \alpha  + i\beta  \hfill \\
+\end{gathered}
+\]
+
+Por outro lado, da defini\c{c}\~ao, temos
+
+\[
+\begin{gathered}
+  \int_C {z^2 dz}  = \int_0^1 {\left( {\gamma (t)} \right)^2 \gamma '(t)dt}  \hfill \\
+   = \int_0^1 {\left( {t + ie^t } \right)^2 \left( {1 + ie^t } \right)dt}  \hfill \\
+   = \int_0^1 {\left( {t^2  + i2te^t  - e^{2t} } \right)\left( {1 + ie^t } \right)dt}  \hfill \\
+   = \int_0^1 {\left( {t^2  - e^{2t}  - 2te^{2t} } \right)dt}  + i\int_0^1 {\left( {t^2 e^t  - e^{3t}  + 2te^t } \right)dt}  \hfill \\
+\end{gathered}
+\]
+
+\end{sol}
+
+
+\subsubsection{Propriedades da Integral}
+
+\begin{enumerate}[1)]
+  \item $\int_C {\left[ {f_1 (z) + f_2 (z)} \right]dz}  = \int_C {f_1 (z)dz}  + \int_C {f_2 (z)dz}$
+  \item $\forall \alpha  \in \CC,\int_C {\alpha f(z)dz}  = \alpha \int_C {f(z)dz}$
+  \item $\int_{ - C} {f(z)dz}  =  - \int_C {f(z)dz}$
+\end{enumerate}
+
+\begin{dem}
+$(3)$ Sejam $C = \{ \gamma (t) = x(t) + iy(t); t \in [a,b] \}$ e $-C = \{ \underbrace {\gamma ( - t)}_{\gamma _1 (t)} = x( - t) + iy( - t); - b \mei t \mei - a \}$.
+
+$\gamma _1 '(t) =  - x'( - t) - iy'( - t) =  - \gamma '( - t)$
+
+\[
+\begin{gathered}
+  \int_{ - C} {f(z)dz}  = \int_{ - b}^{ - a} {f\left( {\gamma _1 (t)} \right)\underbrace {\gamma _1 '(t)}_{ - \gamma '( - t)}dt}  =  - \int_{ - b}^{ - a} {f\left( {\gamma ( - t)} \right)\gamma '( - t)dt}  \hfill \\
+  u =  - t \imp  - du = dt \hfill \\
+  t =  - b \imp u = b \hfill \\
+  t =  - a \imp u = a \hfill \\
+   =  - \left( {\int_b^a {f\left( {\gamma (u)} \right)\gamma '(u)( - du)} } \right) = \int_b^a {f\left( {\gamma (u)} \right)\gamma '(u)du}  =  \hfill \\
+   =  - \int_a^b {f\left( {\gamma (u)} \right)\gamma '(u)du}  =  - \int_C {f(z)dz}  \hfill \\
+\end{gathered}
+\]
+
+\end{dem}
+
+\begin{ex}
+\myfig{fig30}{}
+
+Seja $f(z) = \bar z$. $\int_{C_1 } f ,\int_{C_2  \cup C_3 } f ,\int_{C_4  \cup C_5 } f$.
+
+\[
+\begin{gathered}
+  C_1  = \left\{ {t + imt;t \in [0,1]} \right\} \hfill \\
+  C_2  = \left\{ {t;t \in [0,1]} \right\} \hfill \\
+  C_3  = \left\{ {1 + imt;t \in [0,1]} \right\} \hfill \\
+  C_4  = \left\{ {imt;t \in [0,1]} \right\} \hfill \\
+  C_5  = \left\{ {t + im;t \in [0,1]} \right\} \hfill \\
+\end{gathered}
+\]
+
+\[
+\begin{gathered}
+  \int_{C_1 } f  = \int_0^1 {(t + imt)(1 + im)dt}  \ldots  \hfill \\
+  \int_{C_2  \cup C_3 } f  = \int_{C_2 } f  + \int_{C_3 } f  =  \ldots  \hfill \\
+  \int_{C_4  \cup C_5 } f  = \int_{C_4 } f  + \int_{C_5 } f  =  \ldots  \hfill \\
+\end{gathered}
+\]
+
+\end{ex}
+
+\begin{teo}\label{teo15}
+Seja $\Omega \subset \CC$, $\Omega$ aberto e $f$ cont\'inua em $\Omega$ com primitiva\footnote{$F'(z) = f(z), \forall z \in \Omega$.} $F$. Seja $\gamma: [a,b] \to \Omega$ caminho suave por partes. Ent\~ao,
+
+\[
+\boxed{\int_{C} f(z)dz = F(\gamma (b)) - F(\gamma (a))}; C = \{ \gamma (t); t \in [a,b] \}
+\]
+\end{teo}
+
+
+
+
+\section{Integrais de Linha e Teorema de Green}
+\label{sec_Integrais de Linha e Teorema de Green}
+
+Antes de estudar o \textit{Teorema de Green} \'e recomend\'avel que se fa\c{c}a uma revis\~ao de \textit{integrais de linha}.
+
+\begin{defn}
+Se $f:\Omega \subset \R^2 \to \R^2$ (fun\c{c}\~ao ou campo vetorial) a \textit{integral de linha} de $f(x,y)$ sobre a curva $\gamma (t)$ (suave), $a \mei t \mei b$ \'e
+
+\[
+\int_a^b {f\left( {\gamma (t)} \right)\gamma '(t)dt}
+\]
+
+\noindent sendo $f(x,y) = (u(x,y),v(x,y)) = u \vec i + v \vec j$ e $\gamma (t) = (x(t),y(t)) = x(t) \vec i + y(t) \vec j$.
+\end{defn}
+
+\[
+\begin{gathered}
+  \int_a^b {f(\gamma (t))\gamma '(t)dt}  = \int_a^b {f\left( {x(t),y(t)} \right)\left( {x'(t),y'(t)} \right)dt}  \hfill \\
+   = \int_a^b {\left( {u(x(t),y(t)),v(x(t),y(t))} \right)\left( {x'(t),y'(t)} \right)dt}  \hfill \\
+   = \int_a^b {\left[ {u(x(t),y(t))x'(t) + v(x(t),y(t))y'(t)} \right]dt}  \hfill \\
+   = \int_a^b {udx + vdy}  \hfill \\
+\end{gathered}
+\]
+
+\begin{teo}[de Green]\label{teo16}
+Sejam $\Omega \subset \R^2$, $\Omega$ simplesmente conexo e $C$ a fronteira de $\Omega$, orientada positivamente (sentido anti-hor\'ario). Se $u(x,y)$ e $v(x,y)$ s\~ao fun\c{c}\~oes com derivadas parciais cont\'inuas em $\Omega$ e em $C$. Ent\~ao,
+
+\[
+\int_C {udx + vdy}  = \iint_\Omega  {(v_x  - u_y )dydx}
+\]
+
+\noindent ou se $u = P$ e $v = Q$, ent\~ao
+
+\[
+\int_C {Pdx + Qdy}  = \iint_\Omega  {\left( {\frac{{\partial Q}}
+{{\partial x}} - \frac{{\partial p}}
+{{\partial y}}} \right)dydx}
+\]
+
+\end{teo}
+
+\begin{dem}
+Somente $\Omega$ \'e regi\~ao do tipo $1$ e $2$.
+
+%SUBFIGURA
+
+Seja $C = \partial \Omega$\footnote{fronteira de Omega.}, $C = C_1 \cup C_2 \cup C_3 \cup C_4$.
+
+% Table generated by Excel2LaTeX from sheet 'Plan1'
+\begin{center}
+\begin{tabular}{c|c|c|c|c}
+
+           &          $(x(t),y(t))$ &  intervalo &         $dx$ &         $dy$ \\
+\hline
+        $C_1$ &          $(a,-t)$ &          $[-\gamma _2 (a), -\gamma _1 (a)]$ &          $0$ &        $-dt$ \\
+\hline
+        $C_2$ &          $(t,\gamma _1(t))$ &          $[a,b]$ &         $dt$ &          $\gamma _1 '(t)dt$ \\
+\hline
+        $C_3$ &          $(b,t)$ &          $[\gamma _1 (b), \gamma _2 (b)]$ &          $0$ &         $dt$ \\
+\hline
+        $C_4$ &          $(-t,\gamma _2 (-t))$ &          $[-b,-a]$ &        $-dt$ &          $-\gamma _2 '(-t)dt$ \\
+
+\end{tabular}
+\end{center}
+
+\[
+\begin{gathered}
+  \int_C {udx}  = \int_{C_1 } {u\underbrace {dx}_0}  + \int_{C_2 } {udx}  + \int_{C_3 } {u\underbrace {dx}_0}  + \int_{C_4 } {udx}  \hfill \\
+   = \int_a^b {u(t,\gamma _1 (t))dt}  + \int_{ - b}^{ - a} {u( - t,\gamma _2 ( - t))( - dt)}  \hfill \\
+   = \int_a^b {u(t,\gamma _1 (t))dt} \mathop  - \limits^{(t \to  - t)} \int_a^b {u(t,\gamma _2 (t))dt}  \hfill \\
+   = \int_a^b {\left( {u(t,\gamma _1 (t)) - u(t,\gamma _2 (t))} \right)dt}  \hfill \\
+   = \int_a^b {\left( {\int_{\gamma _2 (t)}^{\gamma _1 (t)} {u_y (x,y)dy} } \right)dx}  \hfill \\
+   =  - \iint_\Omega  {u_y dydx} \hfill \\
+   \vdots  \hfill \\
+\end{gathered}
+\]
+
+\end{dem}
+
+\begin{cor}\label{cor05}
+Se $C$ \'e uma curva plana que limita a regi\~ao $D \subset \R^2$, ent\~ao a \'area $D$ \'e $A = \frac{1}{2} \int_C {xdy - ydx}$.
+\end{cor}
+
+\begin{ex}
+Calcule a \'area da regi\~ao limitada pela elipse $C: \frac{x^2}{a^2} + \frac{y^2}{b^2} = 1$.
+\end{ex}
+
+\begin{sol}
+Seja $\gamma:[0,2 \pi] \to \R^2$ tal que $\gamma (t) = (a \cos t, b \sin t)$.
+
+$dx = -a \sin t dt; dy  = -b \cos t dt$.
+
+\begin{eqnarray*}
+  A &=& \frac{1}{2}\int_C {xdy - ydx}  \hfill \\
+   &=& \frac{1}{2}\int_0^{2\pi } {(a\cos t)(b\cos t)dt - b\sin t( - a\sin t)dt}  \hfill \\
+   &=& \frac{1}{2}\int_0^{2\pi } {ab(\cos ^2 t + \sin ^2 t)dt}  \hfill \\
+  A &=& \pi ab \hfill \\
+\end{eqnarray*}
+
+\end{sol}
+
+\begin{teo}[de Cauchy]\label{teo17}
+Seja $\Omega \subseteq \CC$, $\Omega$ aberto e simplesmente conexo. Seja $f:\Omega \to \CC$ anal\'itica em $\Omega$. Ent\~ao $\int_C f(z)dz = 0$.
+\end{teo}
+
+\begin{dem}
+Vamos supor $f'$ cont\'inua.
+
+\[
+f' = \left\{ \begin{gathered}
+  \frac{{\partial f}}
+{{\partial x}} = u_x  + iv_x  \hfill \\
+  \frac{{\partial f}}
+{{\partial y}} = u_y  + iv_y  \hfill \\
+\end{gathered}  \right.
+\]
+
+$\imp u_x, v_x, u_y, v_y$ s\~ao cont\'inuas.
+
+\[
+\begin{gathered}
+  \int_C {f(z)dz}  = \int_C {udx - vdy}  + i\int_C {vdx + udy}  =  \hfill \\
+   =  - \iint_\Omega  {\underbrace {\overbrace {(v_x  + u_y )}^{u_y  =  - v_x }}_0dxdy} + i\iint_\Omega  {\underbrace {\overbrace {(u_x  - v_y )}^{u_x  = v_y }}_0dxdy} = 0 \hfill \\
+\end{gathered}
+\]
+
+\end{dem}
+
+\begin{teo}\label{teo18}
+Seja $\Omega \subset \CC$, $\Omega$ aberto e simplesmente conexo. Sejam $f:\Omega \to \CC$ cont\'inua com primitiva $F(F' = f)$ e $\gamma: [a,b] \to \CC$ caminho suave em $\Omega$.
+
+\[
+\int_C {f(z)dz}  = F(\gamma (b)) - F(\gamma (a));C = \left\{ {\gamma (t);t \in [a,b]} \right\}
+\]
+
+Em particular, se $\gamma$ \'e fechado, ent\~ao $\int_C {f(z)dz} = 0$.
+\end{teo}
+
+\begin{dem}
+\[
+\begin{gathered}
+  \int_C {f(z)dz}  = \int_a^b {f(\gamma (t))\gamma '(t)dt}  = \int_a^b {F'(\gamma (t))\gamma '(t)dt}  \hfill \\
+  {\text{regra da cadeia}} \imp \int_a^b {\left( {F \circ \gamma } \right)'(t)dt}  \hfill \\
+  {\text{TF C\'alculo}} \imp F\left( {\gamma (b)} \right) - F\left( {\gamma (a)} \right) \hfill \\
+\end{gathered}
+\]
+
+\end{dem}
+
+
+
+\begin{cor}\label{cor06}
+$\int_C {z^n dz}  = 0,C = \left\{ {\gamma (t);t \in [a,b]} \right\}$ suave.
+\end{cor}
+
+\begin{dem}
+\[
+\begin{gathered}
+  F(z) = \frac{{z^{n + 1} }}
+{{n + 1}} \hfill \\
+   \imp F'(z) = \frac{{(n + 1)z^n }}
+{{n + 1}} = z^n  \hfill \\
+   \imp F{\text{ \'e primitiva para }}f. \hfill \\
+\end{gathered}
+\]
+
+\end{dem}
+
+\begin{teo}\label{teo19}
+Sejam $\Omega$ aberto simplesmente conexo e $f:\Omega \to \CC$ cont\'inua. S\~ao equivalentes:
+
+\begin{enumerate}[i)]
+  \item $f$ admite primitiva em $\Omega$;
+  \item $\int_C {f(z)dz}  = 0$, $C$ caminho fechado suave (por partes);
+  \item Integrais de $f$ sobre caminhos com mesmo ponto inicial e final s\~ao iguais.
+\end{enumerate}
+\end{teo}
+
+\newpage
+
+\begin{dem}
+$(ii) \imp (iii)$ Sejam $C_1 = \{ \gamma _1(t); t \in [a,b] \}$ e $C_2 = \{ \gamma _2(t); t \in [a,b] \}$ e $\gamma _1(a) = \gamma _2(a)$ e $\gamma _1(b) = \gamma _2(b)$.
+
+\myfig{fig32}{}
+
+Tomemos $C = C_1 - C_2$ fechado (suave por partes).
+
+De $(2) \imp \int_C f = 0 \imp \int\limits_{C_1  - C_2 } f = 0 \imp 0 = \int\limits_{C_1  - C_2 } f = \int_{C_1} f - \int_{C_2} f$.
+
+\
+
+$(iii) \imp (ii)$ Seja $\gamma :[a,b] \to \CC$ tal que $\gamma (a) = \gamma (b) = A$. $C = \{ \gamma (t); t \in [a,b] \}$.
+
+\myfig{fig33}{}
+
+\[
+\int_{C_1 } f  = \int_{C_2 } f  \Rightarrow \int_{C_1 } f  - \int_{C_2 } f  = 0
+\]
+
+\
+
+$(ii) \imp (i)$ Obter $F:\Omega \to \CC$ tal que $F' = f, z \in \Omega, F(z) = \int_{\alpha _z} f(\omega)d \omega$.
+
+$\alpha _z$ liga $a \in \Omega$ com $z$.
+
+Dado $z_0 \in \Omega$ aberto, $\exists \delta  > 0$ tal que $B_{z_0}(\delta) \subset \Omega$. Como $B_{z_0}(\delta)$ \'e convexo.
+
+\myfunc{\beta _z}{[0,1]}{\Omega}{t}{(1 - t)z_0 + tz}
+
+\[
+\begin{gathered}
+   \Rightarrow \int\limits_{\alpha _{z_0 }  + \beta _z  - \alpha _z } f  = 0 \hfill \\
+   \Rightarrow \int_{\beta _{z_0 } } f  = \int\limits_{\alpha _z  - \alpha _{z_0 } } f  = \int_{\alpha _z } f  - \int_{\alpha _{z_0 } } f  = F(z) - F(z_0 ) \hfill \\
+   = \int_{\beta _z } {f(\omega )d\omega }  - \int_{\beta _z } {f(z_0 )d\omega }  + \int_{\beta _z } {f(z_0 )d\omega }  \hfill \\
+   = \int_{\beta _z } {\left( {f(\omega ) - f(z_0 )} \right)d\omega }  + \underbrace {f(z_0 )\int_{\beta _z } {1d\omega } }_{f(z_0 )(z - z_0 )} \hfill \\
+   \Rightarrow \frac{{F(z) - F(z_0 ) - f(z_0 )}}
+{{z - z_0 }} = \frac{1}
+{{z - z_0 }}\int {\left( {f(\omega ) - f(z_0 )} \right)d\omega }  \hfill \\
+\end{gathered}
+\]
+
+$f$ cont\'inua, $\forall \varepsilon > 0, \exists \delta  > 0$ tal que $|f(z) - f(z_0)| < \varepsilon$, sempre que $|z - z_0| < \delta$.
+
+\[
+\begin{gathered}
+   \Rightarrow \left| {\frac{{F(z) - F(z_0 ) - f(z_0 )}}
+{{z - z_0 }}} \right| < \frac{1}
+{{\left| {z - z_0 } \right|}}\left| {z - z_0 } \right|\varepsilon  = \varepsilon  \hfill \\
+   \Rightarrow \int_{\beta _z } {\left| {f(\omega ) - f(z_0 )} \right|d\omega }  \hfill \\
+   \Rightarrow F'(z_0 ) = f(z_0 ) \hfill \\
+\end{gathered}
+\]
+
+\end{dem}
+
+\begin{teo}\label{teo20}
+Sejam $C_0, C_1, \ldots, C_n$ contornos fechados simples tal que $C_0, C_1, \ldots, C_n$ estejam na regi\~ao de $\CC$ delimitada por $C_0$,
+
+\myfig{fig34}{}
+
+\noindent supondo $f:\Omega \to \CC$ \'e anal\'itica em $A$, ent\~ao
+
+\[
+\int_{C_0 } f  = \int_{C_1 } f  + \int_{C_2 } f  +  \ldots  + \int_{C_n } f
+\]
+
+\end{teo}
+
+\begin{dem}
+Pelo Teo. de Cauchy, se a integral do caminho $C = C_0  \cup L_1  \cup ( - C_1 ) \cup ( - L_1 ) \cup  \ldots  \cup L_n  \cup ( - C_n ) \cup ( - L_n )$ \'e zero. Logo, $0 = \int_{C_0 } f  - \int_{C_1 } f  -  \ldots  - \int_{C_n } f$.
+\end{dem}
+
+\begin{teo}[F\'ormula Integral de Cauchy]\label{teo21}
+Seja $\Omega$ uma bola aberta em $\CC$ e seja $\gamma$ um caminho, fechado, simples e suave por partes em $\Omega$. Ent\~ao, $f:\Omega \to \CC$, anal\'itica
+
+\[
+f(z) = \frac{1}{{2\pi i}}\int_\gamma  {\frac{{f(\omega)}}
+{{\omega - z}}d\omega} ,\forall z \in \Omega \backslash \zeta, \zeta \text{ \'e a imagem de } \gamma.
+\]
+
+\end{teo}
+
+\begin{dem}
+Seja $z \in \Omega \backslash \zeta$ e definimos $g: \Omega \to \CC$
+
+\myfuncS{g(\omega)}{{\frac{{f(\omega ) - f(z)}}{{\omega  - z}}}}{\omega \ne z}{f'(\omega)}{\omega  = z}
+
+\[
+\limite{g(\omega)}{\omega}{z} = \limite{{\frac{{f(\omega ) - f(z)}}{{\omega  - z}}}}{\omega}{z} = f'(z) = g(z)
+\]
+
+\noindent ent\~ao, $g$ \'e cont\'inua em $z$, logo, $g$ \'e cont\'inua em $\Omega$.
+
+Pelo Teo. de Cauchy, $\int_{\gamma} g = 0$.
+
+\[
+\begin{gathered}
+  0 = \int_\gamma  g  = \int_\gamma  {\left( {\frac{{f(\omega ) - f(z)}}
+{{\omega  - z}}} \right)d\omega }  \hfill \\
+   = \int_\gamma  {\frac{{f(\omega )}}
+{{\omega  - z}}d\omega }  - f(z)\int_\gamma  {\frac{1}
+{{\omega  - z}}d\omega }  \hfill \\
+   \Rightarrow f(z) = \frac{1}
+{{2\pi i}}\int_\gamma  {\frac{{f(\omega )}}
+{{\omega  - z}}d\omega }  \hfill \\
+\end{gathered}
+\]
+
+\end{dem}
+
+\begin{teo}\label{teo22}
+Seja $\Omega$ regi\~ao\footnote{aberto e conexo.} em $\CC$ e $f:\Omega \to \CC$ anal\'itica em $\Omega$. E $f$ possui derivadas de todas as ordens em $\Omega$. Se $\zeta$ \'e contorno fechado simples e com interior simplesmente conexo, ent\~ao
+
+\[
+f^{(n)} (z) = \frac{{n!}}
+{{2\pi i}}\int_\zeta  {\frac{{f(\omega )}}
+{{(\omega  - z)^{n + 1} }}d\omega ,\forall z \in \Omega \backslash \zeta }
+\]
+
+\end{teo}
+
+\begin{teo}[de Morera]\label{teo23}
+Seja $f$ cont\'inua em $\Omega$ tal que $\int_C f(z)dz = 0$, para todo contorno fechado $C$ contido em $\Omega$. Ent\~ao, $f$ \'e anal\'itica em $\Omega$.
+
+\end{teo}
+
+\begin{dem}
+Dado $z_0 \in \Omega, F(z) = \int_{z_0 }^z {f(w)dw}$ (nota\c{c}\~ao para o caso em que a integral independe do caminho.)
+
+Como na demonstra\c{c}\~ao das equivalências do Teo. de Cauchy, $F$ \'e deriv\'avel e $F'(z) = f(z)$.
+\end{dem}
+
+\begin{teo}[Lioville]\label{teo24}
+Uma fun\c{c}\~ao inteira e limitada \'e necessariamente constante.
+\end{teo}
+
+%*******************************************************
+% Referencias bibliograficas
+\begin{thebibliography}{99}
+
+\bibitem[01] {avila} ÁVILA, Geraldo. {\sl Vari\'aveis Complexas e Aplica\c{c}\~oes.} Rio de Janeiro: LTC, 2000.
+
+\end{thebibliography}
+
+\addcontentsline{toc}{chapter}{Refer\^encias Bibliogr\'aficas}
+
+\end{document}

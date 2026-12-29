@@ -1,0 +1,10 @@
+\begin{tikzpicture}
+	\draw[dashed] circle (2);
+	\fill circle (2pt) node[below] {$a$};
+	\draw (0,0) -- node[above left] {$\varepsilon$} (30:2);
+	\draw[fill=yellow!30,dashed] (145:1.2) circle (.7) coordinate (A);
+	\fill (A) circle (2pt) node[left] {$x$};
+	\draw (A) -- node[above left=-4pt] {$\delta$} ++(45:.7);
+	\fill (170:1.2) circle (2pt) node[right] {$y$};
+	\draw[dashed] (0,0) -- (A);
+\end{tikzpicture}

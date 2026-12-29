@@ -1,0 +1,37 @@
+%\documentclass[10pt]{article}
+%\usepackage{pstricks,pstricks-add,pst-math,pst-xkey,pst-eucl,pst-eps}
+%\pagestyle{empty}
+%\begin{document}
+%\begin{TeXtoEPS}
+%REQUER O pacote pst-eucl.
+\psset{xunit=0.25cm,yunit=0.25cm,algebraic,dotstyle=*,dotsize=4pt 0,linewidth=0.5pt,arrowsize=3pt 2,arrowinset=0.25}
+\begin{pspicture*}(-6,-8)(8,8)
+\pspolygon(-1.4,-6)(-1.4,-5.4)(-2,-5.4)(-2,-6)
+\pspolygon(-2,4.5)(-1.4,4.5)(-1.4,5)(-2,5)
+\pspolygon(-2,0.6)(-2.6,0.6)(-2.6,0)(-2,0)
+\psline[linewidth=1pt](-2,-8)(-2,8)
+\rput{-90}(0,0){\psplot[linewidth=1.5pt]{-16}{16}{x^2/2/4}}
+\psline(-2,5)(3.2,5)
+\psline(3.2,5)(2,0)
+\psline(2,0)(4.5,-6)
+\psline(4.5,-6)(-2,-6)
+\psline[linewidth=1pt](-10,0)(10,0)
+\pstGeonode[PointName=none](-2,5){P'}(3.2,5){P}(2,0){F}(4.5,-6){P_1}(-2,-6){P''}
+\pstSegmentMark[MarkAngle=90]{P'}{P}
+\pstSegmentMark[MarkAngle=90]{P}{F}
+\pstSegmentMark[SegmentSymbol=pstslashhh]{F}{P_1}
+\pstSegmentMark[SegmentSymbol=pstslashhh]{P_1}{P''}
+\rput[bl](-2.9,6.9){$d$}
+\psdots[linecolor=blue](2,0)
+\uput[225](2,0){\blue{$F$}}
+\psdots[linecolor=blue](3.2,5)
+\uput[0](3.2,5){\blue{$P$}}
+\psdots[linecolor=blue](4.5,-6)
+\uput[0](4.5,-6){\blue{$P_1$}}
+%\psdots(-2,5)
+\uput[180](-2,5){$P'$}
+%\psdots(-2,-6)
+\uput[180](-2,-6){$P''$}
+\end{pspicture*}
+%\end{TeXtoEPS}
+%\end{document} 

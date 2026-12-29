@@ -1,0 +1,9 @@
+\begin{tikzpicture}
+	\draw (-4,0) -- (2,0);
+	\fill (-2,0) circle (2pt) node[below] {$x$};
+	\node at (-2-.7,0) {$($};
+	\node[above=2mm]  at (-2-.7,0) {$x - \varepsilon$};
+	\node at (-2+.7,0) {$)$};
+	\node[above=2mm]  at (-2+.7,0) {$x + \varepsilon$};
+	\fill (1,0) circle (2pt) node[below] {$y$};
+\end{tikzpicture}

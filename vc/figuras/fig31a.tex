@@ -1,0 +1,46 @@
+%\documentclass[10pt]{article}
+%\usepackage[utf8]{inputenc}
+%\usepackage{pgf,tikz}
+%\usetikzlibrary{arrows,calc}
+%\usepackage[active,tightpage]{preview}
+%\PreviewEnvironment{tikzpicture}
+%\setlength\PreviewBorder{5pt}%
+%\begin{document}
+\tikzset{%
+  >=stealth',inner sep=0pt,outer sep=2pt,
+  marca/.style={outer sep=0pt,minimum size=3pt,fill=blue,circle}
+}
+\begin{tikzpicture}
+%%Eixos
+\draw[->] (-0.5,0) -- (4,0);
+\draw[->] (0,-0.5) -- (0,3.5);
+%%Coordenadas
+\coordinate[marca] (A) at (1,0);
+\coordinate[marca] (B) at (3,0);
+\coordinate (C) at (1,1.46);
+\coordinate (D) at (3,1);
+\coordinate (C2) at ($(C)!.5!(D)$);
+\coordinate (E) at (3,3);
+\coordinate (C3) at ($(D)!.5!(E)$);
+\coordinate (F) at (1,2.5);
+\coordinate (C4) at ($(E)!.7!(F)$);
+\coordinate (C1) at ($(C)!.5!(F)$);
+%%Curvas
+\draw[->] (C) to[out=0,in=135] (C2);
+\draw (C2) to[out=-45,in=180] (D);
+\draw (C2) node[below=5pt] {\tiny $C_2 = \gamma _1 (x)$};
+\draw[->] (D) -- (C3) node[right] {\footnotesize $l_2 = C_3$};
+\draw (C3) -- (E);
+\draw[->] (E) to[out=180,in=45] (C4);
+\draw (C4) to[out=225,in=0] (F);
+\draw (C4) node[above=5pt] {\tiny $C_4 = \gamma _2 (x)$};
+\draw[->] (F) -- (C1) node[left] {\footnotesize $C_1 = l_1$};
+\draw (C1) -- (C);
+%%Projeções
+\draw[dashed] (A) -- (C);
+\draw[dashed] (B) -- (D);
+%%Pontos sobre os eixos
+\draw [color=blue] (A) node[below=2pt] {$a$};
+\draw [color=blue] (B) node[below=2pt] {$b$};
+\end{tikzpicture}
+%\end{document} 

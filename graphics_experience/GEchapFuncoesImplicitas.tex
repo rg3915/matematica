@@ -1,0 +1,173 @@
+\chapter{Funções Implícitas}
+\label{chap_Funções Implícitas}
+\index{Função(ões)!implícita(s)}
+
+
+%%LIVRO - Kaplan, 103.
+\begin{defn}\label{defn52}\cite{kaplan}
+Uma função $f:\R^2 \to \R$ é dada \textbf{implicitamente} se ela for solução da equação $E(x,f(x))=0$.
+\end{defn}
+
+\begin{ex}\exN{ex126}\label{ex126}
+Se $x^2 + y^2 - 1 = 0$, então
+
+\[
+y = \sqrt {1 - x^2 } {\text{ ou }}y =  - \sqrt {1 - x^2 }
+\]
+
+sendo ambas as funções definidas para $1 - x^2 \mai 0$. Tanto uma função como a outra é dita \textit{implicitamente definida} pela equação $x^2 + y^2 - 1 = 0$.
+\end{ex}
+
+As equações gerais da reta e do plano e de todas as cônicas são exemplos de funções implícitas.
+
+\begin{ex}\exN{ex127}\label{ex127}
+Determine $A$ e $B$ para que a terna $(A,B,x \mapsto y)$ seja função, sendo a regra $x \mapsto y$ dada implicitamente pela equação $xy=1$.
+\end{ex}
+
+\begin{sol}
+Temos que
+
+\[
+xy = 1 \Leftrightarrow y = \frac{1}
+{x}
+\]
+
+Para se ter função, é preciso que a regra $x \mapsto y$ associe a cada $x \in A$ um único $y \in B$.
+
+Basta, então, tomar
+
+\[
+A = \left\{ {x \in \R:x \ne 0} \right\}{\text{ e }}B = \left\{ {y \in \R:y \ne 0} \right\}
+\]
+
+
+Temos assim a função $f:A \to B$ dada por
+
+\[
+f(x) = \frac{1}
+{x}
+\]
+
+\textbf{Obs}: Observe que a escolha conveniente do conjunto $B$ nos garante que a função $f$ seja bijetora, a partir daí, podemos obter a sua função inversa.
+\end{sol}
+
+
+\begin{ex}\exN{ex128}\label{ex128}
+O conjunto $H = \left\{ {(x,y) \in \R^2 :x^2  + y^2  - 2y = 0} \right\}$ é gráfico de função? Esboce seu gráfico.
+\end{ex}
+
+\begin{sol}
+Temos
+
+\[
+x^2  + y^2  - 2y = 0
+\]
+
+Completando quadrados, obtemos
+
+\[
+\begin{gathered}
+  x^2  + y^2  - 2y + 1 = 1 \hfill \\
+   \Rightarrow x^2  + (y - 1)^2  = 1 \hfill \\
+\end{gathered}
+\]
+
+que é a equação da circunferência de centro $(0,1)$ e raio $1$. Temos
+
+\[
+\begin{gathered}
+  x^2  + (y - 1)^2  = 1 \hfill \\
+  (y - 1)^2  = 1 - x^2  \hfill \\
+  y - 1 =  \pm \sqrt {1 - x^2 }  \hfill \\
+  y = 1 \pm \sqrt {1 - x^2 }  \hfill \\
+\end{gathered}
+\]
+
+Assim, para cada $x \in \left] { - 1,1} \right[$ existe mais de um $y$, com $(x,y) \in H$; Portanto, $H$ não é gráfico de função. (Fig. \ref{figImplicita01})
+
+\figGE{figImplicita01}{}
+
+
+
+\end{sol}
+
+
+\begin{ex}\exN{ex129}\label{ex129}
+Esboce o gráfico $y=f(x)$ dada implicitamente pela equação.
+
+Dica: Use o método de completar quadrados, caso necessário.
+
+\begin{enumerate}[a)]
+  \item $\frac{{y + 1}}{y} = x,x \ne 1$
+  \item $x - y^2  = 0,y \mai 0$
+\end{enumerate}
+\end{ex}
+
+\begin{sol}
+\begin{enumerate}[a)]
+  \item Temos
+
+\[
+\begin{gathered}
+  y + 1 = xy \hfill \\
+  y - xy =  - 1 \hfill \\
+  y(1 - x) =  - 1 \hfill \\
+  y = \frac{{ - 1}}
+{{1 - x}} \hfill \\
+   \Rightarrow \boxed{y = \frac{1}
+{{x - 1}}} \hfill \\
+\end{gathered}
+\]
+
+Seu gráfico está na Fig. \ref{figImplicita03}.
+
+\figGE{figImplicita03}{}
+
+
+
+  \item Temos, $y^2 = x$.
+
+Como $y \mai 0$, então $y = \sqrt x$.
+
+
+%\figGE{figImplicita02}{}
+
+%igual figRaiz04a
+
+\begin{figure}[!htb]
+  \centering
+  \VText{\input{figurasGE/figRaiz04a}}{figImplicita02 = figRaiz04a}
+  \caption{}\label{figImplicita02}
+\end{figure}
+
+\end{enumerate}
+\end{sol}
+
+
+
+\begin{ex}\exN{ex130}\label{ex130}
+%STEWART
+
+A equação definida implicitamente por
+
+\[
+x^3  + y^3  = 6xy
+\]
+
+é conhecida como \textbf{Fólio de Descartes} \index{Fólio de Descartes}.
+
+\figGE{figImplicita04}{Fólio de Descartes.}
+
+Sua equação paramétrica é dada por
+
+\[
+\left\{ \begin{gathered}
+  x = \frac{{3at}}
+{{1 + t^3 }} \hfill \\
+  y = \frac{{3at^2 }}
+{{1 + t^3 }} \hfill \\
+\end{gathered}  \right.
+\]
+
+
+\end{ex} 

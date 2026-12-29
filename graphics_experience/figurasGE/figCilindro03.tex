@@ -1,0 +1,24 @@
+%\documentclass{article}
+%\usepackage{pst-solides3d,pst-eps}
+%\pagestyle{empty}
+%\begin{document}
+%\begin{TeXtoEPS}
+\begin{pspicture*}(-2.5,-2.5)(2.5,2.5)
+\psset{lightsrc=50 40 20, viewpoint=100 20 30 rtp2xyz,Decran=50}
+\psset{algebraic,linewidth=0.1\pslinewidth}
+\defFunction{senoide}(t){t}{-sin(t)}{0}
+\psSolid[object=cylindre,RotX=-90,
+    range=2 pi mul neg 2 pi mul,
+    h=5,function=senoide,
+    fillcolor=yellow,
+    ngrid=3 72](0,-2.5,0)%,grid]
+\defFunction{senoide2}(t){t}{0}{sin(t)}
+\psSolid[object=courbe,r=0.01,
+    range=2 pi mul neg 2 pi mul,
+    linecolor=blue,
+    resolution=360,
+    function=senoide2]
+\axesIIID(0,0,0)(8,4,5)
+\end{pspicture*}
+%\end{TeXtoEPS}
+%\end{document} 

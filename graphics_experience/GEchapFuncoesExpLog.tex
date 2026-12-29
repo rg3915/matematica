@@ -1,0 +1,452 @@
+\chapter{Funções Exponenciais e Logarítmicas}
+\label{chap_Funções Exponenciais e Logarítmicas}
+
+
+
+\section{Função Exponencial}
+\label{sec_Função Exponencial}
+
+\begin{defn}\label{defn35}\cite{guidorizzi}
+Sejam $a>0,a \ne 1$ e $f$ uma função real. Definimos uma \textit{\textbf{função exponencial} de base $a$} \index{Função(ões)!exponencial} por
+
+\[
+f(x) = a^x
+\]
+
+\end{defn}
+
+Lembremos das seguintes propriedades:
+
+Sejam $a>0,b>0$, $x$ e $y$ reais quaisquer.
+
+\begin{enumerate}[(1)]
+  \item $a^x a^y = a^{x+y}$
+  \item $\dfrac{a^x}{a^y} = a^{x-y}$
+  \item $({a^x})^y = a^{xy}$
+  \item $({ab})^x  = a^x b^x$
+  \item Se $a>1$ e $x_1 < x_2$, então $a^{x_1} < a^{x_2}$.
+  \item Se $0<a<1$ e $x_1 < x_2$, então $a^{x_1} > a^{x_2}$.
+\end{enumerate}
+
+A propriedade $(5)$ nos mostra que a função exponencial $f(x)=a^x,a>1$ é \textit{estritamente crescente} em $\R$. A $(6)$ nos mostra que $f(x)=a^x,0<a<1$ é \textit{estritamente decrescente} em $\R$.
+
+\textbf{Obs}: A definição diz que $a>0$ porque se $a$ fosse negativo numa função de $\R$ em $\R$ alguns valores ficariam indefinidos, por exemplo, seja $f: \R \to \R$ tal que $f(x)=a^x$, então, se $a=-4$ e $x=1/2$, teremos
+
+\[
+y = ( { - 4} )^{{\raise0.5ex\hbox{$\scriptstyle 1$}
+\kern-0.1em/\kern-0.15em
+\lower0.25ex\hbox{$\scriptstyle 2$}}}  = \sqrt { - 4}  \Rightarrow \nexists x \in \R
+\]
+
+ou seja, não existe $x$ real que satisfaz esta equação.
+
+O gráfico de $f(x)=a^x$ tem o seguinte aspecto (Fig. \ref{figExp00}):
+
+
+\subfigGE{figExp00a}{Função exponencial crescente.}
+        {figExp00b}{Função exponencial decrescente.}
+        {figExp00}{Função exponencial}
+
+
+\newpage
+
+
+\begin{ex}\exN{ex101}\label{ex101}
+Esboce os gráficos de $f(x)=2^x,g(x)=e^x$ e $h(x)=4^x$ no mesmo eixo cartesiano.
+\end{ex}
+
+\begin{sol}
+Calculando alguns pontos de $f(x)=2^x$, obtemos
+
+\[
+\begin{array}{r|l}
+   x & {y = 2^x }  \\
+\hline
+   { - 2} & {{\raise0.5ex\hbox{$\scriptstyle 1$}
+\kern-0.1em/\kern-0.15em
+\lower0.25ex\hbox{$\scriptstyle 4$}}}  \\
+   { - 1} & {{\raise0.5ex\hbox{$\scriptstyle 1$}
+\kern-0.1em/\kern-0.15em
+\lower0.25ex\hbox{$\scriptstyle 2$}}}  \\
+   0 & 1  \\
+   1 & 2  \\
+   2 & 4  \\
+ \end{array}
+\]
+
+Observe que, fazendo
+
+\[
+\begin{gathered}
+  2^x  < 4^x  \hfill \\
+  2^x  < 2^{2x}  \hfill \\
+  x < 2x \hfill \\
+  x - 2x < 0 \hfill \\
+   - x < 0 \hfill \\
+  x > 0 \hfill \\
+\end{gathered}
+\]
+
+Então, $f(x) < h(x)$ para todo $x>0$.
+
+Como $e \cong 2,718 \ldots$ a função $g(x)=e^x$ está entre $f(x)$ e $h(x)$.
+
+\figGE{figExp01}{Funções exponenciais crescentes.}
+
+
+
+Note que, neste caso, a reta $y=0$ é uma \textit{assíntota horizontal} (Fig. \ref{figExp01}).
+
+Observe ainda que todos os gráficos passam pelo ponto $(0,1)$. De fato, $a^0 = 1$ para todo $a \ne 0$.
+
+\end{sol}
+
+O número $e$ \footnote{Em programas \verb"CAS" é comum encontrar o comando \verb"exp(x)" para a função exponencial $f(x) = e^x$. Mas alguns aceitam a opção \verb"e\^{}x".}, escolhido pelo matemático suíço Leonard Euler em 1727, tem grande importância para o Cálculo pois facilita muitos resultados em fórmulas algébricas. Um dos motivos para a escolha no número $e$ como base de uma função exponencial é que se passarmos uma reta tangente ao ponto de intersecção entre o gráfico da função e o eixo $y$ a reta terá inclinação igual a $1$, conforme a Fig. \ref{figExp02}.
+
+\figGE{figExp02}{A função exponencial natural cruza o eixo $y$ com uma inclinação $1$.}
+
+\newpage
+
+\begin{ex}\exN{ex102}\label{ex102}
+Esboce o gráfico de $f(x) = 2^{ - x}$.
+\end{ex}
+
+\begin{sol}
+Note que $2^{ - x}  = \left( {\dfrac{1}{2}} \right)^x$, então a função $f(x) = \left( {\dfrac{1}{2}} \right)^x$ é estritamente decrescente.
+
+Calculando alguns pontos, obtemos
+
+\begin{figure}[!htb]
+  \begin{minipage}[b][][t]{0.45\textwidth}
+\[
+\begin{array}{r|l}
+   x & {y = \tfrac{1}{2}^x }  \\
+\hline
+   { - 2} & 4  \\
+   { - 1} & 2  \\
+   0 & 1  \\
+   1 & {{\raise0.5ex\hbox{$\scriptstyle 1$}
+\kern-0.1em/\kern-0.15em
+\lower0.25ex\hbox{$\scriptstyle 2$}}}  \\
+   2 & {{\raise0.5ex\hbox{$\scriptstyle 1$}
+\kern-0.1em/\kern-0.15em
+\lower0.25ex\hbox{$\scriptstyle 4$}}}  \\
+ \end{array}
+\]
+  \end{minipage}
+  \begin{minipage}[b]{0.45\textwidth}
+  \centering
+  \VText{\input{figurasGE/figExp03}}{figExp03}
+  \caption{Exponencial decrescente.}\label{figExp03}
+  \end{minipage}
+\end{figure}
+
+
+O gráfico encontra-se na Fig. \ref{figExp03}.
+
+%\figGE{figExp03}{Exponencial decrescente.}
+
+
+
+\end{sol}
+
+Podemos escrever a função exponencial da forma
+
+\[
+\boxed{%
+f(x) = ba^x  + c
+}
+\]
+
+com $a,b,c$ escalares reais e $a>0$.
+
+Assim, podemos variar o gráfico da função exponencial.
+
+
+\begin{ex}\exN{ex103}\label{ex103}
+Dado o gráfico de $y=2^x$, use as transformações vistas no Cap. \ref{chap_Transformações de Funções} para obter os gráficos de $y = 2^x  - 2,y = 2^{x - 2} ,y =  - 2^x ,y = 2.2^x$ e $y = 2^{ - x}$.
+\end{ex}
+
+\begin{sol}
+
+
+\subfigGEc{figExp04a}{$y=2^x$.}
+        {figExp04b}{$y=2^x - 2$.}
+        {figExp04c}{$y=2^{x-2}$.}
+        {figExp04}{Variações dos gráficos de funções exponenciais.}
+
+
+\subfigGEc{figExp04d}{$y=-2^x$.}
+        {figExp04e}{$y=2.2^x$.}
+        {figExp04f}{$y=2^{-x}$.}
+        {figExp04df}{Variações dos gráficos de funções exponenciais.}
+
+\end{sol}
+
+\section{Função Logarítmica}
+\label{sec_Função Logarítmica}
+
+
+\begin{defn}[Logaritmo]\label{defn36}
+Sejam $a>0,a \ne 1,b>0$ reais quaisquer e $f$ uma função real. O único número real $y$ tal que
+
+\[
+a^y  = b
+\]
+
+denomina-se \textbf{logaritmo de $b$ na base $a$} \index{Logaritmo} e indica-se por $y = \log _a b$. Assim
+
+\[
+\boxed{y = \log _a b \Leftrightarrow a^y  = b}
+\]
+
+Observe que $\log _a b$ está definido somente para $b>0,a>0$ e $a \ne 1$.
+
+\end{defn}
+
+\textbf{Obs}: Pela definição têm-se que o logaritmo é a operação pela qual se \textit{determina o expoente} de um número. Compare com a definição de radiciação na Seção \ref{sec_Potência com Expoente Racional}.
+
+Lembremos das seguintes propriedades de logaritmos:
+
+Sejam $a>0,a \ne 1,x>0,y>0$ e $n \in \R$.
+
+\begin{enumerate}[(1)]
+  \item $\log _a (xy) = \log _a x + \log _a y$
+  \item $\log _a ( {\dfrac{x}{y}} ) = \log _a x - \log _a y,\forall y > 0$
+  \item $\log _a x^n  = n\log _a x$
+  \item $\log _{a^n } x = \dfrac{1}{n}\log _a x,\forall n \ne 0$
+  \item $a^{\log _a x}  = b \Rightarrow x = b$
+
+De fato,
+
+Multiplicando ambos os membros por $\log _a$, temos
+
+\[
+\begin{gathered}
+  \log _a a^{\log _a x}  = \log _a b \hfill \\
+  \log _a x\log _a a = \log _a b \hfill \\
+  \log _a x = \log _a b \hfill \\
+  x = b \hfill \\
+\end{gathered}
+\]
+
+  \item Mudança de base: $\log _a b = \dfrac{{\log _c b}}{{\log _c a}},\forall c > 0,c \ne 1$
+\end{enumerate}
+
+Uma aplicação importante da mudança de base é
+
+\[
+\log _a b = \frac{{\log _b b}}
+{{\log _b a}} = \frac{1}
+{{\log _b a}}
+\]
+
+ou
+
+\[
+\log _a b\log _b a = 1
+\]
+
+
+
+
+\subsection*{Condição de existência dos logaritmos}
+
+Veremos agora porque são determinadas algumas condições na definição de logaritmo:
+
+Seja $y = \log _a b$.
+
+\begin{enumerate}[i)]
+  \item Para $b>0$ - Se $b=-2$, então $\log _2  - 2 = y \Rightarrow 2^y  =  - 2$. Mas esta equação não tem solução em $\R$.
+
+  \item Para $a>0$ - Se $a=0$, então $\log _0  3 = y \Rightarrow 0^y  =  3$. Impossível.
+
+  \item Para $a \ne 1$ - Se $a=1$, então $\log _1  5 = y \Rightarrow 1^y  =  5$. Não existe tal número.
+
+\end{enumerate}
+
+\begin{defn}[Função Logarítmica]\label{defn37}
+Seja $a>0,a \ne 1$. A função $f$ dada por
+
+\[
+f(x) = \log _a x, \forall x > 0
+\]
+
+denomina-se \textit{\textbf{função logarítmica} de base $a$} \index{Função(ões)!logarítmica}.
+\end{defn}
+
+Se $a>1$ e $\alpha < \beta$, então $\log _a \alpha  < \log _a \beta$. Isto implica que a função logarítmica $\log _a x, \forall x > 0$ é \textit{estritamente crescente}.
+
+Se $0<a<1$ e $\alpha < \beta$, então $\log _a \alpha  > \log _a \beta$. Isto implica que a função logarítmica é \textit{estritamente decrescente}.
+
+\textbf{Importante:} A partir da definição de logaritmo podemos observar que a função logarítmica é a \textbf{função inversa} da função exponencial (Fig. \ref{figLog01} e \ref{figLog02}).
+
+De fato, se $f(x) = a^x$, então $f^{ - 1} (x) = \log _a x$.
+
+
+\subfigGE{figLog01}{Função logarítmica crescente.}
+        {figLog02}{Função logarítmica decrescente.}
+        {figLog01e02}{Função logarítmica.}
+
+
+Note que o domínio de $f(x) = \log _a x$, com $a>o$ e $a \ne 1$ é $D_f  = \left\{ {x \in \R:x > 0} \right\}$.
+
+\
+
+\textbf{Logaritmo natural} \index{Logaritmo natural}
+
+Os logaritmos na base $e$ são chamados \textit{logaritmos naturais} ou \textit{logaritmos neperianos} \index{Logaritmo neperiano|see{Logaritmo natural}} e têm uma notação especial:
+
+\[
+\log _e x = \ln x
+\]
+
+Se fizermos $a=e$ e substituirmos $\log _e$ por $\ln$ em algumas propriedades, teremos
+
+\[
+\boxed{\ln x = y \Leftrightarrow e^y  = x}
+\]
+
+\[
+\boxed{\begin{gathered}
+  \ln (e^x ) = x, \forall x \in \R \hfill \\
+  e^{\ln x}  = x, \forall x > 0 \hfill \\
+\end{gathered}}
+\]
+
+
+Em particular, se fizermos $x=1$, obteremos
+
+\[
+\boxed{\ln e = 1}
+\]
+
+Os gráficos de $f(x)=e^x$ e de sua inversa $f^{ - 1} (x) = \ln x$ estão na Fig. \ref{figLog03}. Uma vez que a curva $f(x)=e^x$ cruza o eixo $y$ com inclinação $1$, segue que a curva $f^{ - 1} (x) = \ln x$ cruza o eixo $x$ também com inclinação $1$.
+
+\figGE{figLog03}{Logaritmo natural.}
+
+
+
+
+
+\begin{ex}\exN{ex104}\label{ex104}
+Esboce os gráficos de $f(x) = \log _2 x$ e $g(x)=\log x$ no mesmo eixo cartesiano.
+\end{ex}
+
+\begin{sol}
+Fazendo $\log _2 x \mai \log _{10} x$ e mudando a base para $10$, temos
+
+\[
+\begin{gathered}
+  \frac{{\log x}}
+{{\log 2}} \mai \log x \hfill \\
+   \Rightarrow \frac{{\log x}}
+{{\log 2}} - \log x \mai 0 \hfill \\
+\end{gathered}
+\]
+
+Fazendo $\log x = k$ e sabendo que $\log 2 \cong 0,3$, temos
+
+\[
+\begin{gathered}
+  \frac{k}
+{{0,3}} - k \mai 0 \hfill \\
+   \Rightarrow \frac{{k - 0,3k}}
+{{0,3}} \mai 0 \hfill \\
+\end{gathered}
+\]
+
+como $0,3$ é positivo basta analisar o numerador, então
+
+\[
+\begin{gathered}
+  k - 0,3 k \mai 0 \hfill \\
+  0,7k \mai 0 \hfill \\
+  k \mai 0 \hfill \\
+\end{gathered}
+\]
+
+como $k = \log x$ e $0 = \log 1$, temos que
+
+\[
+\begin{gathered}
+  \log x \mai \log 1 \hfill \\
+   \Rightarrow \boxed{x \mai 1} \hfill \\
+\end{gathered}
+\]
+
+ou seja, $\log _2 x \mai \log _{10} x$ para todo $x \mai 1$.
+
+\figGE{figLog04}{Comparação entre $\log _2 x$ e $\log x$.}
+
+
+
+\end{sol}
+
+\newpage
+
+\begin{ex}\exN{ex105}\label{ex105}
+Dada a função $g(x) = \log _{\frac{1}{{10}}} x$ mostre que ela é igual a $f(x) =  - \log x$.
+\end{ex}
+
+\begin{sol}
+\[
+g(x) = \log _{\frac{1}
+{{10}}} x = \log _{10^{ - 1} } x = \frac{1}
+{{ - 1}}\log _{10} x =  - \log x = f(x)
+\]
+
+\figGE{figLog05}{Função logarítmica com base entre $0$ e $1$.}
+
+
+
+Isto significa que dada uma função $f(x) = \log _a x$, com $0 < a < 1$, então o gráfico de $f$ é obtido pela reflexão em torno do eixo $x$ do gráfico de $g(x) = \log _b x$, quando $b>1$ e $a$ é o inverso multiplicativo de $b$, ou seja,
+
+\[
+a.b = \frac{1}
+{b}.b = 1
+\]
+
+
+\end{sol}
+
+\section{Exercícios Propostos}
+\label{sec_ExProp08}
+
+\begin{exerc}\label{exerc19}
+Esboce o gráfico.
+
+\begin{enumerate}[a)]
+  \item $f(x) = 3^x$
+  \item $f(x) = e^{-x}$
+  \item $f(x) = -e^x$
+  \item $f(x) = -e^{-x}$
+  \item $f(x) = 3-e^x$
+\end{enumerate}
+\end{exerc}
+
+\begin{exerc}\label{exerc20}
+Ache o domínio e esboce o gráfico.
+
+\begin{enumerate}
+  \item $f(x) = \ln (x - 1)$
+  \item $f(x) = \ln (-x)$
+  \item $f(x) = \ln \left| x \right|$
+  \item $f(x) = \left| {\ln x} \right|$
+\end{enumerate}
+\end{exerc}
+
+%foi trocado de lugar, deixe aqui mesmo.
+
+\begin{exerc}\label{exerc21}
+Seja $f(x) = \dfrac{{e^x  - e^{ - x} }}{2}$
+
+\begin{enumerate}[a)]
+  \item Mostre que $f$ é inversível e determine sua inversa.
+  \item Esboce os gráficos de $f$ e de $g$.
+\end{enumerate}
+\end{exerc}
+
+\begin{exerc}\label{exerc22}
+Seja $f(x) = x + e^x$. Mostre que $f$ é inversível e esboce os gráficos de $f$ e de sua inversa.
+\end{exerc} 

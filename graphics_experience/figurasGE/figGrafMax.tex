@@ -1,0 +1,28 @@
+%\documentclass[10pt]{article}
+%\usepackage{pstricks,pstricks-add,pst-math,pst-xkey,pst-coil,pst-eps}
+%\pagestyle{empty}
+%\begin{document}
+%\begin{TeXtoEPS}
+\psset{xunit=0.75cm,yunit=0.75cm,algebraic,dotstyle=*,dotsize=3pt 0,linewidth=0.8pt,arrowsize=3pt 2,arrowinset=0.25}
+\begin{pspicture*}(-3,-3)(4,3)
+\psaxes[ticks=none]{->}(0,0)(-3,-3)(4,3)[$x$,-135][$y$,-45]
+\psline[linestyle=dashed](0,-2)(1,-2)
+\psline[linestyle=dashed](1,-2)(1,0)
+\psline{->}(1.38,1.22)(1.08,0.6)
+\psline{->}(-1.1,-1.36)(-0.6,-1.64)
+\rput[tl](-1.5,2.5){$Im(f)$}
+\rput{0}(1,-2){\psplot{-2}{2.95}{x^2/2/0.42}}
+\psdots[dotsize=5pt 0](1,-2)
+\uput[-90](1,-2){$V$}
+\psdots[dotsize=5pt 0](0,-2)
+\uput[180](0,-2){$y_m$}
+\psdots(1,0)
+\uput[90](1,0){$x_m$}
+%\psdots(1.38,1.22)
+\uput[90](1.5,1.22){\parbox{2.02 cm}{ponto de \\ minimo}}
+%\psdots(-1.1,-1.36)
+\uput[90](-1.1,-1.36){\parbox{2.02 cm}{valor \\ minimo}}
+\pszigzag[coilheight=0.5,coilwidth=0.5,coilarm=0,linearc=0.05](0,-2)(0,2.5)
+\end{pspicture*}
+%\end{TeXtoEPS}
+%\end{document} 

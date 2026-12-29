@@ -1,0 +1,68 @@
+% rubber: makeidx.style indexstyle.ist
+% Analise Matematica 2012 - 2ed.
+% impresso 2012
+\documentclass{book}
+\usepackage[paperwidth=18cm,paperheight=24cm]{geometry}
+\usepackage{preAnalise}
+\usepackage[a4,center]{crop}
+\hypersetup{pdfpagelayout=TwoPageLeft,	%SinglePage
+  bookmarksopen=true,
+  colorlinks=true,
+  urlcolor=blue,
+  linkcolor=black,
+  pdftitle={An\'alise},
+  pdfauthor={R\'egis S. Santos}
+}
+%Altura do corpo do texto
+\setlength{\textheight}{18cm}
+%
+
+%No print
+\newcommand{\noprint}{
+\begin{tikzpicture}[remember picture,overlay]
+  \node[xshift=.5*210mm,yshift=.5*297mm] at (current page.south west) {\includegraphics[height=1cm]{../capa/folhaFinal}};
+  \node[xshift=.5*210mm,yshift=.5*297mm-10mm] at (current page.south west) {Por favor considere a natureza antes de imprimir este material.};
+  \node[xshift=.5*210mm,yshift=.5*297mm-15mm] at (current page.south west) {Economize papel. Respeite a natureza.};
+\end{tikzpicture}
+}
+
+%******************************************************
+\title{An\'alise Matem\'atica}
+\author{R\'egis da Silva Santos}
+\date{UFMT 2009}
+
+\newcommand{\caminho}{../figurasAnalise/}
+%*******************************************************
+\makeindex
+\begin{document}
+% capa
+\thispagestyle{empty}
+\begin{tikzpicture}[remember picture,overlay,inner sep=0pt]
+  \node[above right] at (current page.south west) {
+      \includegraphics[width=210mm]{../capa/capa}
+  };
+\end{tikzpicture}
+
+\newpage
+  \thispagestyle{empty}
+  \noprint
+
+\frontmatter   %for book
+\maketitle
+\pagestyle{fancy}
+
+%texto
+
+\input{../miolo/Analise}
+
+\part{Solu\c c\~ao dos Exerc\'icios Propostos}
+
+\input{../miolo/Analise_exerc091_sol_2ed}
+\input{../miolo/Analise_exerc092_sol_2ed}
+
+\bibliographystyle{abbrv}
+\bibliography{refs}
+
+\printindex
+
+\end{document}

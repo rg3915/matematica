@@ -1,0 +1,37 @@
+%\documentclass[10pt]{article}
+%\usepackage[utf8]{inputenc}
+%\usepackage{pst-eps}
+%\usepackage{pst-solides3d}
+%\pagestyle{empty}
+%\begin{document}
+%\begin{TeXtoEPS}
+\psset{xunit=1.0cm,yunit=1.0cm,algebraic,dotstyle=*,dotsize=3pt 0,linewidth=0.8pt,arrowsize=3pt 2,arrowinset=0.25}
+\begin{pspicture*}(-2.5,-1.5)(2.7,2.5)
+\psset{viewpoint=60 25 20 rtp2xyz,Decran=50}
+%Plano definido a partir da equação geral: ax + by + cz + d = 0.
+%Plano: z = 0.
+\psSolid[object=plan,definition=equation,
+    args={[0 0 1 0]},base=-2.5 2.5 -2 2,
+    linewidth=0.5\pslinewidth,fillcolor=yellow,
+    fillstyle=solid,opacity=0.9]
+%Curva: hiperbole
+\defFunction{hiper01}(t){1/cos(t)}{0.25*tan(t)}{0}
+\psSolid[object=courbe,r=0.01,range=0 1.1,
+    linewidth=0.5\pslinewidth,linecolor=blue,
+    function=hiper01]
+\defFunction{hiper02}(t){1/cos(t)}{0.25*tan(t)}{0}
+\psSolid[object=courbe,r=0.01,range=2.05 3.14,
+    linewidth=0.5\pslinewidth,linecolor=blue,
+    function=hiper02]
+\defFunction{hiper03}(t){1/cos(t)}{0.25*tan(t)}{0}
+\psSolid[object=courbe,r=0.01,range=3.14 4.25,
+    linewidth=0.5\pslinewidth,linecolor=blue,
+    function=hiper03]
+\defFunction{hiper04}(t){1/cos(t)}{0.25*tan(t)}{0}
+\psSolid[object=courbe,r=0.01,range=5.2 6.28,
+    linewidth=0.5\pslinewidth,linecolor=blue,
+    function=hiper04]
+\axesIIID(-3,-3,-3)(3,3,2.5)
+\end{pspicture*}
+%\end{TeXtoEPS}
+%\end{document} 

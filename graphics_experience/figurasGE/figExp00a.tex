@@ -1,0 +1,16 @@
+%\documentclass[10pt]{article}
+%\usepackage{pstricks,pstricks-add,pst-math,pst-xkey,pst-eps}
+%\pagestyle{empty}
+%\begin{document}
+%\begin{TeXtoEPS}
+%Função exponencial.
+\psset{xunit=0.5cm,yunit=0.5cm,algebraic}
+\begin{pspicture*}(-3.29,-1.19)(3.5,4.5)
+\psaxes[xAxis=true,yAxis=true,labels=none,ticks=none]%
+    {->}(0,0)(-3.29,-1.19)(3.38,4.28)[$x$,-135][$y$,-45]
+\psplot[linewidth=1.5pt,plotpoints=200]{-3.2931127040399555}{3.3805493075691952}{2^x}
+\uput[135](0,1){$1$}
+\rput[bl](-3,3){\psframebox{$a>1$}}
+\end{pspicture*}
+%\end{TeXtoEPS}
+%\end{document} 

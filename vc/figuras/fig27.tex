@@ -1,0 +1,29 @@
+%\documentclass[10pt]{article}
+%\usepackage[utf8]{inputenc}
+%\usepackage{pgf,tikz}
+%\usetikzlibrary{arrows}
+%\usepackage[active,tightpage]{preview}
+%\PreviewEnvironment{tikzpicture}
+%\setlength\PreviewBorder{5pt}%
+%\begin{document}
+\tikzset{%
+  >=stealth',inner sep=0pt,outer sep=2pt,
+  marca/.style={outer sep=0pt,minimum size=3pt,fill=blue,circle}
+}
+\begin{tikzpicture}[line cap=round,line join=round,x=1.0cm,y=1.0cm]
+%%Intervalo
+\draw (-4.26,-1.02)-- (-3.28,1.36);
+\draw[|-|] (-3.97,-0.32) node[right] {$0$} -- (-3.56,0.67) node[right] {$1$};
+%%draw arc
+\draw[->] (-3,1) to[bend left=20] node[above] {$\gamma$} (-1,1);
+%%Eixo
+\draw[->] (-2.5,0) -- (3,0);
+\draw[->] (0,-1.5) -- (0,2);
+\draw (3,0) node[below] {\footnotesize $Re$};
+\draw (0,2) node[left] {\footnotesize $Im$};
+%%Reta
+\draw (-1.5,-1) -- (1.5,2);
+\fill [color=blue] (-1.5,-1) circle (1.5pt) node[below left] {$z_1$};
+\fill [color=blue] (1.5,2) circle (1.5pt) node[above right] {$z_2$};
+\end{tikzpicture}
+%\end{document} 

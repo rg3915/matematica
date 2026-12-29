@@ -1,0 +1,17 @@
+%\documentclass{article}
+%\usepackage{pst-eps}
+%\usepackage{pst-solides3d}
+%\pagestyle{empty}
+%\begin{document}
+%\begin{TeXtoEPS}
+\psset{unit=0.5,algebraic,dotstyle=*,dotsize=3pt 0,linewidth=0.8pt,arrowsize=3pt 2,arrowinset=0.25}
+\begin{pspicture*}(-2.5,-1.2)(5.2,4.5)
+\psset{viewpoint=50 25 15 rtp2xyz,Decran=50}
+\psSolid[object=grille,base=-4 4 0 4,linecolor=blue](0,0,2)
+\psPoint(0,0,2){k}\uput[180](k){$k$} %ponto em R^3.
+\psdot(k)
+\psPoint(0,2.5,3.5){P}\rput[c](P){$z=k$}
+\axesIIID(0,0,0)(4,4,4)
+\end{pspicture*}
+%\end{TeXtoEPS}
+%\end{document} 

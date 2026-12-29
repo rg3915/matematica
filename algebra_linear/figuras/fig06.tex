@@ -1,0 +1,16 @@
+\psset{unit=0.75cm}
+
+\begin{pspicture}(-3.5,-3)(4.2,3.1)
+\psset{Alpha=75,Beta=20}
+\pstThreeDCoor[linecolor=black,%
+    xMin=-1,xMax=8,yMin=-1,yMax=4,zMin=-1,zMax=3]
+\psset{dotstyle=*,dotsize=1pt,drawCoor=true}
+\pstThreeDDot[linecolor=blue](1,1,0)
+\pstThreeDPut(1.2,1.2,0){$\overrightarrow n$}
+%função
+\parametricplotThreeD[showpoints=true,plotstyle=polygon,drawStyle=yxLines,hiddenLine=true]%
+    (-2,2)(-2,2){t neg t u}
+%vetor
+\pstThreeDLine[linewidth=1.5pt]{->}(0,0,0)(1,1,0)
+\pstThreeDLine[linestyle=dashed](3,-3,0)(-3,3,0)
+\end{pspicture}

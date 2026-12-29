@@ -1,0 +1,31 @@
+%\documentclass[10pt]{article}
+%\usepackage[utf8]{inputenc}
+%\usepackage{pgf,tikz}
+%\usetikzlibrary{arrows}
+%\usepackage[active,tightpage]{preview}
+%\PreviewEnvironment{tikzpicture}
+%\setlength\PreviewBorder{5pt}%
+%\pagestyle{empty}
+%\begin{document}
+\tikzset{
+>=stealth',
+help lines/.style={dashed, thick},
+axis/.style={<->},
+important line/.style={thick},
+connection/.style={thick, dotted},
+}
+\begin{tikzpicture}[thick,scale=.5]
+\draw[->] (-4.5,0) -- (4.5,0);
+\foreach \x in {-4,-3,-2,-1,1,2,3,4}
+\draw[shift={(\x,0)},color=black] (0pt,2pt) -- (0pt,-2pt) node[below] {\footnotesize $\x$};
+\draw[->] (0,-4.5) -- (0,4.5);
+\foreach \y in {-4,-3,-2,-1,1,2,3,4}
+\draw[shift={(0,\y)}] (2pt,0pt) -- (-2pt,0pt) node[left] {\footnotesize $\y$};
+\draw (0pt,-10pt) node[right] {\footnotesize $0$};
+\draw[dashed](0,0) circle (4cm);
+\draw[dashed](0,-3) circle (1cm);
+\draw [->] (0,0) -- node[rotate=45,above] {$r=4$} (2.93,2.73);
+\draw (0.96,-2.14) node[right] {$r=1$};
+\draw (0,-3) node[right] {$-3i$};
+\end{tikzpicture}
+%\end{document} 

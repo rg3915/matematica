@@ -1,0 +1,25 @@
+%\documentclass[10pt]{article}
+%\usepackage[utf8]{inputenc}
+%\usepackage{pgf,tikz}
+%\usetikzlibrary{arrows}
+%\pagestyle{empty}
+%\begin{document}
+\begin{tikzpicture}[>=latex]
+\node[above] (A) at (0,3) {$K$};
+\fill (0,2) circle (1.5pt);
+\node[left] (B) at (0,2) {$L$};
+\fill (0,1) circle (1.5pt);
+\node[left] (C) at (0,1) {$\mc[F](H)$};
+\node[below] (D) at (0,0) {$F$};
+\node[above] (E) at (4,3) {$G(K/F)$};
+\fill (4,2) circle (1.5pt);
+\node[right] (F) at (4,2) {$H$};
+\fill (4,1) circle (1.5pt);
+\node[right] (G) at (4,1) {$G(K/L)$};
+\node[below] (H) at (4,0) {$\{ id \}$};
+\draw (A) -- (D);
+\draw (E) -- (H);
+\draw[->] (B) to[out=0,in=180] (G);
+\draw[<-] (C) to[out=0,in=180] (F);
+\end{tikzpicture}
+%\end{document} 

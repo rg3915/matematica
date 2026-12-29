@@ -1,0 +1,26 @@
+%\documentclass[10pt]{article}
+%\usepackage{pstricks,pstricks-add,pst-math,pst-xkey,pst-eps}
+%\pagestyle{empty}
+%\begin{document}
+%\begin{TeXtoEPS}
+%$(m,n)$ não é ponto de acumulação em $S$.
+\psset{xunit=0.75cm,yunit=0.75cm}
+\begin{pspicture*}(-1,-1)(6.5,5.5)
+\psset{algebraic,dotstyle=*,dotsize=3pt 0}
+\psaxes[labels=none,ticks=none]{->}(0,0)(-1,-1)(6,5)[$x$,-90][$y$,0]
+\pscircle[linestyle=dashed](3,2){0.75}
+\psline[linestyle=dashed](5,2)(0,2)
+\psline[linestyle=dashed](3,4)(3,0)
+\psdots(3,1)
+\psdots(4,2)
+\psdots(3,3)
+\psdots(2,2)
+\uput[-90](3,0){$m$}
+\uput[180](0,2){$n$}
+\uput[-90](3,1){$(m,n-1)$}
+\uput[45](4,2){$(m+1,n)$}
+\uput[90](3,3){$(m,n+1)$}
+\uput[135](2,2){$(m-1,n)$}
+\end{pspicture*}
+%\end{TeXtoEPS}
+%\end{document} 

@@ -1,0 +1,30 @@
+%\documentclass[10pt]{article}
+%\usepackage[utf8]{inputenc}
+%\usepackage{pgf,tikz}
+%\usepackage[active,tightpage]{preview}
+%\PreviewEnvironment{tikzpicture}
+%\usetikzlibrary{arrows}
+%\setlength\PreviewBorder{5pt}%
+%%minifração
+%\newcommand{\mfrac}[2]{%
+%{\raise0.5ex\hbox{$\scriptstyle #1$}
+%\kern-0.1em/\kern-0.15em
+%\lower0.25ex\hbox{$\scriptstyle #2$}}
+%}
+%\begin{document}
+
+\tikzset{>=stealth',inner sep=0pt,outer sep=2pt}
+\begin{tikzpicture}[x=3cm,y=3cm]
+\draw[fill=blue!70] (0,0) rectangle (0.5,0.25);
+\draw[fill=blue!20] (0.5,0) rectangle (1,.25);
+\draw[->] (-0.25,0) -- (1.5,0) node[below] {$x$};
+\draw[->] (0,-0.25) -- (0,1.5) node[right] {$y$};
+\draw (1,0) node[below] {$1$};
+\draw (0.5,0) node[below] {$\mfrac{1}{2}$};
+\draw (0,.25) node[left] {$\mfrac{1}{4}$};
+\draw (0,1) node[left] {$1$};
+\draw (0,1)-- (1,1) -- (1,0);
+\draw (0.25,0.125) node {$A$};
+\draw (0.75,0.125) node {$B$};
+\end{tikzpicture}
+%\end{document} 

@@ -1,0 +1,19 @@
+%\documentclass{article}
+%\usepackage[utf8]{inputenc}
+%\usepackage{pst-eps}
+%\usepackage{pst-solides3d}
+%\pagestyle{empty}
+%\begin{document}
+%\begin{TeXtoEPS}
+\psset{unit=0.5}
+\psset{lightsrc=30 30 25,viewpoint=50 20 20 rtp2xyz,Decran=50}
+\begin{pspicture}(-3,-4)(6,6)
+\psSolid[object=cylindrecreux,
+h=5,r=2,
+fillcolor=white,
+mode=4,
+incolor=green!50](0,0,-3)
+\axesIIID(2,2,2)(5,5,5)
+\end{pspicture}
+%\end{TeXtoEPS}
+%\end{document} 

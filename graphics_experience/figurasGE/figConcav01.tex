@@ -1,0 +1,14 @@
+%\documentclass[10pt]{article}
+%\usepackage{pstricks,pstricks-add,pst-math,pst-xkey,pst-eps}
+%\pagestyle{empty}
+%\begin{document}
+%\begin{TeXtoEPS}
+%Concavidade da parábola.
+\psset{xunit=.5cm,yunit=.5cm,algebraic}
+\begin{pspicture*}(-1,-1.5)(5.5,5)
+\psaxes[labels=none,ticks=none]{->}(0,0)(-1,-1.5)(5,5)[$x$,-135][$y$,-45]
+\psplot[plotpoints=200]{-0.75}{4.5}{(x-2)^2-1}
+\psline[linewidth=2.8pt]{->}(2,1)(2,2)
+\end{pspicture*}
+%\end{TeXtoEPS}
+%\end{document} 

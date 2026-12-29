@@ -1,0 +1,71 @@
+%\documentclass{article}
+%\usepackage[latin1]{inputenc}
+%\usepackage{tikz}
+%\usepackage[active,tightpage]{preview}
+%\PreviewEnvironment{tikzpicture}
+%\usetikzlibrary{trees}
+%\setlength\PreviewBorder{5pt}%
+%\begin{document}
+
+% Set the overall layout of the tree
+\tikzstyle{level 1}=[level distance=3.5cm, sibling distance=3.5cm]
+\tikzstyle{level 2}=[level distance=3.5cm, sibling distance=1.7cm]
+\tikzstyle{level 3}=[level distance=3.5cm, sibling distance=1cm]
+
+% Define styles for bags and leafs
+\tikzstyle{bag} = [text width=2em, text centered]
+
+\begin{tikzpicture}[grow=right, sloped,scale=.5]
+\node[bag] {}
+  child {
+    node[bag] {K}
+      child {
+        node[bag] {K}
+        child {
+          node[label=right:
+            {K}] {}
+        }
+        child {
+          node[label=right:
+            {C}] {}
+        }
+      }
+      child {
+        node[bag] {C}
+        child {
+          node[label=right:
+            {K}] {}
+        }
+        child {
+          node[label=right:
+            {C}] {}
+        }
+      }
+  }
+  child {
+    node[bag] {C}
+      child {
+        node[bag] {K}
+        child {
+          node[label=right:
+            {K}] {}
+        }
+        child {
+          node[label=right:
+            {C}] {}
+        }
+      }
+      child {
+        node[bag] {C}
+        child {
+          node[label=right:
+            {K}] {}
+        }
+        child {
+          node[label=right:
+            {C}] {}
+        }
+      }
+  };
+\end{tikzpicture}
+%\end{document} 

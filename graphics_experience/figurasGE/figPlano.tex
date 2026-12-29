@@ -1,0 +1,21 @@
+%\documentclass{article}
+%\usepackage{pst-solides3d,pst-eps}
+%\pagestyle{empty}
+%\begin{document}
+%\begin{TeXtoEPS}
+%Plano
+\begin{pspicture*}(-2,-1.5)(2,2.5)
+\psset{viewpoint=50 30 30 rtp2xyz,Decran=50}
+\psset{ngrid=.25 .25,linewidth=0.5\pslinewidth}
+%Parametric Surface
+\defFunction[algebraic]{plano}(u,v)
+    {0}
+    {u}
+    {v}
+\psSolid[object=surfaceparametree,
+    base=-1 1 -1 1,fillcolor=yellow,
+    function=plano]
+\axesIIID(0,-2,-2)(2,2,2)
+\end{pspicture*}
+%\end{TeXtoEPS}
+%\end{document} 

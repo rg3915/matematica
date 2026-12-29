@@ -1,0 +1,44 @@
+%\documentclass[10pt]{article}
+%\usepackage[utf8]{inputenc}
+%\usepackage{amssymb,amsfonts}
+%\usepackage[centertags]{amsmath}
+%\usepackage{pstricks,pstricks-add,pst-math,pst-xkey}
+%\pagestyle{empty}
+%\begin{document}
+\psset{xunit=1.0cm,yunit=1.0cm,algebraic,dotstyle=*,dotsize=3pt 0,linewidth=0.8pt,arrowsize=3pt 2,arrowinset=0.25}
+\begin{pspicture*}(0.42,-0.5)(12.5,3.88)
+\rput{90}(1.6,1.99){\psellipse(0,0)(1.35,1.11)}
+\rput{89.34}(4.71,1.91){\psellipse(0,0)(1.4,1.1)}
+\psline{->}(1.6,2.76)(4.76,2.2)
+\psline{->}(1.6,2.24)(4.76,1.52)
+\psline{->}(1.6,1.68)(4.7,1.04)
+\psline{->}(1.6,1.22)(4.76,1.52)
+\rput[tl](0.84,3.8){$X$}
+\rput[tl](5.3,3.78){$Y$}
+\rput[c](3.2,3.5){$f$}
+\psdots(1.6,1.22)
+\uput[180](1.6,1.22){$d$}
+\psdots(1.6,2.76)
+\uput[180](1.6,2.76){$a$}
+\psdots(4.72,2.78)
+\uput[0](4.72,2.78){$x$}
+\psdots(4.7,1.04)
+\uput[0](4.7,1.04){$w$}
+\psdots(1.6,2.24)
+\uput[180](1.6,2.24){$b$}
+\psdots(1.6,1.68)
+\uput[180](1.6,1.68){$c$}
+\psdots(4.76,2.2)
+\uput[0](4.76,2.2){$y$}
+\psdots(4.76,1.52)
+\uput[0](4.76,1.52){$z$}
+\rput[l](6.5,3.5){$\tau = \{ X, \emptyset, \{ a \}, \{ a,b \}, \{ a,b,c \} \}$}
+\rput[l](6.5,3){$\tau' = \{ Y, \emptyset, \{ x \}, \{ y \}, \{ x,y \}, \{ y,z,w \} \}$}
+\rput[l](6.5,2.5){$f^{-1}(\emptyset) = \emptyset \in \tau$}
+\rput[l](6.5,2){$f^{-1}(Y) = X \in \tau$}
+\rput[l](6.5,1.5){$f^{-1}(\{ x \}) = \emptyset \in \tau$}
+\rput[l](6.5,1){$f^{-1}(\{ y \}) = \{ a \} \in \tau$}
+\rput[l](6.5,0.5){$f^{-1}(\{ x,y \}) = \{ a \} \in \tau$}
+\rput[l](6.5,0){$f^{-1}(\{ y,z,w \}) = X \in \tau$}
+\end{pspicture*}
+%\end{document} 

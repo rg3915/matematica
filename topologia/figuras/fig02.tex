@@ -1,0 +1,22 @@
+%\documentclass[10pt]{article}
+%\usepackage[utf8]{inputenc}
+%\usepackage{pstricks,pstricks-add,pst-math,pst-xkey,pst-eucl,pst-eps}
+%\pagestyle{empty}
+%\begin{document}
+%\begin{TeXtoEPS}
+\psset{xunit=1.0cm,yunit=1.0cm,algebraic,dotstyle=*,dotsize=3pt 0,linewidth=0.8pt,arrowsize=3pt 2,arrowinset=0.25}
+\begin{pspicture*}(-0.5,-0.5)(3.5,1.5)
+\psline{->}(0,0)(1.5,1)
+\psline{->}(0,0)(3.5,0)
+\psline{->}(1.5,0)(1.5,1)
+\psline{->}(0,0)(1.5,0)
+\pstGeonode[PointSymbol=none,PointName=none](0,0){A}(1.5,1){B}(3.5,0){C}(1.5,0){D}
+\pstMarkAngle[LabelSep=0.6]{D}{A}{B}{$\theta$}
+\pstRightAngle[RightAngleSize=0.2]{B}{D}{A}
+\uput[-135](D){$\alpha \vec{y}$}
+\uput[-135](C){$\vec{y}$}
+\uput{10pt}[180](B){$\vec{x}$}
+\uput[0](B){$\vec{x} - \alpha \vec{y}$}
+\end{pspicture*}
+%\end{TeXtoEPS}
+%\end{document} 

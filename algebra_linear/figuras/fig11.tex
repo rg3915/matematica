@@ -1,0 +1,32 @@
+\psset{unit=1cm}
+
+\begin{pspicture}(-2,-2)(5,5)
+\pnode(2.5,0.5){A}\pnode(0.5,2.5){B}\pnode(3,3){C}
+\pnode(1.5,1.5){D}\pnode(-1,1){E}\pnode(1,-1){F}
+%Eixo Ox e Oy
+\psaxes[labels=none,ticks=none]{->}(0,0)(-2,-2)(5,5)[$x$,-90][$y$,0]
+
+%Vetores e linhas
+\psline[linewidth=1.5pt]{->}(0,0)(A)
+\psline[linewidth=1.5pt]{->}(0,0)(B)
+\psline[linewidth=1.5pt]{->}(0,0)(C)
+\psline[linewidth=2pt]{->}(0,0)(D)
+\psline[linewidth=1.5pt,linestyle=dashed]{->}(A)(C)
+\psline[linewidth=1.5pt,linestyle=dashed]{->}(B)(C)
+%\psline[linewidth=1.5pt]{->}(0,0)(E)
+%\psline[linewidth=1.5pt]{->}(0,0)(F)
+\psline(-1,-1)(4,4)
+
+%Simetria e marcadores.
+\pstSegmentMark[linestyle=dashed,linecolor=blue]{A}{D}
+\pstSegmentMark[linestyle=dashed,linecolor=blue]{D}{B}
+
+%Rótulos dos pontos
+\uput[0](3.75,3.75){$y=ax$}
+\uput[0](A){$R(v)=(x',y')$}
+\uput[180](B){$(x,y) = \overrightarrow v$}
+\uput[0](C){$2P(v)$}
+\uput[0](D){$P(v)$}
+
+
+\end{pspicture} 

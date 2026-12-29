@@ -1,0 +1,47 @@
+%\documentclass{article}
+%\usepackage{pst-solides3d,pst-eps}
+%\pagestyle{empty}
+%\begin{document}
+%\begin{TeXtoEPS}
+%paraboloid
+\begin{pspicture*}(-2.5,-1.5)(4,3)
+\psset{unit=0.85,algebraic}
+\psset{viewpoint=50 30 20 rtp2xyz,Decran=50}
+
+%Curves
+\defFunction{circulo01}(t){sin(t)}{cos(t)}{0}
+\psSolid[object=courbe,r=0.01,
+    range=0 2 pi mul,
+    linewidth=0.5\pslinewidth,
+    function=circulo01]
+\defFunction{circulo02}(t){1.41*sin(t)}{1.41*cos(t)}{0}
+\psSolid[object=courbe,r=0.01,
+    range=0 2 pi mul,
+    linewidth=0.5\pslinewidth,
+    function=circulo02]
+
+%Parametric surface
+\defFunction{Paraboloid}(u,v)
+    {u*sin(v)}
+    {u*cos(v)}
+    {0.5*u^2}
+\psSolid[object=surfaceparametree,
+    base=0 2 0 2 pi mul,hue=.3 0,
+    ngrid=.1 .15,linewidth=0.5\pslinewidth,
+    incolor=yellow,linecolor=darkgray!50,
+    function=Paraboloid]
+
+\axesIIID(0,0,1.5)(4,4,3)
+
+%dots and put labels
+\psPoint(-1,1,0){A} % ponto em R^3.
+\psPoint(0,2.5,1){B}
+    \psline{->}(B)(A)
+    \uput[0](B){$x^2 + y^2 = c$}
+\psPoint(-1.25,1.25,1.56){C}
+\psPoint(0,2.5,2.5){D}
+    \psline{->}(D)(C)
+    \uput[0](D){$z = f(x,y)$}
+\end{pspicture*}
+%\end{TeXtoEPS}
+%\end{document} 

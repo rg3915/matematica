@@ -1,0 +1,82 @@
+%\documentclass[10pt]{article}
+%\usepackage[utf8]{inputenc}
+%\usepackage{pstricks,pstricks-add,pst-math,pst-xkey,pst-eps}
+%\pagestyle{empty}
+%\begin{document}
+%\begin{TeXtoEPS}
+\newrgbcolor{zzttqq}{0.6 0.2 0}
+\psset{xunit=0.75cm,yunit=0.75cm,algebraic,dotstyle=*,dotsize=3pt 0,linewidth=0.8pt,arrowsize=3pt 2,arrowinset=0.25}
+\begin{pspicture*}(-2,-1.5)(9.5,8.5)
+\footnotesize%
+\psaxes[labels=none,ticks=none]{->}(0,0)(-1,-1)(8,8)[$x$,-90][$y$,0]
+
+%linhas verticais
+\psline(2.5,2)(2.5,5.5)
+\psline(3,2)(3,5.5)
+\psline(3.5,2)(3.5,5.5)
+\psline(4,2)(4,5.5)
+\psline(4.5,2)(4.5,5.5)
+\psline(5,2)(5,5.5)
+\psline(5.5,2)(5.5,5.5)
+\psline(6,2)(6,5.5)
+\psline(6.5,2)(6.5,5.5)
+\psline(7,2)(7,5.5)
+\psline[linestyle=dashed](2.5,0)(2.5,2)
+\psline[linestyle=dashed](3,0)(3,2)
+\psline[linestyle=dashed](3.5,0)(3.5,2)
+\psline[linestyle=dashed](4,0)(4,2)
+\psline[linestyle=dashed](4.5,0)(4.5,2)
+\psline[linestyle=dashed](5,0)(5,2)
+\psline[linestyle=dashed](5.5,0)(5.5,2)
+\psline[linestyle=dashed](6,0)(6,2)
+\psline[linestyle=dashed](6.5,0)(6.5,2)
+\psline[linestyle=dashed](7,0)(7,2)
+
+%linhas horizontais
+\multido{\n=2+0.5}{8}{%
+\psline(2.5,\n)(7,\n)
+\psline[linestyle=dashed](0,\n)(2.5,\n)
+}
+
+\pspolygon[linecolor=zzttqq,fillcolor=zzttqq,fillstyle=solid,opacity=0.1]
+(5,3.5)(5.5,3.5)(5.5,4)(5,4)(5,3.5)
+
+%vetores
+\psline{->}(5.21,6.04)(5.15,3.79)
+\psline{->}(6.46,6.05)(5.5,4)
+\psline{->}(7.5,4.32)(5.35,3.73)
+\uput[90](5.21,6.04){$R_{ij}$}
+\uput[90](6.46,6.05){$(x_i,y_j)$}
+\uput[0](7.5,4.32){$(x_{ij}^* ,y_{ij}^* )$}
+
+%rtulos do eixo x
+\uput[-135](0,0){$0$}
+\uput[-90](2.5,0){$a$}
+\uput[-90](3,0){$x_1$}
+\uput[-90](3.5,0){$x_2$}
+\uput[-90](5,0){$x_{i-1}$}
+\uput[-90](5.7,0){$x_i$}
+\uput[-90](7,0){$b$}
+
+%cotas do eixo x
+\psline[arrowsize=1.5pt 1]{|<->|}(5,-0.7)(5.5,-0.7)
+%\psline(5,-0.4)(5,-0.6)
+%\psline(5.5,-0.4)(5.5,-0.6)
+\uput[-90](5.25,-0.7){$\Delta x$}
+
+%rtulos do eixo y
+\uput[180](0,2){$c$}
+\uput[180](0,2.5){$y_1$}
+\uput[180](0,3.5){$y_{j-1}$}
+\uput[180](0,4){$y_j$}
+\uput[180](0,5.5){$d$}
+
+%cotas do eixo y
+\psline[arrowsize=1.5pt 1]{|<->|,angle=90}(-1.3,3.5)(-1.3,4)
+%\psline(-1,4)(-1.2,4)
+%\psline(-1,3.5)(-1.2,3.5)
+\uput[180](-1.2,3.75){$\Delta y$}
+
+\end{pspicture*}
+%\end{TeXtoEPS}
+%\end{document} 

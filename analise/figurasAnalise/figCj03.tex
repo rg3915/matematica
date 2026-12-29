@@ -1,0 +1,26 @@
+%\documentclass[10pt]{article}
+%\usepackage[utf8]{inputenc}
+%\usepackage{pstricks,pstricks-add,pst-math,pst-xkey,pst-eps}
+%\pagestyle{empty}
+%\begin{document}
+%\begin{TeXtoEPS}
+\psset{xunit=1.0cm,yunit=1.0cm,algebraic=true,dotstyle=*,dotsize=3pt 0,linewidth=0.8pt,arrowsize=3pt 2,arrowinset=0.25}
+\begin{pspicture*}(-0.25,-0.25)(5.5,3.7)
+\rput{-89.83}(1,1.49){\psellipse(0,0)(1.46,1.07)}
+\rput{90}(1,1.35){\psellipse(0,0)(1.06,0.63)}
+\rput{-89.83}(4,1.49){\psellipse(0,0)(1.46,1.07)}
+\rput{90}(4,1.35){\psellipse(0,0)(1.06,0.63)}
+\parametricplot[arrows=<-]{1.133237486328681}{2.008355167261112}{1*1.18*cos(t)+0*1.18*sin(t)+2.5|0*1.18*cos(t)+1*1.18*sin(t)+1.92}
+%\psdots[linecolor=blue](0.5,2)
+\uput[-45](0.5,2){\blue{$A$}}
+%\psdots[linecolor=blue](4.5,2)
+\uput[180](4.5,2){\blue{$f(A)$}}
+%\psdots[linecolor=blue](2.5,3.1)
+\uput[90](2.5,3.1){\blue{$f$}}
+%\psdots[linecolor=blue](1,3)
+\uput[90](1,3){\blue{$D$}}
+%\psdots[linecolor=blue](4,3)
+\uput[90](4,3){\blue{$Y$}}
+\end{pspicture*}
+%\end{TeXtoEPS}
+%\end{document} 

@@ -1,0 +1,28 @@
+%\documentclass[10pt]{article}
+%\usepackage{pstricks,pst-solides3d,pst-eps}
+%\usepackage{pst-3dplot}
+%\pagestyle{empty}
+%\begin{document}
+%\begin{TeXtoEPS}
+\psset{unit=1}
+\begin{pspicture*}(-2.5,-1.5)(4.5,4.5)
+\psset{Alpha=75,Beta=20}
+%Eixo 3D
+\pstThreeDCoor[xMin=0,xMax=4,yMin=0,yMax=4,zMin=0,zMax=4]
+%Texto 2D
+\rput[br](0,0){$0$}
+\rput[bl](0,-0.7){$\theta$}
+\rput[bc](0.25,1.2){$\phi$}
+\rput[bc](0.6,1.8){$\rho$}
+\rput[tl](1,2.7){$P(\rho,\theta,\phi)$}
+%vetor
+\pstThreeDLine[linewidth=1.5pt]{-*}(0,0,0)(1.41,1.41,3)
+%Linhas
+\pstThreeDLine[linestyle=dashed]{-*}(0,0,0)(1.41,1.41,0)
+\pstThreeDLine[linestyle=dashed](1.41,1.41,0)(1.41,1.41,3)
+%Circulos
+\pstThreeDCircle[linestyle=solid,beginAngle=0,endAngle=45,arrows=->](0,0,0)(0.75,0,0)(0,0.75,0)%Angulo
+\pstThreeDCircle[linestyle=solid,beginAngle=65,endAngle=90,arrows=<-](0,0,0)(0,1,0)(0,0,1)%Angulo
+\end{pspicture*}
+%\end{TeXtoEPS}
+%\end{document} 

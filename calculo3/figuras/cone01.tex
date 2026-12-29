@@ -1,0 +1,21 @@
+%\documentclass{article}
+%\usepackage[utf8]{inputenc}
+%\usepackage{pst-solides3d,pst-eps}
+%\pagestyle{empty}
+%\begin{document}
+%\begin{TeXtoEPS}
+\psset{unit=0.5}
+\psset{viewpoint=20 30 20 rtp2xyz,Decran=50}
+\begin{pspicture}(-9,-7)(10,12)
+%Parametric Surfaces
+\psset{linewidth=0.5\pslinewidth}
+\defFunction{cone}(u,v){u v Cos mul}{u v Sin mul}{u}
+\psSolid[object=surfaceparametree,
+    base=-2 2 0 2 pi mul,
+    fillcolor=yellow,incolor=orange,
+    function=cone,
+    ngrid=25 40]
+\axesIIID(-1,-1,0)(4,3,4)
+\end{pspicture}
+%\end{TeXtoEPS}
+%\end{document} 

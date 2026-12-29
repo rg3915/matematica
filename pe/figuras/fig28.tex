@@ -1,0 +1,20 @@
+%\documentclass[10pt]{article}
+%\usepackage[utf8]{inputenc}
+%\usepackage{pgf,tikz}
+%\usepackage[active,tightpage]{preview}
+%\PreviewEnvironment{tikzpicture}
+%\setlength\PreviewBorder{5pt}%
+%\usetikzlibrary{arrows}
+%\tikzset{>=stealth',inner sep=0pt,outer sep=2pt}
+%\begin{document}
+\begin{tikzpicture}
+\draw (0,0) rectangle node[below=3mm] {$A$} (1,0.5);
+\draw (2,0) rectangle node[below=3mm] {$B$} (3,0.5);
+\draw[->] (-0.5,0.25) -- (-.25,0.25);
+\draw (-0.25,0.25) -- (0,0.25);
+\draw[->] (1,0.25) -- (1.5,0.25);
+\draw (1.5,0.25) -- (2,0.25);
+\draw[->] (3,0.25) -- (3.25,0.25);
+\draw (3.25,0.25) -- (3.5,0.25);
+\end{tikzpicture}
+%\end{document} 

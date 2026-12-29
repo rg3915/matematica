@@ -1,0 +1,99 @@
+%% Coordenadas Esféricas.
+%% Adaptado por Régis da Silva Santos
+%% Stereographic and cylindrical map projections
+%% Author: Tomasz M. Trzeciak
+%% Source: LaTeX-Community.org
+%%         <http://www.latex-community.org/viewtopic.php?f=4&t=2111>
+%%
+%\documentclass{article}
+%\usepackage[latin1]{inputenc}			 %acentuação.
+%\usepackage[brazil]{babel}
+%\usepackage{tikz,pst-eps}
+%\usetikzlibrary{calc,fadings,decorations.pathreplacing}
+%
+%%% helper macros
+
+\newcommand\pgfmathsinandcos[3]{%
+  \pgfmathsetmacro#1{sin(#3)}%
+  \pgfmathsetmacro#2{cos(#3)}%
+}
+\newcommand\LongitudePlane[3][current plane]{%
+  \pgfmathsinandcos\sinEl\cosEl{#2} % elevation
+  \pgfmathsinandcos\sint\cost{#3} % azimuth
+  \tikzset{#1/.estyle={cm={\cost,\sint*\sinEl,0,\cosEl,(0,0)}}}
+}
+\newcommand\LatitudePlane[3][current plane]{%
+  \pgfmathsinandcos\sinEl\cosEl{#2} % elevation
+  \pgfmathsinandcos\sint\cost{#3} % latitude
+  \pgfmathsetmacro\yshift{\cosEl*\sint}
+  \tikzset{#1/.estyle={cm={\cost,0,0,\cost*\sinEl,(0,\yshift)}}} %
+}
+\newcommand\DrawLongitudeCircle[2][1]{
+  \LongitudePlane{\angEl}{#2}
+  \tikzset{current plane/.prefix style={scale=#1}}
+   % angle of "visibility"
+  \pgfmathsetmacro\angVis{atan(sin(#2)*cos(\angEl)/sin(\angEl))} %
+  \draw[current plane] (\angVis:1) arc (\angVis:\angVis+180:1);
+  \draw[current plane,dashed] (\angVis-180:1) arc (\angVis-180:\angVis:1);
+}
+\newcommand\DrawLatitudeCircle[2][1]{
+  \LatitudePlane{\angEl}{#2}
+  \tikzset{current plane/.prefix style={scale=#1}}
+  \pgfmathsetmacro\sinVis{sin(#2)/cos(#2)*sin(\angEl)/cos(\angEl)}
+  % angle of "visibility"
+  \pgfmathsetmacro\angVis{asin(min(1,max(\sinVis,-1)))}
+  \draw[current plane] (\angVis:1) arc (\angVis:-\angVis-180:1);
+  \draw[current plane,dashed] (180-\angVis:1) arc (180-\angVis:\angVis:1);
+}
+
+%%% document-wide tikz options and styles
+
+\tikzset{%
+  >=latex, % option for nice arrows
+  inner sep=0pt,%
+  outer sep=2pt,%
+  mark coordinate/.style={inner sep=0pt,outer sep=0pt,minimum size=3pt,
+    fill=black,circle}%
+}
+
+%\pagestyle{empty}
+%
+%\begin{document}
+%\begin{TeXtoEPS}
+
+\begin{tikzpicture}[x=0.6cm,y=0.6cm]
+
+%% some definitions
+\def\R{1.5} % sphere radius
+%\def\angPhi{-45} % longitude of point P
+\def\angEl{20} % elevation angle
+\def\angAz{-110} % azimuth angle
+\def\angPhi{-60} % longitude of point P
+\def\angBeta{35} % latitude of point P
+
+%% draw sphere.
+\filldraw[ball color=yellow] (0,0) circle (\R); % 3D lighting effect
+\foreach \t in {-80,-60,...,80} { \DrawLatitudeCircle[\R]{\t} }
+\foreach \t in {-5,-35,...,-175} { \DrawLongitudeCircle[\R]{\t} }
+\draw (0,0) circle (\R);
+
+%% working planes
+\pgfmathsetmacro\H{\R*cos(\angEl)} % distance to north pole
+\tikzset{xyplane/.estyle={cm={cos(\angAz),sin(\angAz)*sin(\angEl),-sin(\angAz),
+                              cos(\angAz)*sin(\angEl),(0,0)}}}
+\LongitudePlane[pzplane]{\angEl}{\angPhi}
+
+%% characteristic points
+\path (\angBeta:\R) coordinate (P);
+
+%% draw xyz coordinate system
+\draw[xyplane,<->] (3*\R,0) node[below] {$x$} -- (0,0) -- (0,1.6*\R)
+    node[right] {$y$}; % eixo XY
+\draw[->] (0,-\H) -- (0,\R+0.5) node[above] {$z$}; % eixo Z
+
+%% draw lines and put labels
+\draw[->,color=blue] (0,0) -- (P) node[right] {$\rho = c$};
+
+\end{tikzpicture}
+%\end{TeXtoEPS}
+%\end{document} 

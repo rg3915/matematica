@@ -1,0 +1,36 @@
+%\documentclass[10pt]{article}
+%\usepackage[utf8]{inputenc}
+%\usepackage{pgf,tikz}
+%\usetikzlibrary{arrows,calc}
+%\usepackage[active,tightpage]{preview}
+%\PreviewEnvironment{tikzpicture}
+%\setlength\PreviewBorder{5pt}%
+%\begin{document}
+\tikzset{%
+  >=stealth',inner sep=0pt,outer sep=2pt,
+  marca/.style={outer sep=0pt,minimum size=3pt,fill=blue,circle}
+}
+\begin{tikzpicture}
+%%Eixos
+\draw[->] (-1,0) -- (3,0);
+\draw[->] (0,-1) -- (0,3);
+%%Coordenadas
+\coordinate[label=left:q] (q) at (-0.84,1.56);
+\coordinate[label=below:w] (w) at (1.18,-0.72);
+\coordinate[label=right:p] (p) at (2,1.24);
+\coordinate (A) at ($(q)!.5!(p)$);
+\coordinate (B) at ($(q)!.5!(w)$);
+\coordinate (C) at ($(p)!.5!(w)$);
+%%Pontos médios
+\draw (A) node[above] {$C_1$};
+\draw (B) node[left] {$C_2$};
+\draw (C) node[right] {$C_3$};
+%%Vetores
+\draw[->] (q) -- (B);
+\draw (B) -- (w);
+\draw[->] (w) -- (C);
+\draw (C) -- (p);
+\draw[->] (p) -- (A);
+\draw (A) -- (q);
+\end{tikzpicture}
+%\end{document} 

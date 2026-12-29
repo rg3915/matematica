@@ -1,0 +1,684 @@
+\chapter{Funções Trigonométricas}
+\label{chap_Funções Trigonométricas}
+\index{Função(ões)!trigonométrica(s)}
+
+
+\section{Seno e Cosseno}
+\label{sec_Seno e Cosseno}
+
+\begin{defn}[Seno]\label{defn39}\cite{iezzi}
+Seja $M$ a imagem, no ciclo trigonométrico, do número real $x$. Por definição: \textit{seno de $x$} \index{Seno} é a ordenada de $M$.
+
+\[
+\sin x = \overline {OM_1 }
+\]
+
+\end{defn}
+
+
+\subfigGE{figTrig01}{Seno}
+        {figTrig02}{Cosseno}
+        {figTrig01e02}{}
+
+
+\begin{defn}[Cosseno]\label{defn40}
+Seja $M$ a imagem, no ciclo trigonométrico, do número real $x$. Por definição: \textit{cosseno de $x$} \index{Cosseno} é a abscissa de $M$.
+
+\[
+\cos x = \overline {OM_2 }
+\]
+
+\end{defn}
+
+\begin{teo}\label{teo03}\cite{guidorizzi}
+Existe um único par de funções definidas em $\R$, indicamos por sen e cos, satisfazendo as propriedades:
+
+\begin{enumerate}[(1)]
+  \item $\sin 0 = 0$
+  \item $\cos 0 = 1$
+  \item Quaisquer que sejam os reais $a$ e $b$
+
+\[
+\sin ( {a - b} ) = \sin a\cos b - \sin b\cos a
+\]
+
+  \item Quaisquer que sejam os reais $a$ e $b$
+
+\[
+\cos ( {a - b} ) = \cos a\cos b + \sin a\sin b
+\]
+
+\end{enumerate}
+\end{teo}
+
+A demonstração encontra-se no Apêndice \ref{appTrigonometria}.
+
+\
+
+Vejamos, agora, uma propriedade muito importante que decorre das quatro propriedades mencionadas acima.
+
+Fazendo em $(4)$ $a=b=\theta$, obtemos
+
+\[
+\cos 0 = \cos \theta \cos \theta + \sin \theta \sin \theta
+\]
+
+ou seja, para todo $\theta$ real,
+
+
+\eqGE{eq48}{\cos ^2 \theta + \sin ^2 \theta = 1}
+
+Deste modo, para todo $\theta$, o ponto $P( {\cos \theta ,\sin \theta } )$ pertence à circunferência $x^2 + y^2 = 1$. Veja mais propriedades trigonométricas no Apêndice \ref{appPropTrigHiper}.
+
+\figGE{figTrig08}{Círculo trigonométrico}
+
+
+
+
+
+\begin{ex}\exN{ex115}\label{ex115}
+Mostre que
+
+\begin{enumerate}[a)]
+  \item seno é uma função ímpar.
+  \item cosseno é uma função par.
+\end{enumerate}
+\end{ex}
+
+\begin{sol}
+\begin{enumerate}[a)]
+  \item Fazendo em $(3)$ $a=0$ e $b=t$, resulta $\sin ( { - t} ) = \sin 0\cos t - \sin t\cos 0$, ou seja,
+
+\[
+\sin ( { - t} ) =  - \sin ( t )
+\]
+
+
+  \item Fazendo em $(4)$ $a=0$ e $b=t$, resulta $\cos ( { - t} ) = \cos t$.
+\end{enumerate}
+\end{sol}
+
+\begin{exerc}\label{exerc30}
+Mostre que, para todo $x$,
+
+\[
+\cos 2x = \cos ^2 x - \sin ^2 x
+\]
+
+e
+
+\[
+\sin 2x = 2\sin x\cos x
+\]
+
+\end{exerc}
+
+
+
+
+\subsection*{Função seno}
+\label{subsec29}
+
+\begin{defn}\label{defn41}\cite{iezzi}
+Denomina-se \textbf{função seno}\footnote{Em \verb"CAS" use \verb"sin(x)"} \index{Função(ões)!seno} a função $f:\R \to \R$ que associa a cada real $x$ o real $OM_1  = \sin x$, isto é,
+
+\[
+f(x)=\sin x
+\]
+\end{defn}
+
+\textbf{Obs}: O domínio de $f(x)=\sin x$ é $\R$.
+
+A imagem de $f(x)=\sin x$ é $ - 1 \mei x \mei 1$.
+
+O gráfico de $f(x)=\sin x$ está na Fig. \ref{figTrigSeno}.
+
+\figGE{figTrigSeno}{Gráfico da função seno.}
+
+
+
+
+\subsection*{Função cosseno}
+\label{subsec30}
+
+\begin{defn}\label{defn42}
+Denomina-se \textbf{função cosseno} \index{Função(ões)!cosseno} a função $f:\R \to \R$ que associa a cada real $x$ o real $OM_2  = \cos x$, isto é,
+
+\[
+f(x)=\cos x
+\]
+\end{defn}
+
+\textbf{Obs}: O domínio de $f(x)=\cos x$ é $\R$.
+
+A imagem de $f(x)=\cos x$ é $ - 1 \mei x \mei 1$.
+
+O gráfico de $f(x)=\cos x$ está na Fig. \ref{figTrigCos}.
+
+\figGE{figTrigCos}{Gráfico da função cosseno.}
+
+
+
+
+\section{Tangente, Cotangente, Secante e Cossecante}
+\label{sec_Tangente, Cotangente, Secante e Cossecante}
+
+
+\subsection*{Função tangente}
+\label{subsec31}
+
+\begin{defn}\label{defn43}
+A função $tg$ dada por
+
+\[
+\tan x = \frac{{\sin x}}{{\cos x}}
+\]
+
+denomina-se \textbf{função tangente}\footnote{Em \verb"CAS" use \verb"tan(x)".} \index{Função(ões)!tangente}; seu domínio é o conjunto de todos os $x$ tais que $\cos x \ne 0$, ou seja $D = \{ x \in \R / x \ne \frac{\pi}{2} + k \pi; k \in \Z \}$.
+\end{defn}
+
+Geometricamente, interpretamos $\tan x$ como a medida algébrica do segmento $AT$ (Fig. \ref{figTrig03}), onde $T$ é a intersecção da reta $OP$ com os \textit{eixos das tangentes} e $\widehat{AP}$ o arco de medida $x$ rad.
+
+\figGE{figTrig03}{Tangente no círculo trigonométrico.}
+
+
+
+Os triângulos $OMP$ e $OAT$ são semelhantes. Assim:
+
+\[
+\frac{{\overline {AT} }}
+{{\overline {MP} }} = \frac{1}
+{{\overline {OM} }}{\textrm{ ou }}\frac{{\overline {AT} }}
+{1} = \frac{{\overline {MP} }}
+{{\overline {OM} }}
+\]
+
+isto é, $\tan x = \dfrac{{\sin x}}{{\cos x}}$.
+
+O gráfico de $f(x) = \tan x$ está na Fig. \ref{figTrigTan}.
+
+\figGE{figTrigTan}{Gráfico da função tangente.}
+
+
+
+\subsection*{Função cotangente}
+\label{subsec32}
+
+\begin{defn}\label{defn44}
+A função $cotg$ dada por
+
+\[
+\cot x = \frac{1}{{\tan x}} = \frac{{\cos x}}{{\sin x}}
+\]
+
+
+denomina-se \textbf{função cotangente}\footnote{Em alguns \verb"CAS" não existe a função $\cot$, então use a definição.} \index{Função(ões)!cotangente}; seu domínio é o conjunto de todos os $x$ tais que $\sin x \ne 0$, ou seja, $D = \{ x \in \R / x \ne k \pi; k \in \Z \}$.
+\end{defn}
+
+\figGE{figTrigCot}{Gráfico da função cotangente.}
+
+
+
+
+\subsection*{Função secante}
+\label{subsec33}
+
+\begin{defn}\label{defn45}
+A função $sec$ dada por
+
+\[
+\sec x = \frac{1}{{\cos x}}
+\]
+
+
+denomina-se \textbf{função secante}\footnote{Em alguns \verb"CAS" não existe a função $\sec$, então use a definição.} \index{Função(ões)!secante}; seu domínio é o conjunto de todos os $x$ tais que $\cos x \ne 0$, ou seja $D = \{ x \in \R / x \ne \frac{\pi}{2} + k \pi; k \in \Z \}$.
+\end{defn}
+
+\figGE{figTrigSec}{Gráfico da função secante.}
+
+
+
+
+\subsection*{Função cossecante}
+\label{subsec34}
+
+\begin{defn}\label{defn46}
+A função $cossec$ ou $csc$ dada por
+
+\[
+\csc x = \frac{1}{{\sin x}}
+\]
+
+denomina-se \textbf{função cossecante} \index{Função(ões)!cossecante}; seu domínio é o conjunto de todos os $x$ tais que $\sin x \ne 0$, ou seja, $D = \{ x \in \R / x \ne k \pi; k \in \Z \}$.
+\end{defn}
+
+\figGE{figTrigCsc}{Gráfico da função cossecante.}
+
+
+
+\newpage
+
+%Iezzi
+\section{Periodicidade}
+\label{sec_Periodicidade}
+\index{Periodicidade|see{Função(ões)!periódica}}
+
+\begin{defn}\label{defn47}
+Uma função $f:A \to B$ é \textbf{periódica} \index{Função(ões)!periódica} se existir um número $p$ que satisfaz a condição
+
+\[
+f(x + p) = f(x),\forall x \in A
+\]
+
+\end{defn}
+
+\textbf{Período} \index{Período|see{Função(ões)!periódica}} é o menor $p$ positivo que satisfaz tal equação.
+
+\
+
+%Apostila Objetivo
+\textbf{Obs}: Seja $Y = f(x)$ de período $P$ e $y$ de período $p$. Se $y = f(ax)$, então $p = \frac{P}{|a|}$, onde $a$ é uma constante real.
+
+\
+
+%http://ecalculo.if.ups.br/funcoes/periodica/situacoes/situacao6.htm
+
+Note que
+
+\[
+f\left( {x + \frac{p}
+{{|a|}}} \right) = f\left( {a\left( {x + \frac{p}
+{{|a|}}} \right)} \right) = f\left( {ax + \frac{{ap}}
+{{|a|}}} \right) = f(ax + p) = f(ax) = y
+\]
+
+
+
+
+\begin{ex}\exN{ex116}\label{ex116}
+Seja $f(x) = \sin 2x$. Calcule o período e esboce o gráfico de $f$.
+\end{ex}
+
+\begin{sol}
+Seja $g(x) = \sin x$. Seu período é $P = 2 \pi$. Então, sendo $p$ o período de $f(x)$ e $a = 2$, temos
+
+\[
+p = \frac{2 \pi}{|2|} = \pi
+\]
+
+O gráfico encontra-se na Fig. \ref{figTrig11}.
+
+\figGE{figTrig11}{$f(x) = \sin 2x$}
+
+
+\end{sol}
+
+\begin{ex}\exN{ex117}\label{ex117}
+Calcule o período e esboce o gráfico de $f(x) = \cos \left( {\frac{x}{2}} \right)$.
+\end{ex}
+
+\begin{sol}
+Seja $g(x) = \cos x$. Seu período é $P = 2 \pi$. Então, sendo $p$ o período de $f(x)$ e $a = \frac{1}{2}$, temos
+
+\[
+p = \frac{2 \pi}{|\frac{1}{2}|} = 4 \pi
+\]
+
+O gráfico encontra-se na Fig. \ref{figTrig12}.
+
+\figGE{figTrig12}{$f(x) = \cos \left( {\frac{x}{2}} \right)$}
+
+
+\end{sol}
+
+\newpage
+
+
+\begin{ex}\exN{ex118}\label{ex118}
+Mostre que $\sin \left( {x + 2\pi } \right) = \sin x$ e $\cos \left( {x + 2\pi } \right) = \cos x$ para todo $x$ real.
+\end{ex}
+
+\begin{sol}
+A partir do Teo. \ref{teo03}, temos que
+
+\begin{eqnarray*}
+  \sin (x + 2\pi ) &=& \sin x\cos 2\pi  + \sin 2\pi \cos x \hfill \\
+   &=& \sin x.1 + 0.\cos x \hfill \\
+  \sin (x + 2\pi ) &=& \sin x \hfill \\
+\end{eqnarray*}
+
+e
+
+\[
+\begin{gathered}
+  \cos (x + 2\pi ) = \cos x\cos 2\pi  - \sin x\sin 2\pi  \hfill \\
+  \cos (x + 2\pi ) = \cos x \hfill \\
+\end{gathered}
+\]
+
+
+A função $\sin x$ é periódica e seu período é $2 \pi$. O mesmo vale para $\cos x$.
+
+\figGE{figTrigPeriodica}{Gráfico de uma função periódica.}
+
+
+
+\textbf{Obs}: Podemos escrever $\sin \left( {x + 2k\pi } \right) = \sin x$. Os valores que satisfazem esta equação são todos $k \in \mathbb{Z}$.
+
+Observe que o período $2k\pi$ está diretamente relacionado com o número de voltas no ciclo trigonométrico.
+
+\end{sol}
+
+
+\begin{ex}\exN{ex119}\label{ex119}
+%IEZZI, V. 3, pág. 16
+
+Mostre que $f(x) = [x] - x$ é periódica.
+\end{ex}
+
+\begin{sol}
+Temos
+
+\begin{eqnarray*}
+  f(x + p) &=& [x + p] - (x + p) \hfill \\
+   &=& [x] + p - x - p \hfill \\
+   &=& [x] - x \hfill \\
+  f(x + p) &=& f(x) \hfill \\
+\end{eqnarray*}
+
+Portanto, $f$ é periódica e seu período é $1$.
+
+A Fig. \ref{figMaxInteiro2} mostra como é o gráfico desta função.
+
+\figGE{figMaxInteiro2}{}
+
+
+
+\end{sol}
+
+
+
+\section{Função Limitada}
+\label{sec_Função Limitada}
+
+\begin{defn}\label{defn48}
+Dizemos que uma função $f:A \to B$ é \textbf{limitada} \index{Limitada|see{Função(ões)!limitada}} \index{Função(ões)!limitada} se existir um número $M,M>0$, que satisfaz a condição
+
+\[
+\left| {f(x)} \right| \mei M,\forall x \in A
+\]
+
+\end{defn}
+
+
+\begin{ex}\exN{ex120}\label{ex120}
+As funções seno e cosseno são limitadas, basta ver que suas imagens são $ - 1 \mei \sin x \mei 1$ e
+
+$ - 1 \mei \cos x \mei 1$ para todo $x \in \R$.
+\end{ex}
+
+
+\begin{ex}\exN{ex121}\label{ex121}
+Verifique se a função $f(x) = \sqrt {4 - x^2 }$ é limitada em todo o seu domínio.
+\end{ex}
+
+\begin{sol}
+Temos que o gráfico de $f$ é uma semi-circunferência de raio $2$ e seu domínio é
+
+\[
+\begin{gathered}
+  4 - x^2  \mai 0 \hfill \\
+   \Rightarrow  - 2 \mei x \mei 2 \hfill \\
+\end{gathered}
+\]
+
+\figGE{figLimitada}{Gráfico de uma função limitada.}
+
+
+
+
+Então, substituindo $-2$ em $f(x)$ teremos $f(-2)=0$. O mesmo valendo para $f(2)=0$. Temos então, um valor mínimo para a função $f$.
+
+Porém, substituindo $0$ em $f(x)$ teremos $f(0)=2$, obtendo assim, um valor máximo para $f$.
+
+Portanto, $f$ é limitada entre $0$ e $2$, ou seja, $0 \mei f(x) \mei 2$.
+\end{sol}
+
+\section{Funções Trigonométricas Inversas}
+\label{sec_Funções Trigonométricas Inversas}
+\index{Função(ões)!trigonométrica(s)!inversa(s)}
+
+\subsection*{Função Arcosseno}%MUNEM
+\label{subsec35}
+
+\cite{munem},\cite{spiegel}O domínio de $f(x) = \sin x$ é todo $x \in \R$, então para definir a função arcosseno precisamos limita seu domínio a um intervalo que chamaremos de \textit{intervalo principal}.
+
+\begin{defn}\label{defn49}
+Chama-se \textbf{função arcosseno} \index{Função(ões)!arcosseno} ou \textit{função inversa do seno}, denotada por $\arcsin$, a função tal que
+
+\[
+y = \arcsin x \Leftrightarrow x = \sin y{\text{ e }} - {\raise0.5ex\hbox{$\scriptstyle \pi $}
+\kern-0.1em/\kern-0.15em
+\lower0.25ex\hbox{$\scriptstyle 2$}} \mei y \mei {\raise0.5ex\hbox{$\scriptstyle \pi $}
+\kern-0.1em/\kern-0.15em
+\lower0.25ex\hbox{$\scriptstyle 2$}}
+\]
+
+\end{defn}
+
+\textbf{Obs}: $y = \arcsin x$ lê-se ``$y$ é o arco cujo seno é $x$''.
+
+Podemos escrever $\arcsin x$ como $\sin ^{-1} x$, mas isto é apenas uma notação.
+
+\
+
+Então, podemos escrever
+
+\[
+f(x) = \sin ^{ - 1} (x)
+\]
+
+como a função arcosseno de $x$.
+
+O domínio de $\sin ^{-1}$ é o intervalo fechado $[-1,1]$ e a imagem é o intervalo fechado $\left[ { - {\raise0.5ex\hbox{$\scriptstyle \pi $}
+\kern-0.1em/\kern-0.15em
+\lower0.25ex\hbox{$\scriptstyle 2$}},{\raise0.5ex\hbox{$\scriptstyle \pi $}
+\kern-0.1em/\kern-0.15em
+\lower0.25ex\hbox{$\scriptstyle 2$}}} \right]$ (Fig. \ref{figTrigASeno}).
+
+\figGE{figTrigASeno}{Arcosseno}
+
+
+
+Note que o gráfico de $\sin ^{-1}$ (Fig. \ref{figTrigASeno}) é simétrico em relação à origem. Portanto,
+
+\[
+\sin ^{ - 1} ( - x) =  - \sin ^{ - 1} x
+\]
+
+ou seja, $\sin ^{-1}$ é uma função ímpar.
+
+\
+
+Agora definiremos todas as funções trigonométricas inversas considerando os seus intervalos principais.
+
+\begin{defn}\label{defn50}
+As funções trigonométricas
+
+\begin{enumerate}[(i)]
+  \item $y = \sin ^{ - 1} x \Leftrightarrow x = \sin y{\text{ e }} - \dfrac{\pi }{2} \mei y \mei \dfrac{\pi }{2}$
+  \item $y = \cos ^{ - 1} x \Leftrightarrow x = \cos y{\text{ e }} 0 \mei y \mei \pi$
+  \item $y = \tan ^{ - 1} x \Leftrightarrow x = \tan y{\text{ e }} - \dfrac{\pi }{2} \mei y \mei \dfrac{\pi }{2}$
+  \item $y = \cot ^{ - 1} x \Leftrightarrow x = \cot y{\text{ e }} 0 \mei y \mei \pi$
+  \item $y = \sec ^{ - 1} x \Leftrightarrow x = \sec y,y \ne \dfrac{\pi}{2}{\text{ e }} 0 \mei y \mei \pi$
+  \item $y = \csc ^{ - 1} x \Leftrightarrow x = \csc y,y \ne 0{\text{ e }} - \dfrac{\pi }{2} \mei y \mei \dfrac{\pi }{2}$
+\end{enumerate}
+\end{defn}
+
+No item $(i)$ da definição, repetimos a definição de $\sin^{-1}$ para que fosse completa. Assim, como $\sin^{-1} x$ é por vezes escrito como $\textrm{arcsen} x$, também $\cos^{-1} x$ é algumas vezes escrito como $\arccos x$, $\tan^{-1} x$ como $\arctan^{-1} x$, e assim por diante.
+
+Já sabemos que o gráfico de uma função inversa é obtido pela simetria em relação a reta $y=x$. As figuras a seguir mostram os gráficos das funções trigonométricas inversas e os seguintes fatos.
+
+\begin{enumerate}[(1)]
+  \item O domínio de $\sin^{-1}$ é $[-1,1]$ e sua imagem é $\left[ { - \dfrac{\pi }{2},\dfrac{\pi }{2}} \right]$.
+  \item O domínio de $\cos^{-1}$ é $[-1,1]$ e sua imagem é $\left[ {0,\pi } \right]$.
+  \item O domínio de $\tan^{-1}$ é $\R$ e sua imagem é $\left[ { - \dfrac{\pi }{2},\dfrac{\pi }{2}} \right]$.
+  \item O domínio de $\cot^{-1}$ é $\R$ e sua imagem é $\left(  {0,\pi } \right)$.
+  \item O domínio de $\sec^{-1}$ é $( - \infty , - 1] \cup [1,\infty )$ e sua imagem é $[0,\pi /2) \cup (\pi /2,\pi ]$.
+  \item O domínio de $\csc^{-1}$ é $( - \infty , - 1] \cup [1,\infty )$ e sua imagem é $[-\pi /2,0) \cup (0,\pi /2]$.
+\end{enumerate}
+
+\newpage
+
+\mpageGE{figTrigACos}{ArcoCosseno}
+        {figTrigATan}{ArcoTangente}
+
+\mpageGE{figTrigACot01}{ArcoCotangente, $\cot ^{ - 1} x = \tan ^{ - 1} \left( {\frac{1}{x}} \right)$}
+        {figTrigACot02}{ArcoCotangente, $\cot ^{ - 1} x = \frac{\pi }{2} - \tan ^{ - 1} x$}
+
+
+
+Note que a imagem de $\cot^{-1} x$, mencionada no item $(4)$, refere-se a Fig. \ref{figTrigACot02}. Para a Fig. \ref{figTrigACot01}, a relação usada foi $\cot ^{ - 1} x = \tan ^{ - 1} \left( {\dfrac{1}{x}} \right)$. Seu domínio é $\R^*$ e sua imagem é $\left( { - \dfrac{\pi }{2},0} \right) \cup \left( {0,\dfrac{\pi }{2}} \right)$.\footnote{Para plotar os gráficos num programa \verb"CAS" use uma das relações trigonométricas mencionadas aqui.}
+
+
+
+
+\mpageGE{figTrigASec}{ArcoSsecante, $\sec ^{ - 1} x = \cos ^{ - 1} \left( {\frac{1}{x}} \right)$}
+        {figTrigACsc}{ArcoCossecante, $\csc ^{ - 1} x = \sin ^{ - 1} \left( {\frac{1}{x}} \right)$}
+
+\newpage
+
+\textbf{Relações básicas entre as funções trigonométricas inversas}
+
+\begin{multicols}{2}
+\begin{enumerate}[(i)]
+  \item $\cos ^{ - 1} x = \dfrac{\pi }{2} - \sin ^{ - 1} x,\left| x \right| \mei 1$
+  \item $\cot ^{ - 1} x = \dfrac{\pi }{2} - \tan ^{ - 1} x,\forall x \in \R$
+  \item $\sec ^{ - 1} x = \cos ^{ - 1} \left( {\dfrac{1}{x}} \right),\left| x \right| \mai 1$
+  \item $\csc ^{ - 1} x = \sin ^{ - 1} \left( {\dfrac{1}{x}} \right),\left| x \right| \mai 1$
+\end{enumerate}
+\end{multicols}
+
+
+
+\section{Exemplos de Funções Trigonométricas}
+\label{sec_Exemplos de Funções Trigonométricas}
+
+\begin{ex}\exN{ex122}\label{ex122}
+Esboce o gráfico de $f(x) = \cos 2x$.
+\end{ex}
+
+\begin{sol}
+Poderíamos fazer por ampliação lembrando das propriedades da Seção \ref{sec_Ampliação e Reflexão}, porém, tendo em vista que $f$ é uma função periódica e que o período de $y = \cos x$ é $2 \pi$, temos que o período de $f(x) = \cos 2x$ é $\dfrac{2 \pi}{2} = \pi$, então, o gráfico de $f$ tem o seguinte aspecto (Fig. \ref{figTrig04}).
+
+
+\figGE{figTrig04}{$f(x) = \cos 2x$}
+
+
+
+\end{sol}
+
+
+
+\begin{ex}\exN{ex123}\label{ex123}
+Esboce o gráfico de $f(x) = 2\sin x$.
+\end{ex}
+
+\begin{sol}
+Lembrando que a imagem de $g(x) = \sin x$ é o intervalo $[-1,1]$, temos que a função $f$ possui o dobro da imagem de $g$, de fato, $f(x) = 2 g(x)$. Portanto, sua imagem é o intervalo $[-2,2]$. E seu período é o mesmo de $g$, $2 \pi$.
+
+A Fig. \ref{figTrig05} mostra seu gráfico.
+
+\figGE{figTrig05}{$f(x) = 2 \sin x$}
+
+
+
+\end{sol}
+
+
+\newpage
+
+\begin{ex}\exN{ex124}\label{ex124}
+Esboce o gráfico de $f(x) = \sin \left( {x - \pi } \right)$.
+\end{ex}
+
+\begin{sol}
+Temos que
+
+\[
+\begin{gathered}
+  \sin (x - \pi ) = \sin x\cos \pi  - \sin \pi \cos x \hfill \\
+  \sin (x - \pi ) =  - \sin x \hfill \\
+\end{gathered}
+\]
+
+Então, por reflexão em torno do eixo $x$, temos a Fig. \ref{figTrig06}.
+
+\figGE{figTrig06}{$f(x) = \sin (x - \pi ) =  - \sin x$}
+
+
+
+\end{sol}
+
+
+
+\begin{ex}\exN{ex125}\label{ex125}
+Esboce o gráfico de $f(x) = \sin \left| x \right|$.
+\end{ex}
+
+\begin{sol}
+A partir da definição de módulo, temos
+
+\begin{equation*}
+f(x) = \sin |x| =  \left\{ \begin{array}{cl}
+\sin x & \textrm{se } x \mai 0\\
+\sin (-x) & \textrm{se } x < 0\end{array}\right.
+\end{equation*}
+
+Note que $y = \sin x$ é uma função ímpar, então $\sin (-x) = - \sin x$, daí
+
+\begin{equation*}
+\sin |x| =  \left\{ \begin{array}{cl}
+\sin x & \textrm{se } x \mai 0\\
+- \sin x & \textrm{se } x < 0\end{array}\right.
+\end{equation*}
+
+O gráfico está na Fig. \ref{figTrig07}.
+
+\figGE{figTrig07}{$f(x) = \sin \left| x \right|$}
+
+
+
+Note que a própria $f(x) = \sin |x|$ já é uma função par, ou seja, uma outra opção é esboçar a parte positiva e depois refletir em torno do eixo $y$.
+\end{sol}
+
+
+\newpage
+
+\section{Exercícios Propostos}
+\label{sec_ExProp10}
+
+\begin{exerc}\label{exerc31}
+Esboce o gráfico.
+
+\begin{multicols}{2}
+
+\begin{enumerate}[a)]
+  \item $f(x) = \sin 2x$
+  \item $f(x) = \cos \dfrac{x}{2}$
+  \item $f(x) = 2\cos x$
+  \item $f(x) = \left| {\sin x} \right|$
+  \item $f(x) = \sin \left| x \right|$
+  \item $f(x) = x\sin x$
+  \item $f(x) = x + \sin x$
+\end{enumerate}
+
+\end{multicols}
+
+\end{exerc}
+
+\begin{exerc}\label{exerc32}
+Sejam $f(x) = \sin x$ e $g(x) = \cos \left( {x - k\dfrac{\pi}{2}} \right), \forall x \in \R$. Verifique quais são os valores de $k \in \mathbb{Z}$ que satisfazem $f(x) = g(x), \forall x \in \R$.
+
+Nota: Use um programa \verb"CAS" para visualizar seus gráficos.
+\end{exerc} 

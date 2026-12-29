@@ -1,0 +1,34 @@
+%\documentclass[10pt]{article}
+%\usepackage[utf8]{inputenc}
+%\usepackage{pgf,tikz}
+%\usepackage[active,tightpage]{preview}
+%\PreviewEnvironment{tikzpicture}
+%\usetikzlibrary{arrows}
+%\setlength\PreviewBorder{5pt}%
+%%minifração
+%\newcommand{\mfrac}[2]{%
+%{\raise0.5ex\hbox{$\scriptstyle #1$}
+%\kern-0.1em/\kern-0.15em
+%\lower0.25ex\hbox{$\scriptstyle #2$}}
+%}
+%\begin{document}
+
+\tikzset{>=stealth',inner sep=0pt,outer sep=2pt}
+\begin{tikzpicture}[x=1.5cm,y=2cm]
+\draw[->] (-1,0) -- (7,0) node[below] {$x_i$};
+\foreach \x in {1,2,...,6}
+\draw[shift={(\x,0)}] (0pt,2pt) -- (0pt,-2pt) node[below] {\footnotesize $\x$};
+\draw[->] (0,-0.25) -- (0,1.2) node[left] {$p_i$};
+\foreach \y/\ytext in {.167/\mfrac{1}{6},.333/\mfrac{2}{6},.5/\mfrac{3}{6},.667/\mfrac{4}{6},.833/\mfrac{5}{6},1/1}
+\draw[shift={(0,\y)}] (2pt,0pt) -- (-2pt,0pt) node[left] {\footnotesize $\ytext$};
+\draw (0,0) node[below left] {\footnotesize $0$};
+%%Linhas
+\draw[thick] (-1,0) -- (1,0);
+\foreach \x/\y in {0/.167,1/.333,2/.5,3/.667,4/.833,5/1}
+{
+  \draw[shift={(\x,\y)},thick] (1,0) -- (2,0); %Retas
+  \fill [shift={(\x,\y)},color=blue] (1,0) circle (1.5pt); %Pontos
+  \draw [shift={(\x,\y)},color=blue,fill=white] (1,-.167) circle (1.5pt); %Pontos
+}
+\end{tikzpicture}
+%\end{document} 

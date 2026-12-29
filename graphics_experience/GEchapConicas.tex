@@ -1,0 +1,1193 @@
+\chapter{Cônicas}
+\label{chap_Cônicas}
+\index{Cônica(s)}
+
+
+\section{Completando Quadrados}
+\label{sec_Completando Quadrados}
+
+A equação geral de uma cônica é
+
+\[
+Ax^2  + Bxy + Cy^2  + Dx + Ey + F = 0
+\]
+
+por isso se faz necessário o método de completar quadrados. Porém, vamos partir de expressões mais simples, como os produtos notáveis.
+
+Sabendo que o trinômio quadrado perfeito é
+
+\[
+(a - b)^2  = a^2  - 2ab + b^2
+\]
+
+Porém, para sairmos do lado direito da equação e chegarmos no lado esquerdo devemos seguir o seguinte esquema:
+
+\figGE{figEsquema01}{}
+
+
+
+Extraimos a raiz quadrada de $a^2$ e de $b^2$, então o termo do meio deve ser igual ao dobro do produto entre o primeiro e segundo resultados encontrados, com o seu devido sinal.
+
+Então, se tivermos apenas
+
+\[
+a^2 - 2ab
+\]
+
+para completá-lo basta dividir $-2ab$ por $-2a$
+
+\[
+\frac{-2ab}{-2a} = b
+\]
+
+e fazer $b^2$.
+
+\begin{ex}\exN{ex20}\label{ex20}
+Na verdade, completar quadrados só se faz útil numa equação, então complete os quadrados de $x^2 - 6x = 3$.
+\end{ex}
+
+\begin{sol}
+Devemos lembrar que uma alteração na equação deve ser feita dos dois lados da igualdade, então, dividindo $-6x$ por $-2x$, obtemos $3$, e elevando ao quadrado temos $9$. Logo,
+
+\[
+\begin{gathered}
+  x^2  - 6x + 9 = 3 + 9 \hfill \\
+   \Rightarrow \left( {x - 3} \right)^2  = 12 \hfill \\
+\end{gathered}
+\]
+
+\end{sol}
+
+\begin{ex}\exN{ex21}\label{ex21}
+Complete os quadrados de $x^2 - 4x + y^2 + 3y = 0$.
+\end{ex}
+
+\begin{sol}
+\[
+\begin{gathered}
+  x^2  - 4x + 4 + y^2  + 3y + 9 = 4 + 9 \hfill \\
+   \Rightarrow \left( {x - 2} \right)^2  + \left( {y + 3} \right)^2  = 13 \hfill \\
+\end{gathered}
+\]
+
+\end{sol}
+
+\section{Cônicas}
+\label{sec_Cônicas}
+
+\begin{wrapfigure}[17]{l}{4.5cm}
+    \centering
+    \VText{\input{figurasGE/figConica01}}{figConica01}
+    \caption{Cônica}\label{figConica01}
+\end{wrapfigure}
+
+
+\cite{winterle},\cite{iezzi}Sejam duas retas $e$ e $g$ concorrentes em $O$ e não-perpendiculares. Conservamos fixa a reta $e$ e façamos $g$ girar $360$ graus em torno de $e$ mantendo constante o ângulo entre estas retas. Nestas condições, a reta $g$ gera uma superfície cônica circular infinita formada por duas folhas separadas pelo vértice $O$, conforme a Fig. \ref{figConica01}.
+
+%\figGE{figConica01}{Cônica.}
+%3.76,7.24 - largura da figura
+
+
+A reta $g$ é chamada \textit{geratriz} \index{Geratriz} da superfície \textit{cônica} e a reta $e$, \textit{eixo} da superfície.
+
+Chama-se \textit{seção cônica}, ou simplesmente \textit{cônica}, ao conjunto de pontos que formam a interseção de um plano com a superfície cônica.
+
+Quando uma superfície cônica é seccionada por um plano $\pi$ qualquer que não passa pelo vértice $O$, a cônica será:
+
+\begin{enumerate}[a)]
+  \item uma \textit{circunferência}, se $\pi$ for perpendicular a reta $e$ (Fig. \ref{figConica02a}).
+
+  \item uma \textit{elipse}, se $\pi$ não for paralelo a uma geratriz e intercepta apenas uma das folhas da superfície (Fig. \ref{figConica02b}).
+
+  \item uma \textit{parábola}, se $\pi$ for paralelo a uma geratriz da superfície (Fig. \ref{figConica02c}).
+
+  \item uma \textit{hipérbole}, se $\pi$ não é paralelo a uma geratriz e intercepta as duas folhas da superfície (Fig. \ref{figConica02d}). A hipérbole deve ser vista como uma curva só, constituída de dois ramos, um em cada folha da superfície.
+\end{enumerate}
+
+%LIVRO - winterle pg. 160
+
+%Subfigure4
+\begin{figure}[!htb]
+  \centering
+  \subfigure[Circunferência]{\label{figConica02a}%
+  \VText{\input{figurasGE/figConica02a}}{figConica02a}}\quad
+  \subfigure[Elipse]{\label{figConica02b}%
+  \VText{\input{figurasGE/figConica02b}}{figConica02b}}\quad
+  \subfigure[Parábola]{\label{figConica02c}%
+  \VText{\input{figurasGE/figConica02c}}{figConica02c}}\quad
+  \subfigure[Hipérbole]{\label{figConica02d}%
+  \VText{\input{figurasGE/figConica02d}}{figConica02d}}
+  \caption{Cônicas}\label{figConica02}
+\end{figure}
+
+\textbf{Obs}: Se cada um dos planos secantes, mencionados anteriormente, for transladado paralelamente até chegarem ao vértice $O$, obteremos as respectivas cônicas ``degeneradas'': uma reta, um ponto e/ou duas retas.
+
+
+
+\newpage
+
+
+\subsection*{Circunferência}
+\label{subsec08}
+
+\begin{defn}\label{defn11}
+Dados um ponto $C$, pertencente a um plano $\pi$, e uma distância $r$ não nula, chama-se \textbf{circunferência} \index{Circunferência} o lugar geométrico\footnote{Uma figura é um lugar geométrico de pontos quando todos os seus pontos, e apenas eles, têm uma certa propriedade comum.} \index{Lugar geométrico} dos pontos de $\pi$ que estão à distância $r$ do ponto $C$.
+
+\[
+{\text{circunferência }} = \left\{ {P \in \pi :d(PC) = r} \right\}
+\]
+
+\end{defn}
+
+\
+
+\textbf{Equação Reduzida}:
+
+Seja $P(x,y)$ um ponto qualquer da circunferência, conforme a Fig. \ref{figCirc02} de centro $C(a,b)$ e raio $r$.
+
+\figGE{figCirc02}{Circunferência de centro $C(a,b)$ e raio $r$.}
+
+
+
+
+A partir da definição de circunferência temos que
+
+\[
+\begin{gathered}
+  d(PC) = r \hfill \\
+  \sqrt {\left( {x - a} \right)^2  + \left( {y - b} \right)^2 }  = r \hfill \\
+\end{gathered}
+\]
+
+\eqGE{eq22}{%
+\boxed{%
+\left( {x - a} \right)^2  + \left( {y - b} \right)^2  = r^2
+}
+}
+
+que é denominada \textit{equação reduzida da circunferência} \index{Circunferência!equação reduzida da} \index{Equação!reduzida!circunferência}.
+
+\begin{ex}\exN{ex22}\label{ex22}
+Escreva as equações reduzida e geral da circunferência de centro $(2,1)$ e raio $2$. E esboce o gráfico.
+\end{ex}
+
+\begin{sol}
+Eq. reduzida: $(x-2)^2 + (y-1)^2 = 4$
+
+Eq. geral: $x^2 - 4x + y^2 - 2y + 1 = 0$ (Fig. \ref{figCirc03})
+
+\figGE{figCirc03}{}
+
+
+
+\end{sol}
+
+\begin{ex}\exN{ex23}\label{ex23}
+Escreva as equações das circunferências a seguir na sua forma reduzida. E desenhe a circunferência.
+
+\begin{enumerate}[a)]
+  \item $x^2 + y^2 - 6y - 7 = 0$
+  \item $x^2 + y^2 + 6x - 4y = 3$
+\end{enumerate}
+\end{ex}
+
+\begin{sol}
+\begin{enumerate}[(a)]
+  \item Completando quadrados, temos
+
+\[
+\begin{gathered}
+  x^2  + y^2  - 6y + 9 = 7 + 9 \hfill \\
+  x^2  + (y - 3)^2  = 16 \hfill \\
+\end{gathered}
+\]
+
+%\figGE{figCirc04}{}
+
+
+  \item Temos
+
+\[
+\begin{gathered}
+  x^2  + 6x + 9 + y^2  - 4y + 4 = 3 + 9 + 4 \hfill \\
+  (x + 3)^2  + (y - 2)^2  = 16 \hfill \\
+\end{gathered}
+\]
+
+%\figGE{figCirc05}{}
+
+\mpageGE{figCirc04}{}
+        {figCirc05}{}
+
+
+\end{enumerate}
+\end{sol}
+
+
+\subsection*{Elipse}
+\label{subsec09}
+
+
+\begin{defn}\label{defn12}
+Dados dois pontos distintos $F_1$ e $F_2$, pertencentes a um plano $\pi$, seja $2c$ a distância entre eles. \textbf{Elipse} \index{Elipse} é o lugar geométrico dos pontos de $\pi$ cuja soma das distâncias a $F_1$ e $F_2$ é a constante $2a$ (sendo $2a > 2c$).
+
+\[
+{\text{elipse }} = \left\{ {P \in \pi :d(PF_1)  + d(PF_2)  = 2a} \right\}
+\]
+
+\end{defn}
+
+%\figGE{figElipse00}{Elipse}
+
+\begin{wrapfigure}[10]{l}{3.5cm}
+    \centering
+    \VText{\input{figurasGE/figElipse00}}{figElipse00}
+    \caption{Elipse}\label{figElipse00}
+\end{wrapfigure}
+
+
+\textbf{Elementos}:
+
+$F_1$ e $F_2$ - focos
+
+$O$ - centro
+
+$A_1 A_2$ - eixo maior
+
+$B_1 B_2$ - eixo menor
+
+$2c$ - distância focal
+
+$2a$ - medida do eixo maior
+
+$2b$ - medida do eixo menor
+
+$\varepsilon = \dfrac{c}{a}$ - excentricidade
+
+relação notável: $\boxed{a^2 = b^2 + c^2}$
+
+%\figGE{figElipse01}{Elipse e seus elementos.}
+
+\mpageGE{figElipse01}{Elipse e seus elementos.}
+        {figElipse03}{Elipse com o eixo maior sobre o eixo $x$.}
+\
+
+\textbf{Equação Reduzida}:
+
+Seja a elipse de centro $C(0,0)$. Consideremos dois casos:
+
+$1^\circ)$ \textit{O eixo maior está sobre o eixo $x$}.
+
+%\figGE{figElipse03}{Elipse com o eixo maior sobre o eixo $x$.}
+
+
+
+
+%LIVRO - DESENHO 2 DE IEZZI PG 169.
+
+Seja $P(x,y)$ um ponto qualquer de uma elipse, conforme Fig. \ref{figElipse03}, de focos $F_1 (-c,0)$ e $F_2 (c,0)$.
+
+A definição de elipse é equivalente a
+
+\[
+\begin{gathered}
+  d(PF_1 ) + d(PF_2 ) = 2a \hfill \\
+  \sqrt {\left( {x + c} \right)^2  + \left( {y - 0} \right)^2 }  + \sqrt {\left( {x - c} \right)^2  + \left( {y - 0} \right)^2 }  = 2a \hfill \\
+  \sqrt {\left( {x + c} \right)^2  + y^2 }  = 2a - \sqrt {\left( {x - c} \right)^2  + y^2 }  \hfill \\
+  \left( {x + c} \right)^2  + y^2  = 4a^2  - 4a\sqrt {\left( {x - c} \right)^2  + y^2 }  + \left( {x - c} \right)^2  + y^2  \hfill \\
+  \underline {x^2 }  + 2cx + \underline{\underline {c^2 }}  + \underline{\underline {y^2 }}  = 4a^2  - 4a\sqrt {\left( {x - c} \right)^2  + y^2 }  + \underline {x^2 }  - 2cx + \underline{\underline {c^2 }}  + \underline{\underline {y^2 }}  \hfill \\
+  a\sqrt {\left( {x - c} \right)^2  + y^2 }  = a^2  - cx \Rightarrow a^2 \left( {x - c} \right)^2  + a^2 y^2  = \left( {a^2  - cx} \right)^2  \hfill \\
+  a^2 x^2  - \underline {2a^2 cx}  + a^2 c^2  + a^2 y^2  = a^4  - \underline {2a^2 cx}  + c^2 x^2  \hfill \\
+  a^2 x^2  - c^2 x^2  + a^2 y^2  = a^4  - a^2 c^2  \hfill \\
+  \left( {a^2  - c^2 } \right)x^2  + a^2 y^2  = a^2 \left( {a^2  - c^2 } \right) \hfill \\
+  b^2 x^2  + a^2 y^2  = a^2 b^2  \hfill \\
+\end{gathered}
+\]
+
+
+\eqGE{eq23}{%
+\boxed{%
+\frac{{x^2 }}
+{{a^2 }} + \frac{{y^2 }}
+{{b^2 }} = 1
+}
+}
+
+que é denominada \textit{equação reduzida da elipse} \index{Elipse!equação reduzida da} \index{Equação!reduzida!elipse}.
+
+$2^\circ)$ \textit{O eixo maior está sobre o eixo $y$}.
+
+\figGE{figElipse04}{Elipse com o eixo maior sobre o eixo $y$.}
+
+
+
+
+%LIVRO - IEZZI - DESENHO 1 DE IEZZI PG 171.
+
+Seja $P(x,y)$ um ponto qualquer de uma elipse, conforme Fig. \ref{figElipse04}, de focos $F_1 (0,-c)$ e $F_2 (0,c)$.
+
+Analogamente, teremos
+
+
+\eqGE{eq24}{%
+\boxed{%
+\frac{{y^2 }}
+{{a^2 }} + \frac{{x^2 }}
+{{b^2 }} = 1
+}
+}
+
+\textbf{Nota}: Quando nas Eq. \ref{eq23} e \ref{eq24} temos $a^2 = b^2$, então
+
+\[
+\frac{{x^2 }}
+{{a^2 }} + \frac{{y^2 }}
+{{a^2 }} = 1
+\]
+
+
+\eqGE{eq25}{%
+\boxed{%
+x^2  + y^2  = a^2
+}
+}
+
+que é a equação reduzida da \textit{circunferência} com centro na origem.
+
+
+\begin{ex}\exN{ex24}\label{ex24}
+Seja a elipse da Fig. \ref{figElipse05} com eixo maior $10$ e distância focal $6$, então
+
+\[
+b^2  = a^2  - c^2  = 25 - 9 = 16
+\]
+
+\figGE{figElipse05}{}
+
+
+
+
+Sua equação reduzida é
+
+\[
+\frac{{x^2 }}
+{25} + \frac{{y^2 }}
+{{16}} = 1
+\]
+
+\end{ex}
+
+Se fizermos uma translação numa elipse de centro $C(x_0,y_0)$, sua equação passará a ser
+
+
+\eqGE{eq26}{%
+\boxed{%
+\frac{{\left( {x - x_0 } \right)^2 }}
+{{a^2 }} + \frac{{\left( {y - y_0 } \right)^2 }}
+{{b^2 }} = 1
+}
+}
+
+e
+
+
+\eqGE{eq27}{%
+\boxed{%
+\frac{{\left( {x - x_0 } \right)^2 }}
+{{b^2 }} + \frac{{\left( {y - y_0 } \right)^2 }}
+{{a^2 }} = 1
+}
+}
+
+\newpage
+
+\begin{ex}\exN{ex25}\label{ex25}
+%EXEMPLO 2 DO WINTERLE PG. 185
+Dada a elipse de equação $4x^2 + 9y^2 - 8x - 36y + 4 = 0$, determinar (a) sua equação reduzida, (b) o centro, (c) o gráfico, (d) os vértices, (e) os focos.
+\end{ex}
+
+
+
+\begin{sol}
+\begin{enumerate}[(a)]
+  \item Iniciemos escrevendo a equação na forma
+
+\[
+4x^2  - 8x + 9y^2  - 36y =  - 4
+\]
+
+ou
+
+\[
+4\left( {x^2  - 2x} \right) + 9\left( {y^2  - 4y} \right) =  - 4
+\]
+
+onde agrupamos os termos de mesma variável e evidenciamos os fatores $4$ e $9$ para facilitar a construção dos trinômios quadrados nestes dois parênteses. Então temos
+
+\[
+4\left( {x^2  - 2x + 1} \right) + 9\left( {y^2  - 4y + 4} \right) =  - 4 + 4(1) + 9(4)
+\]
+
+ou
+
+\[
+4\left( {x - 1} \right)^2  + 9\left( {y - 2} \right)^2  = 36
+\]
+
+e dividindo ambos os membros por $36$, resulta
+
+
+\eqGE{eq28}{\frac{{\left( {x - 1} \right)^2 }}{9} + \frac{{\left( {y - 2} \right)^2 }}{4} = 1}
+
+que é a forma padrão da elipse de eixo maior paralelo ao eixo $x$.
+
+  \item Como a Eq. (\ref{eq28}) é da forma padrão
+
+
+\eqGE{eq29}{\frac{{\left( {x - h} \right)^2 }}{{a^2 }} + \frac{{\left( {y - k} \right)^2 }}{{b^2 }} = 1}
+
+onde $h$ e $k$ são as coordenadas do centro, logo $C(1,2)$.
+
+  \item O gráfico encontra-se na Fig. \ref{figElipse06}.
+
+\figGE{figElipse06}{}
+
+
+
+  \item Comparando (\ref{eq28}) e (\ref{eq29}), concluímos
+
+\[
+\begin{gathered}
+  a^2  = 9 \Rightarrow a = 3 \hfill \\
+  b^2  = 4 \Rightarrow b = 2 \hfill \\
+\end{gathered}
+\]
+
+e pelo gráfico tem-se
+
+\[
+\begin{gathered}
+  A_1 ( - 2,2){\text{ e }}A_2 (4,2) \hfill \\
+  B_1 (1,0){\text{ e }}B_2 (1,4) \hfill \\
+\end{gathered}
+\]
+
+  \item Para determinar os focos precisamos do valor de $c$.
+
+De $a^2 = b^2 + c^2$ ou $9 = 4 + c^2$, vem
+
+$c = \sqrt{5}$ e, portanto, os focos são
+
+\[
+F_1 \left( {1 - \sqrt 5 ,2} \right){\text{ e }}F_2 \left( {1 + \sqrt 5 ,2} \right)
+\]
+
+\end{enumerate}
+
+\end{sol}
+
+
+
+\subsection*{Hipérbole}
+\label{subsec10}
+
+
+\begin{defn}\label{defn13}
+Dados dois pontos distintos $F_1$ e $F_2$, pertencentes a um plano $\pi$, seja $2c$ a distância entre eles. \textbf{Hipérbole} \index{Hipérbole} é o lugar geométrico dos pontos de $\pi$ cuja diferença (em valor absoluto) das distâncias a $F_1$ e $F_2$ é a constante $2a$ (sendo $0 < 2a < 2c$).
+
+\[
+{\text{hipérbole }} = \left\{ {P \in \pi :\left| {d(PF_1) - d(PF_2)} \right| = 2a} \right\}
+\]
+
+\end{defn}
+
+%\figGE{figHiperbole00}{Hipérbole}
+
+\begin{wrapfigure}[10]{l}{4.5cm}
+    \centering
+    \VText{\input{figurasGE/figHiperbole00}}{figHiperbole00}
+    \caption{Hipérbole}\label{figHiperbole00}
+\end{wrapfigure}
+
+\textbf{Elementos}:
+
+$F_1$ e $F_2$ - focos
+
+$O$ - centro
+
+$A_1 A_2$ - eixo real ou transverso
+
+$B_1 B_2$ - eixo imaginário
+
+$2c$ - distância focal
+
+$2a$ - medida do eixo real
+
+$2b$ - medida do eixo imaginário
+
+$\varepsilon = \dfrac{c}{a}$ - excentricidade
+
+relação notável: $\boxed{c^2 = a^2 + b^2}$
+
+\
+
+\textbf{Equação Reduzida}:
+
+Seja a hipérbole de centro $C(0,0)$. Consideremos dois casos:
+
+$1^\circ)$ \textit{O eixo real está sobre o eixo $x$}.
+
+%\figGE{figHiperbole01}{Hipérbole e seus elementos.}
+
+%\figGE{figHiperbole02}{Hipérbole com o eixo real sobre o eixo $x$.}
+
+\mpageGE{figHiperbole01}{Hipérbole e seus elementos.}
+        {figHiperbole02}{Hipérbole com o eixo real sobre o eixo $x$.}
+
+%DESENHO 1 DE IEZZI PG 150.
+
+Seja $P(x,y)$ um ponto qualquer de uma hipérbole, conforme Fig. \ref{figHiperbole02}, de focos $F_1 (-c,0)$ e $F_2 (c,0)$.
+
+Pela definição de hipérbole temos
+
+\[
+\begin{gathered}
+  \left| {d(PF_1 ) - d(PF_2 )} \right| = 2a \hfill \\
+  \left| {\sqrt {\left( {x + c} \right)^2  + \left( {y - 0} \right)^2 }  - \sqrt {\left( {x - c} \right)^2  + \left( {y - 0} \right)^2 } } \right| = 2a \hfill \\
+\end{gathered}
+\]
+
+Com procedimento de simplificação análogo ao da equação da elipse chegamos à equação
+
+
+\eqGE{eq30}{%
+\boxed{%
+\frac{{x^2 }}
+{{a^2 }} - \frac{{y^2 }}
+{{b^2 }} = 1
+}
+}
+
+que é denominada \textit{equação reduzida da hipérbole} \index{Hipérbole!equação reduzida da} \index{Equação!reduzida!hipérbole}.
+
+\newpage
+
+$2^\circ)$ \textit{O eixo real está sobre o eixo $y$}.
+
+
+
+%\figGE{figHiperbole03}{Hipérbole com o eixo real sobre o eixo $y$.}
+
+\mpageGE{figHiperbole03}{Hipérbole com o eixo real sobre o eixo $y$.}
+      {figHiperbole04}{}
+
+
+%DESENHO 1 DE IEZZI PG 151.
+
+Seja $P(x,y)$ um ponto qualquer de uma hipérbole, conforme Fig. \ref{figHiperbole03}, de focos $F_1 (0,-c)$ e $F_2 (0,c)$.
+
+Analogamente, teremos
+
+
+\eqGE{eq31}{%
+\boxed{%
+\frac{{y^2 }}
+{{a^2 }} - \frac{{x^2 }}
+{{b^2 }} = 1
+}
+}
+
+\begin{ex}\exN{ex26}\label{ex26}
+Seja a hipérbole da Fig. \ref{figHiperbole04} com eixo real $6$ e distância focal $10$, então
+
+\[
+b^2  = c^2  - a^2  = 25 - 9 = 16
+\]
+
+%\figGE{figHiperbole04}{}
+
+
+
+
+Sua equação reduzida é
+
+\[
+\frac{{x^2 }}
+{9} - \frac{{y^2 }}
+{{16}} = 1
+\]
+
+\end{ex}
+
+\newpage
+
+\begin{ex}\exN{ex27}\label{ex27}
+%EXEMPLO 2 DO WINTERLE PG. 200
+Dada a hipérbole de equação $9x^2  - 4y^2  - 54x + 8y + 113 = 0$, determinar (a) sua equação reduzida, (b) o centro, (c) um esboço do gráfico, (d) os vértices, (e) os focos.
+\end{ex}
+
+\begin{sol}
+\begin{enumerate}[(a)]
+  \item Iniciemos escrevendo a equação na forma
+
+\[
+9x^2  - 54x - 4y^2  - 8y =  - 113
+\]
+
+ou
+
+\[
+9\left( {x^2  - 6x} \right) - 4\left( {y^2  - 2y} \right) =  - 113
+\]
+
+onde agrupamos os termos de mesma variável e evidenciamos os fatores $9$ e $4$ para facilitar a construção dos trinômios quadrados nestes dois parênteses. Então temos
+
+\[
+9\left( {x^2  - 6x + 9} \right) - 4\left( {y^2  - 2y + 1} \right) =  - 113 + 9(9) - 4(1)
+\]
+
+ou
+
+\[
+9\left( {x - 3} \right)^2  - 4\left( {y - 1} \right)^2  = - 36
+\]
+
+e dividindo ambos os membros por $- 36$, resulta
+
+
+\eqGE{eq32}{\frac{{\left( {y - 1} \right)^2 }}{9} - \frac{{\left( {x - 3} \right)^2 }}{4} = 1}
+
+que é a forma padrão da hipérbole de eixo real paralelo ao eixo $y$.
+
+  \item Como a Eq. (\ref{eq32}) é da forma padrão
+
+
+\eqGE{eq33}{\frac{{\left( {y - h} \right)^2 }}{{a^2 }} - \frac{{\left( {x - k} \right)^2 }}{{b^2 }} = 1}
+
+onde $h$ e $k$ são as coordenadas do centro, logo $C(3,1)$.
+
+  \item O gráfico encontra-se na Fig. \ref{figHiperbole05}.
+
+\figGE{figHiperbole05}{}
+
+
+
+  \item Comparando (\ref{eq32}) e (\ref{eq33}), concluímos
+
+\[
+\begin{gathered}
+  a^2  = 9 \Rightarrow a = 3 \hfill \\
+  b^2  = 4 \Rightarrow b = 2 \hfill \\
+\end{gathered}
+\]
+
+e pelo gráfico tem-se
+
+\[
+A_1 (3,-2){\text{ e }}A_2 (3,4)
+\]
+
+  \item Para determinar os focos precisamos do valor de $c$.
+
+Da relação $c^2 = a^2 + b^2$ ou $c^2 = 9 + 4$, vem
+
+$c = \sqrt{13}$ e, portanto, os focos são
+
+\[
+F_1 \left( {3,1 - \sqrt 13} \right){\text{ e }}F_2 \left( {3,1 + \sqrt 13} \right)
+\]
+
+\end{enumerate}
+
+
+\end{sol}
+
+\subsection*{Parábola}
+\label{subsec11}
+
+
+\begin{defn}\label{defn14}
+Dados um ponto $F$ e uma reta $d$, pertencentes a um plano $\pi$, com $F \notin d$, seja $p$ a distância entre $F$ e $d$. \textbf{Parábola} \index{Parábola} é o lugar geométrico dos pontos de $\pi$ que estão à mesma distância de $F$ e de $d$.
+
+\[
+{\text{parábola }} = \left\{ {P \in \pi :d(PF) = d(Pd)} \right\}
+\]
+
+\end{defn}
+
+%REQUER O pacote pst-eucl.
+
+%\figGE{figParabola00}{Parábola}
+
+\begin{wrapfigure}[11]{l}{4.5cm}
+    \centering
+    \VText{\input{figurasGE/figParabola00}}{figParabola00}
+    \caption{Parábola}\label{figParabola00}
+\end{wrapfigure}
+
+\textbf{Elementos}:
+
+$F$ - foco
+
+$d$ - reta diretriz
+
+$p$ - parâmetro
+
+$V$ - vértice
+
+reta $VF$ - eixo de simetria
+
+relação notável: $\boxed{VF = \dfrac{p}{2}}$
+
+\
+
+\textbf{Equação Reduzida}:
+
+Seja $P(x,y)$ um ponto qualquer da parábola, conforme a Fig. \ref{figParabola01} de foco $F\left( {\dfrac{p}{2},0} \right)$ e diretriz de equação $x =  - \dfrac{p}{2}$.
+
+
+
+\figGE{figParabola01}{$y^2 = 2px$}
+
+
+
+
+%DESENHO DE IEZZI PG 179.
+
+A definição de parábola é equivalente a
+
+\begin{eqnarray*}
+  d(PF) &=& d(PP') \hfill \\
+  \sqrt {\left( {x - \frac{p}
+{2}} \right)^2  + \left( {y - 0} \right)^2 }  &=& \sqrt {\left( {x + \frac{p}
+{2}} \right)^2  + \left( {y - y} \right)^2 }  \hfill \\
+  \left( {x - \frac{p}
+{2}} \right)^2  + y^2  &=& \left( {x + \frac{p}
+{2}} \right)^2  \hfill \\
+  x^2  - px + \frac{{p^2 }}
+{4} + y^2  &=& x^2  + px + \frac{{p^2 }}
+{4} \hfill \\
+\end{eqnarray*}
+
+
+\eqGE{eq34}{%
+\boxed{%
+y^2  = 2px
+}
+}
+
+que é denominada \textit{equação reduzida da parábola} \index{Parábola!equação reduzida da} \index{Equação!reduzida!parábola}.
+
+Assim, a partir da Eq. \ref{eq34}, podemos verificar que se $p > 0$, a parábola tem concavidade para a direita e se $p < 0$, para e esquerda, conforme Fig. \ref{figParabola02}.
+
+
+
+
+\subfigGE{figParabola02a}{}
+        {figParabola02b}{}
+        {figParabola02}{}
+
+
+
+
+
+Analogamente, sendo $P(x,y)$ um ponto qualquer da parábola, conforme a Fig. \ref{figParabola03} de foco $F\left( {0,\dfrac{p}{2}} \right)$ e diretriz de equação $y =  - \dfrac{p}{2}$, obteremos a equação
+
+
+\eqGE{eq35}{%
+\boxed{%
+x^2 = 2py
+}
+}
+
+\figGE{figParabola03}{$x^2 = 2py$}
+
+
+
+
+Assim, a partir da Eq. \ref{eq35}, podemos verificar que se $p > 0$, a parábola tem concavidade para cima e se $p < 0$, para baixo, conforme Fig. \ref{figParabola04}.
+
+
+\subfigGE{figParabola04a}{}
+        {figParabola04b}{}
+        {figParabola04}{}
+
+
+
+Veremos no Cap. \ref{chap_Sistemas de Coordenadas} que se fizermos uma translação numa parábola de vértice $V(x_0,y_0)$, sua equação passará a ser
+
+
+\eqGE{eq36}{%
+\boxed{%
+(y-y_0)^2  = 2p(x-x_0)
+}
+}
+
+e
+
+
+\eqGE{eq37}{%
+\boxed{%
+(x-x_0)^2  = 2p(y-y_0)
+}
+}
+
+\begin{ex}\exN{ex28}\label{ex28}
+Escreva a equação das parábolas a seguir na forma reduzida, calcule o foco, o vértice, a equação da reta diretriz e faça um esboço do gráfico.
+
+\begin{enumerate}[a)]
+  \item $y^2 + 12x - 4y - 44 = 0$
+  \item $x^2 - 6x + 2y + 13 = 0$
+\end{enumerate}
+\end{ex}
+
+\begin{sol}
+\begin{enumerate}[(a)]
+  \item Completando quadrados, temos
+
+\[
+\begin{gathered}
+  y^2  - 4y + 4 + 12x = 44 + 4 \hfill \\
+  (y - 2)^2  =  - 12x + 48 \hfill \\
+  (y - 2)^2  =  - 12(x - 4) \hfill \\
+\end{gathered}
+\]
+
+Então, a equação é parecida com a Eq. \ref{eq36}.
+
+Como, $2p = - 12$, implica $p = - 6 < 0$, então, a parábola tem concavidade voltada para a esquerda, conforme Fig. \ref{figParabola05}.
+
+O vértice é $V(4,2)$.
+
+Como o foco fica a $\left| {\frac{p}{2}} \right|$ unidades de distância do vértice, temos $F(1,2)$.
+
+A equação da reta diretriz é $x = 7$.
+
+\figGE{figParabola05}{$p < 0$}
+
+
+
+  \item Completando quadrados, temos
+
+\[
+\begin{gathered}
+  x^2  - 6x + 9 + 2y =  - 13 + 9 \hfill \\
+  (x - 3)^2  =  - 2y - 4 \hfill \\
+  (x - 3)^2  =  - 2(y + 2) \hfill \\
+\end{gathered}
+\]
+
+Então, a equação é parecida com a Eq. \ref{eq37}.
+
+Com, $2p = - 2$, implica que $p = - 1 < 0$, então, a parábola tem concavidade voltada para baixo, conforme Fig. \ref{figParabola06}.
+
+O vértice é $V(3,-2)$.
+
+Como o foco fica a $\left| {\frac{p}{2}} \right|$ unidades de distância do vértice, temos $F\left( {3, - {\raise0.5ex\hbox{$\scriptstyle 5$}
+\kern-0.1em/\kern-0.15em
+\lower0.25ex\hbox{$\scriptstyle 2$}}} \right)$.
+
+A equação da reta diretriz é $y =  - {\raise0.5ex\hbox{$\scriptstyle 3$}
+\kern-0.1em/\kern-0.15em
+\lower0.25ex\hbox{$\scriptstyle 2$}}$.
+
+\figGE{figParabola06}{$p < 0$}
+
+
+
+
+
+\end{enumerate}
+\end{sol}
+
+\section{Exercícios Propostos}
+\label{sec_ExProp02}
+
+\begin{exerc}\label{exerc09}
+Identifique cada cônica escrevendo na sua forma reduzida. Calcule o centro, raio, distância focal, eixo maior, eixo menor e todos os vértices, quando for possível.
+
+Dica: Use o método de completar quadrados.
+
+\begin{enumerate}[a)]
+  \item $8x^2  - y^2  - 64x - 4y + 116 = 0$
+  \item $y^2  + 4y + 16x - 44 = 0$
+  \item $x^2  + y^2  + 8x - 4y - 5 = 0$
+  \item $9x^2  + 16y^2  - 36x + 96y + 36 = 0$
+  \item $x^2  + 4x + 8y + 12 = 0$
+\end{enumerate}
+\end{exerc}
+
+
+
+\section{Equações Paramétricas das Cônicas}
+\label{sec_Equações Paramétricas das Cônicas}
+
+\subsection*{Circunferência}
+\label{subsec12}
+
+\cite{winterle}Seja a circunferência $\lambda$ de centro na origem $O$, raio $r$ e $P(x,y) \in \lambda$, conforme a Fig. \ref{figCirc}.
+
+\figGE{figCirc}{Circunferência}
+
+
+
+Do triângulo $xOP$ temos
+
+\[
+\begin{gathered}
+  \cos \theta  = \frac{x}{r} \quad \text{ e } \quad \sin \theta = \frac{y}{r} \hfill \\
+  \Rightarrow x = r\cos \theta \quad \text{ e } \quad y = r\sin \theta \hfill \\
+\end{gathered}
+\]
+
+
+Então as equações paramétricas da circunferência \index{Circunferência!equação paramétrica da} \index{Equação!paramétrica!circunferência} são
+
+\[
+\left\{ \begin{gathered}
+  x = r\cos \theta  \hfill \\
+  y = r\sin \theta  \hfill \\
+\end{gathered}  \right.
+\]
+
+com $0 \mei \theta  \mei 2\pi$.
+
+
+
+\subsection*{Elipse}
+\label{subsec13}
+
+Seja a elipse $\xi$ de centro na origem $O$, eixo maior $a$ sobre o eixo $x$, eixo menor $b$ sobre o eixo $y$ e $P(x,y) \in \xi$, conforme a Fig. \ref{figElipse02}.
+
+\figGE{figElipse02}{}
+
+
+
+
+
+Do triângulo $xOA$, temos
+
+\[
+x = a \cos \theta
+\]
+
+Como $x$ é abscissa de um ponto da elipse, a ordenada $y$ do mesmo ponto é calculada substituindo o valor de $x$ na equação da elipse:
+
+\[
+\begin{gathered}
+  \frac{{\left( {a\cos \theta } \right)^2 }}
+{{a^2 }} + \frac{{y^2 }}
+{{b^2 }} = 1 \hfill \\
+  \frac{{y^2 }}
+{{b^2 }} = 1 - \cos ^2 \theta  = \sin ^2 \theta  \hfill \\
+   \Rightarrow y = b\sin \theta  \hfill \\
+\end{gathered}
+\]
+
+Então as equações paramétricas da elipse \index{Elipse!equação paramétrica da} \index{Equação!paramétrica!elipse} são
+
+\[
+\left\{ \begin{gathered}
+  x = a\cos \theta  \hfill \\
+  y = b\sin \theta  \hfill \\
+\end{gathered}  \right.
+\]
+
+com $0 \mei \theta  \mei 2\pi$.
+
+\newpage
+
+\subsection*{Hipérbole}
+\label{subsec14}
+
+Consideremos a hipérbole de equação $\dfrac{{x^2 }}{{a^2 }} - \dfrac{{y^2 }}
+{{b^2 }} = 1$. Escrevendo esta equação como
+
+
+\eqGE{eq38}{\left( {\frac{x}{a}} \right)^2  - \left( {\frac{y}{b}} \right)^2  = 1}
+
+significa dizer que $\dfrac{x}{a}$ e $\dfrac{y}{b}$ são números reais cuja diferença de seus quadrados é sempre igual a $1$.
+
+Se na identidade $\sin ^2 \theta  + \cos ^2 \theta  = 1$ dividirmos ambos os membros por $\cos ^2 \theta \ne 0$, obtemos
+
+\[
+\frac{{\sin ^2 \theta }}
+{{\cos ^2 \theta }} + 1 = \frac{1}
+{{\cos ^2 \theta }}
+\]
+
+ou
+
+\[
+\left( {\frac{{\sin \theta }}
+{{\cos \theta }}} \right)^2  + 1 = \left( {\frac{1}
+{{\cos \theta }}} \right)^2
+\]
+
+Como $\dfrac{{\sin \theta }}{{\cos \theta }} = \tan \theta$ e $\dfrac{1}{{\cos \theta }} = \sec \theta$, vem
+
+\[
+\sec ^2 \theta  - \tan ^2 \theta  = 1
+\]
+
+Portanto, comparando esta equação com a equação da hipérbole em \ref{eq38}, podemos fazer
+
+\[
+\begin{array}{*{20}c}
+   {\dfrac{x}
+{a} = \sec \theta } & {\text{e}} & {\dfrac{y}
+{b} = \tan \theta }  \\
+ \end{array}
+\]
+
+e daí concluir que para o parâmetro $\theta, 0 \mei \theta \mei 2 \pi$, excluídos $\dfrac{\pi}{2}$ e $\dfrac{3\pi}{2}$, o sistema
+
+\[
+\left\{ \begin{gathered}
+  x = a\sec \theta  \hfill \\
+  y = b\tan \theta  \hfill \\
+\end{gathered}  \right.
+\]
+
+constitui equações paramétricas dessa hipérbole \index{Hipérbole!equação paramétrica da}. \index{Equação!paramétrica!hipérbole}
+
+
+\begin{ex}\exN{ex29}\label{ex29}
+Obter equações paramétricas da hipérbole de equação:
+
+\begin{enumerate}[a)]
+  \item $4x^2-9y^2-36=0$
+  \item $x^2-3y^2+8x+12y-5=0$
+\end{enumerate}
+
+\end{ex}
+
+\begin{sol}
+\begin{enumerate}[(a)]
+  \item A forma reduzida é obtida da seguinte maneira
+
+\[
+\begin{gathered}
+  4x^2  - 9y^2  = 36 \hfill \\
+   \Rightarrow \frac{{x^2 }}
+{9} - \frac{{y^2 }}
+{4} = 1 \hfill \\
+\end{gathered}
+\]
+
+e, portanto, $a=3$ e $b=2$. Logo,
+
+\[
+\left\{ \begin{gathered}
+  x = 3\sec \theta  \hfill \\
+  y = 2\tan \theta  \hfill \\
+\end{gathered}  \right.
+\]
+
+são equações paramétricas desta hipérbole (Fig. \ref{figHiperboleEx01}).
+
+  \item Completando quadrados obtemos a forma reduzida da seguinte maneira
+
+\[
+\begin{gathered}
+  x^2  + 8x + 16 - 3\left( {y^2  - 4y + 4} \right) - 5 = 16 - 12 \hfill \\
+   \Rightarrow \left( {x + 4} \right)^2  - 3\left( {y - 2} \right)^2  = 9 \hfill \\
+   \Rightarrow \frac{{\left( {x + 4} \right)^2 }}
+{9} - \frac{{\left( {y - 2} \right)^2 }}
+{3} = 1 \hfill \\
+\end{gathered}
+\]
+
+e, portanto, o centro da hipérbole é $(-4,2)$, sendo $a=3$ e $b=\sqrt{3}$. Logo,
+
+\[
+\left\{ \begin{gathered}
+  x =  - 4 + 3\sec \theta  \hfill \\
+  y = 2 + \sqrt 3 \tan \theta  \hfill \\
+\end{gathered}  \right.
+\]
+
+são equações paramétricas desta hipérbole.
+
+
+\figGE{figHiperboleEx01}{Hipérbole}
+
+
+
+\end{enumerate}
+\end{sol}
+
+
+\subsection*{Parábola}
+\label{subsec15}
+
+Consideremos a equação reduzida da parábola cujo eixo está sobre o eixo $y$
+
+\[
+x^2=2py
+\]
+
+Nesta equação, onde $x$ pode assumir qualquer valor real, se fizermos $x=t$ teremos $y = \dfrac{1}{{2p}}t^2$.
+
+Então, as equações paramétricas da parábola são, neste caso, dadas por
+
+\[
+\left\{ \begin{gathered}
+  x = t \hfill \\
+  y = \frac{1}
+{{2p}}t^2  \hfill \\
+\end{gathered}  \right.
+\]
+
+Da mesma forma, se na equação $y^2=2px$ fizermos $y=t$, o sistema
+
+\[
+\left\{ \begin{gathered}
+  x = \frac{1}
+{{2p}}t^2  \hfill \\
+  y = t \hfill \\
+\end{gathered}  \right.
+\]
+
+constitui equações paramétricas da parábola \index{Parábola!equação paramétrica da} \index{Equação!paramétrica!parábola} com vértice $v(0,0)$ e eixo $Ox$.
+
+\newpage
+
+\begin{ex}\exN{ex30}\label{ex30}
+Obter equações paramétricas da parábola de equação $(y - 3)^2 = 2(x + 2)$ e esboce seu gráfico.
+\end{ex}
+
+\begin{sol}
+
+Fazendo $y - 3 = t$, temos, $y = t + 3$. Então,
+
+\[
+\begin{gathered}
+  t^2  = 2(x + 2) \hfill \\
+  t^2  = 2x + 4 \hfill \\
+\end{gathered}
+\]
+
+e
+
+\[
+x = \frac{{t^2  - 4}}{2}
+\]
+
+Portanto, as equações paramétricas desta parábola são
+
+\[
+\left\{ \begin{gathered}
+  x = \frac{{t^2  - 4}}
+{2} \hfill \\
+  y = t + 3 \hfill \\
+\end{gathered}  \right.
+\]
+
+Seu gráfico está na Fig. \ref{figParabola07}.
+
+\figGE{figParabola07}{Parábola}
+
+
+
+\end{sol} 

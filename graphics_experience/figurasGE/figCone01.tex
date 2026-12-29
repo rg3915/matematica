@@ -1,0 +1,20 @@
+%\documentclass{article}
+%\usepackage{pst-solides3d,pst-eps}
+%\pagestyle{empty}
+%\begin{document}
+%\begin{TeXtoEPS}
+\psset{unit=0.5}
+\psset{viewpoint=30 20 25 rtp2xyz,Decran=50}
+\begin{pspicture*}(-6,-4.5)(6,5)
+%Parametric Surfaces
+\psset{linewidth=0.5\pslinewidth}
+\defFunction[algebraic]{cone}(u,v){1.5*u*cos(v)}{u}{u*sin(v)}
+\psSolid[object=surfaceparametree,
+    base=-2 2 0 2 pi mul,
+    hue=0 .3,incolor=yellow,
+    function=cone,
+    ngrid=25 40]
+\axesIIID(-1,-1,-1)(5,3,2)
+\end{pspicture*}
+%\end{TeXtoEPS}
+%\end{document} 

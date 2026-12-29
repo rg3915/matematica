@@ -1,0 +1,208 @@
+%Preambulo
+%Análise Matemática 2009.
+\usepackage{amssymb,newlfont,indentfirst,amsfonts,pst-eps,pst-coil}
+\usepackage{enumerate,subfigure,caption,makeidx,cancel}
+\usepackage[centertags]{amsmath}
+\usepackage[latin1]{inputenc}           %acentuação.
+\usepackage[brazil]{babel}
+\usepackage[T1]{fontenc}
+\usepackage[normalem]{ulem} % pacote para texto sublinhado
+%\usepackage{pstricks,pstricks-add,pst-math,pst-xkey}
+%\usepackage{pst-plot,pst-eucl,pst-coil}
+\usepackage{tikz}
+\hyphenation{ou-tras cor-res-pon-d\^en-ci-a li-mi-ta-do}
+\usepackage{wasysym}    %fontes especiais
+\usepackage{hyperref}
+\hypersetup{bookmarksopen=true,colorlinks=true,linkcolor=black}
+
+%Capítulo personalizado
+\usepackage[Sonny]{fncychap}
+
+%As páginas ficaram com 17 x 24 cm.
+% \setlength{\textheight}{18cm}
+
+%%http://tex.stackexchange.com/questions/19738/why-doesnt-pagestyleempty-work-on-the-first-page-of-a-chapter/19741#19741
+%%força um \pagestyle{empty} em \part
+\usepackage{etoolbox}
+\patchcmd{\part}{plain}{empty}{}{}
+%********************************************************************
+%Configurações de cabeçalho personalizado para report.
+
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+
+% com isto nós nos certificamos que o cabeçalho dos capítulos e
+% seções estão em minúsculo.
+\renewcommand{\chaptermark}[1]{\markboth{#1}{}}
+\renewcommand{\sectionmark}[1]{\markright{\thesection\ #1}}
+
+\fancyhead{} % deleta a configuração atual para cabeçalho.
+\renewcommand{\chaptermark}[1]{%
+ \markboth{\thechapter.\ #1}{}} %redefine para que apareça apenas o nº do capitulo.
+%evenside - lado par
+%oddside - lado impar
+\fancyhead[LE]{\bfseries\leftmark}   %capitulo do lado esquerdo na pag. par.
+\fancyhead[RO]{\bfseries\rightmark} %seção do lado direito na pag. impar.
+\fancyfoot{} % deleta a configuração atual para rodapé.
+\fancyfoot[LE,RO]{\bfseries\thepage}   %nº da pagina do lado direito e no rodapé.
+\fancyfoot[C]{\scriptsize{Análise Matemática}}
+\fancyfoot[LO,RE]{Régis {\Large \smiley} 2009}
+\renewcommand{\headrulewidth}{0.5pt}
+\renewcommand{\footrulewidth}{0.5pt}
+\addtolength{\headheight}{0.5pt} % cria espaço para a linha
+\fancypagestyle{plain}{%
+\fancyhead{} % exibe o cabeçalho e o rodapé
+\renewcommand{\headrulewidth}{0pt} % e a linha
+}
+%********************************************************************
+\usepackage{theorem} % para configurar o teorema
+
+\newtheorem{teo}{Teorema}[chapter] % usar contador associado ao capítulo
+\newtheorem{cor}[teo]{Corol\'ario} % usar mesmo contador do teorem
+\newtheorem{lem}[teo]{Lema} % usar mesmo contador do teorem
+\newtheorem{prop}[teo]{Proposi\c{c}\~ao} % usar mesmo contador do teorem
+\newtheorem{axi}[teo]{Axioma} % usar mesmo contador do teorem
+\newtheorem{fato}[teo]{Fato} % usar mesmo contador do teorem
+\theorembodyfont{\normalfont\upshape} % agora, nao eh mais fonte italico
+\newtheorem{defn}[teo]{Defini\c{c}\~ao} % usar mesmo contador do teorem
+\newtheorem{ex}{Exemplo}[chapter] % usar contador associado ao capítulo
+\newtheorem{exerc}{}[chapter] % usar contador associado ao capítulo
+
+% Ambiente para demonstrac\~ao que coloca quadrado no final, usando \rule
+% Nota: \rule{largura}{altura} produz um retagulo preto.
+\newenvironment{dem}[1][Demonstra\c c\~ao]{\textbf{#1:}\\ \indent} {\hfill\rule{1ex}{1ex}}
+% Ambiente para resolucao de exercicios.
+\newenvironment{sol}[1][Solu\c c\~ao]{\textbf{\textsf{#1}}:\\ \indent} {\hfill $\Box$}
+%********************************************************************
+%Definição de novos comandos.
+
+% Limpa paginas em branco
+
+\makeatletter
+\def\cleardoublepage{\clearpage\if@twoside \ifodd\c@page\else
+\hbox{}
+\vspace*{\fill}
+\vspace{\fill}
+\thispagestyle{empty}
+\newpage
+\if@twocolumn\hbox{}\newpage\fi\fi\fi}
+\makeatother
+
+%Definição de \underbracket, braço inferior em expressões matemáticas.
+\makeatletter
+\def\underbracket {%
+\@ifnextchar [{\@underbracket }{\@underbracket [\@bracketheight ]}%
+}
+\def\@underbracket [#1]{ %
+\@ifnextchar [{\@under@bracket [#1]}{\@under@bracket [#1][0.4 em ]}%
+}
+\def\@under@bracket [#1][#2]#3{ %\message { Underbracket : #1 ,#2 ,#3}
+\mathop {\vtop {\m@th \ialign {##\crcr $\hfil \displaystyle {#3}\hfil $
+%
+\crcr \noalign {\kern 3\p@ \nointerlineskip }\upbracketfill {#1}{#2}
+\crcr \noalign {\kern 3\p@ }}}}\limits }
+\def\upbracketfill #1#2{$\m@th \setbox \z@ \hbox {$\braceld $}
+\edef \@bracketheight {\the\ht\z@ }\bracketend {#1}{#2}
+\leaders \vrule \@height #1 \@depth \z@ \hfill
+\leaders \vrule \@height #1 \@depth \z@ \hfill
+\bracketend {#1}{#2}$}
+\def\bracketend #1#2{\vrule height #2 width #1\relax}
+\makeatother
+
+\everymath{\displaystyle} %Mantém todas as frações no tamanho padrão.
+
+%Figuras
+\newcommand{\Afig}[2]{%
+    \begin{figure}[!htb]
+      \centering
+      \includegraphics{../figurasAnalise/figPDF/#1}
+      \caption{#2}\label{#1}
+    \end{figure}
+}
+
+%3 figuras
+\newcommand{\subfigGEc}[8]{%
+\begin{figure}[!htb]
+  \centering
+  \subfigure[#2]{\label{#1}%
+  \includegraphics{../figurasAnalise/figPDF/#1}}\quad
+  \subfigure[#4]{\label{#3}%
+  \includegraphics{../figurasAnalise/figPDF/#3}}\quad
+  \subfigure[#6]{\label{#5}%
+  \includegraphics{../figurasAnalise/figPDF/#5}}
+  \caption{#8}\label{#7}
+\end{figure}
+}
+
+%Definição de novos comandos.
+\providecommand{\sin}{} \renewcommand{\sin}{\hspace{2pt}\textrm{sen}}
+\providecommand{\tan}{} \renewcommand{\tan}{\hspace{2pt}\textrm{tg}}
+\newcommand{\graus}{\textrm{\ensuremath{^\circ}}}
+\newcommand{\N}{\mathbb{N}}
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\Q}{\mathbb{Q}}
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\C}{\mathbb{C}}
+\newcommand{\mei}{\leqslant} %menor ou igual
+\newcommand{\mai}{\geqslant} %maior ou igual
+\newcommand{\imp}{\Rightarrow} %implica
+\newcommand{\volta}{\Leftarrow} %volta
+\newcommand{\sse}{\Leftrightarrow} %se só se
+\newcommand{\re}{\operatorname{Re}} %parte real
+\newcommand{\im}{\operatorname{Im}} %parte imaginária
+\newcommand{\gr}{\operatorname{gr}}
+\newcommand{\zb}[1][z]{\overline{ #1 }} %z barra
+\newcommand{\br}[1]{\overline{#1}} %barra geral
+\newcommand{\Int}[1]{\operatorname{int #1}} %interior de um conjunto
+\newcommand{\pint}[1]{\mathop #1\limits^ \circ} %interior de um conjunto
+\newcommand{\serieSoma}[2][n]{#2_1 + #2_2 + \ldots + #2_{#1}} %série 'a_1 + a_2 + ... + a_n'
+\newcommand{\serie}[2][1]{\sum\limits_{n = #1}^\infty  {#2}} %série de n = 1 a \infty
+\newcommand{\serieN}[2][1]{\sum\limits_{k = #1}^n  {#2}} %série de k = 1 a n.
+
+%Define uma sequencia de termos de 1 a n.
+%Usar, por exemplo, \seq[n]{a}, onde {n} é opcional, ou seja, pode deixar em branco ou %escrever n+1.
+\newcommand{\seq}[2][n]{#2_1,#2_2,\ldots,#2_{#1}}
+
+%Define uma combinação linear de 1 a n.
+%Exemplo, \comb[n]{\alpha}{v}
+\newcommand{\comb}[3][n]{#2_1#3_1 + #2_2#3_2 + \ldots + #2_{#1}#3_{#1}}
+
+%Definição de função.
+\newcommand{\myfunc}[5]{%
+\begin{alignat*}{3}
+  #1 \hspace{2pt} : \hspace{2pt} & #2 & \hspace{2pt} \to \hspace{2pt}  & #3  \hfill \\
+  & #4 & \hspace{2pt} \mapsto \hspace{2pt} & #5 \hfill \\
+\end{alignat*}
+}
+
+%Função de duas sentenças. Similar a definição de módulo.
+\newcommand{\myfuncS}[5]{%
+\begin{equation*}
+#1 = \left\{
+\begin{array}{cl}
+#2 & \textrm{, se } #3\\
+#4 & \textrm{, se } #5
+\end{array}\right.
+\end{equation*}
+}
+
+%Limite de #1 quando #2 tende a #3.
+\newcommand{\limite}[3]{%
+\mathop {\lim }\limits_{#2 \to #3 } #1
+}
+
+%Limite quando #1 tende a infinito.
+\newcommand{\limiteI}[1][n]{%
+\mathop {\lim }\limits_{#1 \to \infty }
+}
+
+%minifração
+\newcommand{\mfrac}[2]{%
+{\raise0.5ex\hbox{$\scriptstyle #1$}
+\kern-0.1em/\kern-0.15em
+\lower0.25ex\hbox{$\scriptstyle #2$}}
+}
+
+\newcommand{\uniao}[2]{%
+\bigcup\limits_{i=1}^{#2} #1
+}

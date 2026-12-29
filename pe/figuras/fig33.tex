@@ -1,0 +1,37 @@
+%\documentclass[10pt]{article}
+%\usepackage[utf8]{inputenc}
+%\usepackage{pgf,tikz}
+%\usepackage[active,tightpage]{preview}
+%\PreviewEnvironment{tikzpicture}
+%\setlength\PreviewBorder{5pt}%
+%\usetikzlibrary{arrows}
+%\tikzset{>=stealth',inner sep=0pt,outer sep=2pt}
+%\begin{document}
+\begin{tikzpicture}[x=1.0cm,y=0.35cm]
+%Eixos
+\draw[->] (-0.5,0) -- (6.5,0) (6.65,0) -- (9,0) node[below] {n$^{o}$ de filhos} coordinate (x axis);
+%%quebra
+\draw (6.5,0) -- +(.05,.2) -- (6.6,-.2) -- +(.05,.2);
+\foreach \x in {0,1,...,5}
+\draw[shift={(\x+1,0)}] (0pt,2pt) -- (0pt,-2pt) node[below] {\footnotesize $\x$};
+\draw[->] (0,-1) -- (0,17) node[left] {$n_i$};
+\foreach \y in {5,10,15}
+\draw[shift={(0,\y)}] (2pt,0pt) -- (-2pt,0pt) node[left] {\footnotesize $\y$};
+%%Pontos e projeções
+\draw[dashed] (1,4) -- (1,4 |- x axis);
+\fill[blue] (1,4) circle (1.5pt);
+\draw[dashed] (2,5) -- (2,5 |- x axis);
+\fill[blue] (2,5) circle (1.5pt);
+\draw[dashed] (3,7) -- (3,7 |- x axis);
+\fill[blue] (3,7) circle (1.5pt);
+\draw[dashed] (4,3) -- (4,3 |- x axis);
+\fill[blue] (4,3) circle (1.5pt);
+\draw[dashed] (6,1) -- (6,1 |- x axis);
+\fill[blue] (6,1) circle (1.5pt);
+\draw[dashed] (7,16) -- (7,16 |- x axis);
+\fill[blue] (7,16) circle (1.5pt);
+%%Texto
+\draw (7,2pt) -- (7,-2pt); %marca
+\draw[<-] (7,0) to[out=45,in=180] (8,2) node[right] {n\~{a}o respondeu};
+\end{tikzpicture}
+%\end{document} 

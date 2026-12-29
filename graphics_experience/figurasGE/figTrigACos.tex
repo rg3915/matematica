@@ -1,0 +1,31 @@
+%\documentclass[10pt]{article}
+%\usepackage{pstricks,pstricks-add,pst-math,pst-xkey,pst-eps}
+%\pagestyle{empty}
+%\begin{document}
+%\begin{TeXtoEPS}
+\psset{xunit=0.65cm,yunit=0.65cm,algebraic,dotstyle=*,dotsize=3pt 0,linewidth=0.8pt,arrowsize=3pt 2,arrowinset=0.25}
+\begin{pspicture*}(-4.5,-2.5)(4.5,3.5)
+\footnotesize%
+\psaxes[ticks=none]{->}(0,0)(-4.5,-2.5)(4.5,3.5)[$x$,135][$y$,-45]
+\psplot[linestyle=dashed]{-6.28}{6.28}{(-0--1*x)/1}
+\psplot[linewidth=1.5pt,linecolor=blue,plotpoints=200]{-0.9999999447999919}{0.9999980400351872}{acos(x)}
+\psplot[plotpoints=200]{0.0}{3.14}{cos(x)}
+\psplot[linestyle=dashed,plotpoints=200]{3.14}{6.28}{cos(x)}
+\psplot[linestyle=dashed,plotpoints=200]{-6.28}{0.0}{cos(x)}
+\psdots[dotstyle=|,dotangle=90](0,\psPi)
+\uput[180](0,\psPi){$\pi$}
+\psdots[dotstyle=|,dotangle=90](0,\psPiH)
+\uput[180](0,\psPiH){$\pi/2$}
+\psdots[dotstyle=|](1,0)
+\uput[-90](1,0){$1$}
+\psdots[dotstyle=|](-1,0)
+\uput[-90](-1,0){$-1$}
+\psline{->}(0.25,2.5)(-0.58,2.19)
+\psline{->}(2.04,0.8)(1.24,0.32)
+%\psdots[linecolor=blue](0.42,2.38)
+\uput*[0](0.25,2.5){$y=\cos^{-1}(x)$}
+%\psdots[linecolor=blue](2.04,0.8)
+\uput[0](2.04,0.8){$y=\cos (x)$}
+\end{pspicture*}
+%\end{TeXtoEPS}
+%\end{document} 

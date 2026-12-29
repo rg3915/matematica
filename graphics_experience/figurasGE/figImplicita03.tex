@@ -1,0 +1,16 @@
+%\documentclass[10pt]{article}
+%\usepackage{pstricks,pstricks-add,pst-math,pst-xkey,pst-eps}
+%\pagestyle{empty}
+%\begin{document}
+%\begin{TeXtoEPS}
+\psset{xunit=0.5cm,yunit=0.5cm,algebraic,dotstyle=*,dotsize=3pt 0,linewidth=0.8pt,arrowsize=3pt 2,arrowinset=0.25}
+\begin{pspicture*}(-3,-3)(4,3)
+\psaxes[ticks=none]{->}(0,0)(-3,-3)(4,3)[$x$,-135][$y$,-45]
+\psplot[plotpoints=200]{-3}{0.9}{1/(x-1)}
+\psplot[plotpoints=200]{1.1}{4}{1/(x-1)}
+\psline[linestyle=dashed](1,-3.14)(1,3.26)
+%\psdots[linecolor=darkgray](1,0)
+\uput[-45](1,0){$1$}
+\end{pspicture*}
+%\end{TeXtoEPS}
+%\end{document} 

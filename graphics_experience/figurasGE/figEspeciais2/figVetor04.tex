@@ -1,0 +1,23 @@
+%\documentclass[10pt]{article}
+%\usepackage[utf8]{inputenc}
+%\usepackage{pstricks,pstricks-add,pst-math,pst-xkey,pst-eps}
+%\pagestyle{empty}
+%\begin{document}
+%\begin{TeXtoEPS}
+\psset{xunit=1.0cm,yunit=1.0cm,algebraic,dotstyle=*,dotsize=3pt 0,linewidth=0.8pt,arrowsize=3pt 2,arrowinset=0.25}
+\begin{pspicture*}(0,0)(3.5,2.2)
+\psline{->}(0.42,0.72)(1.96,1.64)
+\psline{->}(3,1.46)(1.46,0.54)
+\psdots[linecolor=blue](0.42,0.72)
+\uput[225](0.42,0.72){\blue{$A$}}
+\psdots[linecolor=blue](1.96,1.64)
+\uput[45](1.96,1.64){\blue{$B$}}
+\rput[bl](1.04,1.26){$\vec{v}$}
+\psdots[linecolor=blue](1.46,0.54)
+\uput[225](1.46,0.54){\blue{$A$}}
+\psdots[linecolor=blue](3,1.46)
+\uput[45](3,1.46){\blue{$B$}}
+\rput[bl](2.44,0.74){$-\vec{v}$}
+\end{pspicture*}
+%\end{TeXtoEPS}
+%\end{document} 

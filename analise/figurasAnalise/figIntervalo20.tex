@@ -1,0 +1,20 @@
+%\documentclass[10pt]{article}
+%\usepackage[utf8]{inputenc}
+%\usepackage{pstricks,pstricks-add,pst-math,pst-xkey,pst-eps}
+%\pagestyle{empty}
+%\begin{document}
+%\begin{TeXtoEPS}
+\psset{xunit=1.0cm,yunit=1.0cm,algebraic=true,dotstyle=*,dotsize=3pt 0,linewidth=0.8pt,arrowsize=3pt 2,arrowinset=0.25}
+\begin{pspicture*}(0,-1)(5,1)
+\psline{(-)}(2,0)(3,0)
+\psline{(-)}(1,0)(4,0)
+\psline{->}(0,0)(5,0)
+\psbrace[ref=ct,nodesepB=5pt,%
+    braceWidth=0.5pt,braceWidthInner=3pt,braceWidthOuter=3pt,rot=90]
+    (1,-0.2)(4,-0.2){$B$}
+\psbrace[ref=ct,nodesepB=-5pt,%
+    braceWidth=0.5pt,braceWidthInner=3pt,braceWidthOuter=3pt,rot=-90]
+    (3,0.2)(2,0.2){$A$}
+\end{pspicture*}
+%\end{TeXtoEPS}
+%\end{document} 

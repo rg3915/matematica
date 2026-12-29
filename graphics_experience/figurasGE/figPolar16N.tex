@@ -1,0 +1,44 @@
+%\documentclass[10pt]{article}
+%\usepackage{pstricks,pstricks-add,pst-math,pst-xkey,pst-eps}
+%\pagestyle{empty}
+%\begin{document}
+%\begin{TeXtoEPS}
+\psset{xunit=2cm,yunit=2cm,algebraic,dotstyle=*,dotsize=3pt 0,linewidth=0.8pt,arrowsize=3pt 2,arrowinset=0.25}
+\begin{pspicture*}(-1.8,-1.5)(1.7,1.7)
+\psaxes[ticks=none]{->}(0,0)(-1.5,-1.5)(1.5,1.5)
+\psplot[linecolor=blue,linewidth=1.5pt,plotstyle=curve,polarplot=true,arrows=->]
+    {0.4}{0.5}{cos(2*x)}
+\psplot[linecolor=blue,linewidth=1.5pt,plotstyle=curve,polarplot=true,arrows=->]
+    {1.1}{1.2}{cos(2*x)}
+\psplot[linecolor=blue,linewidth=1.5pt,plotstyle=curve,polarplot=true,arrows=->]
+    {2}{2.1}{cos(2*x)}
+\psplot[linecolor=blue,linewidth=1.5pt,plotstyle=curve,polarplot=true,arrows=->]
+    {2.7}{2.8}{cos(2*x)}
+\psplot[linecolor=blue,linewidth=1.5pt,plotstyle=curve,polarplot=true,arrows=->]
+    {3.4}{3.5}{cos(2*x)}
+\psplot[linecolor=blue,linewidth=1.5pt,plotstyle=curve,polarplot=true,arrows=->]
+    {4.2}{4.3}{cos(2*x)}
+\psplot[linecolor=blue,linewidth=1.5pt,plotstyle=curve,polarplot=true,arrows=->]
+    {5.1}{5.2}{cos(2*x)}
+\psplot[linecolor=blue,linewidth=1.5pt,plotstyle=curve,polarplot=true,arrows=->]
+    {5.9}{6}{cos(2*x)}
+\psplot[linecolor=blue,linewidth=1.5pt,plotstyle=curve,polarplot=true]
+    {0}{\psPiTwo}{cos(2*x)}
+\uput[-90](1.5,0){$\theta=0$}
+\uput[0](3;45){$\theta=\frac{\pi}{4}$}
+\uput[0](3;90){$\theta=\frac{\pi}{2}$}
+\uput[180](3;135){$\theta=\frac{3\pi}{4}$}
+\uput[-90](3;180){$\theta=\pi$}
+\psline[linestyle=dashed](-1,-1)(1,1)
+\psline[linestyle=dashed](1,-1)(-1,1)
+\cput(2;25){$1$}
+\cput(2;65){$6$}
+\cput(2;115){$7$}
+\cput(2;155){$4$}
+\cput(2;205){$5$}
+\cput(2;245){$2$}
+\cput(2;295){$3$}
+\cput(2;335){$8$}
+\end{pspicture*}
+%\end{TeXtoEPS}
+%\end{document} 

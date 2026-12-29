@@ -1,0 +1,16 @@
+%\documentclass[a4paper]{article}
+%\usepackage{pstricks,pst-3dplot,pst-eps}
+%\pagestyle{empty}
+%\begin{document}
+%\begin{TeXtoEPS}
+\psset{unit=0.75}
+\begin{pspicture}(-2.5,-1.5)(4,4.2)
+\psset{Alpha=60,Beta=20}
+\pstThreeDCoor[xMin=0,xMax=4 ,yMin=0,yMax=4,zMin=0,zMax=4,linecolor=black]
+\pstThreeDDot[drawCoor=true](2,3,3)
+\pstThreeDSphere[linewidth=0.3pt,linecolor=black](2,3,3){1}
+\pstThreeDPut(2,-0.5,0){$x_0$}
+\pstThreeDPut(-0.5,3,0){$y_0$}
+\end{pspicture}
+%\end{TeXtoEPS}
+%\end{document} 

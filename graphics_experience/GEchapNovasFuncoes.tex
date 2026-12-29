@@ -1,0 +1,388 @@
+\chapter{Novas Funções a Partir de Antigas}
+\label{chap_Novas Funções a Partir de Antigas}
+
+\section{Funções Definidas por Várias Sentenças}
+\label{sec_Funções Definidas por Várias Sentenças}
+
+\cite{stewart}Uma função de várias sentenças \index{Função(ões)!de várias sentenças} é uma função onde há regras no seu domínio.
+
+
+\begin{ex}\exN{ex106}\label{ex106}
+Esboce o gráfico de
+
+%várias sentenças
+\begin{equation*}
+f(x) = \left\{ \begin{array}{rl}
+x+1 & \textrm{se } x \mai 1\\
+-x+3 & \textrm{se } x < 1\end{array}\right.
+\end{equation*}
+\end{ex}
+
+\begin{sol}
+Note que $x \mai 1$ e $x<1$ são os domínios de $y=x+1$ e $y=-x+3$, respectivamente. Primeiro desenhamos as retas $y=x+1$ e $y=-x+3$ com traço pontilhado, depois, analisando o domínio de cada uma, marcamos com traço firme a parte que nos interessa.
+
+
+\subfigGE{figSent01a}{Duas retas.}
+        {figSent01b}{Gráfico de $f(x)$.}
+        {figSent01}{}
+
+\end{sol}
+
+
+\begin{ex}\exN{ex107}\label{ex107}
+Esboce o gráfico de
+
+%várias sentenças
+\begin{equation*}
+f(x) = \left\{ \begin{array}{cl}
+x+6 & \textrm{se } x \mei -2\\
+x^2 & \textrm{se } -2 < x \mei 1\\
+1 & \textrm{se } x > 1\end{array}\right.
+\end{equation*}
+\end{ex}
+
+\begin{sol}
+Se fizermos $x+6=x^2$, teremos $x=-2$ e $x=3$ como pontos de intersecção entre a reta $y=x+6$ e a parábola, neste caso, nos preocuparemos apenas com $x=-2$. E de $x^2=1$, obtemos, $x =  \pm 1$. De onde ficaremos apenas com $x=1$ (Fig. \ref{figSent02}).
+
+%\figGE{figSent02}{}
+
+
+
+Podemos calcular os pontos $x=-2$ e $x=1$ na função $f(x)=x^2$, visto que ambos pertencem à parábola. Então, obtemos $(-2,4)$ e $(1,1)$. A partir daí, podemos marcar com traço firme as partes do gráfico que nos interessa (Fig. \ref{figSent03}).
+
+%\figGE{figSent03}{}
+
+\mpageGE{figSent02}{}
+        {figSent03}{}
+
+
+\end{sol}
+
+
+
+\section{Função Modular}
+\label{sec_Função Modular}
+
+\begin{defn}\label{defn38}
+Chama-se \textbf{função modular}\footnote{Em programas \verb"CAS" é comum encontrar o comando \verb"abs(x)" para a função modular.} \index{Função(ões)!modular} a função $f:\R \to \R$ definida por $f(x) = \left| x \right|$.
+
+A partir da definição do módulo de um número real (Seção \ref{sec_Módulo de um Número Real}), temos:
+
+%definição de módulo
+\begin{equation*}
+f(x) = \left\{ \begin{array}{cl}
+x & \textrm{se } x \mai 0\\
+-x & \textrm{se } x < 0\end{array}\right.
+\end{equation*}
+
+\end{defn}
+
+
+
+A partir da definição podemos esboçar o gráfico como se fosse uma função de várias sentenças, veja a Fig. \ref{figMod03}.
+
+
+\subfigGE{figMod03a}{antes: várias sentenças.}
+        {figMod03b}{depois: $f(x) = \left| x \right|$.}
+        {figMod03}{}
+
+
+\textbf{Obs}: Observe que a definição de módulo nos diz que todos os valores de $f$ serão positivos, então podemos simplesmente esboçar o gráfico de $y=x$ e refletir a parte negativa ``para cima'' do eixo $x$, conforme a Fig. \ref{figMod04}.
+
+
+\subfigGE{figMod04a}{antes: $y=x$.}
+        {figMod04b}{depois: $f(x) = \left| x \right|$.}
+        {figMod04}{}
+
+
+\textbf{Obs}: Note que a função $f(x) = \left| x \right|$ é \textit{par}. Isto nos garante uma simetria em relação ao eixo $y$.
+
+\newpage
+
+\begin{ex}\exN{ex108}\label{ex108}
+Esboce o gráfico de $f(x) = \left| {x - 3} \right|$.
+\end{ex}
+
+\begin{sol}
+A partir da definição, temos:
+
+%várias sentenças
+\begin{equation*}
+\left| {x - 3} \right| = \left\{ \begin{array}{cl}
+x-3 & \textrm{se } x-3 \mai 0\\
+-(x-3) & \textrm{se } x-3 < 0\end{array}\right.
+\end{equation*}
+
+%várias sentenças
+\begin{equation*}
+\Rightarrow\left| {x - 3} \right| = \left\{ \begin{array}{cl}
+x-3 & \textrm{se } x \mai 3\\
+-x+3 & \textrm{se } x < 3\end{array}\right.
+\end{equation*}
+
+Então, o gráfico de $f$ encontra-se na Fig. \ref{figMod05}.
+
+\figGE{figMod05}{}
+
+
+
+\textbf{Obs}: Observe que podemos esboçar o gráfico de várias maneiras: esboçando as funções de várias sentenças, esboçando $y=x-3$ e refletindo a parte negativa ``para cima'' do eixo $x$ ou ainda por translação em relação ao eixo $x$, note que $f$ é do tipo $f(x) = \left| {x - a} \right|$.
+
+\end{sol}
+
+
+\begin{ex}\exN{ex109}\label{ex109}
+Esboce o gráfico de $f(x) = \left| {x^2  - 1} \right|$.
+\end{ex}
+
+\begin{sol}
+Façamos por reflexão da parte negativa. (Fig. \ref{figMod06})
+
+
+\subfigGE{figMod06a}{Antes.}
+        {figMod06b}{Depois.}
+        {figMod06}{}
+
+\end{sol}
+
+
+\begin{ex}\exN{ex110}\label{ex110}
+Esboce o gráfico de $f(x) = \left| {x - 1} \right| - 2$.
+\end{ex}
+
+\begin{sol}
+Façamos por translação. (Fig. \ref{figMod07})
+
+
+\subfigGE{figMod07a}{Esboce $y = \left| x \right|$.}
+        {figMod07b}{Desloque $1$ unidade para a direita.}
+        {figMod07}{}
+
+
+\figGE{figMod07c}{Desloque $2$ unidades para baixo.}
+
+
+
+\textbf{Obs}: Observe que não refletimos a parte negativa de $f$ porque o coeficiente $-2$ é independente do valor de $x$. Note ainda, que se considerarmos $g(x) = \left| {x - 1} \right|$ a função $f$ será do tipo $f(x) = g(x) - 2$. A partir daí fica evidente que fizemos uma translação.
+
+\end{sol}
+
+\newpage
+
+\begin{ex}\exN{ex111}\label{ex111}
+Esboce o gráfico de $f(x) = \left| {\left| {2x - 2} \right| - 4} \right|$.
+\end{ex}
+
+\begin{sol}
+Façamos por reflexão e translação. (Fig. \ref{figMod08} e \ref{figMod08cd})
+
+
+\subfigGE{figMod08a}{Esboce $y=2x-2$ e reflita a parte negativa ``para cima'' do eixo $x$.}
+        {figMod08b}{Esboce $y = \left| {2x - 2} \right| - 4$ deslocando $4$ unidades para baixo.}
+        {figMod08}{}
+
+
+
+\subfigGE{figMod08c}{Reflita novamente a parte negativa para cima do eixo $x$.}
+        {figMod08d}{Resultado final de $f$.}
+        {figMod08cd}{}
+
+
+\end{sol}
+
+
+\begin{ex}\exN{ex112}\label{ex112}
+\label{exModular}
+Esboce o gráfico de $f(x) = x^2  - 2\left| x \right| + 1$.
+\end{ex}
+
+\begin{sol}
+A partir da definição, temos:
+
+\begin{equation*}
+f(x) = \left\{ \begin{array}{cl}
+x^2-2x+1 & \textrm{se } x \mai 0\\
+x^2+2x+1 & \textrm{se } x < 0\end{array}\right.
+\end{equation*}
+
+Note que temos quadrados perfeitos, então
+
+\begin{equation*}
+f(x) = \left\{ \begin{array}{cl}
+(x-1)^2 & \textrm{se } x \mai 0\\
+(x+1)^2 & \textrm{se } x < 0\end{array}\right.
+\end{equation*}
+
+Então, a partir da Fig. \ref{figMod09}, temos
+
+
+\subfigGE{figMod09a}{antes.}
+        {figMod09b}{depois.}
+        {figMod09}{}
+
+
+\end{sol}
+
+
+\begin{ex}\exN{ex113}\label{ex113}
+Esboce o gráfico de $f(x) = \left| {e^x  - 1} \right|$.
+\end{ex}
+
+\begin{sol}
+Façamos por translação e reflexão. (Fig. \ref{figMod10} e \ref{figMod10c})
+
+
+\subfigGEc{figMod10a}{$y=e^x$.}
+        {figMod10b}{$y=e^x-1$ obtido por translação.}
+        {figMod10c}{$y=e^x-1$ obtido por translação.}
+        {figMod10}{$f$ obtido por reflexão.}
+\end{sol}
+
+
+\begin{ex}\exN{ex114}\label{ex114}
+Esboce o gráfico de $f(x) = 1 - 2^{ - \left| x \right|}$.
+\end{ex}
+
+\begin{sol}
+A função dada por $y = 2^{ - x}  = \left( {\dfrac{1}{2}} \right)^x$, com $x \mai 0$, é decrescente, positiva e menor ou igual a $1$, conforme Fig. \ref{figMod11a}.
+
+\figGE{figMod11a}{$y = 2^{ - x}$}
+
+
+Temos, então, a seguinte sequência de esboço de gráficos: (Fig. \ref{figMod11} e \ref{figMod12})
+
+
+\subfigGEc{figMod11b}{O módulo transforma a função $y = 2^{ - x}$ numa função par, obtendo assim, uma simetria em relação ao eixo $y$.}
+        {figMod11c}{$f(x) =  - 2^{ - \left| x \right|}$ obtido por reflexão.}
+        {figMod12}{$f$ obtido por translação.}
+        {figMod11}{}
+
+\end{sol}
+
+\section{Exercícios Resolvidos}
+\label{sec_ExRes01}
+
+\begin{exerc}\label{exerc23}
+Esboce o gráfico de $f(x) = x^2  - 2\left| x \right|$.
+\end{exerc}
+
+\begin{sol}
+Este exercício é semelhante ao Exemplo \ref{exModular}.
+
+Da definição, temos
+
+\begin{equation*}
+f(x) = \left\{ \begin{array}{cl}
+x^2 - 2x & \textrm{se } x \mai 0\\
+x^2 + 2x & \textrm{se } x < 0\end{array}\right.
+\end{equation*}
+
+As raízes da primeira equação são $0$ e $2$ e da segunda são $0$ e $-2$.
+
+A partir da Fig. \ref{figMod13}, temos
+
+%\figGE{figMod13}{}
+
+
+
+\end{sol}
+
+\begin{exerc}\label{exerc24}
+Esboce o gráfico de $f(x) = \left| {x^2  - 2\left| x \right|} \right|$.
+\end{exerc}
+
+\begin{sol}
+Do exemplo anterior, seja $g(x) = x^2 - 2|x|$, então $f(x) = |g(x)|$.
+
+Então, basta refletir a parte negativa para cima do eixo $x$. (Fig. \ref{figMod14}).
+
+%\figGE{figMod14}{}
+
+\mpageGE{figMod13}{}
+        {figMod14}{}
+
+\end{sol}
+
+\begin{exerc}\label{exerc25}
+Esboce o gráfico de $f(x) = \left| {\left| {x^2  - 1} \right| - 1} \right|$.
+\end{exerc}
+
+\begin{sol}
+Veja na Fig. \ref{figMod15} a curva dada por $y = |x^2 - 1|$. Depois $y = |x^2 - 1| -1$ é obtida deslocando a primeira $1$ unidade para baixo. E finalmente, $f$ é obtido refletindo a parte negativa para cima do eixo $x$.
+
+\figGE{figMod15}{}
+
+
+
+\end{sol}
+
+\section{Exercícios Propostos}
+\label{sec_ExProp09}
+
+\begin{multicols}{2}
+
+\begin{exerc}\label{exerc26}
+Dê o domínio e esboce o gráfico das seguintes funções:
+
+\begin{enumerate}[a)]
+  \item
+
+\begin{equation*}
+f(x) = \left\{ \begin{array}{cl}
+2x & \textrm{se } x \mei -1\\
+-x+1 & \textrm{se } x > -1\end{array}\right.
+\end{equation*}
+
+  \item $f(x) = \left| {x + 2} \right|$
+  \item $f(x) = \left| {x - 1} \right|$
+  \item $f(x) = \dfrac{{x^2  - 1}}{{x - 1}}$
+  \item $f(x) = \dfrac{{x^2  - 2x + 1}}{{x - 1}}$
+  \item $f(x) = \dfrac{{\left| x \right|}}{x}$
+  \item $f(x) = \dfrac{{\left| {x - 1} \right|}}{{x - 1}}$
+\end{enumerate}
+\end{exerc}
+
+\begin{exerc}\label{exerc27}
+Considere a função $f(x) = \left| {x - 1} \right| + \left| {x - 2} \right|$.
+
+\begin{enumerate}[a)]
+  \item Mostre que
+
+\begin{equation*}
+f(x) = \left\{ \begin{array}{cl}
+-2x+3 & \textrm{se } x \mei 1\\
+1 & \textrm{se } 1 < x < 2\\
+2x-3 & \textrm{se } x \mai 2\end{array}\right.
+\end{equation*}
+
+  \item Esboce o gráfico de $f$.
+\end{enumerate}
+\end{exerc}
+
+\begin{exerc}\label{exerc28}
+Esboce o gráfico.
+
+\begin{enumerate}[a)]
+  \item $f(x) = \left| x \right| + \left| {x - 2} \right|$
+  \item $f(x) = \left| x \right| - 1$
+  \item $f(x) = \left| {\left| x \right| - 1} \right|$
+  \item $f(x) = \left| {x + 1} \right| - \left| x \right|$
+\end{enumerate}
+\end{exerc}
+
+\begin{exerc}\label{exerc29}
+Esboce o gráfico.
+
+\begin{enumerate}[a)]
+  \item $f(x) = (x - 1)^2$
+  \item $f(x) = (x + 1)^2  - 2$
+  \item $f(x) = \left| {x^2  - 1} \right|$
+  \item $f(x) =  - x^3$
+  \item $f(x) = x^2 \left| x \right|$
+  \item $f(x) =  - (x - 2)^2$
+  \item $f(x) = (x + 1)^3$
+  \item $f(x) = x\left| x \right|$
+\end{enumerate}
+\end{exerc}
+
+\end{multicols} 

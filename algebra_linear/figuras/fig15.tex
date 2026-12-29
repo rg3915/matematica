@@ -1,0 +1,16 @@
+\psset{unit=0.75cm}
+
+\begin{pspicture}(-3.5,-2)(4,2)
+\pnode(2,1){A}\pnode(-2,-1){B}
+%Eixo Ox e Oy
+\psaxes[labels=none,ticks=none]{->}(0,0)(-3,-2)(3,2)[$x$,-90][$y$,0]
+
+%Vetores e linhas
+\psline[linewidth=1.5pt]{->}(0,0)(A)
+\psline[linewidth=1.5pt]{->}(0,0)(B)
+
+%Rótulos
+\uput[0](A){$u=(x,y)$}
+\uput[-90](B){$T(u)=(-x,-y)$}
+
+\end{pspicture} 

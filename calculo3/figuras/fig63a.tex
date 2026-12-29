@@ -1,0 +1,25 @@
+%\documentclass[10pt]{article}
+%\usepackage[utf8]{inputenc}
+%\usepackage{pstricks,pstricks-add,pst-math,pst-xkey,pst-eps}
+%\usepackage{amssymb}
+%\pagestyle{empty}
+%\begin{document}
+%\begin{TeXtoEPS}
+\psset{xunit=1.5cm,yunit=1.5cm,algebraic,dotstyle=*,dotsize=3pt 0,linewidth=0.8pt,arrowsize=3pt 2,arrowinset=0.25}
+\begin{pspicture*}(-0.75,-0.82)(2.5,2.5)
+\psaxes[labels=none,ticks=none]{->}(0,0)(-0.75,-0.82)(2,2)[$x$,-90][$y$,0]
+\psplot{-1}{2}{x}
+\psline(0,1)(1,1)
+\psline(1,1)(1,0)
+\rput[tl](0.15,0.83){$x<y$}
+\rput[tl](0.15,0.37){$x \geqslant y$}
+\rput[tl](1.28,1.18){$y=x$}
+\psdots(0.5,1)
+\uput[90](0.5,1){$(0.5, 1)$}
+\psdots(0.5,0)
+\uput[-90](0.5,0){$(0.5, 0)$}
+\uput[-90](1,0){$1$}
+\uput[180](0,1){$1$}
+\end{pspicture*}
+%\end{TeXtoEPS}
+%\end{document} 

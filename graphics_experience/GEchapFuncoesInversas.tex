@@ -1,0 +1,720 @@
+\chapter{Funções Inversas}
+\label{chap_Funções Inversas}
+
+
+
+\section{Função Injetora}
+\label{sec_Função Injetora}
+
+\begin{defn}\label{defn29}\cite{iezzi}
+Uma função $f$ de $A$ em $B$ é \textbf{injetora} \index{Função(ões)!injetora} \index{Injetora|see{Função(ões)!injetora}} se, e somente se, quaisquer que sejam $x_1$ e $x_2$ de $A$, se $x_1 \ne x_2$, então $f(x_1) \ne f(x_2)$.
+
+Em símbolos:
+
+\[
+\begin{gathered}
+  f:A \to B \hfill \\
+  f{\textrm{ é injetora}} \Leftrightarrow ( {\forall x_1 ,x_2  \in A/x_1  \ne x_2  \Rightarrow f( {x_1 } ) \ne f( {x_2 } )} ) \hfill \\
+\end{gathered}
+\]
+
+Notemos que a definição é equivalente a esta:
+
+\[
+\begin{gathered}
+  f:A \to B \hfill \\
+  f{\textrm{ é injetora}} \Leftrightarrow ( {\forall x_1 ,x_2  \in A/f( {x_1 } ) = f( {x_2 } ) \Rightarrow x_1  = x_2 } ) \hfill \\
+\end{gathered}
+\]
+
+\end{defn}
+
+\textbf{Obs}: Se $f$ for estritamente crescente ou estritamente decrescente, então $f$ será injetora.
+
+
+\begin{ex}\exN{ex87}\label{ex87}
+Seja a função $f:\R \to \R$ tal que $f(x)=ax+b$ com $a \ne 0$. Verifique se $f$ é injetora.
+\end{ex}
+
+\begin{sol}
+Suponhamos que $f(x_1) = f(x_2)$. Devemos mostrar que $x_1 = x_2$.
+
+\[
+\begin{gathered}
+  f( {x_1 } ) = f( {x_2 } ) \hfill \\
+  ax_1  + b = ax_2  + b \hfill \\
+  a( {x_1  - x_2 } ) = 0 \hfill \\
+\end{gathered}
+\]
+
+Como $a \ne 0$, então
+
+\[
+\begin{gathered}
+  x_1  - x_2  = 0 \hfill \\
+  x_1  = x_2  \hfill \\
+\end{gathered}
+\]
+
+Portanto, $f$ é injetora.
+\end{sol}
+
+\newpage
+
+\begin{ex}\exN{ex88}\label{ex88}
+Seja a função $f:\R^* \to \R$ tal que $f(x)=\frac{1}{x}$. Verifique se $f$ é injetora.
+\end{ex}
+
+\begin{sol}
+Suponhamos que $f(x_1)=f(x_2)$. Devemos mostrar que $x_1 = x_2$.
+
+\begin{figure}[!htb]
+  \begin{minipage}[b][][t]{0.45\textwidth}
+\[
+\begin{gathered}
+  f(x_1 ) = f(x_2 ) \hfill \\
+  \frac{1}
+{{x_1 }} = \frac{1}
+{{x_2 }} \hfill \\
+  \frac{1}
+{{x_1 }} - \frac{1}
+{{x_2 }} = 0 \hfill \\
+  \frac{{x_2  - x_1 }}
+{{x_1 x_2 }} = 0 \hfill \\
+  x_2  - x_1  = 0 \hfill \\
+  \boxed{x_2  = x_1 } \hfill \\
+\end{gathered}
+\]
+\end{minipage}
+  \begin{minipage}[b]{0.45\textwidth}
+  \centering
+  \VText{\input{figurasGE/figInjetora01}}{figInjetora01}
+  \caption{Injetora}\label{figInjetora01}
+  \end{minipage}
+\end{figure}
+
+
+%\figGE{figInjetora01}{Injetora}
+
+
+
+Um teste simples para verificar se uma função é injetora é traçando retas paralelas ao eixo $x$. Se essas retas interceptarem o gráfico num \textbf{único ponto}, então a função é injetora. Sendo assim, na Fig. \ref{figInjetora01}, $f(x)=\dfrac{1}{x}$ é injetora.
+\end{sol}
+
+
+\begin{ex}\exN{ex89}\label{ex89}
+Seja $f:\R \to \R$ tal que $f(x)=x^2$. Verifique se $f$ é injetora.
+\end{ex}
+
+\begin{sol}
+
+\figGE{figInjetora02}{}
+
+
+
+Nitidamente, vemos na Fig. \ref{figInjetora02} que $f:\R \to \R$ tal que $f(x)=x^2$ não é injetora.
+\end{sol}
+
+
+\begin{ex}\exN{ex90}\label{ex90}
+Seja $f:\R_ +   \to \R$ tal que $f(x)=x^2$. Verifique se $f$ é injetora.
+\end{ex}
+
+\begin{sol}
+
+\figGE{figInjetora03}{}
+
+
+
+Vemos na Fig. \ref{figInjetora03} que cada reta horizontal intercepta a curva em um único ponto. Além disso, como $f:\R_ +   \to \R$, ou seja, seu domínio é todo positivo, neste caso, $f$ é injetora.
+\end{sol}
+
+
+\newpage
+
+\section{Função Sobrejetora}
+\label{sec_Função Sobrejetora}
+
+
+\begin{defn}\label{defn30}\cite{iezzi}
+Uma função $f$ de $A$ em $B$ é \textbf{sobrejetora} \index{Função(ões)!sobrejetora} \index{Sobrejetora|see{Função(ões)!sobrejetora}} se, e somente se, \uline{para todo} $y \in B$ existe um elemento $x \in A$ tal que
+
+\[
+f(x)=y
+\]
+
+Em símbolos:
+
+\[
+\begin{gathered}
+  f:A \to B \hfill \\
+  f{\textrm{ \'e  sobrejetora}} \Leftrightarrow ( {\forall y \in B,\exists x \in A/f(x) = y} ) \hfill \\
+\end{gathered}
+\]
+
+Notemos que $f:A \to B$ é sobrejetora se, e somente se, $\operatorname{Im} ( f ) = B$.
+
+\[
+\begin{gathered}
+  f:A \to B \hfill \\
+  f{\textrm{ \'e  sobrejetora}} \Leftrightarrow \operatorname{Im} ( f ) = B \hfill \\
+\end{gathered}
+\]
+
+\end{defn}
+
+
+
+\begin{ex}\exN{ex91}\label{ex91}
+Seja a função $f:\R \to \R$ tal que $f(x)=ax+b$ com $a \ne 0$. Verifique se $f$ é sobrejetora.
+\end{ex}
+
+\begin{sol}
+Da definição temos que $f(x)=y$, então
+
+\[
+\begin{gathered}
+  f(x) = y \hfill \\
+  ax + b = y \hfill \\
+  ax = y - b \hfill \\
+  x = \frac{{y - b}}
+{a} \hfill \\
+\end{gathered}
+\]
+
+Como existe um valor $y \in \R$ para todo $x \in \R$, concluimos que $f$ é sobrejetora.
+\end{sol}
+
+
+
+\begin{ex}\exN{ex92}\label{ex92}
+Verifique se a função $f(x)=\dfrac{1}{x}$ é sobrejetora.
+\end{ex}
+
+\begin{sol}
+\[
+\begin{gathered}
+  \frac{1}
+{x} = y \hfill \\
+  xy = 1 \hfill \\
+  x = \frac{1}
+{y} \hfill \\
+\end{gathered}
+\]
+
+Neste caso, $y \ne 0$, então $f$ não é sobrejetora.
+\end{sol}
+
+
+
+\section{Função Bijetora}
+\label{sec_Função Bijetora}
+
+
+\begin{defn}\label{defn31}
+Uma função $f$ de $A$ em $B$ é \textbf{bijetora} \index{Função(ões)!bijetora} \index{Bijetora|see{Função(ões)!bijetora}} se, e somente se, $f$ é \textit{sobrejetora} e \textit{injetora}.
+
+A definição acima é equivalente a: uma função $f$ de $A$ em $B$ é bijetora se, e somente se, para qualquer elemento $y \in B$, existe um \textbf{único} elemento $x \in A$ tal que $f(x)=y$.
+\end{defn}
+
+\[
+\begin{gathered}
+  f:A \to B \hfill \\
+  f{\textrm{ \'e  bijetora}} \Leftrightarrow \forall y \in B,\exists !x \in A/f(x) = y \hfill \\
+\end{gathered}
+\]
+
+
+\begin{ex}\exN{ex93}\label{ex93}
+A função $f:\R \to \R$ definida por $f(x)=3x+2$ é bijetora, pois:
+
+\begin{enumerate}[i)]
+  \item qualquer que seja $y \in \R$, $\exists x \in \R$ tal que $y=3x+2$, basta tomarmos $x=\dfrac{y-2}{3}$. Logo, $f$ é sobrejetora.
+
+  \item suponhamos que $f(x_1)=f(x_2)$. Devemos mostrar que $x_1 = x_2$.
+
+\[
+\begin{gathered}
+  f(x_1 ) = f(x_2 ) \hfill \\
+  3x_1  + 2 = 3x_2  + 2 \hfill \\
+  3x_1  - 3x_2  = 0 \hfill \\
+  3(x_1  - x_2 ) = 0 \hfill \\
+  x_1  - x_2  = 0 \hfill \\
+  x_1  = x_2  \hfill \\
+\end{gathered}
+\]
+
+Portanto, $f$ é injetora.
+\end{enumerate}
+
+Então, $f$ é bijetora.
+\end{ex}
+
+%GUARDAR PARA UMA POSSIVEL PROVA.*********
+
+%\begin{[%ex65]ex}\label{ex65}
+%Seja $f:\R \to \R$ definida por $f(x)=|x|$. Verifique se é bijetora. Justifique.
+%\end{ex}
+%
+%\begin{sol}
+%\begin{enumerate}[i)]
+%  \item Dado $y \in \R_ - ^*$, não existe $x \in \R$ tal que $y=|x|$, portanto, $f$ não é sobrejetora.
+%
+%  \item Sejam $x_1,x_2 \in \R$, sendo $x_1$ e $x_2$ opostos (e portanto $x_1 \ne x_2$), então $|x_1|=|x_2|$, isto é, $f$ não é injetora.
+%\end{enumerate}
+%
+%Portanto, $f$ não é bijetora.
+%
+%
+%\end{sol}
+
+
+
+
+\section{Função Inversa}
+\label{sec_Função Inversa}
+
+Seja $f$ uma função que leva $A$ em $B$. Chamamos de \textbf{função inversa} \index{Função(ões)!inversa} \index{Inversa|see{Função(ões)!inversa}} a relação que leva $B$ em $A$ e indicamos por $f^{-1}$.
+
+\figGE{figDiagram03}{Diagrama da função inversa.}
+
+
+
+
+\begin{teo}\label{teo02}\cite{iezzi}
+Seja $f:A \to B$. A relação $f^{-1}$ é uma função de $B$ em $A$ se, e somente se, $f$ é bijetora.
+\end{teo}
+
+\begin{dem}
+$\Rightarrow)$ Verifiquemos se $f$ é sobrejetora.
+
+$\forall y \in B, \exists x \in A$ tal que $f^{-1}(y) = x$, isto é, $(y,x) \in f^{-1}$, ou ainda, $(x,y) \in f$. Portanto, $f$ é sobrejetora.
+
+Verifiquemos se $f$ é injetora.
+
+Dados $x_1,x_2 \in A$, com $x_1 \ne x_2$, se tivermos $f(x_1)=f(x_2)=y$ resultará $f^{-1}(y)=x_1$ e $f^{-1}(y)=x_2$, o que é absurdo, pois $y$ só tem uma imagem em $f^{-1}$. Portanto, $f(x_1) \ne f(x_2)$ e $f$ é injetora.
+
+$\Leftarrow)$ Como $f$ é sobrejetora, $\forall y \in B, \exists x \in A$ tal que $(x,y) \in f$. Portanto, $(y,x) \in f^{-1}$.
+
+Se $y \in B$, para duas imagens $x_1,x_2 \in f^{-1}$, temos
+
+\[
+( {y,x_1 } ) \in f^{ - 1} {\textrm{ e }}( {y,x_2 } ) \in f^{ - 1}
+\]
+
+Portanto,
+
+\[
+( {x_1 ,y} ) \in f{\textrm{ e }}( {x_2 ,y} ) \in f
+\]
+
+Como $f$ é injetora, resulta $x_1 = x_2$.
+\end{dem}
+
+\begin{defn}\label{defn32}
+Se $f$ é uma função bijetora de $A$ em $B$, a relação inversa de $f$ é uma função de $B$ em $A$ que denominamos \textbf{função inversa de $f$} e indicamos por $f^{-1}$.
+\end{defn}
+
+\textbf{Observações}
+
+\begin{enumerate}
+  \item Os pares ordenados que formam $f^{-1}$ podem ser obtidos dos pares ordenados de $f$, permutando-se os elementos de cada par, isto é,
+
+\[
+( {x,y} ) \in f \Leftrightarrow ( {y,x} ) \in f^{ - 1}
+\]
+
+  \item Pela observação anterior, temos:
+
+\[
+( {x,y} ) \in f \Leftrightarrow ( {y,x} ) \in f^{ - 1}
+\]
+
+Agora, se considerarmos a função inversa de $f^{-1}$, teremos:
+
+\[
+( {y,x} ) \in f^{ - 1}  \Leftrightarrow ( {x,y} ) \in ( {f^{ - 1} } )^{ - 1}
+\]
+
+isto é, a inversa de $f^{-1}$ é a própria função $f$:
+
+\[
+( {f^{ - 1} } )^{ - 1}  = f
+\]
+
+Podemos assim afirmar que $f$ e $f^{-1}$ \textit{são inversas entre si}, ou melhor, \textit{uma é inversa da outra}.
+
+  \item O domínio da função $f^{-1}$ é $B$, que é a imagem da função $f$.
+
+A imagem da função $f^{-1}$ é $A$, que é o domínio da função $f$.
+
+\figGE{figDiagram04}{$D_{f^{ - 1}} = B = \operatorname{Im} f$ e $\operatorname{Im} ({f^{-1}}) = A = D_f$}
+
+
+
+\end{enumerate}
+
+
+
+\subsection*{Regra prática para a determinação da função inversa}
+\label{subsec28}
+
+\cite{iezzi}Dada a função bijetora $f:A \to B$ definida pela sentença $y=f(x)$, para obtermos a sentença aberta que define $f^{-1}$, procedemos do seguinte modo:
+
+\begin{enumerate}[1º)]
+  \item Na sentença $y=f(x)$ fazemos uma mudança de variável, isto é, trocamos $x$ por $y$ e vice-versa, obtendo $x=f(y)$.
+
+  \item Transformamos algebricamente a expressão $x=f(y)$, expressando $y$ em função de $x$ para obtermos $y=f^{-1}(x)$.
+\end{enumerate}
+
+
+\begin{ex}\exN{ex94}\label{ex94}
+Seja $f:\R \to \R$ definida por $f(x)=3x+2$. Determine a sua função inversa.
+\end{ex}
+
+\begin{sol}
+Note que a função é bijetora, então existe inversa.
+Permutando as variáveis, temos
+
+\[
+x=3y+2
+\]
+
+Expressando $y$ em função de $x$, temos
+
+\[
+\begin{gathered}
+  x = 3y + 2 \hfill \\
+   \Rightarrow 3y = x - 2 \hfill \\
+   \Rightarrow y = \frac{{x - 2}}
+{3} \hfill \\
+\end{gathered}
+\]
+
+Portanto,
+
+\[
+f^{ - 1} (x) = \frac{{x - 2}}
+{3}
+\]
+
+\end{sol}
+
+%FICOU COMO COMENTÁRIO!
+%
+
+%\begin{[%ex67]ex}\label{ex67}
+%Seja $f:\R - \left\{ 2 \right\} \to \R$ tal que
+%
+%\[
+%f(x) = \frac{{x + 3}}{{x - 2}}
+%\]
+%
+%Calcule o domínio e esboce o gráfico da sua inversa.
+%\end{ex}
+%
+%\begin{sol}
+%Seja $b \in \R$ tal que $f(x)=b$, então
+%
+%\begin{eqnarray*}
+%  \frac{{x + 3}}{{x - 2}} &=& b \hfill \\
+%  x + 3 &=& b( {x - 2} ) \hfill \\
+%  x - bx &=&  - 3 - 2b \hfill \\
+%  x &=& \frac{{ - 3 - 2b}}{{1 - b}} \hfill \\
+%   \Rightarrow f^{ - 1} (x) &=& \frac{{2x - 3}}{{x - 1}} \hfill \\
+%\end{eqnarray*}
+%
+%Portanto, o domínio da inversa de $f$ é $D_{f^{ - 1} }  = \left\{ {x \in \R/x \ne 1} \right\}$. E seu gráfico é
+%FIGURA
+%\end{sol}
+%COMENTÁRIO ATÉ AQUI!
+
+
+\textbf{Pergunta}: Qual é a inversa da função identidade?
+
+\textbf{Pergunta}: Qual é a inversa da função nula?
+
+
+%COMENTÁRIO
+%Usar definição para nível 2.*************
+%
+%\begin{defn}\label{defn33}
+%Seja $f$ uma função bijetora de $A$ em $B$, então existe uma função $g$ também bijetora de $B$ em $A$ tal que
+%
+%\[
+%g(y) = x \Leftrightarrow f(x) = y
+%\]
+%
+%Tal função $g$ denomina-se \textit{função inversa} de $f$. E denotamos por $f^{-1}$, então a inversa de $f(x)$ em relação a $x$ é $f^{-1}(x)$.
+%\end{defn}
+
+%\figGE{figFInversa}{Função inversa}
+
+%FECHAR
+
+
+\section{Função Raiz}
+\label{sec_Função Raiz}
+
+\begin{defn}\label{defn34}
+Seja $n \in \mathbb{N}$. Definimos a \textbf{função raiz} \index{Função(ões)!raiz} por $f(x) = \sqrt[n]{x}$, para todo $x \mai 0$.
+\end{defn}
+
+
+\begin{ex}\exN{ex95}\label{ex95}
+Seja $f:\R \to \R$ tal que $f(x)=x^2$. Observe que esta função assim definida não é bijetora, logo, não é inversível. Mas se limitarmos seu domínio e seu contra-domínio para
+
+\[
+f:\R_ +   \to \R_ +
+\]
+
+então ela será bijetora e terá uma inversa.
+
+Assim, permutando as variáveis, temos
+
+\[
+x = y^2
+\]
+
+Expressando $y$ em função de $x$, temos
+
+\[
+y = \sqrt x
+\]
+
+Observe que ignoramos o valor negativo da equação por termos a imagem toda positiva.
+
+Então, a inversa de $f(x)=x^2,x \mai 0$, é a função
+
+\[
+f^{ - 1} (x) = \sqrt x ,x \mai 0
+\]
+
+denominada \textbf{função raiz quadrada} \index{Função(ões)!raiz quadrada}.
+
+O gráfico de $f^{-1}$ é obtido refletindo-se o gráfico de $f$ em torno da reta $y=x$ (Fig. \ref{figRaiz01}). Então, os gráficos de $f$ e $f^{-1}$ são \textit{simétricos} em relação à reta $y=x$.
+
+\figGE{figRaiz01}{$f$ e sua inversa $f^{-1}$}
+
+
+
+\textbf{Nota}: Este tipo de simetria acontece com todas as funções que possuem inversa, ou seja, $f$ e $f^{-1}$ são simétricos em relação à reta $y=x$.
+\end{ex}
+
+
+\begin{ex}\exN{ex96}\label{ex96}
+Seja $f:\R \to \R$ definida por $f(x)=x^3$. Determine a sua função inversa.
+\end{ex}
+
+\begin{sol}
+A função é bijetora. Então, permutando as variáveis, temos
+
+\[
+x = y^3  \Rightarrow y = \sqrt[3]{x}
+\]
+
+Portanto,
+
+\[
+f^{ - 1} (x) = \sqrt[3]{x}
+\]
+
+A função $y = \sqrt[3]{x}$ denomina-se \textbf{função raiz cúbica} \index{Função(ões)!raiz cúbica} (Fig. \ref{figRaiz02}).
+
+\mpageGE{figRaiz02}{}
+        {figRaiz03}{}
+
+
+
+\end{sol}
+
+
+\begin{ex}\exN{ex97}\label{ex97}
+Esboce o gráfico de $f(x) = \sqrt[3]{{x^2 }}$.
+\end{ex}
+
+\begin{sol}
+Note que $f$ é par, pois
+
+\[
+f( - x) = \sqrt[3]{{( - x)^2 }} = \sqrt[3]{{x^2 }} = f(x)
+\]
+
+então, o gráfico é simétrico em relação ao eixo $y$ (Fig. \ref{figRaiz03}).
+
+%\figGE{figRaiz03}{}
+
+
+
+\end{sol}
+
+
+\begin{ex}\exN{ex98}\label{ex98}
+Dado o gráfico de $y = \sqrt x$, use as transformações vistas no Cap. \ref{chap_Transformações de Funções} para obter os gráficos de $y = \sqrt x  - 2,y = \sqrt {x - 2} ,y =  - \sqrt x ,y = 2\sqrt x$ e $y = \sqrt { - x}$.
+\end{ex}
+
+\begin{sol}
+
+
+\subfigGEc{figRaiz04a}{$y = \sqrt x$}
+    {figRaiz04b}{$y = \sqrt x - 2$}
+    {figRaiz04c}{$y = \sqrt{x - 2}$}
+    {figRaiz04}{Variações dos gráficos de funções raiz.}
+
+
+\subfigGEc{figRaiz04d}{$y = - \sqrt x$}
+    {figRaiz04e}{$y = 2 \sqrt x$}
+    {figRaiz04f}{$y = \sqrt{-x}$}
+    {figRaiz04df}{Variações dos gráficos de funções raiz.}
+
+Em geral, se fizermos $y = a\sqrt {x - b}  + c$ num \verb"CAS" teremos todas as variações deste exemplo.
+
+\end{sol}
+
+
+
+\begin{ex}\exN{ex99}\label{ex99}
+Vimos em Geometria Analítica que a equação de uma circunferência com centro na origem e raio $r$ é dada implicitamente por $x^2  + y^2  = r^2$. Represente a circunferência no eixo cartesiano como uma função real dada por $y=f(x)$.
+\end{ex}
+
+\begin{sol}
+Escrevendo $y$ em função de $x$, obtemos
+
+\[
+\begin{gathered}
+  y^2  = r^2  - x^2  \hfill \\
+  y =  \pm \sqrt {r^2  - x^2 }  \hfill \\
+\end{gathered}
+\]
+
+Como obtemos dois valores para $y$, escrevemos duas funções reais tais que
+
+\[
+f_1 (x) = \sqrt {r^2  - x^2 } {\text{ e }}f_2 (x) =  - \sqrt {r^2  - x^2 }
+\]
+
+
+\subfigGE{figCirc01a}{$f_1 (x) = \sqrt {r^2  - x^2 }$.}
+        {figCirc01b}{$f_2 (x) =  - \sqrt {r^2  - x^2 }$.}
+        {figCirc01}{}
+
+
+Note que o domínio de ambas as funções é $r^2  - x^2  \mai 0$, ou seja,
+
+\[
+x^2  \mei r^2
+\]
+
+como $r$ é fixo e positivo, tirando a raiz quadrada em ambos os lados, obtemos
+
+\[
+\left| x \right| \mei r
+\]
+
+então,
+
+\[
+D = \left\{ {x \in \R: - r \mei x \mei r} \right\}
+\]
+
+\end{sol}
+
+\begin{ex}\exN{ex100}\label{ex100}
+Esboce o gráfico e dê o domínio das funções
+
+\begin{enumerate}[a)]
+  \item $y = \sqrt{x^2 - 1}$
+  \item $y = \sqrt{x^2 + 1}$
+\end{enumerate}
+\end{ex}
+
+\begin{sol}
+\begin{enumerate}[a)]
+  \item Note que se elevarmos ambos os membros da igualdade ao quadrado, teremos
+
+\[
+\begin{gathered}
+  y^2 = x^2 - 1 \hfill \\
+  \imp x^2 - y^2 = 1 \hfill \\
+\end{gathered}
+\]
+
+Cujo gráfico é uma hipérbole tendo o eixo $x$ como eixo real. Como $y = \sqrt{x^2 - 1}$, ou seja, a parte positiva da função, temos então, apenas a parte de cima do gráfico, conforme Fig. \ref{figRaiz05}.
+
+Note que $D = \left\{ {x \in \R: x \mei - 1{\text{ e }} x \mai 1} \right\} = \left\{ {x \in \R:|x| \mai 1} \right\}$.
+
+  \item Analogamente, elevamos ao quadrado, obtendo
+
+\[
+\begin{gathered}
+  y^2  = x^2  + 1 \hfill \\
+  \imp y^2  - x^2  = 1 \hfill \\
+\end{gathered}
+\]
+
+Desta vez temos uma hipérbole com o eixo real sobre o eixo $y$. Mas para $y = \sqrt{x^2 + 1}$ ficaremos apenas com o lado direito do gráfico, conforme a Fig. \ref{figRaiz06}.
+
+Note que $D = \R$, mas a $\im = \left\{ {y \in \R:y \mai 1} \right\}$.
+\end{enumerate}
+
+
+\mpageGE{figRaiz05}{Hipérbole com eixo real sobre o eixo $x$.}
+      {figRaiz06}{Hipérbole com eixo real sobre o eixo $y$.}
+
+\end{sol}
+
+
+
+\section{Exercícios Propostos}
+\label{sec_ExProp07}
+
+\begin{exerc}\label{exerc14}
+Dê o domínio e esboce o gráfico.
+
+\begin{multicols}{2}
+
+\begin{enumerate}[a)]
+  \item $f(x) = \sqrt {x - 1}$
+  \item $f(x) = \sqrt {x + 2}$
+  \item $f(x) = \sqrt[3]{{x - 1}}$
+  \item $f(x) = \sqrt {x^2 }$
+  \item $f(x) = \sqrt {\left| x \right|}$
+  \item $f(x) = \sqrt {x^2  - 1}$
+  \item $f(x) = \sqrt {2 + x^2 }$
+  \item $f(x) = \sqrt {9 - x^2 }$
+  \item $f(x) = \sqrt {1 - (x + 2)^2 }$
+\end{enumerate}
+
+\end{multicols}
+
+\end{exerc}
+
+\begin{exerc}\label{exerc15}
+Determine o domínio e esboce o gráfico.
+
+\begin{enumerate}[a)]
+  \item $f(x) = \sqrt {4 - 3x^2 }$
+  \item $f(x) =  - \sqrt {1 - 4x^2 }$
+  \item $f(x) = \sqrt {4 - x^2 }$
+  \item $f(x) = \sqrt {2 - 3x^2 }$
+\end{enumerate}
+\end{exerc}
+
+%EXERCÍCIOS EXCLUSIVOS PARA FUNÇÕES INVERSAS
+
+\begin{exerc}\label{exerc16}
+Seja $f$ dada por $f(x) = x^3$.
+
+\begin{enumerate}[a)]
+  \item Mostre que $f$ é inversível e determine sua inversa $g$.
+  \item Esboce os gráficos de $f$ e de $g$.
+\end{enumerate}
+\end{exerc}
+
+\begin{exerc}\label{exerc17}
+Qual a função inversa de $f(x) = \dfrac{1}{x}$?
+\end{exerc}
+
+\begin{exerc}\label{exerc18}
+Qual a função inversa de $f(x) = \dfrac{x+1}{x-1}$?
+\end{exerc} 

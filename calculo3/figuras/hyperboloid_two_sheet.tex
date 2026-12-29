@@ -1,0 +1,31 @@
+%\documentclass{article}
+%\usepackage[utf8]{inputenc}
+%\usepackage{pst-solides3d,pst-eps}
+%\pagestyle{empty}
+%\begin{document}
+%\begin{TeXtoEPS}
+%hyperboloid two sheet parametric surface
+\psset{unit=0.75}
+\begin{pspicture}(-5,-6)(5,6)
+\psset[pst-solides3d]{viewpoint=30 30 20 rtp2xyz,Decran=20}
+\psset{ngrid=.25 .25,linewidth=0.5\pslinewidth}
+%Parametric Surfaces
+\defFunction[algebraic]{hyperboloidTwo}(u,v)
+    {sqrt(u^2-1)*cos(v)}
+    {sqrt(u^2-1)*sin(v)}
+    {u}
+\psSolid[object=surfaceparametree,%axe=0 0 1,
+    base=1.001 2 pi mul 0.001 2 pi mul,hue=.3 0,incolor=yellow,
+    function=hyperboloidTwo]
+%Parametric Surfaces
+\defFunction[algebraic]{hyperboloidTwoN}(u,v)
+    {sqrt(u^2-1)*cos(v)}
+    {sqrt(u^2-1)*sin(v)}
+    {-u}
+\psSolid[object=surfaceparametree,%axe=0 0 1,
+    base=1.001 2 pi mul 0.001 2 pi mul,hue=.3 0,incolor=yellow,
+    function=hyperboloidTwoN]
+\axesIIID(0,0,-2)(8,6,8)
+\end{pspicture}
+%\end{TeXtoEPS}
+%\end{document} 

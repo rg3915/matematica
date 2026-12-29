@@ -1,0 +1,22 @@
+\usepackage{theorem} % para configurar o teorema
+
+\newtheorem{teo}{Teorema}[chapter] % usar contador associado ao capítulo
+\newtheorem{cor}[teo]{Corol\'ario} % usar mesmo contador do teorem
+\newtheorem{lem}[teo]{Lema} % usar mesmo contador do teorem
+\newtheorem{prop}[teo]{Proposi\c{c}\~ao} % usar mesmo contador do teorem
+\newtheorem{axi}[teo]{Axioma} % usar mesmo contador do teorem
+\theorembodyfont{\normalfont\upshape} % agora, nao eh mais fonte italico
+\newtheorem{defn}[teo]{Defini\c{c}\~ao} % usar mesmo contador do teorem
+\newtheorem{ex}{Exemplo}[chapter] % usar contador associado ao capítulo
+\newtheorem{exerc}{}[chapter] % usar contador associado ao capítulo
+
+% Ambiente para demonstração que coloca quadrado no final, usando \rule
+% Nota: \rule{largura}{altura} produz um retagulo preto.
+\newenvironment{dem}[1][Demonstração]{\textbf{#1:}\
+
+}  {\hfill\rule{1ex}{1ex}}
+
+% Ambiente para resolução de exercícios. Não juntar!
+\newenvironment{sol}[1][Solução]{\uline{#1}:\
+
+}  {\hfill $\Box$}  %O espaço provoca uma mudança de parágrafo no texto. 

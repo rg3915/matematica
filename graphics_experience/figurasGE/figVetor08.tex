@@ -1,0 +1,40 @@
+%\documentclass[10pt]{article}
+%\usepackage[utf8]{inputenc}
+%\usepackage[centertags]{amsmath}
+%\usepackage{pstricks,pstricks-add,pst-math,pst-xkey,pst-eps}
+%\pagestyle{empty}
+%\begin{document}
+%\begin{TeXtoEPS}
+\psset{xunit=1.0cm,yunit=1.0cm,algebraic,dotstyle=*,dotsize=3pt 0,linewidth=0.8pt,arrowsize=3pt 2,arrowinset=0.25}
+\begin{pspicture*}(-0.5,-1)(7.5,2.5)
+\psline{->}(0,0)(0.96,0.64)
+\psline{->}(0,0)(3,2)
+\psline{->}(6.23,1.49)(7,2)
+\psline{->}(6.23,1.49)(4,0)
+\parametricplot[linestyle=dashed]{5.164753140238428}{5.436030027626086}{1*13.33*cos(t)+0*13.33*sin(t)+-5.83|0*13.33*cos(t)+1*13.33*sin(t)+11.99}
+\psdots[linecolor=blue](0,0)
+\uput[180](0,0){\blue{$A$}}
+\psdots[linecolor=blue](3,2)
+\uput[90](3,2){\blue{$C$}}
+\psdots[linecolor=blue](4,0)
+\uput[180](4,0){\blue{$C$}}
+\uput{15pt}[75](4,0){$\alpha \vec{v}$}
+\psdots[linecolor=blue](7,2)
+\uput[90](7,2){\blue{$B$}}
+\psdots[linecolor=blue](0.96,0.64)
+\uput[135](0.96,0.64){\blue{$B$}}
+\psdots[linecolor=blue](6.23,1.49)
+\uput[135](6.23,1.49){\blue{$A$}}
+%\psdots(0.48,0.32)
+\uput[135](0.48,0.32){$\vec{v}$}
+%\psdots(6.62,1.74)
+\uput[135](6.62,1.74){$\vec{v}$}
+%\psdots(1.48,0.84)
+\uput[-45](1.48,0.84){$\alpha \vec{v}$}
+%\psdots(1,-0.5)
+\uput[-90](1,0){$\boxed{\alpha > 0}$}
+%\psdots(5.5,-0.5)
+\uput[-90](5.5,0){$\boxed{\alpha < 0}$}
+\end{pspicture*}
+%\end{TeXtoEPS}
+%\end{document} 
