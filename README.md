@@ -37,9 +37,9 @@ Os arquivos são de 2009 a 2012 e estão como foram escritos na época. Em distr
 
 ## Licença
 
-É permitida a reprodução total ou parcial desde que indicada a autoria, nos termos da [Creative Commons Atribuição-NãoComercial-SemDerivados 3.0 Brasil][10].
+Este material é licenciado pela [Creative Commons Atribuição-NãoComercial-CompartilhaIgual 4.0 Internacional][10] (CC BY-NC-SA 4.0). Você pode copiar, compartilhar e adaptar o conteúdo, desde que indique a autoria, não o use para fins comerciais e distribua as adaptações sob a mesma licença.
 
 [0]: https://www.ufmt.br/
 [1]: https://www.latex-project.org/
 [2]: https://github.com/rg3915/matematica/issues
-[10]: https://creativecommons.org/licenses/by-nc-nd/3.0/br/deed.pt_BR
+[10]: https://creativecommons.org/licenses/by-nc-sa/4.0/deed.pt-br
