@@ -1,11 +1,11 @@
-% Coordenadas Esféricas.
-% Adaptado por Régis da Silva Santos
+% Coordenadas EsfÃ©ricas.
+% Adaptado por RÃ©gis da Silva Santos
 % Stereographic and cylindrical map projections
 % Author: Tomasz M. Trzeciak
 % Source: LaTeX-Community.org
 %         <http://www.latex-community.org/viewtopic.php?f=4&t=2111>
 %\documentclass{article}
-%\usepackage[latin1]{inputenc}			%acentuação.
+%\usepackage[utf8]{inputenc}			%acentuaÃ§Ã£o.
 %\usepackage[brazil]{babel}
 %\usepackage{tikz,pst-eps}
 %\usetikzlibrary{calc,fadings,decorations.pathreplacing}
@@ -73,7 +73,7 @@
 %% working planes
 
 \pgfmathsetmacro\H{\R*cos(\angEl)} % distance to north pole
-\pgfmathsetmacro\Q{\R*cos(\angBeta)} % distância do ponto Q
+\pgfmathsetmacro\Q{\R*cos(\angBeta)} % distÃ¢ncia do ponto Q
 \tikzset{xyplane/.estyle={cm={cos(\angAz),sin(\angAz)*sin(\angEl),-sin(\angAz),
                               cos(\angAz)*sin(\angEl),(0,0)}}}
 \LongitudePlane[xzplane]{\angEl}{\angAz}
@@ -97,7 +97,7 @@
 %\path (PE) ++(0,-\H) coordinate (Paux); % to aid Phat calculation
 %\coordinate[mark coordinate] (Phat) at (intersection cs: first line={(N)--(P)},
 %                                        second line={(S)--(Paux)});
-\path[pzplane] (\Q,0) coordinate[mark coordinate] (Q); %definição do ponto Q
+\path[pzplane] (\Q,0) coordinate[mark coordinate] (Q); %definiÃ§Ã£o do ponto Q
 
 %% draw meridians and latitude circles
 
@@ -115,10 +115,10 @@
 
 %% draw lines and put labels
 \path (O) node[above left] {$O$};
-\path (N) +(0.4ex,-0.4ex) node[above=12pt,right] {Pólo Norte};
-\path (S) +(0.4ex,-0.4ex) node[below=8pt,right] {Pólo Sul};
+\path (N) +(0.4ex,-0.4ex) node[above=12pt,right] {PÃ³lo Norte};
+\path (S) +(0.4ex,-0.4ex) node[below=8pt,right] {PÃ³lo Sul};
 \draw[->,line width=1.5pt,color=blue] (O) -- node[midway,left] {$\rho$} (P) node[above right] {$\mathbf{P}$};
-\draw[dashed] (P) -- (Q) node[below] {$Q$}; %projeção de P sobre Q
+\draw[dashed] (P) -- (Q) node[below] {$Q$}; %projeÃ§Ã£o de P sobre Q
 \draw[dashed] (O) -- (PE);
 \draw[pzplane,<-,line width=1.5pt,color=red] (\angBeta:\R) to[bend right=20]
     node[pos=0.5,right=4pt] {$\phi$} (90:\R);

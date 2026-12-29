@@ -1,26 +1,26 @@
 %Preambulo
-%Probabilidade e EstatÌstica 2010.
+%Probabilidade e Estat√≠stica 2010.
 \usepackage{amssymb,newlfont,indentfirst,amsfonts}
 \usepackage{enumerate,multicol,subfigure,caption,cancel}
 \usepackage[centertags]{amsmath}
-\usepackage[latin1]{inputenc}
+\usepackage[utf8]{inputenc}
 \usepackage[brazil]{babel}
 \usepackage[T1]{fontenc}
 \usepackage[normalem]{ulem}
 \usepackage{wallpaper}
-%\usepackage{changepage} %n„o deletar.
+%\usepackage{changepage} %n√£o deletar.
 \usepackage[explicit,clearempty]{titlesec}
 \usepackage{colortbl}	% Cores em tabelas
-\usepackage{booktabs} % Melhora a aparÍncia de tabelas
+\usepackage{booktabs} % Melhora a apar√™ncia de tabelas
 \usepackage{fancyhdr}
 \usepackage{tikz}
 \usetikzlibrary{arrows,calc,trees,patterns,shapes,positioning,decorations.pathreplacing}
-\hyphenation{ou-tras cor-res-pon-dÍn-ci-a dis-cre-ta pro-ba-bi-li-da-de es-pe-ra-rÌ-a-mos}
+\hyphenation{ou-tras cor-res-pon-d√™n-ci-a dis-cre-ta pro-ba-bi-li-da-de es-pe-ra-r√≠-a-mos}
 \usepackage{hyperref}
 \usepackage{wasysym,mathrsfs}
 \hypersetup{bookmarksopen=true,colorlinks=true,linkcolor=black,pdfcenterwindow=true}
 
-%ConfiguraÁıes de p·gina.
+%Configura√ß√µes de p√°gina.
 \usepackage[lmargin=2.5cm,rmargin=2.5cm,tmargin=3cm,bmargin=2cm]{geometry}
 %********************************************************************
 \usepackage{theorem}
@@ -35,20 +35,20 @@
 \newtheorem{ex}{Exemplo}[chapter]
 \newtheorem{exerc}{}
 
-% Ambiente para demonstraÁ„o que coloca quadrado no final, usando \rule
+% Ambiente para demonstra√ß√£o que coloca quadrado no final, usando \rule
 % Nota: \rule{largura}{altura} produz um retagulo preto.
-\newenvironment{dem}[1][DemonstraÁ„o]{\textbf{#1:}\
+\newenvironment{dem}[1][Demonstra√ß√£o]{\textbf{#1:}\
 
 }  {\hfill\rule{1ex}{1ex}}
 
-% Ambiente para resoluÁ„o de exercÌcios.
-\newenvironment{sol}[1][SoluÁ„o]{\uline{#1}:\
+% Ambiente para resolu√ß√£o de exerc√≠cios.
+\newenvironment{sol}[1][Solu√ß√£o]{\uline{#1}:\
 
 }  {\hfill $\Box$}
 %********************************************************************
-%%Capa e capÌtulos
+%%Capa e cap√≠tulos
 
-%DefiniÁ„o de novas cores.
+%Defini√ß√£o de novas cores.
 \definecolor{verdeEscuro}{rgb}{0.098,0.482,0.188}
 \definecolor{verdeClaro}{rgb}{0.82,1,0}
 
@@ -79,7 +79,7 @@
     \end{tikzpicture}
 }
 
-%% Sum·rio
+%% Sum√°rio
 %% Define how the chapter title is printed
 \titleformat{name=\chapter,numberless}{}{}{0pt}{
 %% Draw a semi-transparent rectangle across the top
@@ -97,7 +97,7 @@
     \end{tikzpicture}
 }
 \titlespacing*{\chapter}{0pt}{0pt}{50mm} %Capitulos
-\titlespacing*{name=\chapter,numberless}{0pt}{0pt}{50mm} %Sum·rio
+\titlespacing*{name=\chapter,numberless}{0pt}{0pt}{50mm} %Sum√°rio
 
 %% Set the uniform width of the colour box
 %% displaying the page number in footer
@@ -115,7 +115,7 @@ text depth=17mm,text width=\pagenumwidth}}
 \definecolor[named]{GreenTea}{HTML}{CAE8A2}
 
 %%%%%%%%%%
-%%% Redefinindo cabeÁalho
+%%% Redefinindo cabe√ßalho
 %%%%%%%%%%
 %evenside - lado par
 %oddside - lado impar
@@ -130,18 +130,18 @@ text depth=17mm,text width=\pagenumwidth}}
     \fill circle(3pt);
     \draw[semithick](0,0) -- (current page.west |- 0,0);
     \end{tikzpicture}
-    \sffamily\itshape\small\nouppercase{\rightmark} %%capÌtulo
+    \sffamily\itshape\small\nouppercase{\rightmark} %%cap√≠tulo
   }
 
   %% Right footers on odd pages and left footers on even pages,
   %% display the page number in a colour box
   \fancyfoot[R]{\tikz[baseline]\node[pagefooter]{\thepage};}
-  \fancyfoot[L]{RÈgis {\color{blue} \smiley} 2010}
+  \fancyfoot[L]{R√©gis {\color{blue} \smiley} 2010}
   \renewcommand{\headrulewidth}{0pt}
   \renewcommand{\footrulewidth}{0pt}
 }
 %%%%%%%%%%
-%%% Redefinindo rodapÈ do sumario
+%%% Redefinindo rodap√© do sumario
 %%%%%%%%%%
 \fancypagestyle{plain}{%
   %% Clear all headers and footers
@@ -153,7 +153,7 @@ text depth=17mm,text width=\pagenumwidth}}
   \renewcommand{\footrulewidth}{0pt}
 }
 
-%% TÌtulo da capa
+%% T√≠tulo da capa
 \newcommand{\capa}{
 \tikz[remember picture,overlay,anchor=current page.north west,shift={(6.5,-6.2)}]{
 \fill[verdeEscuro] (0,0) rectangle (2,-2);
@@ -167,22 +167,22 @@ text depth=17mm,text width=\pagenumwidth}}
     \&};
 \node[text=DarkOrange,anchor=west]%
   at (.5,-5){\bfseries\itshape\color{orange}\fontsize{36pt}{46pt}\selectfont
-    EstatÌstica};
+    Estat√≠stica};
 }
 
-%% RodapÈ da capa
+%% Rodap√© da capa
 \tikz[remember picture,overlay,node distance=0mm,font=\LARGE,text=OrangeRed]{
 \node[yshift=2cm] (n1)
- at (current page.south) {RÈgis da Silva Santos};
+ at (current page.south) {R√©gis da Silva Santos};
 %\node [below = of n1] {UFMT 2010};
 }
 }
 %********************************************************************
-%DefiniÁ„o de novos comandos.
+%Defini√ß√£o de novos comandos.
 
-\everymath{\displaystyle} %MantÈm todas as fraÁıes no tamanho padr„o.
+\everymath{\displaystyle} %Mant√©m todas as fra√ß√µes no tamanho padr√£o.
 
-%Limpa p·ginas em branco.
+%Limpa p√°ginas em branco.
 
 \makeatletter
 \def\cleardoublepage{\clearpage\if@twoside \ifodd\c@page\else
@@ -194,7 +194,7 @@ text depth=17mm,text width=\pagenumwidth}}
 \if@twocolumn\hbox{}\newpage\fi\fi\fi}
 \makeatother
 
-%DefiniÁ„o de \underbracket, braÁo inferior em expressıes matem·ticas.
+%Defini√ß√£o de \underbracket, bra√ßo inferior em express√µes matem√°ticas.
 \makeatletter
 \def\underbracket {%
 \@ifnextchar [{\@underbracket }{\@underbracket [\@bracketheight ]}%
@@ -216,7 +216,7 @@ text depth=17mm,text width=\pagenumwidth}}
 \makeatother
 
 
-%DefiniÁ„o de novos comandos.
+%Defini√ß√£o de novos comandos.
 \providecommand{\sin}{} \renewcommand{\sin}{\hspace{2pt}\textrm{sen}}
 \providecommand{\tan}{} \renewcommand{\tan}{\hspace{2pt}\textrm{tg}}
 \newcommand{\graus}{\textrm{\ensuremath{^\circ}}}
@@ -228,20 +228,20 @@ text depth=17mm,text width=\pagenumwidth}}
 \newcommand{\mai}{\geqslant} %maior ou igual
 \newcommand{\imp}{\Rightarrow} %implica
 \newcommand{\volta}{\Leftarrow} %volta
-\newcommand{\sse}{\Leftrightarrow} %se sÛ se
+\newcommand{\sse}{\Leftrightarrow} %se s√≥ se
 \newcommand{\re}{\operatorname{Re}} %parte real
-\newcommand{\im}{\operatorname{Im}} %parte imagin·ria
+\newcommand{\im}{\operatorname{Im}} %parte imagin√°ria
 \newcommand{\zb}[1][z]{\overline{ #1 }} %z barra
 \newcommand{\pint}[1]{\mathop #1\limits^ \circ} %interior de um conjunto
 \newcommand{\dvp}[2]{\frac{\partial #1}{\partial #2}} %Derivada parcial
-\newcommand{\serieSoma}[2][n]{#2_1 + #2_2 + \ldots + #2_{#1}} %sÈrie 'a_1 + a_2 + ... + a_n'
-\newcommand{\serie}[2][1]{\sum\limits_{n = #1}^\infty  {#2}} %sÈrie de n = 1 a \infty.
+\newcommand{\serieSoma}[2][n]{#2_1 + #2_2 + \ldots + #2_{#1}} %s√©rie 'a_1 + a_2 + ... + a_n'
+\newcommand{\serie}[2][1]{\sum\limits_{n = #1}^\infty  {#2}} %s√©rie de n = 1 a \infty.
 \newcommand{\mc}[1][U]{\mathcal{#1}}
-\newcommand{\E}{\mathscr{E}} %ExperiÍncia aleatÛria.
-\newcommand{\var}{\operatorname{var}} %Vari‚ncia
-\newcommand{\cov}{\operatorname{cov}} %Covari‚ncia
+\newcommand{\E}{\mathscr{E}} %Experi√™ncia aleat√≥ria.
+\newcommand{\var}{\operatorname{var}} %Vari√¢ncia
+\newcommand{\cov}{\operatorname{cov}} %Covari√¢ncia
 \newcommand{\ber}{\operatorname{Ber}} %Bernoulli
-\newcommand{\me}{\operatorname{Me}} %MÈdia
+\newcommand{\me}{\operatorname{Me}} %M√©dia
 \newcommand{\mo}{\operatorname{Mo}} %Moda
 \newcommand{\md}{\operatorname{Md}} %Mediana
 
@@ -252,14 +252,14 @@ text depth=17mm,text width=\pagenumwidth}}
 \newcommand{\ind}[1][n]{1,2,\ldots,#1}
 
 %Define uma sequencia de termos de 1 a n.
-%Usar, por exemplo, \seq[n]{a}, onde {n} È opcional, ou seja, pode deixar em branco ou %escrever n+1.
+%Usar, por exemplo, \seq[n]{a}, onde {n} √© opcional, ou seja, pode deixar em branco ou %escrever n+1.
 \newcommand{\seq}[2][n]{#2_1,#2_2,\ldots,\,#2_{#1}}
 
-%Define uma combinaÁ„o linear de 1 a n.
+%Define uma combina√ß√£o linear de 1 a n.
 %Exemplo, \comb[n]{\alpha}{v}
 \newcommand{\comb}[3][n]{#2_1#3_1 + #2_2#3_2 + \ldots + #2_{#1}#3_{#1}}
 
-%DefiniÁ„o de funÁ„o.
+%Defini√ß√£o de fun√ß√£o.
 \newcommand{\myfunc}[5]{%
 \begin{alignat*}{3}
   #1 \hspace{2pt} : \hspace{2pt} & #2 & \hspace{2pt} \to \hspace{2pt}  & #3  \hfill \\
@@ -267,7 +267,7 @@ text depth=17mm,text width=\pagenumwidth}}
 \end{alignat*}
 }
 
-%FunÁ„o de duas sentenÁas. Similar a definiÁ„o de mÛdulo.
+%Fun√ß√£o de duas senten√ßas. Similar a defini√ß√£o de m√≥dulo.
 \newcommand{\myfuncS}[5]{%
 \begin{equation*}
 #1 = \left\{
@@ -278,7 +278,7 @@ text depth=17mm,text width=\pagenumwidth}}
 \end{equation*}
 }
 
-%FunÁ„o de trÍs sentenÁas.
+%Fun√ß√£o de tr√™s senten√ßas.
 \newcommand{\myfuncST}[7]{%
 \begin{equation*}
 #1 = \left\{ \begin{array}{cl}
@@ -289,7 +289,7 @@ text depth=17mm,text width=\pagenumwidth}}
 \end{equation*}
 }
 
-%FunÁ„o de quatro sentenÁas.
+%Fun√ß√£o de quatro senten√ßas.
 \newcommand{\myfuncSQ}[9]{%
 \begin{equation*}
 #1 = \left\{ \begin{array}{cl}
@@ -311,7 +311,7 @@ text depth=17mm,text width=\pagenumwidth}}
 \mathop {\lim }\limits_{#1 \to \infty }
 }
 
-%minifraÁ„o
+%minifra√ß√£o
 \newcommand{\mfrac}[2]{%
 {\raise0.5ex\hbox{$\scriptstyle #1$}
 \kern-0.1em/\kern-0.15em

@@ -1,12 +1,12 @@
-%% Coordenadas Esféricas.
-%% Adaptado por Régis da Silva Santos
+%% Coordenadas EsfÃ©ricas.
+%% Adaptado por RÃ©gis da Silva Santos
 %% Stereographic and cylindrical map projections
 %% Author: Tomasz M. Trzeciak
 %% Source: LaTeX-Community.org
 %%         <http://www.latex-community.org/viewtopic.php?f=4&t=2111>
 %%
 %\documentclass{article}
-%\usepackage[latin1]{inputenc}			 %acentuação.
+%\usepackage[utf8]{inputenc}			 %acentuaÃ§Ã£o.
 %\usepackage[brazil]{babel}
 %\usepackage{tikz,pst-eps}
 %\usetikzlibrary{calc,fadings,decorations.pathreplacing}
@@ -72,10 +72,10 @@
 
 %% working planes
 \pgfmathsetmacro\H{\R*cos(\angEl)} % distance to north pole
-\pgfmathsetmacro\Q{\R*cos(\angBeta)} % distância do ponto Q
-\pgfmathsetmacro\Qx{\Q*cos(\angPhi-20)} % distância do ponto Qx
-\pgfmathsetmacro\Qy{\Q*(-sin(\angPhi-20))} % distância do ponto Qy
-\pgfmathsetmacro\S{\R*sin(\angBeta)} % distância do ponto S
+\pgfmathsetmacro\Q{\R*cos(\angBeta)} % distÃ¢ncia do ponto Q
+\pgfmathsetmacro\Qx{\Q*cos(\angPhi-20)} % distÃ¢ncia do ponto Qx
+\pgfmathsetmacro\Qy{\Q*(-sin(\angPhi-20))} % distÃ¢ncia do ponto Qy
+\pgfmathsetmacro\S{\R*sin(\angBeta)} % distÃ¢ncia do ponto S
 \tikzset{xyplane/.estyle={cm={cos(\angAz),sin(\angAz)*sin(\angEl),-sin(\angAz),
                               cos(\angAz)*sin(\angEl),(0,0)}}}
 \LongitudePlane[pzplane]{\angEl}{\angPhi}
@@ -83,11 +83,11 @@
 
 %% characteristic points
 \coordinate (O) at (0,0);
-\path[pzplane] (\angBeta:\R) coordinate[mark coordinate] (P); %definição do ponto P
-\path[pzplane] (\Q,0) coordinate[mark coordinate] (Q); %definição do ponto Q
-\path[pzplane] (90:\S) coordinate (S); %definição do ponto S
-\path[xyplane] (\Qx,0) coordinate (Qx); %definição do ponto Qx
-\path[xyplane] (0,\Qy) coordinate (Qy); %definição do ponto Qy
+\path[pzplane] (\angBeta:\R) coordinate[mark coordinate] (P); %definiÃ§Ã£o do ponto P
+\path[pzplane] (\Q,0) coordinate[mark coordinate] (Q); %definiÃ§Ã£o do ponto Q
+\path[pzplane] (90:\S) coordinate (S); %definiÃ§Ã£o do ponto S
+\path[xyplane] (\Qx,0) coordinate (Qx); %definiÃ§Ã£o do ponto Qx
+\path[xyplane] (0,\Qy) coordinate (Qy); %definiÃ§Ã£o do ponto Qy
 
 %% draw meridians and latitude circles
 
@@ -101,14 +101,14 @@
 %% draw lines and put labels
 \path (O) node[above left] {$0$};
 \draw[dashed,->,color=blue] (O) -- node[midway,above right] {$2$} (P);
-\draw[dashed,color=blue] (P) -- (S); %projeção de P sobre o eixo z
+\draw[dashed,color=blue] (P) -- (S); %projeÃ§Ã£o de P sobre o eixo z
 \draw (S) node[left] {$-1$};
 \draw (P) node[right] {\fontsize{8}{8} $\mathbf{P} = \left( {\frac{\sqrt{3}}{2},\frac{3}{2},-1} \right)$};
-\draw[dashed,color=blue] (P) -- (Q); %projeção de P sobre Q
+\draw[dashed,color=blue] (P) -- (Q); %projeÃ§Ã£o de P sobre Q
 \draw (Q) node[right] {$Q$};
 \draw[dashed,color=blue] (O) -- (Q);
-\draw[dashed] (Q) -- (Qx) node[above left] {\fontsize{8}{8} $\frac{\sqrt{3}}{2}$}; %projeção de Q sobre eixo x
-\draw[dashed] (Q) -- (Qy) node[above] {\fontsize{8}{8} $\frac{3}{2}$}; %projeção de Q sobre eixo y
+\draw[dashed] (Q) -- (Qx) node[above left] {\fontsize{8}{8} $\frac{\sqrt{3}}{2}$}; %projeÃ§Ã£o de Q sobre eixo x
+\draw[dashed] (Q) -- (Qy) node[above] {\fontsize{8}{8} $\frac{3}{2}$}; %projeÃ§Ã£o de Q sobre eixo y
 
 %% draw arcs
 \draw[pzplane,<-] (\angBeta:1.0) to[bend right=45]

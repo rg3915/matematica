@@ -1,9 +1,9 @@
 %Preambulo
-%An·lise Matem·tica 2009.
+%An√°lise Matem√°tica 2009.
 \usepackage{amssymb,newlfont,indentfirst,amsfonts,pst-eps,pst-coil}
 \usepackage{enumerate,subfigure,caption,makeidx,cancel}
 \usepackage[centertags]{amsmath}
-\usepackage[latin1]{inputenc}           %acentuaÁ„o.
+\usepackage[utf8]{inputenc}           %acentua√ß√£o.
 \usepackage[brazil]{babel}
 \usepackage[T1]{fontenc}
 \usepackage[normalem]{ulem} % pacote para texto sublinhado
@@ -15,49 +15,49 @@
 \usepackage{hyperref}
 \hypersetup{bookmarksopen=true,colorlinks=true,linkcolor=black}
 
-%CapÌtulo personalizado
+%Cap√≠tulo personalizado
 \usepackage[Sonny]{fncychap}
 
-%As p·ginas ficaram com 17 x 24 cm.
+%As p√°ginas ficaram com 17 x 24 cm.
 % \setlength{\textheight}{18cm}
 
 %%http://tex.stackexchange.com/questions/19738/why-doesnt-pagestyleempty-work-on-the-first-page-of-a-chapter/19741#19741
-%%forÁa um \pagestyle{empty} em \part
+%%for√ßa um \pagestyle{empty} em \part
 \usepackage{etoolbox}
 \patchcmd{\part}{plain}{empty}{}{}
 %********************************************************************
-%ConfiguraÁıes de cabeÁalho personalizado para report.
+%Configura√ß√µes de cabe√ßalho personalizado para report.
 
 \usepackage{fancyhdr}
 \pagestyle{fancy}
 
-% com isto nÛs nos certificamos que o cabeÁalho dos capÌtulos e
-% seÁıes est„o em min˙sculo.
+% com isto n√≥s nos certificamos que o cabe√ßalho dos cap√≠tulos e
+% se√ß√µes est√£o em min√∫sculo.
 \renewcommand{\chaptermark}[1]{\markboth{#1}{}}
 \renewcommand{\sectionmark}[1]{\markright{\thesection\ #1}}
 
-\fancyhead{} % deleta a configuraÁ„o atual para cabeÁalho.
+\fancyhead{} % deleta a configura√ß√£o atual para cabe√ßalho.
 \renewcommand{\chaptermark}[1]{%
- \markboth{\thechapter.\ #1}{}} %redefine para que apareÁa apenas o n∫ do capitulo.
+ \markboth{\thechapter.\ #1}{}} %redefine para que apare√ßa apenas o n¬∫ do capitulo.
 %evenside - lado par
 %oddside - lado impar
 \fancyhead[LE]{\bfseries\leftmark}   %capitulo do lado esquerdo na pag. par.
-\fancyhead[RO]{\bfseries\rightmark} %seÁ„o do lado direito na pag. impar.
-\fancyfoot{} % deleta a configuraÁ„o atual para rodapÈ.
-\fancyfoot[LE,RO]{\bfseries\thepage}   %n∫ da pagina do lado direito e no rodapÈ.
-\fancyfoot[C]{\scriptsize{An·lise Matem·tica}}
-\fancyfoot[LO,RE]{RÈgis {\Large \smiley} 2009}
+\fancyhead[RO]{\bfseries\rightmark} %se√ß√£o do lado direito na pag. impar.
+\fancyfoot{} % deleta a configura√ß√£o atual para rodap√©.
+\fancyfoot[LE,RO]{\bfseries\thepage}   %n¬∫ da pagina do lado direito e no rodap√©.
+\fancyfoot[C]{\scriptsize{An√°lise Matem√°tica}}
+\fancyfoot[LO,RE]{R√©gis {\Large \smiley} 2009}
 \renewcommand{\headrulewidth}{0.5pt}
 \renewcommand{\footrulewidth}{0.5pt}
-\addtolength{\headheight}{0.5pt} % cria espaÁo para a linha
+\addtolength{\headheight}{0.5pt} % cria espa√ßo para a linha
 \fancypagestyle{plain}{%
-\fancyhead{} % exibe o cabeÁalho e o rodapÈ
+\fancyhead{} % exibe o cabe√ßalho e o rodap√©
 \renewcommand{\headrulewidth}{0pt} % e a linha
 }
 %********************************************************************
 \usepackage{theorem} % para configurar o teorema
 
-\newtheorem{teo}{Teorema}[chapter] % usar contador associado ao capÌtulo
+\newtheorem{teo}{Teorema}[chapter] % usar contador associado ao cap√≠tulo
 \newtheorem{cor}[teo]{Corol\'ario} % usar mesmo contador do teorem
 \newtheorem{lem}[teo]{Lema} % usar mesmo contador do teorem
 \newtheorem{prop}[teo]{Proposi\c{c}\~ao} % usar mesmo contador do teorem
@@ -65,8 +65,8 @@
 \newtheorem{fato}[teo]{Fato} % usar mesmo contador do teorem
 \theorembodyfont{\normalfont\upshape} % agora, nao eh mais fonte italico
 \newtheorem{defn}[teo]{Defini\c{c}\~ao} % usar mesmo contador do teorem
-\newtheorem{ex}{Exemplo}[chapter] % usar contador associado ao capÌtulo
-\newtheorem{exerc}{}[chapter] % usar contador associado ao capÌtulo
+\newtheorem{ex}{Exemplo}[chapter] % usar contador associado ao cap√≠tulo
+\newtheorem{exerc}{}[chapter] % usar contador associado ao cap√≠tulo
 
 % Ambiente para demonstrac\~ao que coloca quadrado no final, usando \rule
 % Nota: \rule{largura}{altura} produz um retagulo preto.
@@ -74,7 +74,7 @@
 % Ambiente para resolucao de exercicios.
 \newenvironment{sol}[1][Solu\c c\~ao]{\textbf{\textsf{#1}}:\\ \indent} {\hfill $\Box$}
 %********************************************************************
-%DefiniÁ„o de novos comandos.
+%Defini√ß√£o de novos comandos.
 
 % Limpa paginas em branco
 
@@ -88,7 +88,7 @@
 \if@twocolumn\hbox{}\newpage\fi\fi\fi}
 \makeatother
 
-%DefiniÁ„o de \underbracket, braÁo inferior em expressıes matem·ticas.
+%Defini√ß√£o de \underbracket, bra√ßo inferior em express√µes matem√°ticas.
 \makeatletter
 \def\underbracket {%
 \@ifnextchar [{\@underbracket }{\@underbracket [\@bracketheight ]}%
@@ -109,7 +109,7 @@
 \def\bracketend #1#2{\vrule height #2 width #1\relax}
 \makeatother
 
-\everymath{\displaystyle} %MantÈm todas as fraÁıes no tamanho padr„o.
+\everymath{\displaystyle} %Mant√©m todas as fra√ß√µes no tamanho padr√£o.
 
 %Figuras
 \newcommand{\Afig}[2]{%
@@ -134,7 +134,7 @@
 \end{figure}
 }
 
-%DefiniÁ„o de novos comandos.
+%Defini√ß√£o de novos comandos.
 \providecommand{\sin}{} \renewcommand{\sin}{\hspace{2pt}\textrm{sen}}
 \providecommand{\tan}{} \renewcommand{\tan}{\hspace{2pt}\textrm{tg}}
 \newcommand{\graus}{\textrm{\ensuremath{^\circ}}}
@@ -147,27 +147,27 @@
 \newcommand{\mai}{\geqslant} %maior ou igual
 \newcommand{\imp}{\Rightarrow} %implica
 \newcommand{\volta}{\Leftarrow} %volta
-\newcommand{\sse}{\Leftrightarrow} %se sÛ se
+\newcommand{\sse}{\Leftrightarrow} %se s√≥ se
 \newcommand{\re}{\operatorname{Re}} %parte real
-\newcommand{\im}{\operatorname{Im}} %parte imagin·ria
+\newcommand{\im}{\operatorname{Im}} %parte imagin√°ria
 \newcommand{\gr}{\operatorname{gr}}
 \newcommand{\zb}[1][z]{\overline{ #1 }} %z barra
 \newcommand{\br}[1]{\overline{#1}} %barra geral
 \newcommand{\Int}[1]{\operatorname{int #1}} %interior de um conjunto
 \newcommand{\pint}[1]{\mathop #1\limits^ \circ} %interior de um conjunto
-\newcommand{\serieSoma}[2][n]{#2_1 + #2_2 + \ldots + #2_{#1}} %sÈrie 'a_1 + a_2 + ... + a_n'
-\newcommand{\serie}[2][1]{\sum\limits_{n = #1}^\infty  {#2}} %sÈrie de n = 1 a \infty
-\newcommand{\serieN}[2][1]{\sum\limits_{k = #1}^n  {#2}} %sÈrie de k = 1 a n.
+\newcommand{\serieSoma}[2][n]{#2_1 + #2_2 + \ldots + #2_{#1}} %s√©rie 'a_1 + a_2 + ... + a_n'
+\newcommand{\serie}[2][1]{\sum\limits_{n = #1}^\infty  {#2}} %s√©rie de n = 1 a \infty
+\newcommand{\serieN}[2][1]{\sum\limits_{k = #1}^n  {#2}} %s√©rie de k = 1 a n.
 
 %Define uma sequencia de termos de 1 a n.
-%Usar, por exemplo, \seq[n]{a}, onde {n} È opcional, ou seja, pode deixar em branco ou %escrever n+1.
+%Usar, por exemplo, \seq[n]{a}, onde {n} √© opcional, ou seja, pode deixar em branco ou %escrever n+1.
 \newcommand{\seq}[2][n]{#2_1,#2_2,\ldots,#2_{#1}}
 
-%Define uma combinaÁ„o linear de 1 a n.
+%Define uma combina√ß√£o linear de 1 a n.
 %Exemplo, \comb[n]{\alpha}{v}
 \newcommand{\comb}[3][n]{#2_1#3_1 + #2_2#3_2 + \ldots + #2_{#1}#3_{#1}}
 
-%DefiniÁ„o de funÁ„o.
+%Defini√ß√£o de fun√ß√£o.
 \newcommand{\myfunc}[5]{%
 \begin{alignat*}{3}
   #1 \hspace{2pt} : \hspace{2pt} & #2 & \hspace{2pt} \to \hspace{2pt}  & #3  \hfill \\
@@ -175,7 +175,7 @@
 \end{alignat*}
 }
 
-%FunÁ„o de duas sentenÁas. Similar a definiÁ„o de mÛdulo.
+%Fun√ß√£o de duas senten√ßas. Similar a defini√ß√£o de m√≥dulo.
 \newcommand{\myfuncS}[5]{%
 \begin{equation*}
 #1 = \left\{
@@ -196,7 +196,7 @@
 \mathop {\lim }\limits_{#1 \to \infty }
 }
 
-%minifraÁ„o
+%minifra√ß√£o
 \newcommand{\mfrac}[2]{%
 {\raise0.5ex\hbox{$\scriptstyle #1$}
 \kern-0.1em/\kern-0.15em

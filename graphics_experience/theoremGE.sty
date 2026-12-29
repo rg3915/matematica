@@ -1,22 +1,22 @@
 \usepackage{theorem} % para configurar o teorema
 
-\newtheorem{teo}{Teorema}[chapter] % usar contador associado ao capÌtulo
+\newtheorem{teo}{Teorema}[chapter] % usar contador associado ao cap√≠tulo
 \newtheorem{cor}[teo]{Corol\'ario} % usar mesmo contador do teorem
 \newtheorem{lem}[teo]{Lema} % usar mesmo contador do teorem
 \newtheorem{prop}[teo]{Proposi\c{c}\~ao} % usar mesmo contador do teorem
 \newtheorem{axi}[teo]{Axioma} % usar mesmo contador do teorem
 \theorembodyfont{\normalfont\upshape} % agora, nao eh mais fonte italico
 \newtheorem{defn}[teo]{Defini\c{c}\~ao} % usar mesmo contador do teorem
-\newtheorem{ex}{Exemplo}[chapter] % usar contador associado ao capÌtulo
-\newtheorem{exerc}{}[chapter] % usar contador associado ao capÌtulo
+\newtheorem{ex}{Exemplo}[chapter] % usar contador associado ao cap√≠tulo
+\newtheorem{exerc}{}[chapter] % usar contador associado ao cap√≠tulo
 
-% Ambiente para demonstraÁ„o que coloca quadrado no final, usando \rule
+% Ambiente para demonstra√ß√£o que coloca quadrado no final, usando \rule
 % Nota: \rule{largura}{altura} produz um retagulo preto.
-\newenvironment{dem}[1][DemonstraÁ„o]{\textbf{#1:}\
+\newenvironment{dem}[1][Demonstra√ß√£o]{\textbf{#1:}\
 
 }  {\hfill\rule{1ex}{1ex}}
 
-% Ambiente para resoluÁ„o de exercÌcios. N„o juntar!
-\newenvironment{sol}[1][SoluÁ„o]{\uline{#1}:\
+% Ambiente para resolu√ß√£o de exerc√≠cios. N√£o juntar!
+\newenvironment{sol}[1][Solu√ß√£o]{\uline{#1}:\
 
-}  {\hfill $\Box$}  %O espaÁo provoca uma mudanÁa de par·grafo no texto. 
+}  {\hfill $\Box$}  %O espa√ßo provoca uma mudan√ßa de par√°grafo no texto. 

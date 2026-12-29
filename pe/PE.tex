@@ -1,8 +1,8 @@
-%Probabilidade e Estatística 2010.
+%Probabilidade e EstatÃ­stica 2010.
 \documentclass[a4paper,10pt,svgnames]{report}
 \usepackage{preambuloPE}
 \graphicspath{{capa/}}
-% Layout da página: Duas colunas
+% Layout da pÃ¡gina: Duas colunas
 \hypersetup{pdfpagelayout=TwoPageLeft}
 %%Rascunho
 %\usepackage{draftwatermark}
@@ -17,26 +17,26 @@
 \thispagestyle{empty}
 %% Capa
 \ThisLLCornerWallPaper{1}{capa02}
-%% Título da capa
+%% TÃ­tulo da capa
 \capa
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 %*******************************************************
-\chapter*{Prefácio}
+\chapter*{PrefÃ¡cio}
 
-Esta apostila foi criada a partir de notas de aula do curso regular de Probabilidade e Estatística em 2010.
+Esta apostila foi criada a partir de notas de aula do curso regular de Probabilidade e EstatÃ­stica em 2010.
 
-É permitida a reprodução total ou parcial desta apostila desde que indicada a autoria.
+Ã‰ permitida a reproduÃ§Ã£o total ou parcial desta apostila desde que indicada a autoria.
 
-Esta apostila foi criada para uso pessoal, portanto, adaptada para tal fim, podendo posteriormente ser adaptada para uso coletivo. E está sujeito a conter erros, portanto, são aceitas sugestões e críticas construtivas para melhoria do mesmo.
+Esta apostila foi criada para uso pessoal, portanto, adaptada para tal fim, podendo posteriormente ser adaptada para uso coletivo. E estÃ¡ sujeito a conter erros, portanto, sÃ£o aceitas sugestÃµes e crÃ­ticas construtivas para melhoria do mesmo.
 
 \
 
-Agradeço a profa. Dra. Vera Lúcia Sandanielo pelo apoio.
+AgradeÃ§o a profa. Dra. Vera LÃºcia Sandanielo pelo apoio.
 
 \vfill
 
 \begin{flushright}
-\textit{Régis da Silva Santos}
+\textit{RÃ©gis da Silva Santos}
 
 Universidade Federal de Mato Grosso, 2010.
 \end{flushright}
@@ -49,21 +49,21 @@ Universidade Federal de Mato Grosso, 2010.
 \chapter{Probabilidade}
 \label{chap01}
 
-\textbf{Estatística}: conjunto de técnicas que servem para coletar, organizar, analisar dados oriundos de problemas da vida real.
+\textbf{EstatÃ­stica}: conjunto de tÃ©cnicas que servem para coletar, organizar, analisar dados oriundos de problemas da vida real.
 
-\textbf{Recursos da Estatística}: trabalha com modelos probabilísticos para ajustar a realidade.
+\textbf{Recursos da EstatÃ­stica}: trabalha com modelos probabilÃ­sticos para ajustar a realidade.
 
-\textbf{População}: conjunto de elementos com características comuns.
+\textbf{PopulaÃ§Ã£o}: conjunto de elementos com caracterÃ­sticas comuns.
 
-\textbf{Amostra}: é um subconjunto da população mantendo as mesmas características.
+\textbf{Amostra}: Ã© um subconjunto da populaÃ§Ã£o mantendo as mesmas caracterÃ­sticas.
 
-\textbf{Experiência aleatória} ($\E$): é a experiência em que não se conhece o resultado. O fator \textit{acaso} está presente.
+\textbf{ExperiÃªncia aleatÃ³ria} ($\E$): Ã© a experiÃªncia em que nÃ£o se conhece o resultado. O fator \textit{acaso} estÃ¡ presente.
 
 \begin{ex}
 Jogada de um dado.
 \end{ex}
 
-\textbf{Espaço amostral} ($S$): é um conjunto de todos os resultados possíveis de uma experiência aleatória.
+\textbf{EspaÃ§o amostral} ($S$): Ã© um conjunto de todos os resultados possÃ­veis de uma experiÃªncia aleatÃ³ria.
 
 \begin{ex}
 $\E =$ jogada de um dado. $S = \{ 1,2,3,4,5,6 \}$.
@@ -92,7 +92,7 @@ $S$ tem $4$ elementos.
 \end{ex}
 
 
-\subsection*{Árvore de possibilidades}
+\subsection*{Ãrvore de possibilidades}
 
 \myfig{fig01}{}
 
@@ -106,7 +106,7 @@ $\E =$ jogada de $3$ moedas.
 $S = \{ (C,C,C);(C,C,K);(C,K,C);(C,K,K);(K,C,C);(K,C,K);(K,K,C);(K,K,K) \}$
 \end{ex}
 
-\textbf{Evento} ($A$): é um subconjunto do espaço amostral $S$.
+\textbf{Evento} ($A$): Ã© um subconjunto do espaÃ§o amostral $S$.
 
 \
 
@@ -114,21 +114,21 @@ $S = \{ (C,C,C);(C,C,K);(C,K,C);(C,K,K);(K,C,C);(K,C,K);(K,K,C);(K,K,K) \}$
 
 \begin{enumerate}[i)]
   \item $A \subset S$;
-  \item $\emptyset$ é um evento impossível;
-  \item $A = S$ é um evento certo.
+  \item $\emptyset$ Ã© um evento impossÃ­vel;
+  \item $A = S$ Ã© um evento certo.
 \end{enumerate}
 
-\textbf{Evento elementar}: quando o evento é constituido por um único elemento.
+\textbf{Evento elementar}: quando o evento Ã© constituido por um Ãºnico elemento.
 
-\textbf{Evento intersecção}: é o evento constituido pela intersecção dos eventos $A$ e $B$. $A \cap B = C; A \subset S; B \subset S$.
+\textbf{Evento intersecÃ§Ã£o}: Ã© o evento constituido pela intersecÃ§Ã£o dos eventos $A$ e $B$. $A \cap B = C; A \subset S; B \subset S$.
 
 \myfig{fig03}{$A \cap B = C$.}
 
-\textbf{Evento união}: é o evento constituido pela união dos eventos $A$ e $B$. $A \cup B = D$
+\textbf{Evento uniÃ£o}: Ã© o evento constituido pela uniÃ£o dos eventos $A$ e $B$. $A \cup B = D$
 
 \myfig{fig04}{$A \cup B = D$.}
 
-São válidas: $\bigcup\limits_{i = 1}^n {A_i } ;\bigcap\limits_{i = 1}^n {A_i } ;\bigcup\limits_{i = 1}^\infty  {A_i } ;\bigcap\limits_{i = 1}^\infty  {A_i }$.
+SÃ£o vÃ¡lidas: $\bigcup\limits_{i = 1}^n {A_i } ;\bigcap\limits_{i = 1}^n {A_i } ;\bigcup\limits_{i = 1}^\infty  {A_i } ;\bigcap\limits_{i = 1}^\infty  {A_i }$.
 
 \newpage
 
@@ -136,9 +136,9 @@ São válidas: $\bigcup\limits_{i = 1}^n {A_i } ;\bigcap\limits_{i = 1}^n {A_i } ;
 
 \textbf{Evento certo} $= S$
 
-\textbf{Evento impossível} $= \emptyset$
+\textbf{Evento impossÃ­vel} $= \emptyset$
 
-\textbf{Eventos complementares}: Seja $A$ um evento de $S$. Evento complementar é todo evento formado pelos elementos de $S$ que não pertencem a $A$.
+\textbf{Eventos complementares}: Seja $A$ um evento de $S$. Evento complementar Ã© todo evento formado pelos elementos de $S$ que nÃ£o pertencem a $A$.
 
 \myfig{fig05}{}
 
@@ -147,14 +147,14 @@ S = A \cup \bar A; \bar A = S - A; A \cap \bar A = \emptyset
 \]
 
 \begin{ex}
-Lançamentos de duas moedas.
+LanÃ§amentos de duas moedas.
 
 $S = \{ (C,C);(C,K);(K,C);(K,K) \}$
 $A = \{ (C,C) \}$
 $\bar A = \{ (C,K);(K,C);(K,K) \}$
 \end{ex}
 
-\textbf{Eventos mutuamente exclusivos}: são os que não ocorrem simultaneamente.
+\textbf{Eventos mutuamente exclusivos}: sÃ£o os que nÃ£o ocorrem simultaneamente.
 
 \begin{ex}
 $\E =$ jogada de um dado.
@@ -166,36 +166,36 @@ $A =$ face menor do que $2 = \{1\}$.
 $B =$ face maior do que $2 = \{ 3,4,5,6 \}$.
 \end{ex}
 
-\textbf{Eventos independentes}: quando não exercem influência sobre os outros.
+\textbf{Eventos independentes}: quando nÃ£o exercem influÃªncia sobre os outros.
 
 \begin{ex}
-O aparecimento de uma face de uma moeda, na jogada de duas moedas não é influenciada pelo aparecimento da face da outra moeda.
+O aparecimento de uma face de uma moeda, na jogada de duas moedas nÃ£o Ã© influenciada pelo aparecimento da face da outra moeda.
 \end{ex}
 
-\textbf{Eventos condicionados}: quando exercem influência uns sobre os outros.
+\textbf{Eventos condicionados}: quando exercem influÃªncia uns sobre os outros.
 
 \begin{ex}
-Retirada de duas cartas vermelhas de um baralho comum, \textbf{sem reposição}.
+Retirada de duas cartas vermelhas de um baralho comum, \textbf{sem reposiÃ§Ã£o}.
 \end{ex}
 
 
-\section{Regularidade Estatística}
-\label{sec_Regularidade Estatística}
-\index{Regularidade estatística}
+\section{Regularidade EstatÃ­stica}
+\label{sec_Regularidade EstatÃ­stica}
+\index{Regularidade estatÃ­stica}
 
-Seja $\E$ uma sequência aleatória, $S$ o espaço amostral, $A$ um evento de $S$. $\E$ é repetida $n$ vezes. Então definimos:
+Seja $\E$ uma sequÃªncia aleatÃ³ria, $S$ o espaÃ§o amostral, $A$ um evento de $S$. $\E$ Ã© repetida $n$ vezes. EntÃ£o definimos:
 
-$n_A =$ número de vezes que o evento $A$ ocorre nas $n$ realizações do experimento $\E$ (\textit{frequência absoluta}\index{frequência absoluta} da ocorrência de $A$).
+$n_A =$ nÃºmero de vezes que o evento $A$ ocorre nas $n$ realizaÃ§Ãµes do experimento $\E$ (\textit{frequÃªncia absoluta}\index{frequÃªncia absoluta} da ocorrÃªncia de $A$).
 
-$\frac{n_A}{n} =$ proporção de ocorrência do evento $A$ (\textit{frequência relativa} \index{frequência relativa} da ocorrência de $A$).
+$\frac{n_A}{n} =$ proporÃ§Ã£o de ocorrÃªncia do evento $A$ (\textit{frequÃªncia relativa} \index{frequÃªncia relativa} da ocorrÃªncia de $A$).
 
-Definimos, então
+Definimos, entÃ£o
 
 \[
 \limiteI{\frac{n_A}{n}} = P(A)
 \]
 
-\noindent como a probabilidade de ocorrência do evento $A$.
+\noindent como a probabilidade de ocorrÃªncia do evento $A$.
 
 \newpage
 
@@ -221,26 +221,26 @@ Sejam $A$ e $B$ dois eventos de $S$ tais que $A \cap B \ne \emptyset \imp P(A \c
 
 \end{teo}
 
-\section{Probabilidades Finitas em Espaços Amostrais Finitos}
+\section{Probabilidades Finitas em EspaÃ§os Amostrais Finitos}
 \label{sec_PFEAF}
 
-Sejam $S = \{ \seq{a} \}$ e $A = \{ a_i \}, i = \ind$. A cada evento $A$ associaremos um número $p_i$ denominado de probabilidade de $\{ a_i \}$ satisfazendo:
+Sejam $S = \{ \seq{a} \}$ e $A = \{ a_i \}, i = \ind$. A cada evento $A$ associaremos um nÃºmero $p_i$ denominado de probabilidade de $\{ a_i \}$ satisfazendo:
 
 \begin{enumerate}[a)]
   \item $p_i \mai 0, i = \ind$;
   \item $\ubrace{\serieSoma{p}}{\text{evento composto}} = 1$
 \end{enumerate}
 
-\textbf{Espaço amostral equiprovável}: quando associamos a cada ponto a mesma probabilidade (espaço amostral uniforme).
+\textbf{EspaÃ§o amostral equiprovÃ¡vel}: quando associamos a cada ponto a mesma probabilidade (espaÃ§o amostral uniforme).
 
-Se $S$ contém $n$ pontos amostrais, então a probabilidade de cada ponto será $\frac{1}{n}$.
+Se $S$ contÃ©m $n$ pontos amostrais, entÃ£o a probabilidade de cada ponto serÃ¡ $\frac{1}{n}$.
 
-Se o evento $A \subset S$ contém $r$ pontos, então
+Se o evento $A \subset S$ contÃ©m $r$ pontos, entÃ£o
 
 \[
 \begin{gathered}
   P(A) = \frac{r}{n} = r.\frac{1}{n} \hfill \\
-  P(A) = \frac{\text{nº de casos favoráveis}}{\text{nº de casos possíveis}} \hfill \\
+  P(A) = \frac{\text{nÂº de casos favorÃ¡veis}}{\text{nÂº de casos possÃ­veis}} \hfill \\
   A = \{ a_i \}; P(a_i) = p_i \hfill \\
 \end{gathered}
 \]
@@ -253,25 +253,25 @@ Seja a seguinte estrutura: $\E:S; A \subset S; B \subset S; A \cap B \ne \emptys
 
 \myfig{fig06}{}
 
-$\E$ é repetida $n$ vezes. Definimos:
+$\E$ Ã© repetida $n$ vezes. Definimos:
 
-$n_A:$ frequência absoluta de $A$;
+$n_A:$ frequÃªncia absoluta de $A$;
 
-$n_B:$ frequência absoluta de $B$;
+$n_B:$ frequÃªncia absoluta de $B$;
 
-$\frac{n_A}{n}:$ frequência relativa de $A$;
+$\frac{n_A}{n}:$ frequÃªncia relativa de $A$;
 
-$\frac{n_B}{n}:$ frequência relativa de $B$;
+$\frac{n_B}{n}:$ frequÃªncia relativa de $B$;
 
-$n_{A \cap B}:$ frequência absoluta de $A \cap B$;
+$n_{A \cap B}:$ frequÃªncia absoluta de $A \cap B$;
 
-$\frac{n_{A \cap B}}{n}:$ frequência relativa de $A \cap B$.
+$\frac{n_{A \cap B}}{n}:$ frequÃªncia relativa de $A \cap B$.
 
 \
 
 Nas $n_A$ vezes em que $A$ ocorre, $B$ ocorre $n_{A \cap B}$.
 
-$\frac{n_{A \cap B}}{n_A}:$ frequência relativa condicionada de $A$, na hipótese de que $B$ tenha ocorrido.
+$\frac{n_{A \cap B}}{n_A}:$ frequÃªncia relativa condicionada de $A$, na hipÃ³tese de que $B$ tenha ocorrido.
 
 \[
 \begin{gathered}
@@ -281,7 +281,7 @@ $\frac{n_{A \cap B}}{n_A}:$ frequência relativa condicionada de $A$, na hipótese
 \]
 
 \begin{ex}
-Dois dados são lançados. Consideremos os eventos $A = \{ (x,y): x + y = 10 \}$ e \\
+Dois dados sÃ£o lanÃ§ados. Consideremos os eventos $A = \{ (x,y): x + y = 10 \}$ e \\
 $B = \{ (x,y): x > y \}$. Determine $P(A), P(B), P(A|B)$ e $P(B|A)$.
 \end{ex}
 
@@ -326,10 +326,10 @@ $B = \{ (x,y): x > y \}$. Determine $P(A), P(B), P(A|B)$ e $P(B|A)$.
 
 \end{sol}
 
-Daí decorre que $P(A \cap B) = P(B|A).P(A)$ e $P(A \cap B) = P(A|B).P(B)$.
+DaÃ­ decorre que $P(A \cap B) = P(B|A).P(A)$ e $P(A \cap B) = P(A|B).P(B)$.
 
 \begin{ex}
-Tem-se um grupo de $100$ recém-nascidos com as seguintes frequências absolutas:
+Tem-se um grupo de $100$ recÃ©m-nascidos com as seguintes frequÃªncias absolutas:
 
 \
 
@@ -377,13 +377,13 @@ Determine $P(A), P(B), P(\bar A), P(\bar B), P(A|B), P(B|A), P(\bar A|B), P(B|\b
 \]
 
 \begin{ex}
-Sejam $12$ peças num lote, $4$ são defeituosas, $2$ são retiradas sucessivamente, sem reposição. Qual a probabilidade de ambas serem boas?
+Sejam $12$ peÃ§as num lote, $4$ sÃ£o defeituosas, $2$ sÃ£o retiradas sucessivamente, sem reposiÃ§Ã£o. Qual a probabilidade de ambas serem boas?
 \end{ex}
 
 \begin{sol}
 \myfig{fig19}{}
 
-$A = $ ambas são boas.
+$A = $ ambas sÃ£o boas.
 
 \[
 P(A) = P(B|B) = P(B).P(B) = \frac{8}
@@ -404,10 +404,10 @@ P(B \cap B) = P(B|B).P(B) = \frac{7}
 
 
 
-\section{Independência Estatística ou Eventos Independentes}
-\label{sec_Independência Estatística ou Eventos Independentes}
+\section{IndependÃªncia EstatÃ­stica ou Eventos Independentes}
+\label{sec_IndependÃªncia EstatÃ­stica ou Eventos Independentes}
 
-Um evento $A$ é independente do evento $B$ se a probabilidade incondicional de $A$ é igual a probabilidade condicionada de $A$ dado que $B$ ocorre
+Um evento $A$ Ã© independente do evento $B$ se a probabilidade incondicional de $A$ Ã© igual a probabilidade condicionada de $A$ dado que $B$ ocorre
 
 \[
 \begin{gathered}
@@ -416,7 +416,7 @@ Um evento $A$ é independente do evento $B$ se a probabilidade incondicional de $
 \end{gathered}
 \]
 
-Generalizando: Sejam $n$ eventos $\seq{A}$. Estes eventos serão independentes se forem independentes dois a dois:
+Generalizando: Sejam $n$ eventos $\seq{A}$. Estes eventos serÃ£o independentes se forem independentes dois a dois:
 
 \[
 \begin{gathered}
@@ -426,7 +426,7 @@ Generalizando: Sejam $n$ eventos $\seq{A}$. Estes eventos serão independentes se
 \]
 
 \begin{ex}
-Sejam $10$ peças num lote, $4$ são defeituosas, $2$ são retiradas sucessivamente, com reposição. Qual a probabilidade de ambas serem boas?
+Sejam $10$ peÃ§as num lote, $4$ sÃ£o defeituosas, $2$ sÃ£o retiradas sucessivamente, com reposiÃ§Ã£o. Qual a probabilidade de ambas serem boas?
 \end{ex}
 
 \begin{sol}
@@ -442,11 +442,11 @@ P(B \cap B) = P(B).P(B) = \frac{6}{{10}}.\frac{6}{{10}} = \frac{{36}}{{100}}
 
 
 
-\subsection{Partição do espaço amostral}
+\subsection{PartiÃ§Ã£o do espaÃ§o amostral}
 
 Seja a seguinte estrutura: $\E,S,A_i \subset S, \forall i = \ind$.
 
-Os eventos $\seq{A}$ constituem uma partição do espaço amostral $S$ quando:
+Os eventos $\seq{A}$ constituem uma partiÃ§Ã£o do espaÃ§o amostral $S$ quando:
 
 \begin{enumerate}[i)]
   \item $A_i \cap A_j = \emptyset; i \ne j = \ind$;
@@ -455,7 +455,7 @@ Os eventos $\seq{A}$ constituem uma partição do espaço amostral $S$ quando:
 \end{enumerate}
 
 \begin{teo}
-Seja $\E,S$ e os eventos $B \subset S$ e $\seq{A}$ uma partição de $S$. Então
+Seja $\E,S$ e os eventos $B \subset S$ e $\seq{A}$ uma partiÃ§Ã£o de $S$. EntÃ£o
 
 \[
 P(B) = \sum\limits_{i = 1}^n {P(A_i ).P(B|A_i )}
@@ -466,7 +466,7 @@ P(B) = \sum\limits_{i = 1}^n {P(A_i ).P(B|A_i )}
 \newpage
 
 \begin{ex}
-Três máquinas $A,B$ e $C$ produzem $50\%,\,30\%$ e $20\%$, respectivamente, do total de peças de uma fábrica. As percentagens de produção defeituosa desta máquina são $3\%,\,4\%$ e $5\%$. Se uma peça é selecionada aleatoriamente, ache a probabilidade dela ser defeituosa.
+TrÃªs mÃ¡quinas $A,B$ e $C$ produzem $50\%,\,30\%$ e $20\%$, respectivamente, do total de peÃ§as de uma fÃ¡brica. As percentagens de produÃ§Ã£o defeituosa desta mÃ¡quina sÃ£o $3\%,\,4\%$ e $5\%$. Se uma peÃ§a Ã© selecionada aleatoriamente, ache a probabilidade dela ser defeituosa.
 \end{ex}
 
 \begin{sol}
@@ -479,7 +479,7 @@ P(D) = P(D|A).P(A) + P(D|B).P(B) + P(D|C).P(C) = 0,03.0,5 + 0,04.0,3 + 0,05.0,2 
 O teorema anterior pode ser chamado de \textit{teorema de probabilidade total}.
 
 \begin{teo}[de Bayes]
-Seja a seguinte estrutura: $\E,S,\seq{A}$ é uma partição de $S,B \subset S$. Então:
+Seja a seguinte estrutura: $\E,S,\seq{A}$ Ã© uma partiÃ§Ã£o de $S,B \subset S$. EntÃ£o:
 
 \[
 P(A_i |B) = \frac{{P(B|A_i ).P(A_i )}}
@@ -489,7 +489,7 @@ P(A_i |B) = \frac{{P(B|A_i ).P(A_i )}}
 \end{teo}
 
 \begin{ex}
-Escolheu-se uma urna da configuração abaixo, por acaso, e dela extraiu-se uma bola ao acaso, verificando-se que a bola é branca. Qual a probabilidade da bola ter vindo da urna $2$?
+Escolheu-se uma urna da configuraÃ§Ã£o abaixo, por acaso, e dela extraiu-se uma bola ao acaso, verificando-se que a bola Ã© branca. Qual a probabilidade da bola ter vindo da urna $2$?
 
 \begin{center}
 \begin{tabular}{|l|c|c|c|}
@@ -525,7 +525,7 @@ P(u_2 |br) = \frac{{P(br|u_2 ).P(u_2 )}}
 {{531}}
 \]
 
-Verificando se a bola é vermelha, qual a probabilidade dela ter vindo da urna $3$ ou da urna $2$?
+Verificando se a bola Ã© vermelha, qual a probabilidade dela ter vindo da urna $3$ ou da urna $2$?
 
 \[
 P(u_3 |v) = \frac{{P(v|u_3 ).P(u_3 )}}
@@ -546,7 +546,7 @@ P(u_3 |v) = \frac{{P(v|u_3 ).P(u_3 )}}
 \end{sol}
 
 \begin{ex}
-Três máquinas $A, B$ e $C$ são responsáveis, respectivamente, por $60\%,\,30\%$ e $10\%$ do total de válvulas produzidas por uma fábrica. As percentagens de defeitos na produção destas máquinas são, respectivamente, $2\%,\,3\%$ e $4\%$. Verifica-se que uma válvula retirada ao acaso, é defeituosa. Determinar a probabilidade de que a válvula tenha vindo da máquina $C$.
+TrÃªs mÃ¡quinas $A, B$ e $C$ sÃ£o responsÃ¡veis, respectivamente, por $60\%,\,30\%$ e $10\%$ do total de vÃ¡lvulas produzidas por uma fÃ¡brica. As percentagens de defeitos na produÃ§Ã£o destas mÃ¡quinas sÃ£o, respectivamente, $2\%,\,3\%$ e $4\%$. Verifica-se que uma vÃ¡lvula retirada ao acaso, Ã© defeituosa. Determinar a probabilidade de que a vÃ¡lvula tenha vindo da mÃ¡quina $C$.
 \end{ex}
 
 \begin{sol}
@@ -563,29 +563,29 @@ P(C|D) = \frac{{P(D|C).P(C)}}
 \newpage
 
 
-\section{Variáveis Aleatórias e Distribuição de Probabilidade}
-\label{sec_Variáveis Aleatórias e Distribuição de Probabilidade}
+\section{VariÃ¡veis AleatÃ³rias e DistribuiÃ§Ã£o de Probabilidade}
+\label{sec_VariÃ¡veis AleatÃ³rias e DistribuiÃ§Ã£o de Probabilidade}
 
 
 
 
-\subsection{Função de Probabilidade}
+\subsection{FunÃ§Ã£o de Probabilidade}
 
 \begin{defn}
-Função de probabilidade é uma maneira de vincular a variável aleatória à probabilidade de ocorrência dos pontos de $S$.
+FunÃ§Ã£o de probabilidade Ã© uma maneira de vincular a variÃ¡vel aleatÃ³ria Ã  probabilidade de ocorrÃªncia dos pontos de $S$.
 
-Notação: $P(X = x_i) = p_i$ ou $P(X(s) = x_i) = p_i = p(x_i)$.
+NotaÃ§Ã£o: $P(X = x_i) = p_i$ ou $P(X(s) = x_i) = p_i = p(x_i)$.
 \end{defn}
 
 \textbf{Propriedades}:
 
 \begin{enumerate}[a)]
   \item $p_i \mai 0$;
-  \item $\sum\limits_{i = 1}^\infty  {p_i }  = 1$, variável multidimensional $p(x_i, y_i, \ldots)$
+  \item $\sum\limits_{i = 1}^\infty  {p_i }  = 1$, variÃ¡vel multidimensional $p(x_i, y_i, \ldots)$
 \end{enumerate}
 
 \begin{ex}
-$\E = $ lançamento de dois dados. $X$ anota a soma dos pontos das faces superiores.
+$\E = $ lanÃ§amento de dois dados. $X$ anota a soma dos pontos das faces superiores.
 
 $S = \{ (1,1);(1,2);(1,3);\ldots;(6,6) \}$.
 
@@ -609,7 +609,7 @@ $S = \{ (1,1);(1,2);(1,3);\ldots;(6,6) \}$.
 \end{gathered}
 \]
 
-A função de probabilidade (f.p.) pode ser apresentada por meio de fórmula, tabela ou gráfico.
+A funÃ§Ã£o de probabilidade (f.p.) pode ser apresentada por meio de fÃ³rmula, tabela ou grÃ¡fico.
 
 \begin{center}
 \begin{tabular}{c|ccccccccccc}
@@ -626,7 +626,7 @@ A função de probabilidade (f.p.) pode ser apresentada por meio de fórmula, tabel
 \newpage
 
 \begin{ex}
-Uma urna contém $5$ bolas brancas e $3$ bolas pretas. Seja $X$ o número de bolas brancas quando se retiram duas bolas sem reposição. Ache a função de probabilidade.
+Uma urna contÃ©m $5$ bolas brancas e $3$ bolas pretas. Seja $X$ o nÃºmero de bolas brancas quando se retiram duas bolas sem reposiÃ§Ã£o. Ache a funÃ§Ã£o de probabilidade.
 \end{ex}
 
 \begin{sol}
@@ -655,26 +655,26 @@ Temos que $S = \{ (b,b);(b,p);(p,b);(p,p) \}$.
 \end{sol}
 
 
-\subsection{Variáveis Aleatórias}
+\subsection{VariÃ¡veis AleatÃ³rias}
 
 \myfig{fig10}{}
 
-$P(X = x_i) = p_i, i = \ind$. Função de probabilidade (f.p.). $p_i \mai 0, \sum p_i = 1$.
+$P(X = x_i) = p_i, i = \ind$. FunÃ§Ã£o de probabilidade (f.p.). $p_i \mai 0, \sum p_i = 1$.
 
 \newpage
 
-\subsection{Função Distribuição de Probabilidade de uma variável aleatória $X$ discreta ou função distribuição discreta ou função repartição}
+\subsection{FunÃ§Ã£o DistribuiÃ§Ã£o de Probabilidade de uma variÃ¡vel aleatÃ³ria $X$ discreta ou funÃ§Ã£o distribuiÃ§Ã£o discreta ou funÃ§Ã£o repartiÃ§Ã£o}
 
 \[
 F(a) = P(X \mei a) = \sum\limits_{x_i \mei a} {p(x_i )}
 \]
 
-$F(a)$ dá a chance da v.a. $X$ não superar o valor $a$.
+$F(a)$ dÃ¡ a chance da v.a. $X$ nÃ£o superar o valor $a$.
 
 \begin{ex}
 Seja $X$ uma v.a. que toma os valores $0,1$ e $2$ com probabilidades $\mfrac{1}{3},\mfrac{1}{6}$ e $\mfrac{1}{2}$, respectivamente.
 
-Temos a função de probabilidade abaixo:
+Temos a funÃ§Ã£o de probabilidade abaixo:
 
 \begin{center}
 \begin{tabular}{c|ccc|c}
@@ -693,7 +693,7 @@ Temos a função de probabilidade abaixo:
 \textbf{Propriedades}:
 
 \begin{enumerate}[i)]
-  \item se $a \mei b$, então $P(X \mei a) \mei P(X \mei b)$;
+  \item se $a \mei b$, entÃ£o $P(X \mei a) \mei P(X \mei b)$;
   \item $0 \mei F(a) \mei 1$;
   \item $F( + \infty) = 1$;
   \item $F( - \infty) = 0$;
@@ -701,7 +701,7 @@ Temos a função de probabilidade abaixo:
 \end{enumerate}
 
 \begin{ex}
-$X$ v.a. que representa o número de pontos na face voltada para cima de um dado ``perfeito''. Determine a função de probabilidade e a função distribuição.
+$X$ v.a. que representa o nÃºmero de pontos na face voltada para cima de um dado ``perfeito''. Determine a funÃ§Ã£o de probabilidade e a funÃ§Ã£o distribuiÃ§Ã£o.
 \end{ex}
 
 \begin{sol}
@@ -727,7 +727,7 @@ $X$ v.a. que representa o número de pontos na face voltada para cima de um dado 
 \]
 \end{minipage}
 \begin{minipage}[t]{0.45\textwidth}
-%Função de 7 sentenças.
+%FunÃ§Ã£o de 7 sentenÃ§as.
 \begin{equation*}
 F(x_i) = \left\{ \begin{array}{cl}
 0 & \textrm{, se } x_i < 1\\
@@ -743,15 +743,15 @@ F(x_i) = \left\{ \begin{array}{cl}
 
 \myfig{fig12}{}
 
-\textbf{Obs}: Vale lembrar que a função é discreta, ou seja, o domínio é $x_i \in \Z$.
+\textbf{Obs}: Vale lembrar que a funÃ§Ã£o Ã© discreta, ou seja, o domÃ­nio Ã© $x_i \in \Z$.
 \end{sol}
 
 
 \newpage
 
-\subsection{Esperança matemática ou valor esperado de uma v.a. $X$ discreta}
+\subsection{EsperanÃ§a matemÃ¡tica ou valor esperado de uma v.a. $X$ discreta}
 
-Se $X$ é uma v.a. discreta assumindo os valores $\seq{x}$ com probabilidades $\seq{p}$, sendo $\sum\limits_{i = 1}^n {p_i }  = 1$, a \textit{esperança matemática} de $X$ ou \textit{média} é dada por (medida de centralidade)
+Se $X$ Ã© uma v.a. discreta assumindo os valores $\seq{x}$ com probabilidades $\seq{p}$, sendo $\sum\limits_{i = 1}^n {p_i }  = 1$, a \textit{esperanÃ§a matemÃ¡tica} de $X$ ou \textit{mÃ©dia} Ã© dada por (medida de centralidade)
 
 \[
 E(X) = \sum\limits_{i = 1}^n {x_i p_i }
@@ -760,16 +760,16 @@ E(X) = \sum\limits_{i = 1}^n {x_i p_i }
 \textbf{Propriedades}:
 
 \begin{enumerate}[i)]
-  \item se $c = $ constante, então $E(c) = c$;
-  \item se $X$ é v.a. e $c = $ constante, então $E(cX) = c E(X)$;
-  \item se $X$ e $Y$ são variáveis aleatórias, então $E(X \pm Y) = E(X) \pm E(Y)$;
-  \item sejam $\seq{X}$ variáveis aleatórias e $\seq{a}$ constantes. Então
+  \item se $c = $ constante, entÃ£o $E(c) = c$;
+  \item se $X$ Ã© v.a. e $c = $ constante, entÃ£o $E(cX) = c E(X)$;
+  \item se $X$ e $Y$ sÃ£o variÃ¡veis aleatÃ³rias, entÃ£o $E(X \pm Y) = E(X) \pm E(Y)$;
+  \item sejam $\seq{X}$ variÃ¡veis aleatÃ³rias e $\seq{a}$ constantes. EntÃ£o
 
 $E\left( {a_1 X_1  + a_2 X_2  +  \ldots  + a_n X_n } \right) = a_1 E(X_1 ) + a_2 E(X_2 ) +  \ldots  + a_n E(X_n )$.
 \end{enumerate}
 
 \begin{ex}
-Um jogo é disputado com um único dado honesto, em que um jogador ganha $\R\$\,20,00$ se aparece o $2$, $\R\$\,40,00$ se aparece o $4$, perde $\R\$\,30,00$ se aparece $6$ e não ganha nem perde se aparece qualquer das outras faces. Calcule a esperança de seu ganho.
+Um jogo Ã© disputado com um Ãºnico dado honesto, em que um jogador ganha $\R\$\,20,00$ se aparece o $2$, $\R\$\,40,00$ se aparece o $4$, perde $\R\$\,30,00$ se aparece $6$ e nÃ£o ganha nem perde se aparece qualquer das outras faces. Calcule a esperanÃ§a de seu ganho.
 \end{ex}
 
 \begin{sol}
@@ -793,11 +793,11 @@ E(X) = \sum\limits_{i = 1}^6 {x_i p_i }  = 0.\frac{1}
 {6} = \boxed5
 \]
 
-$X$ é o ganho do jogador.
+$X$ Ã© o ganho do jogador.
 \end{sol}
 
 \begin{ex}
-A tabela fornece a probabilidade de que um sistema de computação fique fora de operação um dado número de períodos por dia, durante a fase inicial de instalação do sistema. Calcule o número esperado de vezes que o computador fica fora de operação por dia.
+A tabela fornece a probabilidade de que um sistema de computaÃ§Ã£o fique fora de operaÃ§Ã£o um dado nÃºmero de perÃ­odos por dia, durante a fase inicial de instalaÃ§Ã£o do sistema. Calcule o nÃºmero esperado de vezes que o computador fica fora de operaÃ§Ã£o por dia.
 
 \begin{center}
 \begin{tabular}{c|cccccc}
@@ -807,7 +807,7 @@ A tabela fornece a probabilidade de que um sistema de computação fique fora de o
 \end{tabular}
 \end{center}
 
-$x_i$ números de períodos
+$x_i$ nÃºmeros de perÃ­odos
 \end{ex}
 
 \begin{sol}
@@ -818,10 +818,10 @@ E\left( X \right) = \sum\limits_{i = 4}^9 {x_i p_i }  = 4.0,01 + 5.0,08 + 6.0,29
 \end{sol}
 
 
-\subsection{Variância}
+\subsection{VariÃ¢ncia}
 
 \begin{defn}
-\textit{Variância} é um número não-negativo definido como
+\textit{VariÃ¢ncia} Ã© um nÃºmero nÃ£o-negativo definido como
 
 \[
 \sigma _x^{^2 }  = \var (X) = E\left[ {\left( {X - E(X)} \right)^2 } \right] = E(X^2 ) - \left[ {E(X)} \right]^2
@@ -830,13 +830,13 @@ E\left( X \right) = \sum\limits_{i = 4}^9 {x_i p_i }  = 4.0,01 + 5.0,08 + 6.0,29
 
 
 
-\textbf{Propriedades da variância}
+\textbf{Propriedades da variÃ¢ncia}
 
 \begin{enumerate}[i)]
-  \item se $c = $ constante, então $\var (c) = 0$;
-  \item se $X$ é v.a. e $c = cte$., então $\var (cX) = c^2 \var (X)$;
-  \item se $X$ e $Y$ são independentes, então $\var(X \pm Y) = \var(X) \pm \var(Y)$;
-  \item se $X$ é v.a. e $a,b$ são constantes, então $\var(aX + b) = a^2 \var(X)$.
+  \item se $c = $ constante, entÃ£o $\var (c) = 0$;
+  \item se $X$ Ã© v.a. e $c = cte$., entÃ£o $\var (cX) = c^2 \var (X)$;
+  \item se $X$ e $Y$ sÃ£o independentes, entÃ£o $\var(X \pm Y) = \var(X) \pm \var(Y)$;
+  \item se $X$ Ã© v.a. e $a,b$ sÃ£o constantes, entÃ£o $\var(aX + b) = a^2 \var(X)$.
 \end{enumerate}
 
 \begin{ex}
@@ -862,31 +862,31 @@ Considere a tabela a seguir
 
 \end{sol}
 
-\subsection{Desvio Padrão}
+\subsection{Desvio PadrÃ£o}
 
 \[
 DP(X) = \sqrt {\var (X)}  = \sigma _x
 \]
 
 
-\subsection{Covariância}
+\subsection{CovariÃ¢ncia}
 
 \begin{defn}
-\textit{Covariância} entre duas v.a. $X$ e $Y$ é dada por $\cov(X,Y) = E(XY) - E(X)E(Y)$.
+\textit{CovariÃ¢ncia} entre duas v.a. $X$ e $Y$ Ã© dada por $\cov(X,Y) = E(XY) - E(X)E(Y)$.
 \end{defn}
 
-\textbf{Obs}: quando $X$ e $Y$ são independentes temos que $\cov (X,Y) = 0$.
+\textbf{Obs}: quando $X$ e $Y$ sÃ£o independentes temos que $\cov (X,Y) = 0$.
 
-\subsection{Coeficiente de correlação linear de Pearson}
+\subsection{Coeficiente de correlaÃ§Ã£o linear de Pearson}
 
 \[
 \rho (X,Y) = \frac{{\cov (X,Y)}}{{\sigma _x \sigma _y }}; - 1 \mei \rho (X,Y) \mei 1
 \]
 
 
-\subsection{Função densidade de probabilidade de uma variável aleatória $X$ contínua}
+\subsection{FunÃ§Ã£o densidade de probabilidade de uma variÃ¡vel aleatÃ³ria $X$ contÃ­nua}
 
-Seja $X$ uma v.a. contínua, a \textit{função densidade de probabilidade} (f.d.p.) de $X$ é definida como sendo uma função $f(x)$ tal que
+Seja $X$ uma v.a. contÃ­nua, a \textit{funÃ§Ã£o densidade de probabilidade} (f.d.p.) de $X$ Ã© definida como sendo uma funÃ§Ã£o $f(x)$ tal que
 
 \[
 P(a \mei X \mei b) = \int_a^b {f(x)dx}
@@ -900,7 +900,7 @@ P(a \mei X \mei b) = \int_a^b {f(x)dx}
 \end{enumerate}
 
 \begin{ex}
-Seja $X$ uma v.a. contínua com f.d.p. dada por
+Seja $X$ uma v.a. contÃ­nua com f.d.p. dada por
 
 \myfuncS{f(x)}{a e^{-ax}}{x \mai 0 (a > 0)}{0}{x < 0}
 
@@ -909,13 +909,13 @@ Mostre que $f(x) \mai 0$ e $\int_{ - \infty }^\infty  {f(x)dx}  = 1$.
 
 \begin{sol}
 \begin{enumerate}[i)]
-  \item se $x < 0 \imp f(x) = 0$, por definição.
+  \item se $x < 0 \imp f(x) = 0$, por definiÃ§Ã£o.
 
 Se $x \mai 0 \imp f(x) = a e^{-ax} \,\, (a > 0 \text{ e } x \mai 0) \imp a e^{-ax} \mai 0 \imp f(x) \mai 0$.
 
   \item $\int_{ - \infty }^\infty  {f(x)dx}  = \int_{ - \infty }^0 {f(x)dx}  + \int_0^\infty  {f(x)dx}  = 0 + \int_0^\infty  {ae^{ - ax} dx}$
 
-Seja $y = -ax$, então $dy = - a dx$.
+Seja $y = -ax$, entÃ£o $dy = - a dx$.
 
 $\imp \int_0^\infty  {ae^{ - ax} dx}  = \int_0^\infty  {ae^y .\frac{1}
 {{ - a}}dy}  = \left. { - e^y } \right|_0^\infty   = 0 - ( - 1) = \boxed1$
@@ -927,11 +927,11 @@ Seja $X$ uma v.a. com f.d.p.
 
 \myfuncS{f(x)}{2x}{0 < x < 1}{0}{x \mei 0 \text{ ou } x \mai 1}
 
-Verifique que $f(x)$ é de fato uma f.d.p.
+Verifique que $f(x)$ Ã© de fato uma f.d.p.
 \end{ex}
 
 \begin{sol}
-$f(x) \mai 0, \forall x$, por definição.
+$f(x) \mai 0, \forall x$, por definiÃ§Ã£o.
 
 \[
 \int_{ - \infty }^\infty  {2xdx}  = \cancel{\int_{ - \infty }^0 {2xdx}}  + \int_0^1 {2xdx}  + \cancel{\int_1^\infty  {2xdx}}  = \left. {x^2 } \right|_0^1  = \boxed1
@@ -942,9 +942,9 @@ $f(x) \mai 0, \forall x$, por definição.
 \begin{ex}
 Seja $X$ uma v.a. com f.d.p.
 
-\myfuncS{f(x)}{k}{a \mei x < b}{0}{\text{caso contrário}}
+\myfuncS{f(x)}{k}{a \mei x < b}{0}{\text{caso contrÃ¡rio}}
 
-Determine o valor de $k$ e faça seu gráfico.
+Determine o valor de $k$ e faÃ§a seu grÃ¡fico.
 \end{ex}
 
 \begin{sol}
@@ -964,7 +964,7 @@ Devemos ter $\int_{ - \infty }^\infty  {f(x)dx}  = 1$.
 
 \newpage
 
-\subsection{Função de distribuição de uma v.a. $X$ contínua ou função de repartição}
+\subsection{FunÃ§Ã£o de distribuiÃ§Ã£o de uma v.a. $X$ contÃ­nua ou funÃ§Ã£o de repartiÃ§Ã£o}
 
 \[
 F(X) = P(X \mei a) = \int_{ - \infty }^a {f(x)dx}
@@ -973,7 +973,7 @@ F(X) = P(X \mei a) = \int_{ - \infty }^a {f(x)dx}
 \textbf{Propriedades}
 
 \begin{enumerate}[i)]
-  \item $P(X \mei a)$ é crescente;
+  \item $P(X \mei a)$ Ã© crescente;
   \item $P(X \mei a) = P( - \infty < x \mei a)$;
   \item $P(X = a) = 0$ e $P(X \mei a) = P(X < a)$;
   \item $\limite{P(X \mei a)}{a}{-\infty} = 0$ e $\limite{P(X \mei a)}{a}{\infty} = 1$.
@@ -1016,7 +1016,7 @@ P(X \leqslant 1,3) = \left. {\frac{{x^2 }}
 \newpage
 
 
-\subsection{Esperança matemática de uma variável aleatória $X$ contínua}
+\subsection{EsperanÃ§a matemÃ¡tica de uma variÃ¡vel aleatÃ³ria $X$ contÃ­nua}
 
 \[
 E(X) = \int_{ - \infty }^\infty  {xf(x)dx}
@@ -1050,14 +1050,14 @@ E(X) = \int_{ - \infty }^0 {0xdx}  + \int_0^2 {\frac{1}
 \]
 
 
-\subsection{Variância de uma v.a. $X$ contínua}
+\subsection{VariÃ¢ncia de uma v.a. $X$ contÃ­nua}
 
 \[
 \var (X)  = V(X) = E(X^2 ) - \left[ {E(X)} \right]^2{\text{, onde }}E(X^2 ) = \int_{ - \infty }^\infty  {x^2 f(x)dx}
 \]
 
 \begin{ex}
-Calcule a variância do exemplo anterior.
+Calcule a variÃ¢ncia do exemplo anterior.
 \end{ex}
 
 \begin{sol}
@@ -1074,7 +1074,7 @@ Calcule a variância do exemplo anterior.
 \end{sol}
 
 \begin{ex}
-Uma função distribuição de uma v.a. $X$ contínua é dada por
+Uma funÃ§Ã£o distribuiÃ§Ã£o de uma v.a. $X$ contÃ­nua Ã© dada por
 
 \myfuncST{F(x)}
   {0}{x < -1}
@@ -1105,9 +1105,9 @@ Calcule:
 \newpage
 
 \begin{ex}
-Seja $X$ uma v.a. discreta com função distribuição dada por
+Seja $X$ uma v.a. discreta com funÃ§Ã£o distribuiÃ§Ã£o dada por
 
-%Função de cinco sentenças.
+%FunÃ§Ã£o de cinco sentenÃ§as.
 \begin{equation*}
 F(x) = \left\{ \begin{array}{cl}
 0 & \textrm{, se } X < 10\\
@@ -1132,7 +1132,7 @@ Calcule:
 \begin{sol}
 
 \begin{enumerate}[a)]
-  \item A f.p. é
+  \item A f.p. Ã©
 
 \begin{center}
 \begin{tabular}{c|cccc}
@@ -1159,26 +1159,26 @@ Calcule:
 
 
 
-\section{Variáveis Aleatórias Bidimensionais}
-\label{sec_Variáveis Aleatórias Bidimensionais}
+\section{VariÃ¡veis AleatÃ³rias Bidimensionais}
+\label{sec_VariÃ¡veis AleatÃ³rias Bidimensionais}
 
-Seja $\E$ um experimento aleatório e $S$ o espaço amostral associado a este experimento. A cada elemento de $S$, faz-se corresponder dois números reais no plano $(x,y)$.
+Seja $\E$ um experimento aleatÃ³rio e $S$ o espaÃ§o amostral associado a este experimento. A cada elemento de $S$, faz-se corresponder dois nÃºmeros reais no plano $(x,y)$.
 
 \myfig{fig21}{}
 
-$(X,Y)$ é denominada \textit{variável aleatória bidimensional} ou \textit{vetor aleatório}. A v.a. $(X,Y)$ é discreta se $X$ e $Y$ forem discretas e é contínua se $X$ e $Y$ forem contínuas.
+$(X,Y)$ Ã© denominada \textit{variÃ¡vel aleatÃ³ria bidimensional} ou \textit{vetor aleatÃ³rio}. A v.a. $(X,Y)$ Ã© discreta se $X$ e $Y$ forem discretas e Ã© contÃ­nua se $X$ e $Y$ forem contÃ­nuas.
 
 
-\subsection{Distribuição conjunta da v.a. $(X,Y)$}
+\subsection{DistribuiÃ§Ã£o conjunta da v.a. $(X,Y)$}
 
-A cada possível $(x_i,y_i)$ da v.a. $(X,Y)$ associamos $p_{ij} = P(X = x_i, Y = y_j)$ chamada de função de probabilidade conjunta e satisfaz as condições:
+A cada possÃ­vel $(x_i,y_i)$ da v.a. $(X,Y)$ associamos $p_{ij} = P(X = x_i, Y = y_j)$ chamada de funÃ§Ã£o de probabilidade conjunta e satisfaz as condiÃ§Ãµes:
 
 \begin{enumerate}[i)]
   \item $p_{ij} > 0$;
   \item $\sum\limits_i {\sum\limits_j {p_{ij} } }  = 1$.
 \end{enumerate}
 
-A função de probabilidade conjunta poderia ser descrita por uma função, por tabelas ou gráficos.
+A funÃ§Ã£o de probabilidade conjunta poderia ser descrita por uma funÃ§Ã£o, por tabelas ou grÃ¡ficos.
 
 \begin{ex}
 Jogar um dado duas vezes ou dois dados simultaneamente.
@@ -1191,7 +1191,7 @@ $Y:$ pontos do segundo dado
 
 $S = \{ (1,1); (1,2); (1,3); \ldots; (6,6) \} \to 36$ pontos
 
-\myfig{fig22}{Função de probabilidade conjunta}
+\myfig{fig22}{FunÃ§Ã£o de probabilidade conjunta}
 
 \[
 \begin{gathered}
@@ -1208,14 +1208,14 @@ $S = \{ (1,1); (1,2); (1,3); \ldots; (6,6) \} \to 36$ pontos
 \noindent genericamente, temos, $p_{ij} = \frac{1}{36}; i,j = 1,\ldots,6$.
 \end{sol}
 
-A \textit{função distribuição conjunta} ou {função distribuição de uma v.a. bidimensional \textbf{discreta}} é dada por
+A \textit{funÃ§Ã£o distribuiÃ§Ã£o conjunta} ou {funÃ§Ã£o distribuiÃ§Ã£o de uma v.a. bidimensional \textbf{discreta}} Ã© dada por
 
 \[
 F(x,y) = P(X \mei x,Y \mei y) = \sum\limits_{x_i \mei x} {\sum\limits_{y_j \mei y} {p_{ij} } }
 \]
 
 \begin{defn}
-Seja $(X,Y)$ uma v.a. bidimensional \textbf{contínua}. A função densidade de probabilidade conjunta é dada por $f(x,y)$ tal que satisfaz
+Seja $(X,Y)$ uma v.a. bidimensional \textbf{contÃ­nua}. A funÃ§Ã£o densidade de probabilidade conjunta Ã© dada por $f(x,y)$ tal que satisfaz
 
 \begin{enumerate}[i)]
   \item $f(x,y) \mai 0$;
@@ -1223,37 +1223,37 @@ Seja $(X,Y)$ uma v.a. bidimensional \textbf{contínua}. A função densidade de pro
 \end{enumerate}
 \end{defn}
 
-A função distribuição da v.a. bidimensional \textbf{contínua} é dada por
+A funÃ§Ã£o distribuiÃ§Ã£o da v.a. bidimensional \textbf{contÃ­nua} Ã© dada por
 
 \[
 F(x,y) = \int_{ - \infty }^x {\int_{ - \infty }^y {f(x,y)dydx} }
 \]
 
 
-\subsection{Distribuições marginais}
+\subsection{DistribuiÃ§Ãµes marginais}
 
 \begin{enumerate}
-  \item Se $(X,Y)$ for \textit{discreta}, então
+  \item Se $(X,Y)$ for \textit{discreta}, entÃ£o
 
-distribuição marginal de $X: P(X = x_i) = P(X = x_i, - \infty < y < \infty) = \sum\limits_j {P(X = x_i ,Y = y_j )}$
+distribuiÃ§Ã£o marginal de $X: P(X = x_i) = P(X = x_i, - \infty < y < \infty) = \sum\limits_j {P(X = x_i ,Y = y_j )}$
 
-distribuição marginal de $Y: P(Y = y_j) = P( - \infty < x < \infty, Y = y_j) = \sum\limits_i {P(X = x_i ,Y = y_j )}$.
+distribuiÃ§Ã£o marginal de $Y: P(Y = y_j) = P( - \infty < x < \infty, Y = y_j) = \sum\limits_i {P(X = x_i ,Y = y_j )}$.
 
-  \item Se $(X,Y)$ for \textit{contínua}, então
+  \item Se $(X,Y)$ for \textit{contÃ­nua}, entÃ£o
 
 marginal de $X: g(x) = \int_{ - \infty }^\infty  {f(x,y)dy}$
 
 marginal de $Y: h(y) = \int_{ - \infty }^\infty  {f(x,y)dx}$.
 \end{enumerate}
 
-\subsection{Variáveis aleatórias independentes}
+\subsection{VariÃ¡veis aleatÃ³rias independentes}
 
-As componentes $X$ e $Y$ de uma v.a. bidimensional \textit{discreta} são independentes se $p(x_i,y_j) = p(x_i).p(y_j), \forall i,j$.
+As componentes $X$ e $Y$ de uma v.a. bidimensional \textit{discreta} sÃ£o independentes se $p(x_i,y_j) = p(x_i).p(y_j), \forall i,j$.
 
-As componentes $X$ e $Y$ de uma v.a. \textit{contínua} são independentes se $f(x,y) = g(x).h(y), \forall (x,y)$.
+As componentes $X$ e $Y$ de uma v.a. \textit{contÃ­nua} sÃ£o independentes se $f(x,y) = g(x).h(y), \forall (x,y)$.
 
 \begin{ex}\label{ex01}
-Suponha que temos uma urna contendo três bolas numeradas $1,2$ e $3$. Retiramos duas delas, \textbf{sem} reposição. Seja $X$ o número da primeira bola e $Y$ o número da segunda bola.
+Suponha que temos uma urna contendo trÃªs bolas numeradas $1,2$ e $3$. Retiramos duas delas, \textbf{sem} reposiÃ§Ã£o. Seja $X$ o nÃºmero da primeira bola e $Y$ o nÃºmero da segunda bola.
 \end{ex}
 
 \begin{sol}
@@ -1296,7 +1296,7 @@ Suponha que temos uma urna contendo três bolas numeradas $1,2$ e $3$. Retiramos 
 
 \
 
-Determine as distribuições de $X + Y$ e $XY$.
+Determine as distribuiÃ§Ãµes de $X + Y$ e $XY$.
 
 \begin{minipage}[t]{.3\textwidth}
 \begin{center}
@@ -1371,7 +1371,7 @@ Calcule $E(X), E(Y), E(X + Y)$ e $E(XY)$.
 \end{sol}
 
 \begin{ex}
-Suponha que temos uma urna contendo três bolas numeradas $1,2$ e $3$. Retiramos duas delas, \textbf{com} reposição. Seja $X$ o número da primeira bola e $Y$ o número da segunda bola. Determine as distribuições de $X + Y$ e $XY$. E calcule $E(X), E(Y), E(X + Y)$ e $E(XY)$.
+Suponha que temos uma urna contendo trÃªs bolas numeradas $1,2$ e $3$. Retiramos duas delas, \textbf{com} reposiÃ§Ã£o. Seja $X$ o nÃºmero da primeira bola e $Y$ o nÃºmero da segunda bola. Determine as distribuiÃ§Ãµes de $X + Y$ e $XY$. E calcule $E(X), E(Y), E(X + Y)$ e $E(XY)$.
 \end{ex}
 
 \begin{sol}
@@ -1452,7 +1452,7 @@ Suponha que temos uma urna contendo três bolas numeradas $1,2$ e $3$. Retiramos 
 \end{gathered}
 \]
 
-Portanto, os eventos são independentes.
+Portanto, os eventos sÃ£o independentes.
 \end{sol}
 
 \textbf{Nota}:
@@ -1466,12 +1466,12 @@ Portanto, os eventos são independentes.
 
 
 \begin{ex}
-Considere o lançamento de três moedas e sejam $X$ o número de ``caras'' que aparecem e $Y$ o número de ``sequências'' (conjunto de uma ou mais letras iguais). Determine:
+Considere o lanÃ§amento de trÃªs moedas e sejam $X$ o nÃºmero de ``caras'' que aparecem e $Y$ o nÃºmero de ``sequÃªncias'' (conjunto de uma ou mais letras iguais). Determine:
 
 \begin{enumerate}[a)]
-  \item a distribuição conjunta;
-  \item as distribuições marginais;
-  \item o gráfico das distribuições marginais.
+  \item a distribuiÃ§Ã£o conjunta;
+  \item as distribuiÃ§Ãµes marginais;
+  \item o grÃ¡fico das distribuiÃ§Ãµes marginais.
 \end{enumerate}
 \end{ex}
 
@@ -1494,7 +1494,7 @@ Temos que $S = \{ (c,c,c,);(c,c,k);(c,k,c,);(c,k,k);(k,c,c,);(k,c,k);(k,k,c,);(k
 \end{center}
 
 \begin{enumerate}[a)]
-  \item distribuição conjunta
+  \item distribuiÃ§Ã£o conjunta
 
 \begin{center}
 \begin{tabular}{c|cccc|c}
@@ -1521,7 +1521,7 @@ Temos que $S = \{ (c,c,c,);(c,c,k);(c,k,c,);(c,k,k);(k,c,c,);(k,c,k);(k,k,c,);(k
 \]
 
 
-  \item distribuições marginais
+  \item distribuiÃ§Ãµes marginais
 
 \begin{minipage}[t]{.45\textwidth}
   \begin{center}
@@ -1544,24 +1544,24 @@ Temos que $S = \{ (c,c,c,);(c,c,k);(c,k,c,);(c,k,k);(k,c,c,);(k,c,k);(k,k,c,);(k
 
 
 
-  \item gráficos
+  \item grÃ¡ficos
 
 \begin{figure}[!h]
   \centering
-  \subfigure[Distribuição marginal $X$.]{\label{fig26a}%
+  \subfigure[DistribuiÃ§Ã£o marginal $X$.]{\label{fig26a}%
     \input{figuras/fig26a}}\quad
-  \subfigure[Distribuição marginal $Y$.]{\label{fig26b}%
+  \subfigure[DistribuiÃ§Ã£o marginal $Y$.]{\label{fig26b}%
     \input{figuras/fig26b}}
-  \caption{Distribuições marginais (gráfico de barras).}\label{fig26}
+  \caption{DistribuiÃ§Ãµes marginais (grÃ¡fico de barras).}\label{fig26}
 \end{figure}
 
 \end{enumerate}
 
 \end{sol}
 
-\subsection{Covariância de uma v.a. bidimensional $(X,Y)$}
+\subsection{CovariÃ¢ncia de uma v.a. bidimensional $(X,Y)$}
 
-Fornece uma medida de relação linear entre as v.a. $X$ e $Y$.
+Fornece uma medida de relaÃ§Ã£o linear entre as v.a. $X$ e $Y$.
 
 \[
 \cov (X,Y) = E(XY) - E(X)E(Y)
@@ -1585,11 +1585,11 @@ Do exemplo (\ref{ex01}) temos que
 \myfig{fig27}{}
 \end{sol}
 
-Se $\cov(X,Y) = 0$, então $X$ e $Y$ são não correlacionados.
+Se $\cov(X,Y) = 0$, entÃ£o $X$ e $Y$ sÃ£o nÃ£o correlacionados.
 
-Se $X$ e $Y$ forem independentes, então $\cov(X,Y) = 0$.
+Se $X$ e $Y$ forem independentes, entÃ£o $\cov(X,Y) = 0$.
 
-Se $\cov(X,Y) = 0 \not\imp X$ e $Y$ são independentes.
+Se $\cov(X,Y) = 0 \not\imp X$ e $Y$ sÃ£o independentes.
 
 Temos a seguinte medida
 
@@ -1597,7 +1597,7 @@ Temos a seguinte medida
 \rho (X,Y) = \frac{{\cov (X,Y)}}{{DP(X).DP(Y)}} = \frac{{\cov (X,Y)}}{{\sigma _x \sigma _y }}
 \]
 
-\noindent onde $\rho (X,Y)$ é o coeficiente linear de $X$ e $Y$.
+\noindent onde $\rho (X,Y)$ Ã© o coeficiente linear de $X$ e $Y$.
 
 \newpage
 
@@ -1607,25 +1607,25 @@ Temos que $|\rho (X,Y)| \mei 1$.
 \begin{tabular}{r|l}
   $\rho (X,Y)$ &  \\
   \hline
-  $0$ & não correlacionado \\
-  $0 < \rho (X,Y) \mei 0,5$ & fraca correlação \\
+  $0$ & nÃ£o correlacionado \\
+  $0 < \rho (X,Y) \mei 0,5$ & fraca correlaÃ§Ã£o \\
   $0,5 < \rho (X,Y) \mei 0,75$ & moderada \\
   $0,75 \mei \rho (X,Y) \mei 1$ & forte \\
 \end{tabular}
 \end{center}
 
-\subsection{Distribuições condicionadas}
+\subsection{DistribuiÃ§Ãµes condicionadas}
 
 \subsubsection{Caso discreto}
 
 \begin{enumerate}
-  \item distribuição de $X$ condicionada a $Y = y_j (X|Y)$.
+  \item distribuiÃ§Ã£o de $X$ condicionada a $Y = y_j (X|Y)$.
 
 \[
 p_{i|j} = P(X = x_i|Y = y_j) = \frac{P(X = x_i \cap Y = y_j)}{P(Y = y_j)} = \frac{p_{ij}}{q_j}; q_j > 0, i = 1,2,\ldots
 \]
 
-  \item distribuição de $Y$ condicionada a $X = x_i (Y|X)$.
+  \item distribuiÃ§Ã£o de $Y$ condicionada a $X = x_i (Y|X)$.
 
 \[
 q_{j|i} = P(Y = y_j|X = x_i) = \frac{P(X = x_i \cap Y = y_j)}{P(X = x_i)} = \frac{p_{ij}}{p_i}; p_i > 0, j = 1,2,\ldots
@@ -1634,7 +1634,7 @@ q_{j|i} = P(Y = y_j|X = x_i) = \frac{P(X = x_i \cap Y = y_j)}{P(X = x_i)} = \fra
 \end{enumerate}
 
 \begin{ex}
-Uma v.a. bidimensional é apresentada na tabela abaixo.
+Uma v.a. bidimensional Ã© apresentada na tabela abaixo.
 
 \begin{center}
 \begin{tabular}{c|cc|c}
@@ -1649,9 +1649,9 @@ Uma v.a. bidimensional é apresentada na tabela abaixo.
 \end{ex}
 
 \begin{sol}
-As distribuições conjuntas são: $p_{11} = \frac{1}{3}; p_{12} = \frac{1}{6}; p_{21} = \frac{1}{12}; p_{22} = \frac{5}{12}$.
+As distribuiÃ§Ãµes conjuntas sÃ£o: $p_{11} = \frac{1}{3}; p_{12} = \frac{1}{6}; p_{21} = \frac{1}{12}; p_{22} = \frac{5}{12}$.
 
-As distribuições marginais são: $p_1 = \frac{1}{2}; p_2 = \frac{1}{2}; q_1 = \frac{5}{12}; q_2 = \frac{7}{12}$.
+As distribuiÃ§Ãµes marginais sÃ£o: $p_1 = \frac{1}{2}; p_2 = \frac{1}{2}; q_1 = \frac{5}{12}; q_2 = \frac{7}{12}$.
 
 \[
 \begin{gathered}
@@ -1706,8 +1706,8 @@ As distribuições marginais são: $p_1 = \frac{1}{2}; p_2 = \frac{1}{2}; q_1 = \fr
 \newpage
 
 
-\section{Modelos de Distribuição Discretos}
-\label{sec_Modelos de Distribuição Discretos}
+\section{Modelos de DistribuiÃ§Ã£o Discretos}
+\label{sec_Modelos de DistribuiÃ§Ã£o Discretos}
 
 \subsection{Modelo de Bernoulli}
 
@@ -1715,7 +1715,7 @@ $X = 0$ (fracasso) $\to P(X = 0) = q = 1 - p$
 
 $X = 1$ (sucesso) $\to P(X = 1) = p$
 
-Notação: $\ber(p)$
+NotaÃ§Ã£o: $\ber(p)$
 
 \begin{table}[!htb]
 \centering
@@ -1724,7 +1724,7 @@ Notação: $\ber(p)$
 \hline
   $p_i$ & $(1-p)$ & $p$ \\
 \end{tabular}
-\caption{Função de probabilidade.}
+\caption{FunÃ§Ã£o de probabilidade.}
 \end{table}
 
 \myfuncST{F(x)}{0}{x < 0}{1 - p}{0 \mei x < 1}{1}{x \mai 1}
@@ -1738,7 +1738,7 @@ Notação: $\ber(p)$
 \]
 
 \begin{ex}
-Lançamos um dado e verificamos a ocorrência de face $3$ ou não. Supondo o dado perfeito temos a função de probabilidade
+LanÃ§amos um dado e verificamos a ocorrÃªncia de face $3$ ou nÃ£o. Supondo o dado perfeito temos a funÃ§Ã£o de probabilidade
 
 \begin{center}
 \begin{tabular}{c|cc}
@@ -1748,7 +1748,7 @@ Lançamos um dado e verificamos a ocorrência de face $3$ ou não. Supondo o dado p
 \end{tabular}
 \end{center}
 
-Calcule a função distribuição, esperança, variância e desvio padrão.
+Calcule a funÃ§Ã£o distribuiÃ§Ã£o, esperanÃ§a, variÃ¢ncia e desvio padrÃ£o.
 \end{ex}
 
 \begin{sol}
@@ -1765,7 +1765,7 @@ Calcule a função distribuição, esperança, variância e desvio padrão.
 
 \subsection{Modelo Binomial}
 
-Seja $X$ uma v.a. discreta. $X$ tem distribuição binomial se apresenta o seguinte modelo
+Seja $X$ uma v.a. discreta. $X$ tem distribuiÃ§Ã£o binomial se apresenta o seguinte modelo
 
 \[
 b(k;n,p) = P(X = k) = \left( {\begin{array}{*{20}c}
@@ -1774,7 +1774,7 @@ b(k;n,p) = P(X = k) = \left( {\begin{array}{*{20}c}
  \end{array} } \right)p^k q^{n - k} \text{ (f.p.)}
 \]
 
-A função distribuição é dada por
+A funÃ§Ã£o distribuiÃ§Ã£o Ã© dada por
 
 \myfuncST{F(x)}{0}{x < 0}{\sum\limits_{k = 0}^{[x]} \left( {\begin{array}{*{20}c}
    n  \\
@@ -1782,19 +1782,19 @@ A função distribuição é dada por
  \end{array} } \right)p^k q^{n - k}
 }{0 \mei x < n}{1}{x \mai n}
 
-Notação: $X \sim B(n,p){\text{ ou }}b(k;n,p)$.
+NotaÃ§Ã£o: $X \sim B(n,p){\text{ ou }}b(k;n,p)$.
 
 $E(X) = np,\quad V(X) = npq,\quad DP(X) = \sqrt{npq}$.
 
 \newpage
 
 \begin{ex}
-Uma moeda é lançada $8$ vezes. Encontre a probabilidade de
+Uma moeda Ã© lanÃ§ada $8$ vezes. Encontre a probabilidade de
 
 \begin{enumerate}[a)]
   \item observar $5$ caras;
   \item pelo menos uma cara;
-  \item no máximo $2$ caras.
+  \item no mÃ¡ximo $2$ caras.
 \end{enumerate}
 \end{ex}
 
@@ -1846,22 +1846,22 @@ P(X = 5) = \left( {\begin{array}{*{20}c}
 
 \subsection{Poisson}
 
-O modelo ou a distribuição de Poisson se caracteriza quando o número de repetições do experimento é grande e a probabilidade de sucesso $p$ é muito pequena.
+O modelo ou a distribuiÃ§Ã£o de Poisson se caracteriza quando o nÃºmero de repetiÃ§Ãµes do experimento Ã© grande e a probabilidade de sucesso $p$ Ã© muito pequena.
 
 \[
 n \to \infty\text{ e }p \to 0
 \]
 
-A \textit{função de probabilidade} é dada por
+A \textit{funÃ§Ã£o de probabilidade} Ã© dada por
 
 \[
 P(X = k) = \frac{{\alpha ^k e^{ - \alpha } }}
 {{k!}};k = 0,1,2,\ldots
 \]
 
-paramêtro: $\alpha  = np$.
+paramÃªtro: $\alpha  = np$.
 
-A \textit{função distribuição} é dada por
+A \textit{funÃ§Ã£o distribuiÃ§Ã£o} Ã© dada por
 
 \myfuncS{F(x)}{0}{x < 0}{\sum\limits_0^{[x]} {\frac{{\alpha ^k e^{ - \alpha } }}{{k!}}}}{x \mai 0}
 
@@ -1874,13 +1874,13 @@ A \textit{função distribuição} é dada por
 \]
 
 \begin{ex}
-Num posto de pedágio os veículos chegam em média de $30/min$. Qual a probabilidade de, em determinado momento, chegarem $40$ veículos?
+Num posto de pedÃ¡gio os veÃ­culos chegam em mÃ©dia de $30/min$. Qual a probabilidade de, em determinado momento, chegarem $40$ veÃ­culos?
 \end{ex}
 
 \begin{sol}
 $E(X) = \alpha  = 30/\min$
 
-$X = $ número de veículos que passam no pedágio por minuto
+$X = $ nÃºmero de veÃ­culos que passam no pedÃ¡gio por minuto
 
 \[
 P(X = 40) = \frac{{30^{40} e^{ - 30} }}
@@ -1892,19 +1892,19 @@ P(X = 40) = \frac{{30^{40} e^{ - 30} }}
 \newpage
 
 \begin{ex}
-Sabendo-se que chegam a um aeroporto, em média, $3$ aviões por hora, qual a probabilidade de em $45$ minutos:
+Sabendo-se que chegam a um aeroporto, em mÃ©dia, $3$ aviÃµes por hora, qual a probabilidade de em $45$ minutos:
 
 \begin{enumerate}[a)]
-  \item não chegar nenhum avião;
-  \item chegarem $4$ aviões;
-  \item chegarem no mínimo $2$ aviões.
+  \item nÃ£o chegar nenhum aviÃ£o;
+  \item chegarem $4$ aviÃµes;
+  \item chegarem no mÃ­nimo $2$ aviÃµes.
 \end{enumerate}
 \end{ex}
 
 \begin{sol}
-$\alpha  = 3/h$; Seja $\alpha _1 = 2,25/45\min$ (regra de três).
+$\alpha  = 3/h$; Seja $\alpha _1 = 2,25/45\min$ (regra de trÃªs).
 
-$X = $ número de aviões que chegam a um aeroporto.
+$X = $ nÃºmero de aviÃµes que chegam a um aeroporto.
 
 \begin{enumerate}[a)]
   \item $P(X = 0) = \frac{{(2,25)^0 e^{ - 2,25} }}{{0!}} = 0,105 = 10,5\%$
@@ -1915,17 +1915,17 @@ $X = $ número de aviões que chegam a um aeroporto.
 \end{sol}
 
 \begin{ex}
-Um posto telefônico recebe, em média, $10$ chamadas por minuto. Pede-se:
+Um posto telefÃ´nico recebe, em mÃ©dia, $10$ chamadas por minuto. Pede-se:
 
 \begin{enumerate}[a)]
-  \item não ocorrer chamada em $1$ minuto? Em $2$ minutos?
+  \item nÃ£o ocorrer chamada em $1$ minuto? Em $2$ minutos?
   \item ocorrer menos que $3$ chamadas em $2$ minutos?
   \item ocorrer mais que $4$ chamadas em $0,3$ minuto?
 \end{enumerate}
 \end{ex}
 
 \begin{sol}
-$E(X) = 10/\min$; $X = $ número de chamadas recebidas por minuto.
+$E(X) = 10/\min$; $X = $ nÃºmero de chamadas recebidas por minuto.
 
 \begin{enumerate}[a)]
   \item
@@ -1969,11 +1969,11 @@ P(X > 4) = 1 - P(X \mei 4) = 1 - [P(X = 0) + P(X = 1) + P(X = 2) + P(X = 3) + P(
 
 \subsection{Multinomial}
 
-Consideremos um experimento qualquer e $k$ eventos $(\seq{A})$ que formam uma partição do espaço amostral do experimento.
+Consideremos um experimento qualquer e $k$ eventos $(\seq{A})$ que formam uma partiÃ§Ã£o do espaÃ§o amostral do experimento.
 
 Sejam $P(A_i) = p_i, i = 1,2,\ldots,k$. Consideremos ainda $n$ tentativas independentes do mesmo experimento onde $\sum\limits_{i = 1}^k {p_i }  = 1$.
 
-Sejam $\seq[k]{X}$ os números de ocorrência de $\seq[k]{A}$, respectivamente.
+Sejam $\seq[k]{X}$ os nÃºmeros de ocorrÃªncia de $\seq[k]{A}$, respectivamente.
 
 \[
 \sum\limits_{i = 1}^k {X_i }  = n{\text{ ou }}X_i  = n_i
@@ -1990,15 +1990,15 @@ E(X_i ) = n_i p_i ,i = \ind[k]; \qquad V(X_i ) = n_i p_i q_i ,i = \ind[k]
 
 
 \begin{ex}
-Uma urna tem $6$ bolas brancas, $4$ pretas e $5$ azuis. Retiram-se $8$ bolas com reposição. Qual a probabilidade de ser $4$ bolas brancas, $2$ pretas e $2$ azuis?
+Uma urna tem $6$ bolas brancas, $4$ pretas e $5$ azuis. Retiram-se $8$ bolas com reposiÃ§Ã£o. Qual a probabilidade de ser $4$ bolas brancas, $2$ pretas e $2$ azuis?
 \end{ex}
 
 \begin{sol}
-$p_1 = P(B) = \frac{6}{15}$ $X_1 = $ saída de $4$ bolas brancas
+$p_1 = P(B) = \frac{6}{15}$ $X_1 = $ saÃ­da de $4$ bolas brancas
 
-$p_2 = P(P) = \frac{4}{15}$ $X_2 = $ saída de $2$ bolas pretas
+$p_2 = P(P) = \frac{4}{15}$ $X_2 = $ saÃ­da de $2$ bolas pretas
 
-$p_3 = P(A) = \frac{1}{3}$ $X_3 = $ saída de $2$ bolas azuis
+$p_3 = P(A) = \frac{1}{3}$ $X_3 = $ saÃ­da de $2$ bolas azuis
 
 Temos que $n_1 = 4; n_2 = 2; n_3 = 2$.
 
@@ -2017,7 +2017,7 @@ P\left( {X_1  = 4,X_2  = 4,X_3  = 2} \right) = \frac{{8!}}
 \end{sol}
 
 \begin{ex}
-Lança-se um dado $30$ vezes. Qual a probabilidade de que cada face ocorra exatamente $5$ vezes?
+LanÃ§a-se um dado $30$ vezes. Qual a probabilidade de que cada face ocorra exatamente $5$ vezes?
 \end{ex}
 
 \begin{sol}
@@ -2036,7 +2036,7 @@ P\left( {X_1  = 5,X_2  = 5,X_3  = 5,X_4  = 5,X_5  = 5,X_6  = 5} \right) = \frac{
 \end{sol}
 
 \begin{ex}
-Se um dado honesto for lançado $12$ vezes a probabilidade de obter-se exatamente $2$ vezes o número $1,2,3,4,5$ e $6$ é.
+Se um dado honesto for lanÃ§ado $12$ vezes a probabilidade de obter-se exatamente $2$ vezes o nÃºmero $1,2,3,4,5$ e $6$ Ã©.
 \end{ex}
 
 \begin{sol}
@@ -2053,15 +2053,15 @@ $n = 12 \qquad \to P\left( {X_1  = 2, \ldots ,X_6  = 2} \right) = \frac{{12!}}{{
 \newpage
 
 
-\subsection{Geométrica}
+\subsection{GeomÃ©trica}
 
-Consideremos tentativas sucessivas e independentes de um mesmo experimento aleatório.
+Consideremos tentativas sucessivas e independentes de um mesmo experimento aleatÃ³rio.
 
 Sucesso: probabilidade $(p)$
 
 fracasso: $1 - p = q$
 
-Seja $X$ o número de tentativas necessárias até o aparecimento do primeiro sucesso.
+Seja $X$ o nÃºmero de tentativas necessÃ¡rias atÃ© o aparecimento do primeiro sucesso.
 
 \[
 \begin{gathered}
@@ -2081,12 +2081,12 @@ Seja $X$ o número de tentativas necessárias até o aparecimento do primeiro suces
 
 \begin{itemize}
   \item $\sum\limits_{k = 1}^\infty  {P(X = k)}  = 1$
-  \item Esperança: $E(X) = \sum\limits_{k = 1}^\infty  {k.P(X = k)}  = \frac{1}{p}$
-  \item Variância: $V(X) = \frac{q}{p^2}$
+  \item EsperanÃ§a: $E(X) = \sum\limits_{k = 1}^\infty  {k.P(X = k)}  = \frac{1}{p}$
+  \item VariÃ¢ncia: $V(X) = \frac{q}{p^2}$
 \end{itemize}
 
 \begin{ex}
-A probabilidade de se encontrar aberto sinal de trânsito numa esquina é $0,20$. Qual a probabilidade de que seja necessário passar pelo local $5$ vezes para encontrar o sinal aberto pela primeira vez?
+A probabilidade de se encontrar aberto sinal de trÃ¢nsito numa esquina Ã© $0,20$. Qual a probabilidade de que seja necessÃ¡rio passar pelo local $5$ vezes para encontrar o sinal aberto pela primeira vez?
 \end{ex}
 
 \begin{sol}
@@ -2094,7 +2094,7 @@ A probabilidade de se encontrar aberto sinal de trânsito numa esquina é $0,20$. 
 P(X = k) = q^{k - 1}.p
 \]
 
-$X = $ número de vezes de passar no local.
+$X = $ nÃºmero de vezes de passar no local.
 
 $X = 5; p = 0,20; 1 - p = 0,80$
 
@@ -2104,11 +2104,11 @@ P(X = 5) = (0,80)^4.0,20 = 0,08192 \text{ ou } 8,192\%
 \end{sol}
 
 \begin{ex}
-Qual a probabilidade de que um dado deva ser lançado $15$ vezes para que na $15ª$ vez ocorra a face $6$ pela primeira vez?
+Qual a probabilidade de que um dado deva ser lanÃ§ado $15$ vezes para que na $15Âª$ vez ocorra a face $6$ pela primeira vez?
 \end{ex}
 
 \begin{sol}
-$X = $ ocorrência da face $6$ na primeira vez
+$X = $ ocorrÃªncia da face $6$ na primeira vez
 
 $X = 15$
 
@@ -2126,47 +2126,47 @@ $X = 15$
 \end{sol}
 
 \begin{teo}\label{teo01}
-Suponha que $X$ tenha uma distribuição geométrica, então para dois quaisquer inteiros positivos $s$ e $t$, $P(X \mai s + t|X > s) = P(X > t)$.
+Suponha que $X$ tenha uma distribuiÃ§Ã£o geomÃ©trica, entÃ£o para dois quaisquer inteiros positivos $s$ e $t$, $P(X \mai s + t|X > s) = P(X > t)$.
 \end{teo}
 
 \newpage
 
 {\color{blue}
-\section{Exercícios Propostos}
+\section{ExercÃ­cios Propostos}
 }
 \label{EP01}
 
 
-\subsection*{Distribuição Binomial (Discreta)}
+\subsection*{DistribuiÃ§Ã£o Binomial (Discreta)}
 
 \begin{exerc}\label{exerc1.01}
-Acredita-se que $20\%$ dos moradores das proximidades de uma grande indústria siderúrgica tem alergia aos poluentes lançados no ar. Admitindo que este percentual de alérgicos é real (correto), calcule a probabilidade de que pelo menos $4$ moradores tenham alergia entre os $13$ selecionados.
+Acredita-se que $20\%$ dos moradores das proximidades de uma grande indÃºstria siderÃºrgica tem alergia aos poluentes lanÃ§ados no ar. Admitindo que este percentual de alÃ©rgicos Ã© real (correto), calcule a probabilidade de que pelo menos $4$ moradores tenham alergia entre os $13$ selecionados.
 \end{exerc}
 
 \begin{exerc}\label{exerc1.02}
-Três de cada quatro alunos de uma universidade fizeram cursinho antes de prestar vestibular. Se $16$ alunos são selecionados ao acaso, qual a probabilidade de:
+TrÃªs de cada quatro alunos de uma universidade fizeram cursinho antes de prestar vestibular. Se $16$ alunos sÃ£o selecionados ao acaso, qual a probabilidade de:
 
 \begin{enumerate}[a)]
   \item pelo menos $12$ tenham feito cursinho?
-  \item no máximo $13$ tenham feito cursinho?
+  \item no mÃ¡ximo $13$ tenham feito cursinho?
   \item exatamente $12$ tenham feito cursinho?
-  \item em um grupo de $80$ alunos selecionados ao acaso, qual é o número esperado de alunos que fizeram cursinho? E a variância?
+  \item em um grupo de $80$ alunos selecionados ao acaso, qual Ã© o nÃºmero esperado de alunos que fizeram cursinho? E a variÃ¢ncia?
 \end{enumerate}
 \end{exerc}
 
 \begin{exerc}\label{exerc1.03}
-Em uma faculdade, $60\%$ dos calouros vieram de escolas particulares e o restante de escolas públicas, $70\%$ dos alunos das escolas particulares são aprovados para o segundo semestre e $20\%$ dos alunos das escolas públicas também.
+Em uma faculdade, $60\%$ dos calouros vieram de escolas particulares e o restante de escolas pÃºblicas, $70\%$ dos alunos das escolas particulares sÃ£o aprovados para o segundo semestre e $20\%$ dos alunos das escolas pÃºblicas tambÃ©m.
 
 \begin{enumerate}[a)]
   \item Calcule a probabilidade de que um calouro, aleatoriamente selecionado dessa faculdade, seja aprovado para o segundo semestre;
-  \item Qual a probabilidade de que encontremos no mínimo $13$ calouros que sejam aprovados para o segundo semestre?
-  \item Qual a probabilidade de que o número de calouros aprovados para o segundo semestre seja no mínimo $10$ e no máximo $20$ calouros?
-  \item Qual o número esperado de calouros reprovados para o segundo semestre? Qual o desvio padrão do número de calouros reprovados para o segundo semestre?
+  \item Qual a probabilidade de que encontremos no mÃ­nimo $13$ calouros que sejam aprovados para o segundo semestre?
+  \item Qual a probabilidade de que o nÃºmero de calouros aprovados para o segundo semestre seja no mÃ­nimo $10$ e no mÃ¡ximo $20$ calouros?
+  \item Qual o nÃºmero esperado de calouros reprovados para o segundo semestre? Qual o desvio padrÃ£o do nÃºmero de calouros reprovados para o segundo semestre?
 \end{enumerate}
 \end{exerc}
 
 \begin{exerc}\label{exerc1.04}
-Um dado não viciado é lançado $7$ vezes. Chamemos de sucesso a ocorrência de um $3$ ou um $6$.
+Um dado nÃ£o viciado Ã© lanÃ§ado $7$ vezes. Chamemos de sucesso a ocorrÃªncia de um $3$ ou um $6$.
 
 \begin{enumerate}[a)]
   \item Qual a probabilidade de ocorrer $5$ ou $6$ exatamente $3$ vezes?
@@ -2175,13 +2175,13 @@ Um dado não viciado é lançado $7$ vezes. Chamemos de sucesso a ocorrência de um 
 \end{exerc}
 
 \begin{exerc}\label{exerc1.05}
-Em $1.000$ famílias com $8$ filhos cada uma, quantas se esperaria que tivessem:
+Em $1.000$ famÃ­lias com $8$ filhos cada uma, quantas se esperaria que tivessem:
 
 \begin{enumerate}[a)]
   \item exatamente $2$ meninos?
   \item nenhum menino?
-  \item três meninos?
-  \item Calcule a média e a variância da distribuição.
+  \item trÃªs meninos?
+  \item Calcule a mÃ©dia e a variÃ¢ncia da distribuiÃ§Ã£o.
 \end{enumerate}
 \end{exerc}
 
@@ -2191,36 +2191,36 @@ Num hospital $5$ pacientes devem submeter-se a um tipo de cirurgia, da qual $80\
 \begin{enumerate}[a)]
   \item todos sobrevivam?
   \item pelo menos $2$ sobrevivam?
-  \item no máximo $3$ não conseguiram sobreviver.
+  \item no mÃ¡ximo $3$ nÃ£o conseguiram sobreviver.
 \end{enumerate}
 \end{exerc}
 
 \begin{exerc}\label{exerc1.07}
-Uma distribuição binomial tem média $12$ e variância $8$. Qual é o valor de $n$?
+Uma distribuiÃ§Ã£o binomial tem mÃ©dia $12$ e variÃ¢ncia $8$. Qual Ã© o valor de $n$?
 \end{exerc}
 
 \begin{exerc}\label{exerc1.08}
-Lançando uma moeda $5$ vezes, qual a probabilidade de se obter ``cara'' $4$ vezes?
+LanÃ§ando uma moeda $5$ vezes, qual a probabilidade de se obter ``cara'' $4$ vezes?
 \end{exerc}
 
 \begin{exerc}\label{exerc1.09}
-Um teste é constituido de $10$ questões com $4$ alternativas cada, das quais apenas uma é correta. Um aluno responde aleatoriamente ao teste. Qual a probabilidade de acertar $6$ questões?
+Um teste Ã© constituido de $10$ questÃµes com $4$ alternativas cada, das quais apenas uma Ã© correta. Um aluno responde aleatoriamente ao teste. Qual a probabilidade de acertar $6$ questÃµes?
 \end{exerc}
 
 \begin{exerc}\label{exerc1.10}
-Retirando-se, com reposição, $3$ cartas de um baralho, qual a probabilidade de se obter $2$ cartas vermelhas?
+Retirando-se, com reposiÃ§Ã£o, $3$ cartas de um baralho, qual a probabilidade de se obter $2$ cartas vermelhas?
 \end{exerc}
 
 \begin{exerc}\label{exerc1.11}
-Numa família de $4$ filhos, qual a probabilidade de serem $3$ meninos?
+Numa famÃ­lia de $4$ filhos, qual a probabilidade de serem $3$ meninos?
 \end{exerc}
 
 \begin{exerc}\label{exerc1.12}
-Lançando $900$ vezes uma moeda, qual a média e o desvio padrão do número de ``caras''?
+LanÃ§ando $900$ vezes uma moeda, qual a mÃ©dia e o desvio padrÃ£o do nÃºmero de ``caras''?
 \end{exerc}
 
 \begin{exerc}\label{exerc1.13}
-Lançando $60$ vezes um dado, qual a média e o desvio padrão do número de ocorrências do ponto $6$?
+LanÃ§ando $60$ vezes um dado, qual a mÃ©dia e o desvio padrÃ£o do nÃºmero de ocorrÃªncias do ponto $6$?
 \end{exerc}
 
 \begin{exerc}\label{exerc1.14}
@@ -2228,16 +2228,16 @@ Qual a probabilidade de se obter ao menos uma vez o ponto $3$ em $n$ jogadas de 
 \end{exerc}
 
 \begin{exerc}\label{exerc1.15}
-A probabilidade de um atirador acertar o alvo é $\mfrac{1}{3}$. Se ele atirar $6$ vezes, qual a probabilidade de:
+A probabilidade de um atirador acertar o alvo Ã© $\mfrac{1}{3}$. Se ele atirar $6$ vezes, qual a probabilidade de:
 
 \begin{enumerate}[a)]
   \item acertar exatamente $2$ tiros?
-  \item não acertar nenhum tiro?
+  \item nÃ£o acertar nenhum tiro?
 \end{enumerate}
 \end{exerc}
 
 \begin{exerc}\label{exerc1.16}
-Se $5\%$ das lâmpadas de certa marca são defeituosas, achar a probabilidade de que, numa amostra de $100$ lâmpadas escolhidas ao acaso tenhamos:
+Se $5\%$ das lÃ¢mpadas de certa marca sÃ£o defeituosas, achar a probabilidade de que, numa amostra de $100$ lÃ¢mpadas escolhidas ao acaso tenhamos:
 
 \begin{enumerate}[a)]
   \item nenhuma defeituosa;
@@ -2247,12 +2247,12 @@ Se $5\%$ das lâmpadas de certa marca são defeituosas, achar a probabilidade de q
 \end{exerc}
 
 \begin{exerc}\label{exerc1.17}
-Existem $15\%$ de probabilidade de que certo tipo de componente não se comporte de forma adequada sob condições de elevadas temperaturas. Se um dispositivo tem quatro de tais componentes, determine as probabilidades de:
+Existem $15\%$ de probabilidade de que certo tipo de componente nÃ£o se comporte de forma adequada sob condiÃ§Ãµes de elevadas temperaturas. Se um dispositivo tem quatro de tais componentes, determine as probabilidades de:
 
 \begin{enumerate}[a)]
   \item todos os componentes se comportam de forma adequada e, por conseguinte, o dispositivo funciona;
-  \item o dispositivo não funciona porque falha um dos quatro componentes;
-  \item o dispositivo não funciona porque falha um ou mais componentes.
+  \item o dispositivo nÃ£o funciona porque falha um dos quatro componentes;
+  \item o dispositivo nÃ£o funciona porque falha um ou mais componentes.
 \end{enumerate}
 \end{exerc}
 
@@ -2261,40 +2261,40 @@ Determine a probabilidade de, em cinco jogadas de uma moeda, aparecer:
 
 \begin{enumerate}[a)]
   \item quatro caras;
-  \item três coroas e duas caras;
+  \item trÃªs coroas e duas caras;
   \item ao menos duas caras;
-  \item no máximo duas coroas.
+  \item no mÃ¡ximo duas coroas.
 \end{enumerate}
 \end{exerc}
 
 \begin{exerc}\label{exerc1.19}
-Se há uma probabilidade de $0,20$ de que uma pessoa viajando em certa rota aérea solicite um jantar vegetariano, qual a probabilidade de que três entre $10$ passageiros daquela rota optem por um jantar vegetariano?
+Se hÃ¡ uma probabilidade de $0,20$ de que uma pessoa viajando em certa rota aÃ©rea solicite um jantar vegetariano, qual a probabilidade de que trÃªs entre $10$ passageiros daquela rota optem por um jantar vegetariano?
 \end{exerc}
 
 \begin{exerc}\label{exerc1.20}
-Na manufatura de certo artigo, é sabido que um entre dez dos artigos é defeituoso. Qual a probabilidade de que uma amostra casual de tamanho quatro contenha:
+Na manufatura de certo artigo, Ã© sabido que um entre dez dos artigos Ã© defeituoso. Qual a probabilidade de que uma amostra casual de tamanho quatro contenha:
 
 \begin{enumerate}[a)]
   \item nenhum defeituoso;
   \item exatamente um defeituoso;
   \item exatamente dois defeituosos;
-  \item não mais do que dois defeituosos.
+  \item nÃ£o mais do que dois defeituosos.
 \end{enumerate}
 \end{exerc}
 
-\subsection*{Distribuição de Poisson}
+\subsection*{DistribuiÃ§Ã£o de Poisson}
 \setcounter{exerc}{0}
 \begin{exerc}\label{exerc2.01}
-Se a probabilidade de um indivíduo acusar reação negativa à injeção de determinado soro é $0,005$, determine a probabilidade de que, em $1.000$ indivíduos:
+Se a probabilidade de um indivÃ­duo acusar reaÃ§Ã£o negativa Ã  injeÃ§Ã£o de determinado soro Ã© $0,005$, determine a probabilidade de que, em $1.000$ indivÃ­duos:
 
 \begin{enumerate}[a)]
-  \item exatamente $3$ apresentam reação negativa;
-  \item não mais que $2$ indivíduos apresentem reação negativa.
+  \item exatamente $3$ apresentam reaÃ§Ã£o negativa;
+  \item nÃ£o mais que $2$ indivÃ­duos apresentem reaÃ§Ã£o negativa.
 \end{enumerate}
 \end{exerc}
 
 \begin{exerc}\label{exerc2.02}
-De acordo com a Divisão de Estatística Vital do Departamento de Saúde dos Estados Unidos, a média anual de afogamentos acidentais nos Estados Unidos é de $3,0$ por $100.000$ indivíduos, determine a probabilidade de que, em uma cidade com $2.000$ habitantes, se verifiquem:
+De acordo com a DivisÃ£o de EstatÃ­stica Vital do Departamento de SaÃºde dos Estados Unidos, a mÃ©dia anual de afogamentos acidentais nos Estados Unidos Ã© de $3,0$ por $100.000$ indivÃ­duos, determine a probabilidade de que, em uma cidade com $2.000$ habitantes, se verifiquem:
 
 \begin{multicols}{2}
 \begin{enumerate}[a)]
@@ -2310,20 +2310,20 @@ De acordo com a Divisão de Estatística Vital do Departamento de Saúde dos Estado
 \end{exerc}
 
 \begin{exerc}\label{exerc2.03}
-Em média há $2$ chamadas por hora num certo telefone. Calcular a probabilidade de se receber no máximo $3$ chamadas em $2$ horas e a probabilidade de nenhuma chamada em $90$ minutos.
+Em mÃ©dia hÃ¡ $2$ chamadas por hora num certo telefone. Calcular a probabilidade de se receber no mÃ¡ximo $3$ chamadas em $2$ horas e a probabilidade de nenhuma chamada em $90$ minutos.
 \end{exerc}
 
 \begin{exerc}\label{exerc2.04}
-Uma fábrica de pneus verificou que ao testar seus pneus nas pistas, havia em média um estuto de pneu a cada $5.000\,Km$.
+Uma fÃ¡brica de pneus verificou que ao testar seus pneus nas pistas, havia em mÃ©dia um estuto de pneu a cada $5.000\,Km$.
 
 \begin{enumerate}[a)]
-  \item Qual a probabilidade que num teste de $3.000\,Km$ haja no máximo um pneu estourado?
+  \item Qual a probabilidade que num teste de $3.000\,Km$ haja no mÃ¡ximo um pneu estourado?
   \item Qual a probabilidade de que um carro ande $8.000\,Km$ sem estourar nenhum pneu?
 \end{enumerate}
 \end{exerc}
 
 \begin{exerc}\label{exerc2.05}
-Certo posto de bombeiros recebe em média $3$ chamadas por dia. Calcular a probabilidade de:
+Certo posto de bombeiros recebe em mÃ©dia $3$ chamadas por dia. Calcular a probabilidade de:
 
 \begin{enumerate}[a)]
   \item receber $4$ chamadas num dia;
@@ -2332,22 +2332,22 @@ Certo posto de bombeiros recebe em média $3$ chamadas por dia. Calcular a probab
 \end{exerc}
 
 \begin{exerc}\label{exerc2.06}
-Em uma empresa de decoração na pintura de paredes aparecem defeitos em média na proporção de $1$ defeito por metro quadrado. Qual a probabilidade de aparecerem $3$ defeitos numa parede de $2 \times 2\,m$?
+Em uma empresa de decoraÃ§Ã£o na pintura de paredes aparecem defeitos em mÃ©dia na proporÃ§Ã£o de $1$ defeito por metro quadrado. Qual a probabilidade de aparecerem $3$ defeitos numa parede de $2 \times 2\,m$?
 \end{exerc}
 
 \begin{exerc}\label{exerc2.07}
-Suponha que haja em média $2$ suícidios por ano numa população de $50.000$. Em uma cidade de $100.000$ habitantes, encontre a probabilidade de que um dado ano tenha havido:
+Suponha que haja em mÃ©dia $2$ suÃ­cidios por ano numa populaÃ§Ã£o de $50.000$. Em uma cidade de $100.000$ habitantes, encontre a probabilidade de que um dado ano tenha havido:
 
 \begin{enumerate}[a)]
   \item $0$;
   \item $1$;
   \item $2$;
-  \item $2$ ou mais suicídios.
+  \item $2$ ou mais suicÃ­dios.
 \end{enumerate}
 \end{exerc}
 
 \begin{exerc}\label{exerc2.08}
-Suponha $400$ erros de impressão distribuidos aleatoriamente em um livro de $500$ páginas. Encontre a probabilidade de que uma dada página contenha
+Suponha $400$ erros de impressÃ£o distribuidos aleatoriamente em um livro de $500$ pÃ¡ginas. Encontre a probabilidade de que uma dada pÃ¡gina contenha
 
 \begin{enumerate}[a)]
   \item nenhum erro;
@@ -2356,7 +2356,7 @@ Suponha $400$ erros de impressão distribuidos aleatoriamente em um livro de $500
 \end{exerc}
 
 \begin{exerc}\label{exerc2.09}
-Uma loja atende em média $2$ clientes por hora. Calcular a probabilidade de em uma hora
+Uma loja atende em mÃ©dia $2$ clientes por hora. Calcular a probabilidade de em uma hora
 
 \begin{enumerate}[a)]
   \item atender exatamente $2$ clientes;
@@ -2383,31 +2383,31 @@ Uma loja atende em média $2$ clientes por hora. Calcular a probabilidade de em u
 \end{multicols}
 
 
-\section{Modelos de Distribuição Contínua}
-\label{sec_Modelos de Distribuição Contínuos}
+\section{Modelos de DistribuiÃ§Ã£o ContÃ­nua}
+\label{sec_Modelos de DistribuiÃ§Ã£o ContÃ­nuos}
 
 \subsection{Uniforme}
 
-Uma v. a. contínua $X$ tem distribuição \textit{uniforme} de probabilidade no intervalo $[a,b]$ se sua f.d.p. é dada por
+Uma v. a. contÃ­nua $X$ tem distribuiÃ§Ã£o \textit{uniforme} de probabilidade no intervalo $[a,b]$ se sua f.d.p. Ã© dada por
 
 \myfuncS{f(x)}{k}{a \mei x \mei b}{0}{x < a \text{ ou } x > b}
 
-O gráfico da f.d.p. de $X$ é
+O grÃ¡fico da f.d.p. de $X$ Ã©
 
-\myfig{fig35}{Gráfico da f.d.p. de $X$.}
+\myfig{fig35}{GrÃ¡fico da f.d.p. de $X$.}
 
-O valor de $k$ é
+O valor de $k$ Ã©
 
 \[
 \int_a^b {kdx}  = 1 \imp \left. {kx} \right|_a^b  = 1 \imp k(b - a) = 1 \imp k = \frac{1}
 {{b - a}}
 \]
 
-Logo a f.d.p. é
+Logo a f.d.p. Ã©
 
 \myfuncS{f(x)}{\frac{1}{b - a}}{a \mei x \mei b}{0}{x < a \text{ ou } x > b}
 
-A função de distribuição de $X$ é
+A funÃ§Ã£o de distribuiÃ§Ã£o de $X$ Ã©
 
 \[
 F(x) = \int_a^x {\frac{1}
@@ -2427,9 +2427,9 @@ F(x) = \left\{
 \end{array}\right.
 \end{equation*}
 
-E o gráfico é
+E o grÃ¡fico Ã©
 
-\myfig{fig36}{Gráfico da função distribuição uniforme de $X$.}
+\myfig{fig36}{GrÃ¡fico da funÃ§Ã£o distribuiÃ§Ã£o uniforme de $X$.}
 
 \[
 \begin{gathered}
@@ -2439,7 +2439,7 @@ E o gráfico é
 \]
 
 \begin{ex}
-Um ponto é escolhido no intervalo $[0,2]$. Qual a probabilidade de que esteja entre $1$ e $1,5$?
+Um ponto Ã© escolhido no intervalo $[0,2]$. Qual a probabilidade de que esteja entre $1$ e $1,5$?
 \end{ex}
 
 \begin{sol}
@@ -2463,7 +2463,7 @@ k = \frac{1}{{b - a}} = 0,5
 
 \subsection{Normal ou de Gauss}
 
-Seja $X$ uma v.a. contínua. A variável $X$ segue um \textit{modelo normal} se sua função densidade de probabilidade é dada por
+Seja $X$ uma v.a. contÃ­nua. A variÃ¡vel $X$ segue um \textit{modelo normal} se sua funÃ§Ã£o densidade de probabilidade Ã© dada por
 
 \[
 f(x) = \frac{1}
@@ -2472,17 +2472,17 @@ f(x) = \frac{1}
 {\sigma }} \right)^2 } \right)
 \]
 
-\noindent se $-\infty < x < \infty$.\footnote{Notação: $\exp (x) = e^x$.}
+\noindent se $-\infty < x < \infty$.\footnote{NotaÃ§Ã£o: $\exp (x) = e^x$.}
 
-Paramêtro: $\mu = E(x)$ e $\sigma  = \sqrt{V(x)}$.
+ParamÃªtro: $\mu = E(x)$ e $\sigma  = \sqrt{V(x)}$.
 
-Notação: $X \sim N(\mu, \sigma ^2)$.
+NotaÃ§Ã£o: $X \sim N(\mu, \sigma ^2)$.
 
-\subsubsection{Distribuição normal padrão}
+\subsubsection{DistribuiÃ§Ã£o normal padrÃ£o}
 
-$Z = \frac{X - \mu}{\sigma}$, onde $Z$ é uma v.a.
+$Z = \frac{X - \mu}{\sigma}$, onde $Z$ Ã© uma v.a.
 
-A função densidade de probabilidade é
+A funÃ§Ã£o densidade de probabilidade Ã©
 
 \[
 f(z) = \frac{1}
@@ -2490,7 +2490,7 @@ f(z) = \frac{1}
 {2}z^2 } , - \infty  < z < \infty
 \]
 
-A função distribuição é dada por
+A funÃ§Ã£o distribuiÃ§Ã£o Ã© dada por
 
 \[
 F(z) = \frac{1}
@@ -2512,16 +2512,16 @@ F(z) = \frac{1}
 \end{gathered}
 \]
 
-\subsection{Gráfico da distribuição ou modelo normal}
+\subsection{GrÃ¡fico da distribuiÃ§Ã£o ou modelo normal}
 
 \myfig{fig31}{Curva de Gauss para a v.a. $X$}
 
 \myfig{fig32}{Curva de Gauss para a v.a. $Z$}
 
-A tabela (\ref{tabela01}) no final do livro nos dá a área entre $z = 0$ e um valor de $z_1$ qualquer.
+A tabela (\ref{tabela01}) no final do livro nos dÃ¡ a Ã¡rea entre $z = 0$ e um valor de $z_1$ qualquer.
 
 \[
-\text{área } = P(0 < z < z_1)
+\text{Ã¡rea } = P(0 < z < z_1)
 \]
 
 \begin{ex}
@@ -2550,7 +2550,7 @@ P(z > 1,93) = 0,5 - P(0 < z < 1,93) = 0,5 - 0,4732 = 0,0268
 \end{ex}
 
 \begin{ex}
-As alturas dos alunos de uma escola são v.as. com distribuição normal com média $\mu = 1,60\,m$ e desvio padrão $\sigma  = 0,30\,m$. Encontre a probabilidade de um aluno medir:
+As alturas dos alunos de uma escola sÃ£o v.as. com distribuiÃ§Ã£o normal com mÃ©dia $\mu = 1,60\,m$ e desvio padrÃ£o $\sigma  = 0,30\,m$. Encontre a probabilidade de um aluno medir:
 
 \begin{enumerate}[a)]
   \item entre $1,50\,m$ e $1,8\,m$;
@@ -2596,11 +2596,11 @@ P(x < 1,48) = p(z < -0,4) = 0,5 - P(0 < z < 0,4) = 0,5 - 0,1554 = 0,3446 = 34,46
 \end{sol}
 
 \begin{ex}
-As vendas de um determinado produto têm apresentado distribuição normal com média de $600$ unidades/mês e desvio padrão de $40$ unidades/mês. Se a empresa fabricar $700$ unidades naquele mesmo mês, qual é a probabilidade dela não poder atender a todos os pedidos por estar com a produção completa?
+As vendas de um determinado produto tÃªm apresentado distribuiÃ§Ã£o normal com mÃ©dia de $600$ unidades/mÃªs e desvio padrÃ£o de $40$ unidades/mÃªs. Se a empresa fabricar $700$ unidades naquele mesmo mÃªs, qual Ã© a probabilidade dela nÃ£o poder atender a todos os pedidos por estar com a produÃ§Ã£o completa?
 \end{ex}
 
 \begin{sol}
-$X = $ número de unidades produzidas por mês.
+$X = $ nÃºmero de unidades produzidas por mÃªs.
 
 \[
 z = \frac{x - \mu}{\sigma} = \frac{700 - 600}{40} = 2,5
@@ -2617,17 +2617,17 @@ P(x > 700) = P(z > 2,5) = 0,5 - P(0 < z < 2,5) = 0,5 - 0,4938 = 0,0062 = 0,62\%
 
 \subsection{Exponencial}
 
-Uma v.a. $X$ tem distribuição exponencial com $\lambda > 0$ se a sua f.d.p. é dada por
+Uma v.a. $X$ tem distribuiÃ§Ã£o exponencial com $\lambda > 0$ se a sua f.d.p. Ã© dada por
 
 \myfuncS{f(x)}{\lambda e^{-\lambda x}}{x \mai 0}{0}{x < 0}
 
-O gráfico da f.d.p. de $X$ é
+O grÃ¡fico da f.d.p. de $X$ Ã©
 
-\myfig{fig37}{Gráfico da f.d.p. de $X$.}
+\myfig{fig37}{GrÃ¡fico da f.d.p. de $X$.}
 
 Note que $\int_0^\infty  {\lambda e^{ - \lambda x} dx}  = \left. {\left( { - e^{ - \lambda x} } \right)} \right|_0^\infty   = 1$
 
-A função de distribuição de $X$ é
+A funÃ§Ã£o de distribuiÃ§Ã£o de $X$ Ã©
 
 \[
 F(x) = \int_0^x {\lambda e^{ - \lambda s} ds}  = \left. {\left( { - e^{ - \lambda s} } \right)} \right|_0^x  = 1 - e^{ - \lambda x}
@@ -2637,15 +2637,15 @@ Logo
 
 \myfuncS{F(x)}{1 - e^{ - \lambda x}}{x > 0}{0}{x \mei 0}
 
-A esperança é $E(X) = \frac{1}{\lambda}$ e a variância é $V(X) = \frac{1}{\lambda ^2}$.
+A esperanÃ§a Ã© $E(X) = \frac{1}{\lambda}$ e a variÃ¢ncia Ã© $V(X) = \frac{1}{\lambda ^2}$.
 
-E o gráfico é
+E o grÃ¡fico Ã©
 
-\myfig{fig38}{Gráfico da função distribuição exponencial de $X$.}
+\myfig{fig38}{GrÃ¡fico da funÃ§Ã£o distribuiÃ§Ã£o exponencial de $X$.}
 
 
 \begin{ex}
-Uma v.a. contínua $X$ tem f.d.p. dada por:
+Uma v.a. contÃ­nua $X$ tem f.d.p. dada por:
 
 \myfuncS{f(x)}{\frac{k}{2}e^{-x}}{x \mai 0}{0}{x < 0}
 
@@ -2678,7 +2678,7 @@ ou
 \end{sol}
 
 \begin{ex}
-O tempo de vida (em horas) de um transistor pode ser considerado uma v.a. com distribuição exponencial com $\lambda = 1/500$. Segue-se que a vida média do transistor é $E(T) = 500$ horas e a probabilidade de que ele dure mais do que a média é
+O tempo de vida (em horas) de um transistor pode ser considerado uma v.a. com distribuiÃ§Ã£o exponencial com $\lambda = 1/500$. Segue-se que a vida mÃ©dia do transistor Ã© $E(T) = 500$ horas e a probabilidade de que ele dure mais do que a mÃ©dia Ã©
 
 \[
 P(T > 500) = \int_{500}^\infty  {f(t)dt}  = \frac{1}
@@ -2692,29 +2692,29 @@ P(T > 500) = \int_{500}^\infty  {f(t)dt}  = \frac{1}
 
 
 {\color{blue}
-\section{Exercícios Propostos}
+\section{ExercÃ­cios Propostos}
 }
 \label{EP03}
 \setcounter{exerc}{0}
 \begin{exerc}\label{exerc3.01}
-O salário semanal dos operários da indústria de contrução civil é distribuido normalmente em torno de uma média de $\$ 80$, com desvio padrão de $\$ 5$.
+O salÃ¡rio semanal dos operÃ¡rios da indÃºstria de contruÃ§Ã£o civil Ã© distribuido normalmente em torno de uma mÃ©dia de $\$ 80$, com desvio padrÃ£o de $\$ 5$.
 
 \begin{enumerate}[a)]
-  \item encontre a probabilidade de um operário ter um salário semanal situado entre $\$80$ e $\$83$;
+  \item encontre a probabilidade de um operÃ¡rio ter um salÃ¡rio semanal situado entre $\$80$ e $\$83$;
   \item entre $\$75$ e $\$80$;
   \item entre $\$74$ e $\$82$;
   \item acima de $\$85$;
   \item abaixo de $\$73$;
-  \item diferindo mais que $\$8$ da média.
+  \item diferindo mais que $\$8$ da mÃ©dia.
 \end{enumerate}
 \end{exerc}
 
 \begin{exerc}\label{exerc3.02}
-De uma amostra de $500$ operários da indústria de contrução do problema anterior, quantos esperaríamos que ganhassem salários acima de $\$85$?
+De uma amostra de $500$ operÃ¡rios da indÃºstria de contruÃ§Ã£o do problema anterior, quantos esperarÃ­amos que ganhassem salÃ¡rios acima de $\$85$?
 \end{exerc}
 
 \begin{exerc}\label{exerc3.03}
-A duração de um componente eletrônico pode ser considerada normalmente distribuida com média de $850$ dias e desvio padrão de $45$ dias. Calcular a probabilidade de um componente durar:
+A duraÃ§Ã£o de um componente eletrÃ´nico pode ser considerada normalmente distribuida com mÃ©dia de $850$ dias e desvio padrÃ£o de $45$ dias. Calcular a probabilidade de um componente durar:
 
 \begin{enumerate}[a)]
   \item entre $700$ e $1.000$ dias;
@@ -2725,7 +2725,7 @@ A duração de um componente eletrônico pode ser considerada normalmente distribui
 \end{exerc}
 
 \begin{exerc}\label{exerc3.04}
-Os pesos de $600$ estudantes são normalmente distribuidos com média de $65,3\,Kg$ e desvio padrão $5,5\,Kg$. Encontre o número de alunos que pesam:
+Os pesos de $600$ estudantes sÃ£o normalmente distribuidos com mÃ©dia de $65,3\,Kg$ e desvio padrÃ£o $5,5\,Kg$. Encontre o nÃºmero de alunos que pesam:
 
 \begin{enumerate}[a)]
   \item entre $60$ e $70\,Kg$;
@@ -2734,11 +2734,11 @@ Os pesos de $600$ estudantes são normalmente distribuidos com média de $65,3\,Kg
 \end{exerc}
 
 \begin{exerc}\label{exerc3.05}
-Suponha que a duração de vida de dois equipamentos, $E_1$ e $E_2$, tenha, respectivamente, distribuições $N(45;9)$ e $N(40;36)$. Se o equipamento tiver que ser usado por um período de $45$ horas, qual deles deve ser preferido?
+Suponha que a duraÃ§Ã£o de vida de dois equipamentos, $E_1$ e $E_2$, tenha, respectivamente, distribuiÃ§Ãµes $N(45;9)$ e $N(40;36)$. Se o equipamento tiver que ser usado por um perÃ­odo de $45$ horas, qual deles deve ser preferido?
 \end{exerc}
 
 \begin{exerc}\label{exerc3.06}
-$X$ é uma variável aleatória contínua tal que $X = N(12;25)$. Qual a probabilidade de uma observação ao acaso
+$X$ Ã© uma variÃ¡vel aleatÃ³ria contÃ­nua tal que $X = N(12;25)$. Qual a probabilidade de uma observaÃ§Ã£o ao acaso
 
 \begin{enumerate}[a)]
   \item ser menor do que $-3$?
@@ -2747,23 +2747,23 @@ $X$ é uma variável aleatória contínua tal que $X = N(12;25)$. Qual a probabilida
 \end{exerc}
 
 \begin{exerc}\label{exerc3.07}
-A vida média útil de lavadoras de pratos automáticas é de $1,5$ ano, com desvio padrão de $0,3$ ano. Se são vendidas $12.000$ unidades, quantas esperamos que necessitarão de conserto antes de expirar o período de garantia de um ano?
+A vida mÃ©dia Ãºtil de lavadoras de pratos automÃ¡ticas Ã© de $1,5$ ano, com desvio padrÃ£o de $0,3$ ano. Se sÃ£o vendidas $12.000$ unidades, quantas esperamos que necessitarÃ£o de conserto antes de expirar o perÃ­odo de garantia de um ano?
 \end{exerc}
 
 \begin{exerc}\label{exerc3.08}
-Entre os $4.000$ empregados de uma grande empresa, o QI (quociente de inteligência) é normalmente distribuido com média de $104$ e desvio padrão de $15$. Sabendo-se que uma tarefa específica requer um QI mínimo de $98$ e que aborrece aqueles com QI acima de $110$, quantos empregados estarão adaptados para executar essa tarefa, com base apenas no QI?
+Entre os $4.000$ empregados de uma grande empresa, o QI (quociente de inteligÃªncia) Ã© normalmente distribuido com mÃ©dia de $104$ e desvio padrÃ£o de $15$. Sabendo-se que uma tarefa especÃ­fica requer um QI mÃ­nimo de $98$ e que aborrece aqueles com QI acima de $110$, quantos empregados estarÃ£o adaptados para executar essa tarefa, com base apenas no QI?
 \end{exerc}
 
 \begin{exerc}\label{exerc3.09}
-Uma pessoa tem $20$ minutos para chegar ao escritório. Para tal, pode optar entre dois caminhos; $A$ ou $B$. Sabendo-se que o tempo para percorrer o caminho $A$ é $N(18;25)$ e que o tempo para percorrer $B$ é $N(20;4)$, qual a melhor escolha do trajeto?
+Uma pessoa tem $20$ minutos para chegar ao escritÃ³rio. Para tal, pode optar entre dois caminhos; $A$ ou $B$. Sabendo-se que o tempo para percorrer o caminho $A$ Ã© $N(18;25)$ e que o tempo para percorrer $B$ Ã© $N(20;4)$, qual a melhor escolha do trajeto?
 \end{exerc}
 
 \begin{exerc}\label{exerc3.10}
-Um processo industrial produz canos com diâmetro de $2,00$ polegadas e desvio padrão de $0,01$ polegada. Os canos com diâmetro que varia mais de $0,03$ polegada a contar da média são considerados defeituosos. Em uma produção de $10.000$ canos, quantos esperíamos defeituosos?
+Um processo industrial produz canos com diÃ¢metro de $2,00$ polegadas e desvio padrÃ£o de $0,01$ polegada. Os canos com diÃ¢metro que varia mais de $0,03$ polegada a contar da mÃ©dia sÃ£o considerados defeituosos. Em uma produÃ§Ã£o de $10.000$ canos, quantos esperÃ­amos defeituosos?
 \end{exerc}
 
 \begin{exerc}\label{exerc3.11}
-Suponha que em determinado período do dia, o tempo médio do atendimento em um caixa de banco seja de $5$ minutos. Admitindo que o tempo para atendimento tenha uma distribuição exponencial, determine a probabilidade de um cliente:
+Suponha que em determinado perÃ­odo do dia, o tempo mÃ©dio do atendimento em um caixa de banco seja de $5$ minutos. Admitindo que o tempo para atendimento tenha uma distribuiÃ§Ã£o exponencial, determine a probabilidade de um cliente:
 
 \begin{enumerate}[a)]
   \item esperar mais do que $5$ minutos;
@@ -2773,7 +2773,7 @@ Suponha que em determinado período do dia, o tempo médio do atendimento em um ca
 \end{exerc}
 
 \begin{exerc}\label{exerc3.12}
-O tempo de atendimento numa oficina é aproximadamente exponencial com média de $4$ minutos. Qual a probabilidade de:
+O tempo de atendimento numa oficina Ã© aproximadamente exponencial com mÃ©dia de $4$ minutos. Qual a probabilidade de:
 
 \begin{enumerate}[a)]
   \item espera superior a $4$ minutos?
@@ -2783,17 +2783,17 @@ O tempo de atendimento numa oficina é aproximadamente exponencial com média de $
 \end{exerc}
 
 \begin{exerc}\label{exerc3.13}
-A duração de vida de um certo componente eletrônico é uma variável aleatória com distribuição exponencial com média de $2.000$ horas. Ache a probabilidade de um componente durar:
+A duraÃ§Ã£o de vida de um certo componente eletrÃ´nico Ã© uma variÃ¡vel aleatÃ³ria com distribuiÃ§Ã£o exponencial com mÃ©dia de $2.000$ horas. Ache a probabilidade de um componente durar:
 
 \begin{enumerate}[a)]
-  \item no máximo $2.400$ horas;
-  \item no mínimo $1.600$ horas;
+  \item no mÃ¡ximo $2.400$ horas;
+  \item no mÃ­nimo $1.600$ horas;
   \item entre $1.800$ e $2.200$ horas.
 \end{enumerate}
 \end{exerc}
 
 \begin{exerc}\label{exerc3.14}
-Na região de uma falha geológica, o tempo entre choques posteriores a um terremoto é uma variável aleatória que tem distribuição exponencial com média de $36$ horas. Determine as probabilidades de o tempo entre choques sucessivos:
+Na regiÃ£o de uma falha geolÃ³gica, o tempo entre choques posteriores a um terremoto Ã© uma variÃ¡vel aleatÃ³ria que tem distribuiÃ§Ã£o exponencial com mÃ©dia de $36$ horas. Determine as probabilidades de o tempo entre choques sucessivos:
 
 \begin{enumerate}[a)]
   \item ser inferior a $18$ horas;
@@ -2805,19 +2805,19 @@ Na região de uma falha geológica, o tempo entre choques posteriores a um terremo
 
 %*******************************************************
 \renewcommand\chapterillustration{header02}
-\chapter{Estatística Descritiva}
+\chapter{EstatÃ­stica Descritiva}
 \label{chap02}
 
-\section{Análise Exploratória de Dados}
-\label{sec_Análise Exploratória de Dados}
+\section{AnÃ¡lise ExploratÃ³ria de Dados}
+\label{sec_AnÃ¡lise ExploratÃ³ria de Dados}
 
 \begin{multicols}{2}
 \begin{itemize}
-  \item variáveis
+  \item variÃ¡veis
 
   \begin{itemize}
     \item discretas
-    \item contínuas
+    \item contÃ­nuas
   \end{itemize}
 
   \
@@ -2827,7 +2827,7 @@ Na região de uma falha geológica, o tempo entre choques posteriores a um terremo
   \
 
 
-  \item variáveis
+  \item variÃ¡veis
 
   \begin{itemize}
     \item qualitativas
@@ -2840,24 +2840,24 @@ Na região de uma falha geológica, o tempo entre choques posteriores a um terremo
 
     \begin{itemize}
       \item discretas
-      \item contínuas
+      \item contÃ­nuas
     \end{itemize}
   \end{itemize}
 \end{itemize}
 \end{multicols}
 
 
-\subsection{Distribuição de frequências}
+\subsection{DistribuiÃ§Ã£o de frequÃªncias}
 
 \begin{table}[!htb]
 \centering
 \begin{tabular}{|r|c|c|c|}
 \hline
-   grau de & frequência &  proporção &  proporção \\
- instrução &        $n_i$ & $f_i=\frac{n_i}{n}$ &         $\%$ \\
+   grau de & frequÃªncia &  proporÃ§Ã£o &  proporÃ§Ã£o \\
+ instruÃ§Ã£o &        $n_i$ & $f_i=\frac{n_i}{n}$ &         $\%$ \\
 \hline
-   1º grau &         $12$ &     $0,3333$ &      $33,33$ \\
-   2º grau &         $18$ &     $0,5000$ &      $50,00$ \\
+   1Âº grau &         $12$ &     $0,3333$ &      $33,33$ \\
+   2Âº grau &         $18$ &     $0,5000$ &      $50,00$ \\
   superior &          $6$ &     $0,1667$ &      $16,67$ \\
 \hline
      total &       $n=36$ &          $1$ &        $100$ \\
@@ -2865,35 +2865,35 @@ Na região de uma falha geológica, o tempo entre choques posteriores a um terremo
 \end{tabular}
 
 {\footnotesize Dados da Tabela \ref{tabela02}.}
-\caption{Distribuição de frequência de variável qualitativa.}\label{tabela03}
+\caption{DistribuiÃ§Ã£o de frequÃªncia de variÃ¡vel qualitativa.}\label{tabela03}
 \end{table}
 
 \begin{table}[!htb]
 \centering
 \begin{tabular}{|c|c|c|c|}
 \hline
-nº de filhos & frequência $n_i$ &        $f_i$ &     $f_i \%$ \\
+nÂº de filhos & frequÃªncia $n_i$ &        $f_i$ &     $f_i \%$ \\
 \hline
          $0$ &          $4$ &     $0,1110$ &      $11,10$ \\
          $1$ &          $5$ &     $0,1389$ &      $13,89$ \\
          $2$ &          $7$ &     $0,1944$ &      $19,44$ \\
          $3$ &          $3$ &     $0,0833$ &       $8,33$ \\
          $5$ &          $1$ &     $0,0278$ &       $2,78$ \\
-não respondeu &         $16$ &     $0,4444$ &     $44,44$ \\
+nÃ£o respondeu &         $16$ &     $0,4444$ &     $44,44$ \\
 \hline
      total &         $36$ &          $1$ &        $100$ \\
 \hline
 \end{tabular}
 
 {\footnotesize Dados da Tabela \ref{tabela02}.}
-\caption{Distribuição de frequência da variável número de filhos.}\label{tabela04}
+\caption{DistribuiÃ§Ã£o de frequÃªncia da variÃ¡vel nÃºmero de filhos.}\label{tabela04}
 \end{table}
 
 \begin{table}[!htb]
 \centering
 \begin{tabular}{|c|c|c|c|}
 \hline
-{\scriptsize classes de salários} &        $n_i$ &        $f_i$ &     $f_i \%$ \\
+{\scriptsize classes de salÃ¡rios} &        $n_i$ &        $f_i$ &     $f_i \%$ \\
 \hline
         $4 \vdash 8$ &         $10$ &     $0,2778$ &      $27,78$ \\
        $8 \vdash 12$ &         $12$ &     $0,3333$ &      $33,33$ \\
@@ -2906,7 +2906,7 @@ não respondeu &         $16$ &     $0,4444$ &     $44,44$ \\
 \end{tabular}
 
 {\footnotesize Dados da Tabela \ref{tabela02}.}
-\caption{Distribuição de frequência da variável salário.}\label{tabela05}
+\caption{DistribuiÃ§Ã£o de frequÃªncia da variÃ¡vel salÃ¡rio.}\label{tabela05}
 \end{table}
 
 
@@ -2914,37 +2914,37 @@ não respondeu &         $16$ &     $0,4444$ &     $44,44$ \\
 \newpage
 
 
-\section{Representação gráfica das variáveis quantitativas: discretas e contínuas}
-\label{sec_Representação gráfica das variáveis quantitativas discretas e contínuas}
+\section{RepresentaÃ§Ã£o grÃ¡fica das variÃ¡veis quantitativas: discretas e contÃ­nuas}
+\label{sec_RepresentaÃ§Ã£o grÃ¡fica das variÃ¡veis quantitativas discretas e contÃ­nuas}
 
-\myfig{fig33}{Gráfico de variável discreta.}
+\myfig{fig33}{GrÃ¡fico de variÃ¡vel discreta.}
 
-\myfig{fig34}{Gráfico de variável contínua.}
+\myfig{fig34}{GrÃ¡fico de variÃ¡vel contÃ­nua.}
 
 \newpage
 
-\section{Medidas associadas a variáveis quantitativas}
+\section{Medidas associadas a variÃ¡veis quantitativas}
 
 \begin{itemize}
-  \item Medidas de posição: média, mediana e moda.
-  \item Separatrizes: mediana, quartis, decis e centis (contínuas).
-  \item Medidas de variabilidade: desvio médio, variância e desvio padrão.
+  \item Medidas de posiÃ§Ã£o: mÃ©dia, mediana e moda.
+  \item Separatrizes: mediana, quartis, decis e centis (contÃ­nuas).
+  \item Medidas de variabilidade: desvio mÃ©dio, variÃ¢ncia e desvio padrÃ£o.
 \end{itemize}
 
-\subsection{Medidas de posição}
+\subsection{Medidas de posiÃ§Ã£o}
 
-São valores representativos de uma série de dados. As medidas mais usadas são: média aritmética, mediana e moda (variáveis discretas).
+SÃ£o valores representativos de uma sÃ©rie de dados. As medidas mais usadas sÃ£o: mÃ©dia aritmÃ©tica, mediana e moda (variÃ¡veis discretas).
 
-\subsubsection{Média}
+\subsubsection{MÃ©dia}
 
-\textit{Média}(Me) é a soma dos valores da série de dados dividido pelo número desses valores.
+\textit{MÃ©dia}(Me) Ã© a soma dos valores da sÃ©rie de dados dividido pelo nÃºmero desses valores.
 
 \[
 \me = \sum\limits_{i = 1}^n {\frac{{x_i }}{n}} {\text{ ou }}\bar x  = \frac{1}{n}\sum\limits_{i = 1}^n {x_i }
 \]
 
 \begin{ex}
-Dados os números $3,4,7,8$ e $8$.
+Dados os nÃºmeros $3,4,7,8$ e $8$.
 
 \[
 \me = \frac{{3 + 4 + 7 + 8 + 8}}{5} = \frac{{30}}{5} = 6
@@ -2954,10 +2954,10 @@ Dados os números $3,4,7,8$ e $8$.
 
 \subsubsection{Moda}
 
-\textit{Moda}(Mo) é o elemento de maior frequência.
+\textit{Moda}(Mo) Ã© o elemento de maior frequÃªncia.
 
 \begin{ex}
-Dados os números $1,1,1,1,1$ e $8$.
+Dados os nÃºmeros $1,1,1,1,1$ e $8$.
 
 \[
 \mo = 1
@@ -2965,21 +2965,21 @@ Dados os números $1,1,1,1,1$ e $8$.
 \end{ex}
 
 \begin{ex}
-Dados os números $1,1,1,2,2,2,8,8$ e $9$.
+Dados os nÃºmeros $1,1,1,2,2,2,8,8$ e $9$.
 
 \[
 \mo = 1 \text{ e } 2 \text{ bimodal}
 \]
 \end{ex}
 
-Pode haver mais de uma moda, ou seja, a distribuição pode ser bimodal, trimodal ou polimodal.
+Pode haver mais de uma moda, ou seja, a distribuiÃ§Ã£o pode ser bimodal, trimodal ou polimodal.
 
 \subsubsection{Mediana}
 
-\textit{Mediana}(Md) é a realização que ocupa a posição central de um grupo de dados quando este está ordenado de forma crescente ou decrescente.
+\textit{Mediana}(Md) Ã© a realizaÃ§Ã£o que ocupa a posiÃ§Ã£o central de um grupo de dados quando este estÃ¡ ordenado de forma crescente ou decrescente.
 
 \begin{ex}
-Dados os números $3,4,7,8$ e $8$. Número ímpar de observações.
+Dados os nÃºmeros $3,4,7,8$ e $8$. NÃºmero Ã­mpar de observaÃ§Ãµes.
 
 \[
 \md = 7
@@ -2987,27 +2987,27 @@ Dados os números $3,4,7,8$ e $8$. Número ímpar de observações.
 \end{ex}
 
 \begin{ex}
-Dados os números $9,3,4,7,8$ e $8$.
+Dados os nÃºmeros $9,3,4,7,8$ e $8$.
 
-Reagrupando os números, temos: $3,4,7,8,8,9$. Os dois números do meio são $7$ e $8$, então
+Reagrupando os nÃºmeros, temos: $3,4,7,8,8,9$. Os dois nÃºmeros do meio sÃ£o $7$ e $8$, entÃ£o
 
 \[
 \md = \frac{7 + 8}{2} = 7,5
 \]
 \end{ex}
 
-\subsubsection{Desvio Médio}
+\subsubsection{Desvio MÃ©dio}
 
-\textit{Desvio Médio}(DM) é a distância média de cada dado em relação à sua média aritmética.
+\textit{Desvio MÃ©dio}(DM) Ã© a distÃ¢ncia mÃ©dia de cada dado em relaÃ§Ã£o Ã  sua mÃ©dia aritmÃ©tica.
 
 \[
 DM = \frac{{\sum\limits_{i = 1}^n {|x_i  - \bar x|} }}
 {n}
 \]
 
-\subsubsection{Variância}
+\subsubsection{VariÃ¢ncia}
 
-\textit{Variância}($\var$ ou $V$) mede a concentração média dos dados em relação à sua média.
+\textit{VariÃ¢ncia}($\var$ ou $V$) mede a concentraÃ§Ã£o mÃ©dia dos dados em relaÃ§Ã£o Ã  sua mÃ©dia.
 
 \[
 V = \frac{{\sum\limits_{i = 1}^n {\left( {x_i  - \bar x} \right)^2 } }}
@@ -3019,7 +3019,7 @@ DP = \sqrt{V}
 \]
 
 \begin{ex}
-A partir da tabela \ref{tabela02} temos que $\bar x = 1,65$. Então para os valores $0,1,2,3$ e $5$ obtemos o desvio médio:
+A partir da tabela \ref{tabela02} temos que $\bar x = 1,65$. EntÃ£o para os valores $0,1,2,3$ e $5$ obtemos o desvio mÃ©dio:
 
 \[
 0 - 1,65 =  -1,65; 1 - 1,65 = -0,65; 2 - 1,65 = 0,35; 3 - 1,65 = 1,35; 5 - 1,65 = 3,35
@@ -3039,28 +3039,28 @@ Logo,
 
 \end{ex}
 
-\subsubsection{Média aritmética}
+\subsubsection{MÃ©dia aritmÃ©tica}
 
-Definimos \textit{média aritmética} do seguinte modo:
+Definimos \textit{mÃ©dia aritmÃ©tica} do seguinte modo:
 
 \[
 \overline x  = \frac{{\sum\limits_{i = 1}^n {f_i Pm_i } }}
 {{\sum\limits_{i = 1}^n {f_i } }}, \text{ onde}
 \]
 
-$f_i:$ frequência simples
+$f_i:$ frequÃªncia simples
 
-$P_m:$ ponto médio da classe
+$P_m:$ ponto mÃ©dio da classe
 
-$n:$ número de classes
+$n:$ nÃºmero de classes
 
 \begin{ex}\label{ex02}
-Usaremos a tabela a seguir para os próximos exemplos.
+Usaremos a tabela a seguir para os prÃ³ximos exemplos.
 
 \begin{table}[!htb]
 \centering
 \begin{tabular}{c|c|c|c|c}
-estatura (cm) & frequência $f_i$ &       $Pm_i$ &    $f_iPm_i$ &        $fac$ \\
+estatura (cm) & frequÃªncia $f_i$ &       $Pm_i$ &    $f_iPm_i$ &        $fac$ \\
 \hline
     $150 \vdash 156$ &          $5$ &        $153$ &        $765$ &          $5$ \\
     $156 \vdash 162$ &          $4$ &        $159$ &        $636$ &          $9$ \\
@@ -3094,11 +3094,11 @@ E_m  = \frac{{\sum {f_i } }}{2}{\text{ ou }}\frac{N}{2}
 
 $li:$ limite inferior da classe mediana
 
-$E_m:$ posição ocupada pelo elemento mediano
+$E_m:$ posiÃ§Ã£o ocupada pelo elemento mediano
 
-$fac ant:$ frequência acumulada até a classe mediana
+$fac ant:$ frequÃªncia acumulada atÃ© a classe mediana
 
-$f_i:$ frequência absoluta da classe mediana
+$f_i:$ frequÃªncia absoluta da classe mediana
 
 $h:$ amplitude do intervalo da classe mediana
 
@@ -3110,36 +3110,36 @@ $li = 168; fac ant = 28; h = 6; f_i = 18$.
  \imp Me = 168 + \left[ {\frac{{38 - 28}}{{18}}} \right].6 \cong 170,14\,cm
 \]
 
-\subsubsection{Método gráfico}
+\subsubsection{MÃ©todo grÃ¡fico}
 
 \begin{enumerate}[a)]
   \item $y = fac; x = $ classes
-  \item A partir da fórmula $\frac{{\sum\limits_{i = 1}^n {f_i } }}{2}$ determinamos a posição do elemento mediano ou $E_m$.
-  \item Traçamos uma paralela ao eixo $x$ em $E_m$, que intercepte a linha (poligonal) que ligue os extremos da classe, em seguida traçamos uma perpendicular no ponto de intersecção.
+  \item A partir da fÃ³rmula $\frac{{\sum\limits_{i = 1}^n {f_i } }}{2}$ determinamos a posiÃ§Ã£o do elemento mediano ou $E_m$.
+  \item TraÃ§amos uma paralela ao eixo $x$ em $E_m$, que intercepte a linha (poligonal) que ligue os extremos da classe, em seguida traÃ§amos uma perpendicular no ponto de intersecÃ§Ã£o.
 \end{enumerate}
 
-\myfig{fig39}{Gráfico da tabela \ref{tabela06}.}
+\myfig{fig39}{GrÃ¡fico da tabela \ref{tabela06}.}
 
 \newpage
 
 \subsubsection{Moda}
 
-A moda é determinada por
+A moda Ã© determinada por
 
 \[
 Mo = li + \left[ {\frac{{f_{\max }  - f_{ant\max } }}
 {{2f_{\max }  - (f_{ant}  + f_{\text{post}} )}}} \right]h,{\text{ onde}}
 \]
 
-$li:$ limite inferior da classe de maior frequência
+$li:$ limite inferior da classe de maior frequÃªncia
 
-$f_{\max}:$ frequência de maior ocorrência
+$f_{\max}:$ frequÃªncia de maior ocorrÃªncia
 
-$f_{ant\max}:$ frequência anterior a de maior ocorrência
+$f_{ant\max}:$ frequÃªncia anterior a de maior ocorrÃªncia
 
-$f_{\text{post}}:$ frequência posterior a de maior ocorrência
+$f_{\text{post}}:$ frequÃªncia posterior a de maior ocorrÃªncia
 
-$h:$ amplitude da classe modal (maior ocorrência)
+$h:$ amplitude da classe modal (maior ocorrÃªncia)
 
 \begin{ex}
 Da tabela \ref{tabela06}, temos: $li = 162; f_{\max} = 19; f_{ant\max} = 4; f_{\text{post}} = 18; h = 6$.
@@ -3154,7 +3154,7 @@ Mo = 162 + \left[ {\frac{{19 - 4}}{{2.19 - (4 + 18)}}} \right]6 = 167,625
 
 \subsubsection{Quartis}
 
-Divide a distribuição em quatro partes iguais.
+Divide a distribuiÃ§Ã£o em quatro partes iguais.
 
 \[
 Q_i  = li + \left[ {\frac{{E_{q_i }  - facant}}{{f_i {\text{ da classe }}}}} \right]h,i = 1,2,3
@@ -3167,7 +3167,7 @@ E_{q_i }  = \frac{{i.n}}{4} \quad n = \sum\limits_{i = 1}^n {f_i }
 
 \subsubsection{Decis}
 
-Divide a distribuição em dez partes iguais, é dada por
+Divide a distribuiÃ§Ã£o em dez partes iguais, Ã© dada por
 
 \[
 D_i  = li + \left[ {\frac{{E_{d_i }  - facant}}{{f_i {\text{ da classe }}}}} \right]h,i = 1,2,...,9
@@ -3180,7 +3180,7 @@ E_{d_i }  = \frac{{i.n}}{10}
 
 \subsubsection{Centis}
 
-Divide a distribuição em cem partes iguais, é dada por
+Divide a distribuiÃ§Ã£o em cem partes iguais, Ã© dada por
 
 \[
 C_i  = li + \left[ {\frac{{E_{c_i }  - facant}}{{f_i {\text{ da classe }}}}} \right]h,i = 1,2,...,99
@@ -3227,11 +3227,11 @@ Do exemplo \ref{ex02}, calcule $Q_2, D_8, D_{25}$.
 
 \end{ex}
 
-\section{Medidas de dispersão quantitativas de v.a. contínuas}
+\section{Medidas de dispersÃ£o quantitativas de v.a. contÃ­nuas}
 
 \subsubsection{Amplitude total}
 
-É a diferença entre o maior e o menor dos valores da série.
+Ã‰ a diferenÃ§a entre o maior e o menor dos valores da sÃ©rie.
 
 \[
 R = X_{\max} - X_{\min}
@@ -3241,9 +3241,9 @@ R = X_{\max} - X_{\min}
 $192 - 150 = 42$
 \end{ex}
 
-\subsubsection{Desvio médio}
+\subsubsection{Desvio mÃ©dio}
 
-Medida da dispersão dos dados em relação a média.
+Medida da dispersÃ£o dos dados em relaÃ§Ã£o a mÃ©dia.
 
 \[
 \boxed{DM = \frac{{\sum {|d_i |f_i } }}{n}}
@@ -3251,11 +3251,11 @@ Medida da dispersão dos dados em relação a média.
 
 $d_i = x_i - \bar x$
 
-\noindent onde $\bar x$ é a média aritmética das amostras.
+\noindent onde $\bar x$ Ã© a mÃ©dia aritmÃ©tica das amostras.
 
-\subsubsection{Variância}
+\subsubsection{VariÃ¢ncia}
 
-Média aritmética de cada desvio.
+MÃ©dia aritmÃ©tica de cada desvio.
 
 \[
 \boxed{S^2  = \frac{{\sum {\left( {x_i  - \overline x } \right)^2 .f_i } }}
@@ -3265,7 +3265,7 @@ Média aritmética de cada desvio.
 \]
 
 
-\subsubsection{Desvio Padrão}
+\subsubsection{Desvio PadrÃ£o}
 
 \[
 \boxed{DP = \sqrt S }
@@ -3276,14 +3276,14 @@ Média aritmética de cada desvio.
 \newpage
 %%----------------------------------------------------------------------
 {\color{blue}
-\section{Exercícios Propostos}
+\section{ExercÃ­cios Propostos}
 }
 \label{EP04}
 
 \begin{multicols}{2}
 \setcounter{exerc}{0}
 \begin{exerc}\label{exerc4.01}
-Dadas as distribuições abaixo, calcule a média, a mediana e a moda.
+Dadas as distribuiÃ§Ãµes abaixo, calcule a mÃ©dia, a mediana e a moda.
 
 \begin{enumerate}[a)]
   \item
@@ -3308,7 +3308,7 @@ Dadas as distribuições abaixo, calcule a média, a mediana e a moda.
 \end{exerc}
 
 \begin{exerc}\label{exerc4.02}
-Dadas as distribuições abaixo, calcule a média, mediana, moda, $1^\circ$ e $3^\circ$ quartil, $5^\circ$ e $7^\circ$ decil e $60^\circ$ e $80^\circ$ centil.
+Dadas as distribuiÃ§Ãµes abaixo, calcule a mÃ©dia, mediana, moda, $1^\circ$ e $3^\circ$ quartil, $5^\circ$ e $7^\circ$ decil e $60^\circ$ e $80^\circ$ centil.
 
 \begin{enumerate}[a)]
 %a
@@ -3316,7 +3316,7 @@ Dadas as distribuições abaixo, calcule a média, mediana, moda, $1^\circ$ e $3^\c
 
 \begin{tabular}{|c|c|}
 \hline
-estatura (cm) & nº de pessoas ($f_i$) \\
+estatura (cm) & nÂº de pessoas ($f_i$) \\
 \hline
     $140 \vdash 145$ &          $9$ \\
 \hline
@@ -3392,11 +3392,11 @@ diametro (pol) &        $f_i$ \\
 \columnbreak
 
 \begin{exerc}\label{exerc4.03}
-Os dados abaixo representam as vendas semanais, em classes de salários mínimos, de vendedores de gêneros alimentícios. Calcule a média, mediana e faça o histograma.
+Os dados abaixo representam as vendas semanais, em classes de salÃ¡rios mÃ­nimos, de vendedores de gÃªneros alimentÃ­cios. Calcule a mÃ©dia, mediana e faÃ§a o histograma.
 
 \begin{tabular}{|c|c|}
 \hline
-vendas semanais & nº de vendedores \\
+vendas semanais & nÂº de vendedores \\
 \hline
       $30 \vdash 35$ &          $2 $\\
 \hline
@@ -3421,7 +3421,7 @@ vendas semanais & nº de vendedores \\
 \end{exerc}
 
 \begin{exerc}\label{exerc4.04}
-Em uma granja foi observada a distribuição dos frangos com relação ao peso, que era o seguinte:
+Em uma granja foi observada a distribuiÃ§Ã£o dos frangos com relaÃ§Ã£o ao peso, que era o seguinte:
 
 \begin{tabular}{|c|c|}
 \hline
@@ -3444,14 +3444,14 @@ peso (gramas) &        $f_i$ \\
 \end{tabular}
 
 \begin{enumerate}[a)]
-  \item Qual é a média da distribuição?
+  \item Qual Ã© a mÃ©dia da distribuiÃ§Ã£o?
   \item Construa o histograma.
-  \item Queremos dividir os frangos em quatro categorias, com relação ao peso, de modo que: os $20\%$ mais leves sejam da categoria $D$; os $30\%$ seguintes da categoria $C$; os $30\%$ seguintes sejam da categoria $B$ e os $20\%$ restantes sejam da categoria $A$ (isto é, os $20\%$ mais pesados). Quais os limites de peso entre as categorias $A,B,C$ e $D$?
+  \item Queremos dividir os frangos em quatro categorias, com relaÃ§Ã£o ao peso, de modo que: os $20\%$ mais leves sejam da categoria $D$; os $30\%$ seguintes da categoria $C$; os $30\%$ seguintes sejam da categoria $B$ e os $20\%$ restantes sejam da categoria $A$ (isto Ã©, os $20\%$ mais pesados). Quais os limites de peso entre as categorias $A,B,C$ e $D$?
 \end{enumerate}
 \end{exerc}
 
 \begin{exerc}\label{exerc4.05}
-Os dados abaixo referem-se aos salários pagos a $63$ funcionários da Empresa ``Peta S.A.'' ($\$\,100,00$).
+Os dados abaixo referem-se aos salÃ¡rios pagos a $63$ funcionÃ¡rios da Empresa ``Peta S.A.'' ($\$\,100,00$).
 
 \begin{tabular}{|r|r|r|r|r|r|r|}
 \hline
@@ -3479,24 +3479,24 @@ Pede-se:
 
 \begin{enumerate}[a)]
   \item determine a amplitude da amostra;
-  \item o número de classes;
+  \item o nÃºmero de classes;
   \item a amplitude das classes;
-  \item montar uma tabela de distribuição de frequência para a amostra contendo a frequência absoluta, frequência relativa, frequência acumulada e frequência percentual;
-  \item pontos médios das classes;
+  \item montar uma tabela de distribuiÃ§Ã£o de frequÃªncia para a amostra contendo a frequÃªncia absoluta, frequÃªncia relativa, frequÃªncia acumulada e frequÃªncia percentual;
+  \item pontos mÃ©dios das classes;
   \item histograma;
-  \item polígono de frequência;
-  \item salário médio;
-  \item salário modal;
-  \item salário mediano;
-  \item determinar a medida que deixa $\mfrac{1}{4}$ dos salários;
-  \item determinar a medida que deixa $75\%$ dos salários;
-  \item determinar a medida que deixa $30\%$ dos salários;
-  \item determinar a medida que deixa $77\%$ dos salários;
+  \item polÃ­gono de frequÃªncia;
+  \item salÃ¡rio mÃ©dio;
+  \item salÃ¡rio modal;
+  \item salÃ¡rio mediano;
+  \item determinar a medida que deixa $\mfrac{1}{4}$ dos salÃ¡rios;
+  \item determinar a medida que deixa $75\%$ dos salÃ¡rios;
+  \item determinar a medida que deixa $30\%$ dos salÃ¡rios;
+  \item determinar a medida que deixa $77\%$ dos salÃ¡rios;
 \end{enumerate}
 \end{exerc}
 
 \begin{exerc}\label{exerc4.06}
-Determinar a média e a mediana dos conjuntos de números:
+Determinar a mÃ©dia e a mediana dos conjuntos de nÃºmeros:
 
 \begin{enumerate}[a)]
   \item $5,4,8,3,7,2,9$
@@ -3505,7 +3505,7 @@ Determinar a média e a mediana dos conjuntos de números:
 \end{exerc}
 
 \begin{exerc}\label{exerc4.07}
-Determinar a mediana, a média e a moda dos conjuntos de números:
+Determinar a mediana, a mÃ©dia e a moda dos conjuntos de nÃºmeros:
 
 \begin{enumerate}[a)]
   \item $7,4,10,9,15,12,7,9,7$
@@ -3514,16 +3514,16 @@ Determinar a mediana, a média e a moda dos conjuntos de números:
 \end{exerc}
 
 \begin{exerc}\label{exerc4.08}
-Na companhia $A$, a média de salários é de $10.000$ unidades e o $3^\circ$ quartil é $5.000$. Se você se apresentasse como candidato a essa firma e se seu salário fosse escolhido ao acaso entre todos os possíves salários, o que seria mais provável: ganhar mais ou menos que $5.000$ unidades?
+Na companhia $A$, a mÃ©dia de salÃ¡rios Ã© de $10.000$ unidades e o $3^\circ$ quartil Ã© $5.000$. Se vocÃª se apresentasse como candidato a essa firma e se seu salÃ¡rio fosse escolhido ao acaso entre todos os possÃ­ves salÃ¡rios, o que seria mais provÃ¡vel: ganhar mais ou menos que $5.000$ unidades?
 \end{exerc}
 
 \begin{exerc}\label{exerc4.09}
-O número de desquites na cidade, de acordo com a duração do casamento, está representado na tabela abaixo:
+O nÃºmero de desquites na cidade, de acordo com a duraÃ§Ã£o do casamento, estÃ¡ representado na tabela abaixo:
 
 % Table generated by Excel2LaTeX from sheet 'Plan1'
 \begin{tabular}{|c|c|}
 \hline
-anos de casamento & nº de desquites \\
+anos de casamento & nÂº de desquites \\
 \hline
         $0 \vdash 6$ &       $2800$ \\
 \hline
@@ -3538,26 +3538,26 @@ anos de casamento & nº de desquites \\
 \end{tabular}
 
 \begin{enumerate}[a)]
-  \item Qual a duração média dos casamentos? E a mediana?
-  \item Construa o histograma da distribuição;
+  \item Qual a duraÃ§Ã£o mÃ©dia dos casamentos? E a mediana?
+  \item Construa o histograma da distribuiÃ§Ã£o;
   \item Encontre o $1^\circ$ e o $9^\circ$ decil;
   \item Encontre o $3^\circ$ quartil e o $99^\circ$ percentil.
 \end{enumerate}
 \end{exerc}
 
 \begin{exerc}\label{exerc4.10}
-Em certa empresa trabalham $4$ analistas de mercado, $2$ supervisores, $1$ chefe de seção e $1$ gerente, que ganham respectivamente: $R\$\,1.300,00;R\$\,1.600,00;R\$\,1.750,00$ e $R\$\,2.500,00$. Qual o valor do salário médio desses funcionários?
+Em certa empresa trabalham $4$ analistas de mercado, $2$ supervisores, $1$ chefe de seÃ§Ã£o e $1$ gerente, que ganham respectivamente: $R\$\,1.300,00;R\$\,1.600,00;R\$\,1.750,00$ e $R\$\,2.500,00$. Qual o valor do salÃ¡rio mÃ©dio desses funcionÃ¡rios?
 \end{exerc}
 
 \end{multicols}
 %%----------------------------------------------------------------------
 \newpage
 
-\section{A Estatística na escola}
+\section{A EstatÃ­stica na escola}
 
-\subsection*{Evolução de matrículas (por série e global)}
+\subsection*{EvoluÃ§Ã£o de matrÃ­culas (por sÃ©rie e global)}
 
-\textbf{Objetivo}: verificar se o número de matriculados vem decrescendo ou crescendo.
+\textbf{Objetivo}: verificar se o nÃºmero de matriculados vem decrescendo ou crescendo.
 
 \begin{ex}
 
@@ -3566,9 +3566,9 @@ Em certa empresa trabalham $4$ analistas de mercado, $2$ supervisores, $1$ chefe
 \begin{center}
 \begin{tabular}{|c|c|c|c|}
 \hline
-\multicolumn{ 1}{|c|}{Ano} & \multicolumn{ 1}{|c|}{Matrículas} & \multicolumn{ 1}{|c|}{Vagas} & Matrículas em relação \\
+\multicolumn{ 1}{|c|}{Ano} & \multicolumn{ 1}{|c|}{MatrÃ­culas} & \multicolumn{ 1}{|c|}{Vagas} & MatrÃ­culas em relaÃ§Ã£o \\
 
-\multicolumn{ 1}{|c|}{} & \multicolumn{ 1}{|c|}{} & \multicolumn{ 1}{|c|}{} & às vagas (\%) \\
+\multicolumn{ 1}{|c|}{} & \multicolumn{ 1}{|c|}{} & \multicolumn{ 1}{|c|}{} & Ã s vagas (\%) \\
 \hline
       $1970$ &        $110$ &        $120$ &       $91,7$ \\
 \hline
@@ -3585,22 +3585,22 @@ Em certa empresa trabalham $4$ analistas de mercado, $2$ supervisores, $1$ chefe
 
 \end{ex}
 
-\subsection*{Recuperações (por turma ou disciplina, por série e global)}
+\subsection*{RecuperaÃ§Ãµes (por turma ou disciplina, por sÃ©rie e global)}
 
-\textbf{Objetivo}: sugerir providências na melhoria do ensino quando da ocorrência de recuperações. Podem ocorrer as seguintes situações:
+\textbf{Objetivo}: sugerir providÃªncias na melhoria do ensino quando da ocorrÃªncia de recuperaÃ§Ãµes. Podem ocorrer as seguintes situaÃ§Ãµes:
 
 \begin{enumerate}
-  \item grande quantidade de alunos terem ficado em recuperação;
-  \item nenhum ou poucos alunos terem ficado em recuperação.
+  \item grande quantidade de alunos terem ficado em recuperaÃ§Ã£o;
+  \item nenhum ou poucos alunos terem ficado em recuperaÃ§Ã£o.
 \end{enumerate}
 
-Um indicador que pode ser utilizado é o chamado coeficiente de recuperações
+Um indicador que pode ser utilizado Ã© o chamado coeficiente de recuperaÃ§Ãµes
 
 \[
 C.\operatorname{Rec} = \frac{{\operatorname{Rec}}}{M}.100\%
 \]
 
-\noindent onde $\operatorname{Rec}$ é o número de alunos que ficaram em recuperação e $M$ é o número total de alunos (na turma ou disciplina, na série, na escola, conforme o caso considerado).
+\noindent onde $\operatorname{Rec}$ Ã© o nÃºmero de alunos que ficaram em recuperaÃ§Ã£o e $M$ Ã© o nÃºmero total de alunos (na turma ou disciplina, na sÃ©rie, na escola, conforme o caso considerado).
 
 \begin{ex}
 
@@ -3609,68 +3609,68 @@ C.\operatorname{Rec} = \frac{{\operatorname{Rec}}}{M}.100\%
 \begin{center}
 \begin{tabular}{|c|c|c|r|}
 \hline
-Disciplina & Matriculados & Em recuperação &     C. Rec \\
+Disciplina & Matriculados & Em recuperaÃ§Ã£o &     C. Rec \\
 \hline
- Português &       1200 &        300 &     25,0\% \\
+ PortuguÃªs &       1200 &        300 &     25,0\% \\
 \hline
-Matemática &       1200 &        400 &     33,3\% \\
+MatemÃ¡tica &       1200 &        400 &     33,3\% \\
 \hline
-Ciências Naturais &       1000 &        100 &     10,0\% \\
+CiÃªncias Naturais &       1000 &        100 &     10,0\% \\
 \hline
-Ciências Sociais &        800 &         50 &      6,3\% \\
+CiÃªncias Sociais &        800 &         50 &      6,3\% \\
 \hline
     Ingles &        500 &         80 &     16,0\% \\
 \hline
-    Música &       1200 &         20 &      1,7\% \\
+    MÃºsica &       1200 &         20 &      1,7\% \\
 \hline
 \end{tabular}
 \end{center}
 
-Será que houve anormalidade?
+SerÃ¡ que houve anormalidade?
 \end{ex}
 
-\subsection*{Evasão de alunos (por série e global)}
+\subsection*{EvasÃ£o de alunos (por sÃ©rie e global)}
 
-\textbf{Objetivo}: revelar a existência de uma série de problemas que uma vez solucionados melhorariam bastante o ensino na escola.
+\textbf{Objetivo}: revelar a existÃªncia de uma sÃ©rie de problemas que uma vez solucionados melhorariam bastante o ensino na escola.
 
-Um indicador é o chamado coeficiente de evasão
+Um indicador Ã© o chamado coeficiente de evasÃ£o
 
 \[
 C.E. = \frac{E}{M}.100\%
 \]
 
-\noindent onde $E$ é o número de alunos que saíram da escola e $M$ é o número de alunos matriculados.
+\noindent onde $E$ Ã© o nÃºmero de alunos que saÃ­ram da escola e $M$ Ã© o nÃºmero de alunos matriculados.
 
 \begin{ex}
-Suponhamos que dos $1200$ alunos da escola A, matriculados no início do ano, havia no final do ano apenas $930$.
+Suponhamos que dos $1200$ alunos da escola A, matriculados no inÃ­cio do ano, havia no final do ano apenas $930$.
 
 \[
 C.E. = \frac{(1200 - 930)}{1200}.100\% = 22,5\%
 \]
 
-Se nesta escola, na $5ª$ série, houve $200$ matrículas iniciais e no fim do ano só se contaram $150$ alunos, então
+Se nesta escola, na $5Âª$ sÃ©rie, houve $200$ matrÃ­culas iniciais e no fim do ano sÃ³ se contaram $150$ alunos, entÃ£o
 
 \[
 C.E. = \frac{(200 - 150)}{200}.100\% = 25\%
 \]
 \end{ex}
 
-\subsection*{Produtividade anual (por turma, por série ou global)}
+\subsection*{Produtividade anual (por turma, por sÃ©rie ou global)}
 
-\textbf{Objetivo}: indicar se o rendimento dos alunos é satisfatório ou não.
+\textbf{Objetivo}: indicar se o rendimento dos alunos Ã© satisfatÃ³rio ou nÃ£o.
 
 \[
 C.P.A. = \frac{A}{N}.100\%
 \]
 
-\noindent onde $A$ é o número de alunos aprovados e $N$ é o número de alunos no final do ano.
+\noindent onde $A$ Ã© o nÃºmero de alunos aprovados e $N$ Ã© o nÃºmero de alunos no final do ano.
 
-\subsection*{Análise dos resultados numa prova}
+\subsection*{AnÃ¡lise dos resultados numa prova}
 
 \begin{center}
 \begin{tikzpicture}[x=2ex,y=2ex]
-  \draw (0,0) node[left] {aplicação de uma prova};
-  \draw[<->] (2,1) node[right] {fácil demais} -- (0,0) -- (2,-1) node[right] {difícil demais};
+  \draw (0,0) node[left] {aplicaÃ§Ã£o de uma prova};
+  \draw[<->] (2,1) node[right] {fÃ¡cil demais} -- (0,0) -- (2,-1) node[right] {difÃ­cil demais};
 \end{tikzpicture}
 \end{center}
 
@@ -3698,22 +3698,22 @@ $8,1 \vdash 10,0$ &          $4$ &      $6,7\%$ \\
 \end{tabular}
 \end{center}
 
-Conclusões: $16,7\% + 33,3\% = 50\%$ dos alunos conseguiram notas inferiores ou iguais a $4$. Por outro lado $18,3\% + 6,7\% = 25\%$ conseguiram notas superiores a $6$. Isso significa ou que a prova foi difícil demais ou a turma não estudou o bastante. Seria interessante determinar a média e a dispersão das notas.
+ConclusÃµes: $16,7\% + 33,3\% = 50\%$ dos alunos conseguiram notas inferiores ou iguais a $4$. Por outro lado $18,3\% + 6,7\% = 25\%$ conseguiram notas superiores a $6$. Isso significa ou que a prova foi difÃ­cil demais ou a turma nÃ£o estudou o bastante. Seria interessante determinar a mÃ©dia e a dispersÃ£o das notas.
 \end{ex}
 
-\subsection*{Comparação dos resultados de várias provas}
+\subsection*{ComparaÃ§Ã£o dos resultados de vÃ¡rias provas}
 
-\textbf{Objetivo}: comparar os resultados de várias provas para verificar como os alunos estão progredindo.
+\textbf{Objetivo}: comparar os resultados de vÃ¡rias provas para verificar como os alunos estÃ£o progredindo.
 
 \begin{ex}
-Pesquisa sobre os resultados nas duas provas de Matemática já aplicadas.
+Pesquisa sobre os resultados nas duas provas de MatemÃ¡tica jÃ¡ aplicadas.
 
 \begin{minipage}[t]{.45\textwidth}
 \begin{tabular}{|c|c|c|}
 \hline
-\multicolumn{ 1}{|c|}{} & \multicolumn{ 2}{|c|}{frequências absolutas} \\
+\multicolumn{ 1}{|c|}{} & \multicolumn{ 2}{|c|}{frequÃªncias absolutas} \\
 \hline
-\multicolumn{ 1}{|c|}{Notas} &   1ª prova &   2ª prova \\
+\multicolumn{ 1}{|c|}{Notas} &   1Âª prova &   2Âª prova \\
 \hline
          0 &          0 &          0 \\
 \hline
@@ -3749,25 +3749,25 @@ Pesquisa sobre os resultados nas duas provas de Matemática já aplicadas.
 
 \end{ex}
 
-\subsection*{Reprovações numa disciplina}
+\subsection*{ReprovaÃ§Ãµes numa disciplina}
 
-\textbf{Objetivo}: tomar providências para evitar percentual elevado de alunos reprovados.
+\textbf{Objetivo}: tomar providÃªncias para evitar percentual elevado de alunos reprovados.
 
 \[
 C. \operatorname{Rep} = \frac{\operatorname{Rep}}{N}.100\%
 \]
 
-\noindent onde $\operatorname{Rep}$ é o número de alunos reprovados na disciplina e $N$ é o número de alunos no final do ano.
+\noindent onde $\operatorname{Rep}$ Ã© o nÃºmero de alunos reprovados na disciplina e $N$ Ã© o nÃºmero de alunos no final do ano.
 
 \subsection*{Aproveitamento de alunos transferidos}
 
-Um indicador da qualidade do ensino da Escola é o estudo do aproveitamento dos alunos transferidos de outras em relação aos veteranos.
+Um indicador da qualidade do ensino da Escola Ã© o estudo do aproveitamento dos alunos transferidos de outras em relaÃ§Ã£o aos veteranos.
 
 \[
 (C.P.A.)_T = \frac{A}{N}.100\%
 \]
 
-\noindent onde $A$ é o número de alunos aprovados transferidos e $N$ é o número total de alunos transferidos.
+\noindent onde $A$ Ã© o nÃºmero de alunos aprovados transferidos e $N$ Ã© o nÃºmero total de alunos transferidos.
 
 \begin{ex}
 Suponhamos que certa escola tem um efetivo de $1200$ alunos no final do ano e que deste total $100$ vieram transferidos de outras escolas. Sabe-se que dos transferidos, $95$ foram aprovados enquanto dos veteranos, houve $860$ aprovados.
@@ -3780,13 +3780,13 @@ Suponhamos que certa escola tem um efetivo de $1200$ alunos no final do ano e qu
 (C.P.A.)_T = \frac{860}{1100}.100\% = 78\%
 \]
 
-Os coeficientes de produtividade calculados acima indicam uma diferença razoável em favor dos transferidos.
+Os coeficientes de produtividade calculados acima indicam uma diferenÃ§a razoÃ¡vel em favor dos transferidos.
 \end{ex}
 
 %%----------------------------------------------------------------------
 \appendix
 
-\chapter*{Tábua de Probabilidade}
+\chapter*{TÃ¡bua de Probabilidade}
 \label{app_Tabua de Probabilidade}
 
 \begin{table}[!htb]
@@ -3842,65 +3842,65 @@ Os coeficientes de produtividade calculados acima indicam uma diferença razoável
        $4,0$ &     $0,4999$ &            &            &            &            &            &            &            &            &            \\
 \hline
 \end{tabular}
-{\footnotesize Fonte: LEVIN, Jack. {\sl Estatística Aplicada a Ciências Humanas.} 2 ed., São Paulo: Harbra, 1987. p. 357 (adaptação).}
-\caption{Tábua de probabilidade.}\label{tabela01}
+{\footnotesize Fonte: LEVIN, Jack. {\sl EstatÃ­stica Aplicada a CiÃªncias Humanas.} 2 ed., SÃ£o Paulo: Harbra, 1987. p. 357 (adaptaÃ§Ã£o).}
+\caption{TÃ¡bua de probabilidade.}\label{tabela01}
 \end{table}
 
 
 
 
 
-\chapter*{Tabela Hipotética de Dados}
-\label{chap_Tabela Hipotética de Dados}
+\chapter*{Tabela HipotÃ©tica de Dados}
+\label{chap_Tabela HipotÃ©tica de Dados}
 
 \begin{table}[!htb]
 \centering
 \begin{tabular}{|r|l|r|c|c|c|l|}
 \toprule
-        nº &     Estado &    Grau de &      nº de &    Salário &      Idade &  Região de \\
-           &      civil &  instrução &     filhos & ($X$ sal. min.) & anos meses & procedência \\
+        nÂº &     Estado &    Grau de &      nÂº de &    SalÃ¡rio &      Idade &  RegiÃ£o de \\
+           &      civil &  instruÃ§Ã£o &     filhos & ($X$ sal. min.) & anos meses & procedÃªncia \\
 \midrule
-       $1$ &   solteiro &    1º grau &          - &     $4,00$ & $26 \quad 03$ & interior \\
-\rowcolor{gray!20}       $2$ &     casado &    1º grau &        $1$ &     $4,56$ & $32 \quad 10$ &  capital \\
-       $3$ &     casado &    1º grau &        $2$ &     $5,25$ & $36 \quad 05$ &  capital \\
-\rowcolor{gray!20}       $4$ &   solteiro &    2º grau &          - &     $5,73$ & $20 \quad 10$ &    outro \\
-       $5$ &   solteiro &    1º grau &          - &     $6,26$ & $40 \quad 07$ &    outro \\
-\rowcolor{gray!20}       $6$ &     casado &    1º grau &        $0$ &     $6,66$ & $28 \quad 00$ & interior \\
-       $7$ &   solteiro &    1º grau &          - &     $6,86$ & $41 \quad 00$ & interior \\
-\rowcolor{gray!20}       $8$ &   solteiro &    1º grau &          - &     $7,39$ & $43 \quad 04$ &  capital \\
-       $9$ &     casado &    2º grau &        $1$ &     $7,59$ & $34 \quad 10$ &  capital \\
-\rowcolor{gray!20}      $10$ &   solteiro &    2º grau &          - &     $7,44$ & $23 \quad 06$ &    outro \\
-      $11$ &     casado &    2º grau &        $2$ &     $8,12$ & $33 \quad 06$ & interior \\
-\rowcolor{gray!20}      $12$ &   solteiro &    1º grau &          - &     $8,46$ & $27 \quad 11$ &  capital \\
-      $13$ &   solteiro &    2º grau &          - &     $8,74$ & $37 \quad 05$ &    outro \\
-\rowcolor{gray!20}      $14$ &     casado &    1º grau &        $3$ &     $8,95$ & $44 \quad 02$ &    outro \\
-      $15$ &     casado &    2º grau &        $0$ &     $9,13$ & $30 \quad 05$ & interior \\
-\rowcolor{gray!20}      $16$ &   solteiro &    2º grau &          - &     $9,35$ & $38 \quad 08$ &    outro \\
-      $17$ &     casado &    2º grau &        $1$ &     $9,77$ & $31 \quad 07$ &  capital \\
-\rowcolor{gray!20}      $18$ &     casado &    1º grau &        $2$ &     $9,80$ & $39 \quad 07$ &    outro \\
+       $1$ &   solteiro &    1Âº grau &          - &     $4,00$ & $26 \quad 03$ & interior \\
+\rowcolor{gray!20}       $2$ &     casado &    1Âº grau &        $1$ &     $4,56$ & $32 \quad 10$ &  capital \\
+       $3$ &     casado &    1Âº grau &        $2$ &     $5,25$ & $36 \quad 05$ &  capital \\
+\rowcolor{gray!20}       $4$ &   solteiro &    2Âº grau &          - &     $5,73$ & $20 \quad 10$ &    outro \\
+       $5$ &   solteiro &    1Âº grau &          - &     $6,26$ & $40 \quad 07$ &    outro \\
+\rowcolor{gray!20}       $6$ &     casado &    1Âº grau &        $0$ &     $6,66$ & $28 \quad 00$ & interior \\
+       $7$ &   solteiro &    1Âº grau &          - &     $6,86$ & $41 \quad 00$ & interior \\
+\rowcolor{gray!20}       $8$ &   solteiro &    1Âº grau &          - &     $7,39$ & $43 \quad 04$ &  capital \\
+       $9$ &     casado &    2Âº grau &        $1$ &     $7,59$ & $34 \quad 10$ &  capital \\
+\rowcolor{gray!20}      $10$ &   solteiro &    2Âº grau &          - &     $7,44$ & $23 \quad 06$ &    outro \\
+      $11$ &     casado &    2Âº grau &        $2$ &     $8,12$ & $33 \quad 06$ & interior \\
+\rowcolor{gray!20}      $12$ &   solteiro &    1Âº grau &          - &     $8,46$ & $27 \quad 11$ &  capital \\
+      $13$ &   solteiro &    2Âº grau &          - &     $8,74$ & $37 \quad 05$ &    outro \\
+\rowcolor{gray!20}      $14$ &     casado &    1Âº grau &        $3$ &     $8,95$ & $44 \quad 02$ &    outro \\
+      $15$ &     casado &    2Âº grau &        $0$ &     $9,13$ & $30 \quad 05$ & interior \\
+\rowcolor{gray!20}      $16$ &   solteiro &    2Âº grau &          - &     $9,35$ & $38 \quad 08$ &    outro \\
+      $17$ &     casado &    2Âº grau &        $1$ &     $9,77$ & $31 \quad 07$ &  capital \\
+\rowcolor{gray!20}      $18$ &     casado &    1Âº grau &        $2$ &     $9,80$ & $39 \quad 07$ &    outro \\
       $19$ &   solteiro &   superior &          - &    $10,53$ & $25 \quad 08$ & interior \\
-\rowcolor{gray!20}      $20$ &   solteiro &    2º grau &          - &    $10,76$ & $37 \quad 04$ & interior \\
-      $21$ &     casado &    2º grau &        $1$ &    $11,06$ & $30 \quad 09$ &    outro \\
-\rowcolor{gray!20}      $22$ &   solteiro &    2º grau &          - &    $11,59$ & $34 \quad 02$ &  capital \\
-      $23$ &   solteiro &    1º grau &          - &    $12,00$ & $41 \quad 00$ &    outro \\
+\rowcolor{gray!20}      $20$ &   solteiro &    2Âº grau &          - &    $10,76$ & $37 \quad 04$ & interior \\
+      $21$ &     casado &    2Âº grau &        $1$ &    $11,06$ & $30 \quad 09$ &    outro \\
+\rowcolor{gray!20}      $22$ &   solteiro &    2Âº grau &          - &    $11,59$ & $34 \quad 02$ &  capital \\
+      $23$ &   solteiro &    1Âº grau &          - &    $12,00$ & $41 \quad 00$ &    outro \\
 \rowcolor{gray!20}      $24$ &     casado &   superior &        $0$ &    $12,79$ & $26 \quad 01$ &    outro \\
-      $25$ &     casado &    2º grau &        $2$ &    $13,23$ & $32 \quad 05$ & interior \\
-\rowcolor{gray!20}      $26$ &     casado &    2º grau &        $2$ &    $13,60$ & $35 \quad 00$ &    outro \\
-      $27$ &   solteiro &    1º grau &          - &    $13,85$ & $46 \quad 07$ &    outro \\
-\rowcolor{gray!20}      $28$ &     casado &    2º grau &        $0$ &    $14,69$ & $29 \quad 08$ & interior \\
-      $29$ &     casado &    2º grau &        $5$ &    $14,71$ & $40 \quad 06$ & interior \\
-\rowcolor{gray!20}      $30$ &     casado &    2º grau &        $2$ &    $15,99$ & $35 \quad 10$ &  capital \\
+      $25$ &     casado &    2Âº grau &        $2$ &    $13,23$ & $32 \quad 05$ & interior \\
+\rowcolor{gray!20}      $26$ &     casado &    2Âº grau &        $2$ &    $13,60$ & $35 \quad 00$ &    outro \\
+      $27$ &   solteiro &    1Âº grau &          - &    $13,85$ & $46 \quad 07$ &    outro \\
+\rowcolor{gray!20}      $28$ &     casado &    2Âº grau &        $0$ &    $14,69$ & $29 \quad 08$ & interior \\
+      $29$ &     casado &    2Âº grau &        $5$ &    $14,71$ & $40 \quad 06$ & interior \\
+\rowcolor{gray!20}      $30$ &     casado &    2Âº grau &        $2$ &    $15,99$ & $35 \quad 10$ &  capital \\
       $31$ &   solteiro &   superior &          - &    $16,22$ & $31 \quad 05$ &    outro \\
-\rowcolor{gray!20}      $32$ &     casado &    2º grau &        $1$ &    $16,61$ & $36 \quad 04$ & interior \\
+\rowcolor{gray!20}      $32$ &     casado &    2Âº grau &        $1$ &    $16,61$ & $36 \quad 04$ & interior \\
       $33$ &     casado &   superior &        $3$ &    $17,26$ & $43 \quad 07$ &  capital \\
 \rowcolor{gray!20}      $34$ &   solteiro &   superior &          - &    $18,75$ & $33 \quad 07$ &  capital \\
-      $35$ &     casado &    2º grau &        $2$ &    $19,40$ & $48 \quad 11$ &  capital \\
+      $35$ &     casado &    2Âº grau &        $2$ &    $19,40$ & $48 \quad 11$ &  capital \\
 \rowcolor{gray!20}      $36$ &     casado &   superior &        $3$ &    $23,30$ & $42 \quad 02$ & interior \\
 \bottomrule
 \end{tabular}
 
-{\footnotesize Fonte: Dados hipotéticos.}
-\caption{Tabela de funcionários da Companhia Milsa.}\label{tabela02}
+{\footnotesize Fonte: Dados hipotÃ©ticos.}
+\caption{Tabela de funcionÃ¡rios da Companhia Milsa.}\label{tabela02}
 \end{table}
 
 
@@ -3909,16 +3909,16 @@ Os coeficientes de produtividade calculados acima indicam uma diferença razoável
 \begin{thebibliography}{99}
 
 \bibitem{Bussab}
-BUSSAB, Wilson O. e MORETTIN, Pedro A. {\sl Estatística Básica.} 6ª edição. São Paulo: Saraiva, 2010.
+BUSSAB, Wilson O. e MORETTIN, Pedro A. {\sl EstatÃ­stica BÃ¡sica.} 6Âª ediÃ§Ã£o. SÃ£o Paulo: Saraiva, 2010.
 
 \bibitem{Hoel}
-HOEL, P. G., PORT, S. C. e STONE, C.J. {\sl Introdução à Teoria da Probabilidade.} Rio de Janeiro: Interciência, 1971.
+HOEL, P. G., PORT, S. C. e STONE, C.J. {\sl IntroduÃ§Ã£o Ã  Teoria da Probabilidade.} Rio de Janeiro: InterciÃªncia, 1971.
 
 \bibitem{Magalhaes}
-MAGALHÃES, Marcos N. e LIMA, Antonio C. P. {\sl Noções de Probabilidade e Estatística.} São Paulo: EdUsp, 2008.
+MAGALHÃƒES, Marcos N. e LIMA, Antonio C. P. {\sl NoÃ§Ãµes de Probabilidade e EstatÃ­stica.} SÃ£o Paulo: EdUsp, 2008.
 
 \bibitem{Morettin}
-MORETTIN, Luiz G. {\sl Estatística Básica: Probabilida e Inferência.} São Paulo: Pearson Prentice Hall, 2010.
+MORETTIN, Luiz G. {\sl EstatÃ­stica BÃ¡sica: Probabilida e InferÃªncia.} SÃ£o Paulo: Pearson Prentice Hall, 2010.
 
 \end{thebibliography}
 

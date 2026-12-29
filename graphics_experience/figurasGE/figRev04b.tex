@@ -1,4 +1,4 @@
-% Adaptado por RÈgis da Silva Santos.
+% Adaptado por R√©gis da Silva Santos.
 % Original by Tomasz M. Trzeciak.
 
 %\documentclass{article}
@@ -71,12 +71,12 @@
 
 %% working planes
 \pgfmathsetmacro\H{\R*cos(\angEl)} % distance to north pole
-\pgfmathsetmacro\Pz{\R*sin(\angBeta)} % dist‚ncia do ponto Pz
+\pgfmathsetmacro\Pz{\R*sin(\angBeta)} % dist√¢ncia do ponto Pz
 \tikzset{xyplane/.estyle={cm={cos(\angAz),sin(\angAz)*sin(\angEl),-sin(\angAz),
                               cos(\angAz)*sin(\angEl),(0,0)}}}
 \LongitudePlane[pzplane]{\angEl}{\angPhi}
 \tikzset{elevplane/.estyle={cm={cos(\angAz),sin(\angAz)*sin(\angEl),-sin(\angAz),
-                              cos(\angAz)*sin(\angEl),(0,\Pz)}}} % plano de elevaÁ„o na altura de P
+                              cos(\angAz)*sin(\angEl),(0,\Pz)}}} % plano de eleva√ß√£o na altura de P
 
 %% characteristic points
 \coordinate(N) at (0,\H);

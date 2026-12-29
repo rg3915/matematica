@@ -1,11 +1,11 @@
 \chapter{Derivadas}
 \label{chap_Derivadas}
 
-\section{IntroduÁ„o ‡ Limite}
+\section{Introdu√ß√£o √† Limite}
 \label{sec_Limite}
 \index{Limite}
 
-Antes de entendermos o que È derivada precisamos entender o que È limite de uma funÁ„o.
+Antes de entendermos o que √© derivada precisamos entender o que √© limite de uma fun√ß√£o.
 
 \begin{defn}\label{defn53}\cite{stewart}
 Escrevemos
@@ -14,15 +14,15 @@ Escrevemos
 \mathop {\lim }\limits_{x \to x_0 } f(x) = L
 \]
 
-e dizemos ``o limite de $f(x)$, quando $x$ tende a $x_0$, È igual a $L$'' se pudermos tornar os valores de $f(x)$ arbitrariamente prÛximos de $L$ (t„o prÛximos de $L$ quanto quisermos), tornando $x$ suficientemente prÛximo de $x_0$, mas n„o igual a $x_0$.\footnote{Veja no ApÍndice \ref{appLimite}} a definiÁ„o formal de limite.
+e dizemos ``o limite de $f(x)$, quando $x$ tende a $x_0$, √© igual a $L$'' se pudermos tornar os valores de $f(x)$ arbitrariamente pr√≥ximos de $L$ (t√£o pr√≥ximos de $L$ quanto quisermos), tornando $x$ suficientemente pr√≥ximo de $x_0$, mas n√£o igual a $x_0$.\footnote{Veja no Ap√™ndice \ref{appLimite}} a defini√ß√£o formal de limite.
 \end{defn}
 
-\figGE{figLimite01}{InterpretaÁ„o geomÈtrica de limite.}
+\figGE{figLimite01}{Interpreta√ß√£o geom√©trica de limite.}
 
 Note que na Fig. \ref{figLimite01}, $x_1$ tende a $x_0$ pela esquerda e $x_2$ tende a $x_0$ pela direita.
 
-\begin{defn}[Continuidade]\label{defn54} \index{Continuidade|see{FunÁ„o(ıes)!contÌnua}}
-Seja agora $f(x)$ definida para $x \in [a,b]$. Dizemos ent„o que $f(x)$ È \textbf{contÌnua} \index{FunÁ„o(ıes)!contÌnua} em $x_0$, com $x_0 \in [a,b]$, se $\mathop {\lim }\limits_{x \to x_0 } f(x)$ existe e
+\begin{defn}[Continuidade]\label{defn54} \index{Continuidade|see{Fun√ß√£o(√µes)!cont√≠nua}}
+Seja agora $f(x)$ definida para $x \in [a,b]$. Dizemos ent√£o que $f(x)$ √© \textbf{cont√≠nua} \index{Fun√ß√£o(√µes)!cont√≠nua} em $x_0$, com $x_0 \in [a,b]$, se $\mathop {\lim }\limits_{x \to x_0 } f(x)$ existe e
 
 
 \eqGE{eq49}{\mathop {\lim }\limits_{x \to x_0 } f(x) = f(x_0 )}
@@ -30,7 +30,7 @@ Seja agora $f(x)$ definida para $x \in [a,b]$. Dizemos ent„o que $f(x)$ È \textb
 \end{defn}
 
 \begin{teo}\label{teo04}
-Se $\mathop {\lim }\limits_{x \to x_0 } f(x) = c$ e $\mathop {\lim }\limits_{x \to x_0 } g(x) = d$, ent„o
+Se $\mathop {\lim }\limits_{x \to x_0 } f(x) = c$ e $\mathop {\lim }\limits_{x \to x_0 } g(x) = d$, ent√£o
 
 \begin{enumerate}[i)]
    \item $\mathop {\lim }\limits_{x \to x_0 } \left[ {f(x) + g(x)} \right] = c + d$;
@@ -40,18 +40,18 @@ Se $\mathop {\lim }\limits_{x \to x_0 } f(x) = c$ e $\mathop {\lim }\limits_{x \
    \item $\mathop {\lim }\limits_{x \to x_0 } \left[ {f(x)/g(x)} \right] = c/d$, contanto que $d \ne 0$.
 \end{enumerate}
 
-A soma, o produto, e o quociente de funÁıes s„o contÌnuas contanto que n„o haja divis„o por $0$.
+A soma, o produto, e o quociente de fun√ß√µes s√£o cont√≠nuas contanto que n√£o haja divis√£o por $0$.
 \end{teo}
 
 \newpage
 
 \begin{ex}\exN{ex140}\label{ex140}
-Veja nas Fig. \ref{figContinua01}, \ref{figContinua02} e \ref{figContinua03}. Exemplos de funÁıes contÌnuas e de funÁıes que n„o s„o contÌnuas.
+Veja nas Fig. \ref{figContinua01}, \ref{figContinua02} e \ref{figContinua03}. Exemplos de fun√ß√µes cont√≠nuas e de fun√ß√µes que n√£o s√£o cont√≠nuas.
 
-%\figGE{figContinua01}{A funÁ„o $f$ È contÌnua em $x_0$.}
+%\figGE{figContinua01}{A fun√ß√£o $f$ √© cont√≠nua em $x_0$.}
 
-%\mpageGE{figContinua02}{$f$ n„o È contÌnua em $x_0$, pois existe uma ``quebra'' no gr·fico da funÁ„o.}
-%        {figContinua03}{$f$ n„o È contÌnua em $x_0$, pois $x_0$ n„o pertence ao domÌnio de $f$.}
+%\mpageGE{figContinua02}{$f$ n√£o √© cont√≠nua em $x_0$, pois existe uma ``quebra'' no gr√°fico da fun√ß√£o.}
+%        {figContinua03}{$f$ n√£o √© cont√≠nua em $x_0$, pois $x_0$ n√£o pertence ao dom√≠nio de $f$.}
 
 \end{ex}
 
@@ -59,31 +59,31 @@ Veja nas Fig. \ref{figContinua01}, \ref{figContinua02} e \ref{figContinua03}. Ex
   \begin{minipage}[t]{0.3\textwidth}
   \centering
   \VText{\input{figurasGE/figContinua01}}{figContinua01}
-  \caption{A funÁ„o $f$ È contÌnua em $x_0$.}\label{figContinua01}
+  \caption{A fun√ß√£o $f$ √© cont√≠nua em $x_0$.}\label{figContinua01}
   \end{minipage}
   \quad
   \begin{minipage}[t]{0.3\textwidth}
   \centering
   \VText{\input{figurasGE/figContinua02}}{figContinua02}
-  \caption{$f$ n„o È contÌnua em $x_0$, pois existe uma ``quebra'' no gr·fico da funÁ„o.}\label{figContinua02}
+  \caption{$f$ n√£o √© cont√≠nua em $x_0$, pois existe uma ``quebra'' no gr√°fico da fun√ß√£o.}\label{figContinua02}
   \end{minipage}
   \quad
   \begin{minipage}[t]{0.3\textwidth}
   \centering
   \VText{\input{figurasGE/figContinua03}}{figContinua03}
-  \caption{$f$ n„o È contÌnua em $x_0$, pois $x_0$ n„o pertence ao domÌnio de $f$.}\label{figContinua03}
+  \caption{$f$ n√£o √© cont√≠nua em $x_0$, pois $x_0$ n√£o pertence ao dom√≠nio de $f$.}\label{figContinua03}
   \end{minipage}
 \end{figure}
 
 
 \begin{teo}\label{teo05}\cite{leithold}
-Se $\mathop {\lim }\limits_{x \to a} g(x) = L$ e se a funÁ„o $f$ È contÌnua em $L$, ent„o
+Se $\mathop {\lim }\limits_{x \to a} g(x) = L$ e se a fun√ß√£o $f$ √© cont√≠nua em $L$, ent√£o
 
 \[
 \mathop {\lim }\limits_{x \to a} (f \circ g)(x) = f(L)
 \]
 
-ou seja, a \textbf{funÁ„o composta} \index{FunÁ„o(ıes)!composta} $f \circ g$ tambÈm È contÌnua em $L$.
+ou seja, a \textbf{fun√ß√£o composta} \index{Fun√ß√£o(√µes)!composta} $f \circ g$ tamb√©m √© cont√≠nua em $L$.
 
 \[
 \mathop {\lim }\limits_{x \to a} f\left( {g(x)} \right) = f\left( {\mathop {\lim }\limits_{x \to a} g(x)} \right)
@@ -91,7 +91,7 @@ ou seja, a \textbf{funÁ„o composta} \index{FunÁ„o(ıes)!composta} $f \circ g$ tam
 
 \end{teo}
 
-Veja alguns limites fundamentais no ApÍndice \ref{appLimite}.
+Veja alguns limites fundamentais no Ap√™ndice \ref{appLimite}.
 
 \begin{ex}\exN{ex141}\label{ex141}
 Seja $f:\R* \to \R$ tal que $f(x) = \frac{1}{x}$. Qual o limite de $f(x)$ quando $x$ tende a infinito? Ou seja, $\mathop {\lim }\limits_{x \to \infty } \frac{1}{x}$. E quando $x$ tende a zero?
@@ -101,7 +101,7 @@ Seja $f:\R* \to \R$ tal que $f(x) = \frac{1}{x}$. Qual o limite de $f(x)$ quando
 Note que
 %
 %%------------------------------------
-%minifraÁ„o
+%minifra√ß√£o
 \newcommand{\minifrac}[2]{%
 {\raise0.5ex\hbox{$\scriptstyle #1$}
 \kern-0.1em/\kern-0.15em
@@ -151,20 +151,20 @@ Intuitivamente temos que $\mathop {\lim }\limits_{x \to \infty } \frac{1}{x} = 0
 
 \newpage
 
-\section{IntroduÁ„o ‡ Derivada}
+\section{Introdu√ß√£o √† Derivada}
 \label{sec_Intro_Derivada}
 
-Considere um veÌculo na estrada deslocando-se do ponto $s_0$ ao ponto $s_1$ num certo intervalo de tempo entre $t_0$ e $t_1$ segundos. (Fig. \ref{figVelocidade})
+Considere um ve√≠culo na estrada deslocando-se do ponto $s_0$ ao ponto $s_1$ num certo intervalo de tempo entre $t_0$ e $t_1$ segundos. (Fig. \ref{figVelocidade})
 
-\figGE{figVelocidade}{Velocidade mÈdia e instant‚nea.}
+\figGE{figVelocidade}{Velocidade m√©dia e instant√¢nea.}
 
-A \textbf{velocidade mÈdia} \index{Velocidade!mÈdia} do veÌculo È dada por
+A \textbf{velocidade m√©dia} \index{Velocidade!m√©dia} do ve√≠culo √© dada por
 
 \[
 v_m = \frac{s_1 - s_0}{t_1 - t_0} = \frac{\Delta s}{\Delta t}
 \]
 
-PorÈm, se diminuirmos o intervalo de tempo fazendo $t_1$ tender a $t_0$, ou equivalentemente, $\Delta t$ tender a $0$, obteremos a \textbf{velocidade instant‚nea} \index{Velocidade!instant‚nea} no instante $t_0$. Sendo assim, a velocidade instant‚nea È o \textbf{limite} \index{Limite} da velocidade mÈdia no instante $t_0$, ou seja,
+Por√©m, se diminuirmos o intervalo de tempo fazendo $t_1$ tender a $t_0$, ou equivalentemente, $\Delta t$ tender a $0$, obteremos a \textbf{velocidade instant√¢nea} \index{Velocidade!instant√¢nea} no instante $t_0$. Sendo assim, a velocidade instant√¢nea √© o \textbf{limite} \index{Limite} da velocidade m√©dia no instante $t_0$, ou seja,
 
 \[
 v_i  = \mathop {\lim }\limits_{t_1  \to t_0 } \frac{{s_1  - s_0 }}
@@ -172,13 +172,13 @@ v_i  = \mathop {\lim }\limits_{t_1  \to t_0 } \frac{{s_1  - s_0 }}
 {{\Delta t}}
 \]
 
-lÍ-se: limite de $\Delta s$ sobre $\Delta t$ com $\Delta t$ tendendo a zero.
+l√™-se: limite de $\Delta s$ sobre $\Delta t$ com $\Delta t$ tendendo a zero.
 
 \
 
-Podemos ent„o, interpretar a velocidade mÈdia como uma \textbf{taxa de variaÁ„o mÈdia} \index{Taxa de variaÁ„o!mÈdia} e a velocidade instant‚nea como uma \textbf{taxa de variaÁ„o instant‚nea}. \index{Taxa de variaÁ„o!instant‚nea}
+Podemos ent√£o, interpretar a velocidade m√©dia como uma \textbf{taxa de varia√ß√£o m√©dia} \index{Taxa de varia√ß√£o!m√©dia} e a velocidade instant√¢nea como uma \textbf{taxa de varia√ß√£o instant√¢nea}. \index{Taxa de varia√ß√£o!instant√¢nea}
 
-Logo, dada a funÁ„o $y = f(x)$, a \textit{taxa de variaÁ„o mÈdia} de $y$ em relaÁ„o ‡ $x$ no intervalo $a \mei x \mei b$ ser· dada por
+Logo, dada a fun√ß√£o $y = f(x)$, a \textit{taxa de varia√ß√£o m√©dia} de $y$ em rela√ß√£o √† $x$ no intervalo $a \mei x \mei b$ ser√° dada por
 
 \[
 T_m = \frac{\Delta y}{\Delta x} = \frac{f(b) - f(a)}{b - a}
@@ -190,16 +190,16 @@ Veja na Fig. \ref{figTaxaVar} que como $\Delta x = b - a$, obtemos $b = a + \Del
 T_m = \frac{f(a + \Delta x) - f(a)}{\Delta x}
 \]
 
-\figGE{figTaxaVar}{Taxa de variaÁ„o mÈdia e instant‚nea.}
+\figGE{figTaxaVar}{Taxa de varia√ß√£o m√©dia e instant√¢nea.}
 
-Assim, se fizermos $b$ tender a $a$, faremos $\Delta x$ tender a zero, ent„o obteremos a \textit{taxa de variaÁ„o instant‚nea} no ponto $a$. E escrevemos
+Assim, se fizermos $b$ tender a $a$, faremos $\Delta x$ tender a zero, ent√£o obteremos a \textit{taxa de varia√ß√£o instant√¢nea} no ponto $a$. E escrevemos
 
 \[
 T_i  = \mathop {\lim }\limits_{\Delta x \to 0} \frac{{f(a + \Delta x) - f(a)}}{{\Delta x}}
 \]
 
 \begin{defn}[Derivada]\label{defn55}\cite{kaplan},\cite{guidorizzi}
-Seja $f(x)$ uma funÁ„o definida num intervalo $]a,b[$. Para cada $x$ desse domÌnio, a \textbf{derivada} \index{Derivada(s)} $y'=f'(x)$ È definida pela equaÁ„o
+Seja $f(x)$ uma fun√ß√£o definida num intervalo $]a,b[$. Para cada $x$ desse dom√≠nio, a \textbf{derivada} \index{Derivada(s)} $y'=f'(x)$ √© definida pela equa√ß√£o
 
 
 \eqGE{eq50}{%
@@ -212,31 +212,31 @@ f'(x) = \mathop {\lim }\limits_{\Delta x \to 0} \frac{{f(x + \Delta x) - f(x)}}
 contanto que esse limite exista.
 \end{defn}
 
-A derivada pode ser interpretada geometricamente como sendo a inclinaÁ„o da reta tangente ‡ curva $y=f(x)$ no ponto $(x,y)$ considerado. Com isso a equaÁ„o da reta tangente em $(x_0,y_0)$ È
+A derivada pode ser interpretada geometricamente como sendo a inclina√ß√£o da reta tangente √† curva $y=f(x)$ no ponto $(x,y)$ considerado. Com isso a equa√ß√£o da reta tangente em $(x_0,y_0)$ √©
 
 
 
 \eqGE{eq51}{y - y_0  = f'(x_0 )(x - x_0 )}
 
-Ent„o, a derivada de $f$, em $x_0$, È o coeficiente angular da reta tangente ao gr·fico de $f$ no ponto de abscissa $x_0$.
+Ent√£o, a derivada de $f$, em $x_0$, √© o coeficiente angular da reta tangente ao gr√°fico de $f$ no ponto de abscissa $x_0$.
 
-Assim sendo, $dx$ e $dy$ podem ser interpretados como sendo as variaÁıes em $x$ e $y$ segundo a tangente ‡ curva (Fig. \ref{figRetaTangente}).
+Assim sendo, $dx$ e $dy$ podem ser interpretados como sendo as varia√ß√µes em $x$ e $y$ segundo a tangente √† curva (Fig. \ref{figRetaTangente}).
 
 \figGE{figRetaTangente}{Diferenciais.}
 
 
 
-\textbf{NotaÁ„o}: Algumas notaÁıes para derivadas s„o:
+\textbf{Nota√ß√£o}: Algumas nota√ß√µes para derivadas s√£o:
 
 \[
 f'(x),\frac{{dy}}{{dx}}\left( {{\text{Leibniz}}} \right){\text{ ou }}D_x
 \]
 
 
-O Teorema que se segue resume as propriedades b·sicas de derivada:
+O Teorema que se segue resume as propriedades b√°sicas de derivada:
 
 \begin{teo}\label{teo06}\cite{guidorizzi}
-Sejam $f$ e $g$ deriv·veis em $x_0$ e seja $k$ uma constante real. Ent„o, as funÁıes $f+g, kf$ e $f.g$ s„o deriv·veis em $x_0$ e tÍm-se
+Sejam $f$ e $g$ deriv√°veis em $x_0$ e seja $k$ uma constante real. Ent√£o, as fun√ß√µes $f+g, kf$ e $f.g$ s√£o deriv√°veis em $x_0$ e t√™m-se
 
 \begin{enumerate}[i)]
   \item $(f+g)'(x_0) = f'(x_0) + g'(x_0)$
@@ -246,7 +246,7 @@ Sejam $f$ e $g$ deriv·veis em $x_0$ e seja $k$ uma constante real. Ent„o, as fun
 \end{teo}
 
 \begin{teo}[Regra do Quociente]\label{teo07}\index{Regra!do quociente}
-Se $f$ e $g$ forem deriv·veis em $x_0$ e se $g(x_0) \ne 0$, ent„o $\frac{f}{g}$ ser· deriv·vel em $x_0$ e
+Se $f$ e $g$ forem deriv√°veis em $x_0$ e se $g(x_0) \ne 0$, ent√£o $\frac{f}{g}$ ser√° deriv√°vel em $x_0$ e
 
 \[
 \left( {\frac{f}
@@ -257,13 +257,13 @@ Se $f$ e $g$ forem deriv·veis em $x_0$ e se $g(x_0) \ne 0$, ent„o $\frac{f}{g}$ 
 \end{teo}
 
 \begin{teo}[Regra da Cadeia]\label{teo08}\index{Regra!da cadeia}
-Sejam $y=f(u)$ e $u=g(x)$ duas funÁıes deriv·veis, com $\operatorname{Im} g \subset D_f$. A composta $h(x) = f \left( g(x) \right)$ È deriv·vel, ent„o vale a \textit{regra da Cadeia}
+Sejam $y=f(u)$ e $u=g(x)$ duas fun√ß√µes deriv√°veis, com $\operatorname{Im} g \subset D_f$. A composta $h(x) = f \left( g(x) \right)$ √© deriv√°vel, ent√£o vale a \textit{regra da Cadeia}
 
 \eqGE{eq52}{\boxed{h'(x) = f'\left( {g(x)} \right)g'(x),\forall x \in D_g }}
 
 \end{teo}
 
-Segundo as notaÁıes de Leibniz, temos
+Segundo as nota√ß√µes de Leibniz, temos
 
 \[
 \frac{{dy}}{{du}} = f'(u){\text{ e }}\frac{{du}}{{dx}} = g'(x)
@@ -292,10 +292,10 @@ onde $\frac{dy}{du}$ deve ser calculado em $u=g(x)$.
 \label{sec_Derivadas Fundamentais}
 \index{Derivada(s)!fundamentais}
 
-Citaremos aqui algumas derivadas fundamentais, as demais se encontram no ApÍndice \ref{appDerivada}.
+Citaremos aqui algumas derivadas fundamentais, as demais se encontram no Ap√™ndice \ref{appDerivada}.
 
 \begin{enumerate}[a)]
-  \item Se $y=x^n$, ent„o $y'=nx^{n-1}$.
+  \item Se $y=x^n$, ent√£o $y'=nx^{n-1}$.
   \item $(\sin x)' = \cos x$
   \item $(\cos x)' = - \sin x$
   \item $(a^x)' = a^x \ln a$
@@ -317,7 +317,7 @@ Calcule as derivadas de:
 
 \begin{sol}
 \begin{enumerate}[(a)]
-  \item Aplicando a derivada do produto e lembrando da regra da potÍncia, temos
+  \item Aplicando a derivada do produto e lembrando da regra da pot√™ncia, temos
 
 \[
 \begin{gathered}
@@ -342,7 +342,7 @@ Calcule as derivadas de:
 
   \item Usando a regra da cadeia, temos
 
-$y = e^t$, onde $t = 3x$. Ent„o,
+$y = e^t$, onde $t = 3x$. Ent√£o,
 
 \[
 \frac{{dy}}{{dx}} = \frac{{dy}}{{dt}}\frac{{dt}}{{dx}}
@@ -361,7 +361,7 @@ Como $\frac{{dy}}{{dt}} = e^t$ e $\frac{{dt}}{{dx}} = 3$, resulta
 
 \eqGE{eq54}{\frac{{dy}}{{dx}} = \frac{{dy}}{{du}}\frac{{du}}{{dt}}\frac{{dt}}{{dx}}}
 
-faÁamos
+fa√ßamos
 
 \[
 \begin{gathered}
@@ -395,17 +395,17 @@ Substituindo em (\ref{eq54}), temos
 
 
 
-\section{Teorema do Valor MÈdio e Teorema de Rolle}
-\label{sec_Teorema do Valor MÈdio e Teorema de Rolle}
+\section{Teorema do Valor M√©dio e Teorema de Rolle}
+\label{sec_Teorema do Valor M√©dio e Teorema de Rolle}
 
 
-Dois teoremas fundamentais do C·lculo Diferencial È o Teorema do Valor MÈdio e o Teorema de Rolle.
+Dois teoremas fundamentais do C√°lculo Diferencial √© o Teorema do Valor M√©dio e o Teorema de Rolle.
 
-\begin{teo}[Teorema do Valor MÈdio]\label{tvm} \index{Teorema!do Valor MÈdio}
-Seja $f$ deriv·vel em $]a,b[$ com $a \mei b$. Ent„o, existe $c \in ]a,b[$ tal que $f'(c) = \frac{{f(b) - f(a)}}{{b - a}}$.
+\begin{teo}[Teorema do Valor M√©dio]\label{tvm} \index{Teorema!do Valor M√©dio}
+Seja $f$ deriv√°vel em $]a,b[$ com $a \mei b$. Ent√£o, existe $c \in ]a,b[$ tal que $f'(c) = \frac{{f(b) - f(a)}}{{b - a}}$.
 \end{teo}
 
-O significado geomÈtrico deste teorema È que dada uma secante $s$ ao gr·fico de uma curva deriv·vel, È sempre possÌvel encontrar um ponto do gr·fico situado entre os dois pontos de intersecÁ„o da secante com a curva e tal que a reta tangente $t$ nesse ponto seja paralela ‡ secante.
+O significado geom√©trico deste teorema √© que dada uma secante $s$ ao gr√°fico de uma curva deriv√°vel, √© sempre poss√≠vel encontrar um ponto do gr√°fico situado entre os dois pontos de intersec√ß√£o da secante com a curva e tal que a reta tangente $t$ nesse ponto seja paralela √† secante.
 
 \figGE{figValorMedio01}{}
 
@@ -413,51 +413,51 @@ O significado geomÈtrico deste teorema È que dada uma secante $s$ ao gr·fico de 
 
 
 \begin{dem}
-AfirmaÁ„o: Se $A$ e $B$ s„o as extremidades de uma curva contÌnua, e se a curva tem uma reta tangente para cada ponto intermedi·rio, ent„o existe pelo menos um ponto intermedi·rio $P$ no qual a linha tangente È paralela ‡ reta que contÈm $A$ e $B$. A partir do gr·fico de $f$ (Fig. \ref{figValorMedio01}), vemos que o coeficiente angular da reta contendo os pontos $A(a,f(a))$ e $B(b,f(b))$ no gr·fico de $f$ È $\frac{{f(b) - f(a)}}{{b - a}}$.
+Afirma√ß√£o: Se $A$ e $B$ s√£o as extremidades de uma curva cont√≠nua, e se a curva tem uma reta tangente para cada ponto intermedi√°rio, ent√£o existe pelo menos um ponto intermedi√°rio $P$ no qual a linha tangente √© paralela √† reta que cont√©m $A$ e $B$. A partir do gr√°fico de $f$ (Fig. \ref{figValorMedio01}), vemos que o coeficiente angular da reta contendo os pontos $A(a,f(a))$ e $B(b,f(b))$ no gr√°fico de $f$ √© $\frac{{f(b) - f(a)}}{{b - a}}$.
 
-De acordo com a afirmaÁ„o, existe pelo menos um ponto $P$ no gr·fico de $f$ entre $A$ e $B$ no qual a linha tangente È paralela ‡ reta que contÈm $A$ e $B$. Sendo $c$ a abscissa de $P$, vemos que $a < c < b$ e que o coeficiente angular da tangente em $P$ È $f'(c)$. Se duas retas s„o paralelas, elas possuem mesmo coeficiente angular, ent„o, $f'(c) = \frac{{f(b) - f(a)}}{{b - a}}$.
+De acordo com a afirma√ß√£o, existe pelo menos um ponto $P$ no gr√°fico de $f$ entre $A$ e $B$ no qual a linha tangente √© paralela √† reta que cont√©m $A$ e $B$. Sendo $c$ a abscissa de $P$, vemos que $a < c < b$ e que o coeficiente angular da tangente em $P$ √© $f'(c)$. Se duas retas s√£o paralelas, elas possuem mesmo coeficiente angular, ent√£o, $f'(c) = \frac{{f(b) - f(a)}}{{b - a}}$.
 \end{dem}
 
-… importante observar que pode existir mais que um valor de $c$ para o qual $f(c) = \frac{{f(b) - f(a)}}{{b - a}}$. Veja na Fig. \ref{figValorMedio02} um exemplo com dois pontos que satisfazem o teorema.
+√â importante observar que pode existir mais que um valor de $c$ para o qual $f(c) = \frac{{f(b) - f(a)}}{{b - a}}$. Veja na Fig. \ref{figValorMedio02} um exemplo com dois pontos que satisfazem o teorema.
 
 \figGE{figValorMedio02}{}
 
 
 
-Um caso particular do TVM È o Teorema de Rolle.
+Um caso particular do TVM √© o Teorema de Rolle.
 
 \begin{teo}[Teorema de Rolle] \label{tr} \index{Teorema!de Rolle}
-Seja $f$ deriv·vel em $]a,b[$ com $a \mei b$. Se $f(a) = f(b)$, ent„o existe $c \in ]a,b[$ tal que $f'(c) = 0$.
+Seja $f$ deriv√°vel em $]a,b[$ com $a \mei b$. Se $f(a) = f(b)$, ent√£o existe $c \in ]a,b[$ tal que $f'(c) = 0$.
 \end{teo}
 
 \begin{dem}
-Aplicando a $f$ o TVM, concluÌmos que existe pelo menos um n˙mero real $c$ no intervalo aberto $]a,b[$ tal que $f(b) - f(a) = (b-a)f'(c)$. Visto que $f(b) = f(a)$, segue que $f'(c) = 0$.
+Aplicando a $f$ o TVM, conclu√≠mos que existe pelo menos um n√∫mero real $c$ no intervalo aberto $]a,b[$ tal que $f(b) - f(a) = (b-a)f'(c)$. Visto que $f(b) = f(a)$, segue que $f'(c) = 0$.
 \end{dem}
 
 
-A Fig. \ref{figRolle} nos mostra que pode existir mais de um n˙mero $c$ em $]a,b[$ tal que $f'(c) = 0$.
+A Fig. \ref{figRolle} nos mostra que pode existir mais de um n√∫mero $c$ em $]a,b[$ tal que $f'(c) = 0$.
 
 \figGE{figRolle}{}
 
 
 \newpage
 
-\section{AplicaÁıes de Derivadas}
+\section{Aplica√ß√µes de Derivadas}
 \label{sec_AD}
 
-Veremos a partir de agora uma tÈcnica para esboÁar gr·ficos de funÁıes reais a partir de suas derivadas. Para isto alÈm dos teoremas do Valor MÈdio e de Rolle, precisaremos de mais alguns elementos como an·lise de pontos crÌticos e dos Testes das derivadas de primeira e segunda ordens.
+Veremos a partir de agora uma t√©cnica para esbo√ßar gr√°ficos de fun√ß√µes reais a partir de suas derivadas. Para isto al√©m dos teoremas do Valor M√©dio e de Rolle, precisaremos de mais alguns elementos como an√°lise de pontos cr√≠ticos e dos Testes das derivadas de primeira e segunda ordens.
 
-\subsection*{M·ximos e MÌnimos}%Guido 272 Def. 3
+\subsection*{M√°ximos e M√≠nimos}%Guido 272 Def. 3
 \label{subsec36}
 
 \begin{defn}\label{defn56}
-Sejam $f$ uma funÁ„o e $p \in D_f$. Dizemos que $p$ È o \textbf{ponto de m·ximo local} \index{M·ximo local!ponto de} de $f$ se existir $r>0$ tal que
+Sejam $f$ uma fun√ß√£o e $p \in D_f$. Dizemos que $p$ √© o \textbf{ponto de m√°ximo local} \index{M√°ximo local!ponto de} de $f$ se existir $r>0$ tal que
 
 \[
 f(x) \mei f(p)
 \]
 
-para todo $x$ em $]p - r,p + r[ \cap D_f$. Por outro lado, dizemos que $p$ È \textbf{ponto de mÌnimo local} \index{MÌnimo local!ponto de} de $f$ se existir $r>0$ tal que
+para todo $x$ em $]p - r,p + r[ \cap D_f$. Por outro lado, dizemos que $p$ √© \textbf{ponto de m√≠nimo local} \index{M√≠nimo local!ponto de} de $f$ se existir $r>0$ tal que
 
 \[
 f(x) \mai f(p)
@@ -466,31 +466,31 @@ f(x) \mai f(p)
 para todo $x$ em $]p - r,p + r[ \cap D_f$.
 \end{defn}
 
-\figGE{figMaxMin}{$P_1$ È ponto de m·ximo local de $f$ em $D$; $P_2$ È ponto de mÌnimo local de $f$ em $D$.}
+\figGE{figMaxMin}{$P_1$ √© ponto de m√°ximo local de $f$ em $D$; $P_2$ √© ponto de m√≠nimo local de $f$ em $D$.}
 
 
 
 
-\subsection*{Pontos CrÌticos}%Guido 280 Teo.1 + texto 'ponto crÌtico'
+\subsection*{Pontos Cr√≠ticos}%Guido 280 Teo.1 + texto 'ponto cr√≠tico'
 \label{subsec37}
 
 \begin{teo}\label{teo09}
-Seja $f$ uma funÁ„o deriv·vel em $p$, onde $p \in D_f$. Uma \textit{condiÁ„o necess·ria} para que $p$ seja ponto de m·ximo ou de mÌnimo local È que $f'(p)=0$.
+Seja $f$ uma fun√ß√£o deriv√°vel em $p$, onde $p \in D_f$. Uma \textit{condi√ß√£o necess√°ria} para que $p$ seja ponto de m√°ximo ou de m√≠nimo local √© que $f'(p)=0$.
 \end{teo}
 
-Um ponto $p \in D_f$ se diz \textbf{ponto crÌtico} \index{Ponto(s)!crÌtico} de $f$ se $f'(p)=0$. O teorema anterior conta-nos, ent„o, que se $p$ for interior a $D_f$ e $f$ deriv·vel em $p$, ent„o uma \textit{condiÁ„o necess·ria} para que $p$ seja ponto de m·ximo ou de mÌnimo local de $f$ È que $p$ seja \textit{ponto crÌtico} de $f$.
+Um ponto $p \in D_f$ se diz \textbf{ponto cr√≠tico} \index{Ponto(s)!cr√≠tico} de $f$ se $f'(p)=0$. O teorema anterior conta-nos, ent√£o, que se $p$ for interior a $D_f$ e $f$ deriv√°vel em $p$, ent√£o uma \textit{condi√ß√£o necess√°ria} para que $p$ seja ponto de m√°ximo ou de m√≠nimo local de $f$ √© que $p$ seja \textit{ponto cr√≠tico} de $f$.
 
 \subsection*{Intervalos de Crescimento e Decrescimento}%Guido 226
 \label{subsec38}
 
-Como consequÍncia do TVM temos o seguinte teorema.
+Como consequ√™ncia do TVM temos o seguinte teorema.
 
 \begin{teo}\label{teo10}
-Seja $f$ contÌnua no intervalo $I$.
+Seja $f$ cont√≠nua no intervalo $I$.
 
 \begin{enumerate}[a)]
-  \item Se $f'(x)>0,\forall x \in I$, ent„o $f$ ser· estritamente crescente em $I$.
-  \item Se $f'(x)<0,\forall x \in I$, ent„o $f$ ser· estritamente decrescente em $I$.
+  \item Se $f'(x)>0,\forall x \in I$, ent√£o $f$ ser√° estritamente crescente em $I$.
+  \item Se $f'(x)<0,\forall x \in I$, ent√£o $f$ ser√° estritamente decrescente em $I$.
 \end{enumerate}
 \end{teo}
 
@@ -500,31 +500,31 @@ Seja $f$ contÌnua no intervalo $I$.
 \label{subsec39}
 \index{Teste da Derivada Primeira}
 
-Suponha que $c$ seja um n˙mero crÌtico de uma funÁ„o contÌnua $f$.
+Suponha que $c$ seja um n√∫mero cr√≠tico de uma fun√ß√£o cont√≠nua $f$.
 
 \begin{enumerate}[(a)]
-  \item Se o sinal de $f'$ mudar de positivo para negativo em $c$, ent„o $f$ tem um m·ximo local em $c$.
-  \item Se o sinal de $f'$ mudar de negativo para positivo em $c$, ent„o $f$ tem um mÌnimo local em $c$.
-  \item Se $f'$ n„o mudar de sinal em $c$ (isto È, se em ambos os lados de $c$ o sinal de $f'$ for positivo ou negativo), ent„o $f$ n„o tem m·ximo ou mÌnimo locais em $c$.
+  \item Se o sinal de $f'$ mudar de positivo para negativo em $c$, ent√£o $f$ tem um m√°ximo local em $c$.
+  \item Se o sinal de $f'$ mudar de negativo para positivo em $c$, ent√£o $f$ tem um m√≠nimo local em $c$.
+  \item Se $f'$ n√£o mudar de sinal em $c$ (isto √©, se em ambos os lados de $c$ o sinal de $f'$ for positivo ou negativo), ent√£o $f$ n√£o tem m√°ximo ou m√≠nimo locais em $c$.
 \end{enumerate}
 
 
-\subfigGE{figMaxLocal}{M·ximo local.}
-        {figMinLocal}{MÌnimo local.}
-        {figMaxMinLocal}{M·ximo e mÌnimo local.}
+\subfigGE{figMaxLocal}{M√°ximo local.}
+        {figMinLocal}{M√≠nimo local.}
+        {figMaxMinLocal}{M√°ximo e m√≠nimo local.}
 
 
 
-\subsection*{Concavidade e Pontos de Inflex„o}%Guido 238
+\subsection*{Concavidade e Pontos de Inflex√£o}%Guido 238
 \label{subsec40}
 
-Seja $f$ deriv·vel no intervalo aberto $I$ e seja $p$ um ponto de $I$. Conforme a Eq. \ref{eq51}, a reta tangente em $(p,f(p))$ ao gr·fico È
+Seja $f$ deriv√°vel no intervalo aberto $I$ e seja $p$ um ponto de $I$. Conforme a Eq. \ref{eq51}, a reta tangente em $(p,f(p))$ ao gr√°fico √©
 
 \[
 y = f(p) + f'(p)(x - p)
 \]
 
-Deste modo, a reta tangente em $(p,f(p))$ È o gr·fico da funÁ„o $T$ dada por
+Deste modo, a reta tangente em $(p,f(p))$ √© o gr√°fico da fun√ß√£o $T$ dada por
 
 \[
 T(x) = f(p) + f'(p)(x - p)
@@ -555,23 +555,23 @@ quaisquer que sejam $x$ e $p$ em $I$, com $x \ne p$.
 \end{defn}
 
 \begin{defn}\label{defn59}
-Sejam $f$ uma funÁ„o e $p \in D_f$, com $f$ contÌnua em $p$. Dizemos que $p$ È \textbf{ponto de inflex„o} \index{Ponto(s)!inflex„o} de $f$
-se existirem n˙meros reais $a$ e $b$, com $p \in ]a,b[ \subset D_f$, tal que $f$ tenha concavidades de nomes
-contr·rios em $]a,p[$ e em $]p,b[$.
+Sejam $f$ uma fun√ß√£o e $p \in D_f$, com $f$ cont√≠nua em $p$. Dizemos que $p$ √© \textbf{ponto de inflex√£o} \index{Ponto(s)!inflex√£o} de $f$
+se existirem n√∫meros reais $a$ e $b$, com $p \in ]a,b[ \subset D_f$, tal que $f$ tenha concavidades de nomes
+contr√°rios em $]a,p[$ e em $]p,b[$.
 \end{defn}
 
 
-\subfigGE{figInflexao01}{$p$ È ponto de inflex„o de $f$ (ponto de inflex„o oblÌquo).}
-        {figInflexao02}{$p$ È ponto de inflex„o de $f$ (ponto de inflex„o horizontal).}
-        {figInflexao0102}{Pontos de inflex„o.}
+\subfigGE{figInflexao01}{$p$ √© ponto de inflex√£o de $f$ (ponto de inflex√£o obl√≠quo).}
+        {figInflexao02}{$p$ √© ponto de inflex√£o de $f$ (ponto de inflex√£o horizontal).}
+        {figInflexao0102}{Pontos de inflex√£o.}
 
 
 \begin{teo}\label{teo11}
-Seja $f$ uma funÁ„o que admite derivada atÈ a $2™$ ordem no intervalo aberto $I$.
+Seja $f$ uma fun√ß√£o que admite derivada at√© a $2¬™$ ordem no intervalo aberto $I$.
 
 \begin{enumerate}[a)]
-  \item Se $f''(x) > 0$ em $I$, ent„o $f$ ter· a \textit{concavidade para cima} em $I$.
-  \item Se $f''(x) < 0$ em $I$, ent„o $f$ ter· a \textit{concavidade para baixo} em $I$.
+  \item Se $f''(x) > 0$ em $I$, ent√£o $f$ ter√° a \textit{concavidade para cima} em $I$.
+  \item Se $f''(x) < 0$ em $I$, ent√£o $f$ ter√° a \textit{concavidade para baixo} em $I$.
 \end{enumerate}
 \end{teo}
 
@@ -581,11 +581,11 @@ Seja $f$ uma funÁ„o que admite derivada atÈ a $2™$ ordem no intervalo aberto $I$
 \index{Teste da Derivada Segunda}
 
 \begin{teo}\label{teo12}
-Sejam $f$ uma funÁ„o que admite derivada de $2™$ ordem contÌnua no intervalo aberto $I$ e $p \in I$.
+Sejam $f$ uma fun√ß√£o que admite derivada de $2¬™$ ordem cont√≠nua no intervalo aberto $I$ e $p \in I$.
 
 \begin{enumerate}[a)]
-  \item Se $f'(p) = 0$ e $f''(p) > 0$, ent„o $p$ È ponto de mÌnimo local.
-  \item Se $f'(p) = 0$ e $f''(p) < 0$, ent„o $p$ È ponto de m·ximo local.
+  \item Se $f'(p) = 0$ e $f''(p) > 0$, ent√£o $p$ √© ponto de m√≠nimo local.
+  \item Se $f'(p) = 0$ e $f''(p) < 0$, ent√£o $p$ √© ponto de m√°ximo local.
 \end{enumerate}
 \end{teo}
 
@@ -597,51 +597,51 @@ Sejam $f$ uma funÁ„o que admite derivada de $2™$ ordem contÌnua no intervalo abe
 
 
 
-\section{Gr·ficos a Partir de suas Derivadas}
+\section{Gr√°ficos a Partir de suas Derivadas}
 \label{sec_GPD}
 
-A lista a seguir pretende servir como um guia para esboÁar uma curva $y=f(x)$ ‡ m„o. Nem todos os itens s„o relevantes para cada funÁ„o. (Por exemplo, uma dada curva pode n„o ter assÌntotas ou n„o possuir simetria). No entanto, o roteiro fornece todas as informaÁıes necess·rias para fazer um esboÁo que mostre os aspectos mais importantes da funÁ„o.
+A lista a seguir pretende servir como um guia para esbo√ßar uma curva $y=f(x)$ √† m√£o. Nem todos os itens s√£o relevantes para cada fun√ß√£o. (Por exemplo, uma dada curva pode n√£o ter ass√≠ntotas ou n√£o possuir simetria). No entanto, o roteiro fornece todas as informa√ß√µes necess√°rias para fazer um esbo√ßo que mostre os aspectos mais importantes da fun√ß√£o.
 
 \begin{enumerate}[A.]
 %A
-  \item \textbf{DomÌnio} - verificar os valores de $x$ para os quais $f(x)$ est· definida.
+  \item \textbf{Dom√≠nio} - verificar os valores de $x$ para os quais $f(x)$ est√° definida.
 %B
   \item \textbf{Interceptos} - quando $f(x)=0$ a curva intercepta o eixo $x$ e quando $y=f(0)$ a curva intercepta o eixo $y$.
 %C
   \item \textbf{Simetria}
 
   \begin{enumerate}[(i)]
-    \item Se $f$ for uma \textbf{funÁ„o par}, ent„o a curva ser· simÈtrica em relaÁ„o ao eixo $y$.
+    \item Se $f$ for uma \textbf{fun√ß√£o par}, ent√£o a curva ser√° sim√©trica em rela√ß√£o ao eixo $y$.
 
-    \item Se $f$ for uma \textbf{funÁ„o Ìmpar}, ent„o a curva ser· simÈtrica em relaÁ„o a origem.
+    \item Se $f$ for uma \textbf{fun√ß√£o √≠mpar}, ent√£o a curva ser√° sim√©trica em rela√ß√£o a origem.
 
-    \item Se $f(x+p)=f(x),\forall x \in D$, em que $p$ È uma constante positiva, ent„o $f$ È chamada \textbf{funÁ„o periÛdica}, e o menor desses n˙meros $p$ È denominado \textbf{perÌodo}. Se soubermos como È o gr·fico no intervalo de comprimento $p$, ent„o poderemos usar a translaÁ„o para esboÁar o gr·fico inteiro.
+    \item Se $f(x+p)=f(x),\forall x \in D$, em que $p$ √© uma constante positiva, ent√£o $f$ √© chamada \textbf{fun√ß√£o peri√≥dica}, e o menor desses n√∫meros $p$ √© denominado \textbf{per√≠odo}. Se soubermos como √© o gr√°fico no intervalo de comprimento $p$, ent√£o poderemos usar a transla√ß√£o para esbo√ßar o gr√°fico inteiro.
 
   \end{enumerate}
 
 %D
-  \item \textbf{AssÌntotas} - Existem assÌntotas horizontais $(y=L)$, verticais $(x=a)$ e oblÌquas $(y=mx+b)$.
+  \item \textbf{Ass√≠ntotas} - Existem ass√≠ntotas horizontais $(y=L)$, verticais $(x=a)$ e obl√≠quas $(y=mx+b)$.
 %E
   \item \textbf{Intervalos de crescimento e decrescimento}
 
-  Use o Teo. \ref{teo10}. Calcule $f'(x)$ e encontre os intervalos nos quais ela È positiva ($f$ È crescente) e os intervalos nos quais È negativa ($f$ È decrescente).
+  Use o Teo. \ref{teo10}. Calcule $f'(x)$ e encontre os intervalos nos quais ela √© positiva ($f$ √© crescente) e os intervalos nos quais √© negativa ($f$ √© decrescente).
 
 %F
-  \item \textbf{Valores m·ximo e mÌnimo locais}
+  \item \textbf{Valores m√°ximo e m√≠nimo locais}
 
-  Encontre os n˙meros crÌticos de $f$ (os n˙meros $c$ nos quais $f'(c)=0$). Use ent„o o Teste da Primeira Derivada ou ent„o o Teste da Segunda Derivada (Teo. \ref{teo12}).
+  Encontre os n√∫meros cr√≠ticos de $f$ (os n√∫meros $c$ nos quais $f'(c)=0$). Use ent√£o o Teste da Primeira Derivada ou ent√£o o Teste da Segunda Derivada (Teo. \ref{teo12}).
 
 %G
-  \item \textbf{Concavidade e ponto de inflex„o}
+  \item \textbf{Concavidade e ponto de inflex√£o}
 
-  Calcule $f''(x)$ e use o Teo. \ref{teo11}. A curva È cÙncava para cima se $f''(x) > 0$, e cÙncava para baixo se $f''(x) < 0$. Os pontos de inflex„o ocorrem quando muda a direÁ„o da concavidade.
+  Calcule $f''(x)$ e use o Teo. \ref{teo11}. A curva √© c√¥ncava para cima se $f''(x) > 0$, e c√¥ncava para baixo se $f''(x) < 0$. Os pontos de inflex√£o ocorrem quando muda a dire√ß√£o da concavidade.
 
 %H
-  \item Esboce o gr·fico de acordo com a tabela a \ref{tab04}.
+  \item Esboce o gr√°fico de acordo com a tabela a \ref{tab04}.
 
 \end{enumerate}
 
-%Hoffman p·g. 186
+%Hoffman p√°g. 186
 \begin{table}[!htb]
 \centering
 % Table generated by Excel2LaTeX from sheet 'Plan1'
@@ -658,29 +658,29 @@ A lista a seguir pretende servir como um guia para esboÁar uma curva $y=f(x)$ ‡ 
        $-$ &        $-$ & Decrescente & para Baixo & \input{figurasGE/figConcavD04} \\
 \hline
 \end{tabular}
-\caption{Comportamento do gr·fico a partir das derivadas.}\label{tab04}
+\caption{Comportamento do gr√°fico a partir das derivadas.}\label{tab04}
 \end{table}
 
-No livro do Guidorizzi, C·lculo Vol. 1, p·g. $242$, temos o seguinte exemplo. %(ex.4)
+No livro do Guidorizzi, C√°lculo Vol. 1, p√°g. $242$, temos o seguinte exemplo. %(ex.4)
 
 \begin{ex}\exN{ex143}\label{ex143}
 \label{exInflexao}
-Seja $f$ deriv·vel atÈ a $2™$ ordem no intervalo aberto $I$ e seja $p \in I$. Suponha $f''$ contÌnua em $p$. Prove que $f''(p)=0$ È \textit{condiÁ„o necess·ria} (mas n„o suficiente) para $p$ ser ponto de inflex„o de $f$.
+Seja $f$ deriv√°vel at√© a $2¬™$ ordem no intervalo aberto $I$ e seja $p \in I$. Suponha $f''$ cont√≠nua em $p$. Prove que $f''(p)=0$ √© \textit{condi√ß√£o necess√°ria} (mas n√£o suficiente) para $p$ ser ponto de inflex√£o de $f$.
 \end{ex}
 
 \begin{sol}
-Se $f''(p) \ne 0$, pela conservaÁ„o do sinal, existe $r > 0$ tal que $f''(x)$ tem o mesmo sinal que $f''(p)$ em $]p-r,p+r[$, logo $p$ n„o poder· ser ponto de inflex„o. Fica provado, assim, que, se $p$ for ponto de inflex„o, deveremos ter necessariamente $f''(p)=0$. Para verificar que a condiÁ„o n„o È suficiente, basta olhar para a funÁ„o
+Se $f''(p) \ne 0$, pela conserva√ß√£o do sinal, existe $r > 0$ tal que $f''(x)$ tem o mesmo sinal que $f''(p)$ em $]p-r,p+r[$, logo $p$ n√£o poder√° ser ponto de inflex√£o. Fica provado, assim, que, se $p$ for ponto de inflex√£o, deveremos ter necessariamente $f''(p)=0$. Para verificar que a condi√ß√£o n√£o √© suficiente, basta olhar para a fun√ß√£o
 
-$f(x)=x^4:f''(0)=0$, mas $0$ n„o È ponto de inflex„o.
+$f(x)=x^4:f''(0)=0$, mas $0$ n√£o √© ponto de inflex√£o.
 \end{sol}
 
 \
 
-Usaremos este exemplo para determinar os pontos de inflex„o do gr·fico da funÁ„o.
+Usaremos este exemplo para determinar os pontos de inflex√£o do gr√°fico da fun√ß√£o.
 
 \
 
-Uma tabela tambÈm importante e que deve ser criada ao longo dos processos do roteiro È a que se segue
+Uma tabela tamb√©m importante e que deve ser criada ao longo dos processos do roteiro √© a que se segue
 
 \begin{table}[!htb]
 \centering
@@ -693,39 +693,39 @@ interceptos $x$ &      $x_1$ & $f(x_1)=0$ &  $(x_1,0)$ \\
 \hline
 interceptos $y$ &        $0$ & $f(0)=y_2$ &  $(0,y_2)$ \\
 \hline
-n˙meros crÌticos $(f'(x)=0)$ &      $x_3$ & $f(x_3)=y_3$ & $(x_3,y_3)$ \\
+n√∫meros cr√≠ticos $(f'(x)=0)$ &      $x_3$ & $f(x_3)=y_3$ & $(x_3,y_3)$ \\
 \hline
-ponto de inflex„o $(f''(x)=0)$ &      $x_4$ & $f(x_4)=y_4$ & $(x_4,y_4)$ \\
+ponto de inflex√£o $(f''(x)=0)$ &      $x_4$ & $f(x_4)=y_4$ & $(x_4,y_4)$ \\
 \hline
 \end{tabular}
 \caption{Principais pontos de $f(x)=y$.}\label{tab05}
 \end{table}
 
-Vejamos, agora, alguns exemplos de funÁıes reais contÌnuas envolvendo polinÙmios de $2∫$ e $3∫$ grau e exponencial. Veja mais exemplos no livro do Stewart V. 1, SeÁ„o 4.5.
+Vejamos, agora, alguns exemplos de fun√ß√µes reais cont√≠nuas envolvendo polin√¥mios de $2¬∫$ e $3¬∫$ grau e exponencial. Veja mais exemplos no livro do Stewart V. 1, Se√ß√£o 4.5.
 
 \
 
-Esboce os gr·ficos da funÁıes dada a seguir:
+Esboce os gr√°ficos da fun√ß√µes dada a seguir:
 
 \begin{ex}\exN{ex144}\label{ex144}
-Seja a funÁ„o quadr·tica ou polinomial do $2∫$ grau dada por $f(x) =  - x^2  + 4x - 3$.
+Seja a fun√ß√£o quadr√°tica ou polinomial do $2¬∫$ grau dada por $f(x) =  - x^2  + 4x - 3$.
 \end{ex}
 
 \begin{sol}
-Usando os itens dados para esboÁar o gr·fico, temos que
+Usando os itens dados para esbo√ßar o gr√°fico, temos que
 
 \begin{enumerate}[A.]
 %A
-  \item O domÌnio de $f$ È $D_f  = \left\{ {x \in \R} \right\}$.
+  \item O dom√≠nio de $f$ √© $D_f  = \left\{ {x \in \R} \right\}$.
 
 %B
-  \item Fazendo $f(x)=0$, verificamos que as raÌzes de $f$ s„o $1$ e $3$. E o intercepto em $y$ È $-3$.
+  \item Fazendo $f(x)=0$, verificamos que as ra√≠zes de $f$ s√£o $1$ e $3$. E o intercepto em $y$ √© $-3$.
 
 %C
-  \item Este item n„o se aplica a funÁ„o.
+  \item Este item n√£o se aplica a fun√ß√£o.
 
 %D
-  \item Para este gr·fico n„o temos nenhuma assÌntota.
+  \item Para este gr√°fico n√£o temos nenhuma ass√≠ntota.
 
 %E
   \item Temos que
@@ -734,7 +734,7 @@ Usando os itens dados para esboÁar o gr·fico, temos que
 f'(x) =  - 2x + 4
 \]
 
-ent„o,
+ent√£o,
 
 $f'(x)>0$ quando $x<2$
 
@@ -742,25 +742,25 @@ $f'(x)<0$ quando $x>2$
 
 logo,
 
-$f$ È crescente em $(-\infty,2)$ e
+$f$ √© crescente em $(-\infty,2)$ e
 
-$f$ È decrescente em $(2,\infty)$
+$f$ √© decrescente em $(2,\infty)$
 
 %F
-  \item Fazendo $f'(x)=0$ temos que o n˙mero crÌtico de $f$ È $2$.
+  \item Fazendo $f'(x)=0$ temos que o n√∫mero cr√≠tico de $f$ √© $2$.
 
-A segunda derivada de $f$ È
+A segunda derivada de $f$ √©
 
 \[
 f''(x) =  - 2
 \]
 
-usando o Teste da Derivada Segunda para $f'(x)=0$, temos que $f''(2) < 0$, ent„o $2$ È ponto de mÌnimo local.
+usando o Teste da Derivada Segunda para $f'(x)=0$, temos que $f''(2) < 0$, ent√£o $2$ √© ponto de m√≠nimo local.
 
 %G
-  \item Usando o Teo. \ref{teo11}, temos que $f''(2) < 0$, ent„o $f$ tem concavidade para baixo em $2$.
+  \item Usando o Teo. \ref{teo11}, temos que $f''(2) < 0$, ent√£o $f$ tem concavidade para baixo em $2$.
 
-O gr·fico de $f$ n„o possui ponto de inflex„o.
+O gr√°fico de $f$ n√£o possui ponto de inflex√£o.
 
 Montando a tabela com os intervalos, temos
 
@@ -776,7 +776,7 @@ Montando a tabela com os intervalos, temos
      $x>2$ &        $-$ &        $-$ & Decrescente & para Baixo & \input{figurasGE/figConcavD04} \\
 \hline
 \end{tabular}
-\caption{Tabela para a funÁ„o $f(x) = - x^2  + 4x - 3$.}\label{tab06}
+\caption{Tabela para a fun√ß√£o $f(x) = - x^2  + 4x - 3$.}\label{tab06}
 \end{table}
 
 A tabela a seguir mostra os principais pontos de $f$.
@@ -794,18 +794,18 @@ interceptos $x$ &        $3$ &   $f(3)=0$ &    $(3,0)$ \\
 \hline
 interceptos $y$ &        $0$ &  $f(0)=-3$ &   $(0,-3)$ \\
 \hline
-n˙meros crÌticos &        $2$ &   $f(2)=1$ &    $(2,1)$ \\
+n√∫meros cr√≠ticos &        $2$ &   $f(2)=1$ &    $(2,1)$ \\
 \hline
-ponto de inflex„o &         -- &         -- &         -- \\
+ponto de inflex√£o &         -- &         -- &         -- \\
 \hline
 \end{tabular}
 \caption{Principais pontos de $f(x)= - x^2  + 4x - 3$.}\label{tab07}
 \end{table}
 
 %H
-  \item O gr·fico de $f$ encontra-se na Fig. \ref{figDeriv04}.
+  \item O gr√°fico de $f$ encontra-se na Fig. \ref{figDeriv04}.
 
-\figGE{figDeriv04}{Gr·fico de uma funÁ„o quadr·tica.}
+\figGE{figDeriv04}{Gr√°fico de uma fun√ß√£o quadr√°tica.}
 
 
 
@@ -817,7 +817,7 @@ ponto de inflex„o &         -- &         -- &         -- \\
 
 %Hoffman
 \begin{ex}\exN{ex145}\label{ex145}
-Seja a funÁ„o c˙bica ou polinomial do $3∫$ grau dada por $f(x) = x^3  + 3x^2  + 1$.
+Seja a fun√ß√£o c√∫bica ou polinomial do $3¬∫$ grau dada por $f(x) = x^3  + 3x^2  + 1$.
 \end{ex}
 
 \begin{sol}
@@ -826,15 +826,15 @@ Seja a funÁ„o c˙bica ou polinomial do $3∫$ grau dada por $f(x) = x^3  + 3x^2  + 
   \item $D_f  = \left\{ {x \in \R} \right\}$
 
 %B
-  \item Neste caso $f$ apresenta apenas uma raiz real que est· entre $-3.5$ e $-3$, para encontrar o valor aproximado da raiz usamos recursos computacionais.
+  \item Neste caso $f$ apresenta apenas uma raiz real que est√° entre $-3.5$ e $-3$, para encontrar o valor aproximado da raiz usamos recursos computacionais.
 
 Temos ainda que $f$ intercepta o eixo $y$ em $y=1$.
 
 %C
-  \item Este item n„o se aplica a funÁ„o.
+  \item Este item n√£o se aplica a fun√ß√£o.
 
 %D
-  \item Para este gr·fico n„o temos nenhuma assÌntota.
+  \item Para este gr√°fico n√£o temos nenhuma ass√≠ntota.
 
 %E
   \item Temos que
@@ -843,7 +843,7 @@ Temos ainda que $f$ intercepta o eixo $y$ em $y=1$.
 f'(x) = 3x^2  + 6x
 \]
 
-ent„o,
+ent√£o,
 
 $f'(x)>0$ quando $x<-2$ e $x>0$
 
@@ -851,14 +851,14 @@ $f'(x)<0$ quando $-2<x<0$
 
 logo,
 
-$f$ È crescente em $(-\infty,-2) \cup (0,\infty)$ e
+$f$ √© crescente em $(-\infty,-2) \cup (0,\infty)$ e
 
-$f$ È decrescente em $(-2,0)$
+$f$ √© decrescente em $(-2,0)$
 
 %F
-  \item Fazendo $f'(x)=0$ temos que os n˙meros crÌticos de $f$ s„o $-2$ e $0$.
+  \item Fazendo $f'(x)=0$ temos que os n√∫meros cr√≠ticos de $f$ s√£o $-2$ e $0$.
 
-A segunda derivada de $f$ È
+A segunda derivada de $f$ √©
 
 \[
 f''(x) = 6x + 6
@@ -866,18 +866,18 @@ f''(x) = 6x + 6
 
 usando o Teste da Derivada Segunda para $f'(x)=0$, temos
 
-$f''(-2) = -6 < 0$, ent„o $-2$ È ponto de m·ximo local
+$f''(-2) = -6 < 0$, ent√£o $-2$ √© ponto de m√°ximo local
 
-$f''(0) = 6 > 0$, ent„o $0$ È ponto de mÌnimo local
+$f''(0) = 6 > 0$, ent√£o $0$ √© ponto de m√≠nimo local
 
 %G
   \item Usando o Teo. \ref{teo11}, temos que
 
-$f''(2) < 0$, ent„o $f$ tem concavidade para baixo em $-2$ e
+$f''(2) < 0$, ent√£o $f$ tem concavidade para baixo em $-2$ e
 
-$f''(0) > 0$, ent„o $f$ tem concavidade para cima em $0$.
+$f''(0) > 0$, ent√£o $f$ tem concavidade para cima em $0$.
 
-Fazendo $f''(x)=0$ temos que o ponto de inflex„o È $x=-1 \Rightarrow f(-1)=3$.
+Fazendo $f''(x)=0$ temos que o ponto de inflex√£o √© $x=-1 \Rightarrow f(-1)=3$.
 
 Montando a tabela com os intervalos, temos
 
@@ -897,7 +897,7 @@ Montando a tabela com os intervalos, temos
      $x>0$ &        $+$ &        $+$ &  Crescente &  para Cima & \input{figurasGE/figConcavD01} \\
 \hline
 \end{tabular}
-\caption{Tabela para a funÁ„o $f(x) = x^3  + 3x^2  + 1$.}\label{tab08}
+\caption{Tabela para a fun√ß√£o $f(x) = x^3  + 3x^2  + 1$.}\label{tab08}
 \end{table}
 
 %\newpage
@@ -915,20 +915,20 @@ interceptos $x$ & $x_0 \in (-3.5,-3)$ &        $0$ & $\sim (-3.25,0)$ \\
 \hline
 interceptos $y$ &        $0$ &   $f(0)=1$ &    $(0,1)$ \\
 \hline
-n˙meros crÌticos &       $-2$ &  $f(-2)=5$ &   $(-2,5)$ \\
+n√∫meros cr√≠ticos &       $-2$ &  $f(-2)=5$ &   $(-2,5)$ \\
 \hline
-n˙meros crÌticos &        $0$ &   $f(0)=1$ &    $(0,1)$ \\
+n√∫meros cr√≠ticos &        $0$ &   $f(0)=1$ &    $(0,1)$ \\
 \hline
-ponto de inflex„o &       $-1$ &  $f(-1)=3$ &   $(-1,3)$ \\
+ponto de inflex√£o &       $-1$ &  $f(-1)=3$ &   $(-1,3)$ \\
 \hline
 \end{tabular}
 \caption{Principais pontos de $f(x) = x^3  + 3x^2  + 1$.}\label{tab09}
 \end{table}
 
 %H
-  \item O gr·fico de $f$ encontra-se na Fig. \ref{figDeriv05}.
+  \item O gr√°fico de $f$ encontra-se na Fig. \ref{figDeriv05}.
 
-\figGE{figDeriv05}{Gr·fico de uma funÁ„o c˙bica.}
+\figGE{figDeriv05}{Gr√°fico de uma fun√ß√£o c√∫bica.}
 
 
 
@@ -936,20 +936,20 @@ ponto de inflex„o &       $-1$ &  $f(-1)=3$ &   $(-1,3)$ \\
 \end{sol}
 
 \begin{ex}\exN{ex146}\label{ex146}
-Seja a funÁ„o exponencial dada por $f(x) = e^{ - 0,5x^2 }$.
+Seja a fun√ß√£o exponencial dada por $f(x) = e^{ - 0,5x^2 }$.
 \end{ex}
 
 \begin{sol}
 
 \begin{enumerate}[A.]
 %A
-  \item O domÌnio de $f$ È toda a reta real.
+  \item O dom√≠nio de $f$ √© toda a reta real.
 
 %B
-  \item O gr·fico de $f$ n„o intercepta o eixo $x$, mas fazendo $y = f(0)$ verificamos que o gr·fico intercepta o eixo $y$ em $y = 1$.
+  \item O gr√°fico de $f$ n√£o intercepta o eixo $x$, mas fazendo $y = f(0)$ verificamos que o gr√°fico intercepta o eixo $y$ em $y = 1$.
 
 %C
-  \item Temos que $f( - x) = e^{ - 0,5( - x)^2 }  = e^{ - 0,5x^2 }  = f(x),\forall x \in \R$. Ent„o, $f$ È par. Logo, a curva È simÈtrica em relaÁ„o ao eixo $y$.
+  \item Temos que $f( - x) = e^{ - 0,5( - x)^2 }  = e^{ - 0,5x^2 }  = f(x),\forall x \in \R$. Ent√£o, $f$ √© par. Logo, a curva √© sim√©trica em rela√ß√£o ao eixo $y$.
 
 %D
   \item Temos que
@@ -958,7 +958,7 @@ Seja a funÁ„o exponencial dada por $f(x) = e^{ - 0,5x^2 }$.
 \mathop {\lim }\limits_{x \to \infty } f(x) = \mathop {\lim }\limits_{x \to  - \infty } f(x) = 0
 \]
 
-Portanto, a reta $y=0$ È uma assÌntota horizontal.
+Portanto, a reta $y=0$ √© uma ass√≠ntota horizontal.
 
 %E
   \item Calculando $f'(x)$ e usando o Teo. \ref{teo10}, temos
@@ -980,14 +980,14 @@ $f'(x) < 0$ quando $x > 0$
 
 logo,
 
-$f$ È crescente em $(-\infty,0)$ e
+$f$ √© crescente em $(-\infty,0)$ e
 
-$f$ È decrescente em $(0,\infty)$.
+$f$ √© decrescente em $(0,\infty)$.
 
 %F
-  \item Fazendo $f'(x)=0$ temos que o ˙nico n˙mero crÌtico de $f$ È $x_1 = 0$.
+  \item Fazendo $f'(x)=0$ temos que o √∫nico n√∫mero cr√≠tico de $f$ √© $x_1 = 0$.
 
-A segunda derivada de $f$ È
+A segunda derivada de $f$ √©
 
 \[
 f''(x) =  - x\left( { - xe^{ - 0,5x^2 } } \right) - e^{ - 0,5x^2 }  = x^2 e^{ - 0,5x^2 }  - e^{ - 0,5x^2 }
@@ -995,14 +995,14 @@ f''(x) =  - x\left( { - xe^{ - 0,5x^2 } } \right) - e^{ - 0,5x^2 }  = x^2 e^{ - 
 
 Usando o Teste da Derivada Segunda (Teo. \ref{teo12}), para $f'(x)=0$, temos
 
-$f''(x_1) = f''(0) = (0)^2 e^{ - 0,5(0)^2 }  - e^{ - 0,5(0)^2 }  =  - 1 \Rightarrow f''(0) < 0$, ent„o $0$ È ponto de m·ximo local.
+$f''(x_1) = f''(0) = (0)^2 e^{ - 0,5(0)^2 }  - e^{ - 0,5(0)^2 }  =  - 1 \Rightarrow f''(0) < 0$, ent√£o $0$ √© ponto de m√°ximo local.
 
 %G
   \item Usando o Teo. \ref{teo11}, temos que
 
-$f''(0) < 0$, ent„o $f$ tem concavidade para baixo em $0$.
+$f''(0) < 0$, ent√£o $f$ tem concavidade para baixo em $0$.
 
-Usando o exemplo \ref{exInflexao}, temos que os pontos de inflex„o de $f$ s„o dados por $f''(x)=0$ (Fig. \ref{figDeriv02}), ent„o
+Usando o exemplo \ref{exInflexao}, temos que os pontos de inflex√£o de $f$ s√£o dados por $f''(x)=0$ (Fig. \ref{figDeriv02}), ent√£o
 
 \[
 \begin{gathered}
@@ -1017,7 +1017,7 @@ Usando o exemplo \ref{exInflexao}, temos que os pontos de inflex„o de $f$ s„o da
 
 
 
-Ent„o, os pontos de inflex„o s„o $-1$ e $1$.
+Ent√£o, os pontos de inflex√£o s√£o $-1$ e $1$.
 
 Montando a tabela com os intervalos, temos a tabela \ref{tab10}.
 
@@ -1037,7 +1037,7 @@ $0<x<1$ &        $-$ &        $-$ & Decrescente & para Baixo & \input{figurasGE/
 $x>1$ &        $-$ &        $+$ & Decrescente &  para Cima & \input{figurasGE/figConcavD03} \\
 \hline
 \end{tabular}
-\caption{Tabela para a funÁ„o $f(x) = e^{ - 0,5x^2 }$.}\label{tab10}
+\caption{Tabela para a fun√ß√£o $f(x) = e^{ - 0,5x^2 }$.}\label{tab10}
 \end{table}
 
 
@@ -1057,18 +1057,18 @@ interceptos $x$ &        $-$ &   $-$ &    $-$ \\
 \hline
 interceptos $y$ &        $0$ &   $f(0)=1$ &    $(0,1)$ \\
 \hline
-n˙meros crÌticos &        $0$ &   $f(0)=1$ &    $(0,1)$ \\
+n√∫meros cr√≠ticos &        $0$ &   $f(0)=1$ &    $(0,1)$ \\
 \hline
-ponto de inflex„o & $\pm 1$ & $f(\pm 1)=e^{-0,5}=0,61$ & $(\pm 1,0.61)$ \\
+ponto de inflex√£o & $\pm 1$ & $f(\pm 1)=e^{-0,5}=0,61$ & $(\pm 1,0.61)$ \\
 \hline
 \end{tabular}
 \caption{Principais pontos de $f(x) = e^{ - 0,5x^2 }$.}\label{tab11}
 \end{table}
 
 %H
-  \item O gr·fico de $f$ encontra-se na Fig. \ref{figDeriv03}.
+  \item O gr√°fico de $f$ encontra-se na Fig. \ref{figDeriv03}.
 
-\figGE{figDeriv03}{Gr·fico de uma funÁ„o exponencial.}
+\figGE{figDeriv03}{Gr√°fico de uma fun√ß√£o exponencial.}
 
 
 

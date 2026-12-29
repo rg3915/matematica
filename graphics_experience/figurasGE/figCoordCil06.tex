@@ -1,6 +1,6 @@
-%%Coordenadas Cilíndricas.
+%%Coordenadas CilÃ­ndricas.
 %\documentclass{article}
-%\usepackage[latin1]{inputenc}			 %acentuação.
+%\usepackage[utf8]{inputenc}			 %acentuaÃ§Ã£o.
 %\usepackage[brazil]{babel}
 %\usepackage{tikz,pst-eps}
 %\usetikzlibrary{calc,fadings,decorations.pathreplacing}
@@ -66,19 +66,19 @@
 
 %% working planes
 \pgfmathsetmacro\H{\R*cos(\angEl)} % distance to north pole
-\pgfmathsetmacro\Q{\R*cos(\angBeta)} % distância do ponto Q
-\pgfmathsetmacro\angAlpha{-\angPhi-\angEl} % correção de angulo
-\pgfmathsetmacro\Qx{\Q*sin(\angAlpha)} % distância do ponto Qx
-\pgfmathsetmacro\Qy{\Q*cos(\angAlpha)} % distância do ponto Qy
-\pgfmathsetmacro\Pz{\R*sin(\angBeta)} % distância do ponto Pz
-\pgfmathsetmacro\Q0{\Q*2} % distância do ponto Q0
+\pgfmathsetmacro\Q{\R*cos(\angBeta)} % distÃ¢ncia do ponto Q
+\pgfmathsetmacro\angAlpha{-\angPhi-\angEl} % correÃ§Ã£o de angulo
+\pgfmathsetmacro\Qx{\Q*sin(\angAlpha)} % distÃ¢ncia do ponto Qx
+\pgfmathsetmacro\Qy{\Q*cos(\angAlpha)} % distÃ¢ncia do ponto Qy
+\pgfmathsetmacro\Pz{\R*sin(\angBeta)} % distÃ¢ncia do ponto Pz
+\pgfmathsetmacro\Q0{\Q*2} % distÃ¢ncia do ponto Q0
 \tikzset{xyplane/.estyle={cm={cos(\angAz),sin(\angAz)*sin(\angEl),-sin(\angAz),
                               cos(\angAz)*sin(\angEl),(0,0)}}}
 \LongitudePlane[pzplane]{\angEl}{\angPhi}
 \tikzset{elevPplane/.estyle={cm={cos(\angAz),sin(\angAz)*sin(\angEl),-sin(\angAz),
-                              cos(\angAz)*sin(\angEl),(0,\Pz)}}} % plano de elevação na altura de P
+                              cos(\angAz)*sin(\angEl),(0,\Pz)}}} % plano de elevaÃ§Ã£o na altura de P
 \tikzset{elevQplane/.estyle={cm={cos(\angAz),sin(\angAz)*sin(\angEl),-sin(\angAz),
-                              cos(\angAz)*sin(\angEl),(0,-\Pz)}}} % plano de elevação na altura de Q
+                              cos(\angAz)*sin(\angEl),(0,-\Pz)}}} % plano de elevaÃ§Ã£o na altura de Q
 
 %% characteristic points
 \coordinate (O) at (0,0);
@@ -110,7 +110,7 @@
 
 %% draw lines and put labels
 \path (O) node[above left] {$0$};
-\draw (P) -- (Q); % projeção de P sobre Q
+\draw (P) -- (Q); % projeÃ§Ã£o de P sobre Q
 
 %% retangulo vertical
 \draw[dashed] (Pzneg) -- (Q);

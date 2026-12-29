@@ -1,0 +1,379 @@
+\chapter{Equações Paramétricas}
+\label{chap_Equações Paramétricas}
+\index{Equação paramétrica}
+
+Até agora nós vimos curvas planas como uma função explícita do tipo $y=f(x)$ ou $x=g(y)$. Neste capítulo veremos que algumas curvas são melhor representadas quando $x$ e $y$ são dados em termos de uma terceira variável $t$, a qual chamaremos de parâmetro.
+
+No Cap. \ref{chap_Funções Vetoriais} veremos a definição formal de uma função escrita na forma paramétrica.
+
+Agora veremos algumas curvas importantes chamadas \textit{ciclóides}, \textit{hipociclóides} e \textit{epiciclóides}. Uma característica importante destas curvas é que elas são geradas pelo movimento de um ponto em um círculo que rola sobre uma reta ou sobre outro círculo.
+
+
+
+\section{Curvas Cíclicas}
+\label{sec_Curvas Cíclicas}
+\index{Curva(s)!cíclicas}
+
+\cite{maor},\cite{stewart}Já vimos que as equações paramétricas de uma \textit{circunferência} de raio $r$ e centro na origem é dada por
+
+\[
+\left\{ \begin{gathered}
+  x = r\cos t \hfill \\
+  y = r\sin t \hfill \\
+\end{gathered}  \right.
+\]
+
+e de uma circunferência de raio $r$ e centro no ponto $(a,b)$ é dada por
+
+\[
+\left\{ \begin{gathered}
+  x = a + r\cos t \hfill \\
+  y = b + r\sin t \hfill \\
+\end{gathered}  \right.
+\]
+
+Tomaremos estas equações como base para a construção das equações das nossas curvas cíclicas.
+
+\subsection*{Ciclóide}
+
+%LIVRO - STEWART v.2 pag. 650
+
+%PEGAR ANIMAÇÕES EM GEOGEBRA NA NET.
+
+\cite{stewart}A curva traçada pelo ponto $P$ numa circunferência quando o círculo rola ao longo de uma linha reta é chamada \textbf{ciclóide} \index{Ciclóide} (Fig. \ref{figCicloide}). Se o círculo tiver raio $r$ e rolar ao longo do eixo $x$ e se uma posição de $P$ é a origem, as equações paramétricas para a ciclóide serão encontradas da seguinte maneira
+
+\figGE{figCicloide}{Ciclóide}
+
+
+
+Escolhemos como parâmetro o ângulo de rotação $\theta$ do círculo ($\theta = 0$ quando $P$ está na origem). Suponha que o círculo foi rotacionado por $\theta$ radianos. Como o círculo está em contato com a reta, vemos na Fig. \ref{figCicloide01} que a distância girada a partir da origem é
+
+\[
+|OT| = \widehat{PT} = r \theta.
+\]
+
+Dessa forma, o centro do círculo será $c(r \theta, r)$.
+
+Sejam as coordenadas de $P(x,y)$. Então a partir da Fig. \ref{figCicloide01} vemos que
+
+\[
+\begin{gathered}
+  x = |OT| - |PQ| = r\theta  - r\sin \theta  = r(\theta  - \sin \theta ) \hfill \\
+  y = |TC| - |QC| = r - r\cos \theta  = r(1 - \cos \theta ) \hfill \\
+\end{gathered}
+\]
+
+%fig12, stewart V2.
+
+\figGE{figCicloide01}{Parametrização da ciclóide.}
+
+
+
+Portanto as equações paramétricas da ciclóide são
+
+\[
+\left\{ \begin{gathered}
+  x = r\left( {\theta  - \sin \theta } \right) \hfill \\
+  y = r\left( {1 - \cos \theta } \right) \hfill \\
+\end{gathered}  \right.
+\]
+
+
+
+
+\begin{ex}\exN{ex147}\label{ex147}
+A ciclóide é da mesma família das \textbf{Trocóides}. \index{Trocóide}
+
+Um caso mais geral de curvas descritas pelo deslocamento de uma roda girando sobre uma reta.
+
+Seja o ponto $P$ com distância $b$ do centro do círculo de raio $r$, cujo círculo roda sobre o eixo $x$, então suas equações paramétricas são dadas por
+
+\[
+\left\{ \begin{gathered}
+  x = r\theta  - b\sin \theta  \hfill \\
+  y = r - b\cos \theta  \hfill \\
+\end{gathered}  \right.
+\]
+
+\begin{itemize}
+  \item Se $b < r$, a curva é como mostra a Fig. \ref{figTrocoide01} e é chamada \textit{ciclóide encurtada}. \index{Ciclóide!encurtada}
+  \item Se $b > r$, a curva é como mostra a Fig. \ref{figTrocoide02} e é chamada \textit{ciclóide alongada}. \index{Ciclóide!alongada}
+  \item Se $b = r$, a curva é a ciclóide da Fig. \ref{figCicloide}.
+\end{itemize}
+
+\figGE{figTrocoide01}{Trocóide, $b < r$.}
+
+
+
+\figGE{figTrocoide02}{Trocóide, $b > r$.}
+
+
+
+
+\end{ex}
+
+
+\newpage
+
+\subsection*{Hipociclóide}
+
+%LIVRO - STEWART v.2 pag. 655
+%Texto de Curvas feitas com Espirógrafo, profª Martha S. Monteiro, IV Bienal da SBM, 2008.
+
+\cite{stewart},\cite{monteiro}Suponhamos que um disco de raio $r$ e centro $C$ gire sem deslizar dentro de uma circunferência fixada de raio $R (R > r)$ e centro na origem. Iremos observar o movimento de um ponto $P$ do disco móvel supondo que a distância desse ponto ao centro $C$ é $r$. A curva descrita por $P$ é chamada de \textbf{hipociclóide}. \index{Hipociclóide}
+
+Suponhamos que o movimento se inicia no instante em que $P$ está sobre o ponto de coordenadas $(R,0)$. Quando o disco gira de um ângulo $\phi$ no sentido horário, o centro $C$ se desloca, traçando um arco de medida $\theta$ no sentido anti-horário, como mostra a Fig. \ref{figHipocicloide}.
+
+\figGE{figHipocicloide}{Parametrização da hipociclóide.}
+
+
+
+%LIVRO - Martha S. Monteiro
+
+As coordenadas de $C$ em relação à origem são
+
+\[
+C = \left( {\left( {R - r} \right)\cos \theta ,\left( {R - r} \right)\sin \theta } \right).
+\]
+
+As coordenadas de $P$ em relação a $C$ são dadas por
+
+\[
+\left( {r\cos \left( { - \phi } \right),r\sin \left( { - \phi } \right)} \right) = \left( {r\cos \phi , - r\sin \phi } \right).
+\]
+
+Note que o sinal negativo no argumento $\phi$ indica o sentido horário do movimento.
+
+Assim, as coordenadas de $P$ em relação à origem são dadas pela soma das coordenadas:
+
+\[
+OP = OC + CP = \left( {\left( {R - r} \right)\cos \theta  + r\cos \phi ,\left( {R - r} \right)\sin \theta  - r\sin \phi } \right).
+\]
+
+Mas os ângulos $\theta$ e $\phi$ não são independentes: conforme o movimento progride, os arcos $QQ'$ e $Q'P$ têm o mesmo comprimento. Como o comprimento do arco $QQ'$ é dado por $R.\theta$ e o comprimento do arco $Q'P$ é dado por $r.(\phi + \theta)$, os comprimentos serão iguais quando
+
+\[
+R\theta  = r(\phi  + \theta ) \Leftrightarrow \left( {R - r} \right).\theta  = r.\phi  \Leftrightarrow \phi  = \frac{{\left( {R - r} \right)\theta }}{r}
+\]
+
+Assim, as equações paramétricas da hipociclóide em questão são
+
+\[
+\left\{ \begin{gathered}
+  x = \left( {R - r} \right)\cos \theta  + r\cos \frac{{\left( {R - r} \right)\theta }}
+{r} \hfill \\
+  y = \left( {R - r} \right)\sin \theta  - r\sin \frac{{\left( {R - r} \right)\theta }}
+{r} \hfill \\
+\end{gathered}  \right. \quad \quad \left( {\theta  \in R} \right)
+\]
+
+Observe que para $\theta = 0$, o ponto $P$ terá coordenadas $(x,y) = \left( {\left( {R - r} \right) + r,0} \right) = \left( {R,0} \right)$.
+
+
+
+\begin{ex}\exN{ex148}\label{ex148}
+Hipociclóide de $4$ cúspides ou $4$ ápices ou \textbf{astróide}. \index{Astróide}
+
+Suas equações paramétricas são
+
+\[
+\left\{ \begin{gathered}
+  x = 4r\cos ^3 \theta  \hfill \\
+  y = 4r\sin ^3 \theta  \hfill \\
+\end{gathered}  \right.
+\]
+
+e sua equação implícita em coordenadas retangulares é dada por
+
+\[
+x^{{\raise0.5ex\hbox{$\scriptstyle 2$}
+\kern-0.1em/\kern-0.15em
+\lower0.25ex\hbox{$\scriptstyle 3$}}}  + y^{{\raise0.5ex\hbox{$\scriptstyle 2$}
+\kern-0.1em/\kern-0.15em
+\lower0.25ex\hbox{$\scriptstyle 3$}}}  = \left( {4r} \right)^{{\raise0.5ex\hbox{$\scriptstyle 2$}
+\kern-0.1em/\kern-0.15em
+\lower0.25ex\hbox{$\scriptstyle 3$}}}  = R^{{\raise0.5ex\hbox{$\scriptstyle 2$}
+\kern-0.1em/\kern-0.15em
+\lower0.25ex\hbox{$\scriptstyle 3$}}}
+\]
+
+De fato, se o raio da circunferência maior é quatro vezes o raio do disco móvel $(R = 4r)$. Nesse caso, $R - r = 3r$ e as equações paramétricas se tornam
+
+\[
+\left\{ \begin{gathered}
+  x = 3r\cos \theta  + r\cos \left( {3\theta } \right) \hfill \\
+  y = 3r\sin \theta  - r\sin \left( {3\theta } \right) \hfill \\
+\end{gathered}  \right.
+\]
+
+Um bom exercício de trigonometria é a verificação de que valem, para qualquer $\theta$, as fórmulas
+
+\[
+\cos \left( {3\theta } \right) = 4\cos ^2 \theta  - 3\cos \theta {\text{ e }}\sin \left( {3\theta } \right) = 3\sin \theta  - 4\sin ^3 \theta.
+\]
+
+Com isso, as equações acima ficam
+
+\[
+\left\{ \begin{gathered}
+  x = 3r\cos \theta  + r\left[ {4\cos ^3 \theta  - 3\cos \theta } \right] = 4r\cos ^3 \theta  \hfill \\
+  y = 3r\sin \theta  - r\left[ {3\sin \theta  - 4\sin ^3 \theta } \right] = 4r\sin ^3 \theta  \hfill \\
+\end{gathered}  \right.
+\]
+
+Logo, $\frac{x}{4r} = \cos ^3 \theta$ e $\frac{y}{4r} = \sin ^3 \theta$.
+
+Se extrairmos a raiz cúbica e depois levarmos ao quadrado cada expressão acima, encontraremos $\left( {\frac{x}
+{{4r}}} \right)^{{\raise0.5ex\hbox{$\scriptstyle 2$}
+\kern-0.1em/\kern-0.15em
+\lower0.25ex\hbox{$\scriptstyle 3$}}}  = \cos ^2 \theta$ e $\left( {\frac{y}
+{{4r}}} \right)^{{\raise0.5ex\hbox{$\scriptstyle 2$}
+\kern-0.1em/\kern-0.15em
+\lower0.25ex\hbox{$\scriptstyle 3$}}}  = \sin ^2 \theta$. Assim, podemos concluir que $\left( {\frac{x}
+{{4r}}} \right)^{{\raise0.5ex\hbox{$\scriptstyle 2$}
+\kern-0.1em/\kern-0.15em
+\lower0.25ex\hbox{$\scriptstyle 3$}}}  + \left( {\frac{y}
+{{4r}}} \right)^{{\raise0.5ex\hbox{$\scriptstyle 2$}
+\kern-0.1em/\kern-0.15em
+\lower0.25ex\hbox{$\scriptstyle 3$}}}  = \cos ^2 \theta  + \sin ^2 \theta  = 1$ ou, equivalentemente,
+
+\[
+x^{{\raise0.5ex\hbox{$\scriptstyle 2$}
+\kern-0.1em/\kern-0.15em
+\lower0.25ex\hbox{$\scriptstyle 3$}}}  + y^{{\raise0.5ex\hbox{$\scriptstyle 2$}
+\kern-0.1em/\kern-0.15em
+\lower0.25ex\hbox{$\scriptstyle 3$}}}  = \left( {4r} \right)^{{\raise0.5ex\hbox{$\scriptstyle 2$}
+\kern-0.1em/\kern-0.15em
+\lower0.25ex\hbox{$\scriptstyle 3$}}}  = R^{{\raise0.5ex\hbox{$\scriptstyle 2$}
+\kern-0.1em/\kern-0.15em
+\lower0.25ex\hbox{$\scriptstyle 3$}}}
+\]
+
+que é a equação implícita da astróide em coordenadas retangulares.
+
+\figGE{figAstroide}{Astróide}
+
+
+
+\end{ex}
+
+
+
+\subsection*{Epiciclóide}
+
+Se o disco de raio $r$ e centro $C$ rolar \textit{do lado de fora} de um círculo fixo de raio $R$, a curva traçada por $P$ será dita \textbf{epiciclóide}. \index{Epiciclóide}
+
+\figGE{figEpicicloide01}{Epiciclóide}
+
+
+
+
+De maneira análoga ao caso da hipociclóide, temos pela Fig. \ref{figEpicicloide01} que
+
+As equações paramétricas de $C$ em relação à origem são
+
+\[
+\left\{ \begin{gathered}
+  x = \left( {R + r} \right)\cos \theta  \hfill \\
+  y = \left( {R + r} \right)\sin \theta  \hfill \\
+\end{gathered}  \right.
+\]
+
+As equações paramétricas de $P$ em relação a $C$ são
+
+\[
+\left\{ \begin{gathered}
+  x = r\cos \left( {\phi  - \pi } \right) =  - r\cos \phi  \hfill \\
+  y = r\sin \left( {\phi  - \pi } \right) =  - r\sin \phi  \hfill \\
+\end{gathered}  \right.
+\]
+
+Assim, as coordenadas de $P$ em relação à origem são dadas pela soma das coordenadas
+
+\[
+OP = OC + CP = \left\{ \begin{gathered}
+  x = \left( {R + r} \right)\cos \theta  - r\cos \phi  \hfill \\
+  y = \left( {R + r} \right)\sin \theta  - r\sin \phi  \hfill \\
+\end{gathered}  \right.
+\]
+
+Os comprimentos dos arcos $\widehat{QQ'}$ e $\widehat{Q'P}$ são iguais, então
+
+\[
+R\theta  = r\left( {\phi  - \theta } \right) \Leftrightarrow R\theta  = r\phi  - r\theta  \Leftrightarrow \left( {R + r} \right)\theta  = r\phi  \Leftrightarrow \phi  = \frac{{\left( {R + r} \right)\theta }}
+{r}
+\]
+
+Assim, as equações paramétricas da epiciclóide são
+
+\[
+\left\{ \begin{gathered}
+  x = \left( {R + r} \right)\cos \theta  - r\cos \frac{{\left( {R + r} \right)\theta }}
+{r} \hfill \\
+  y = \left( {R + r} \right)\sin \theta  - r\sin \frac{{\left( {R + r} \right)\theta }}
+{r} \hfill \\
+\end{gathered}  \right.
+\]
+
+O desenho da epiciclóide completa encontra-se na Fig. \ref{figEpicicloide}.
+
+\figGE{figEpicicloide}{Epiciclóide}
+
+
+
+
+
+%LIVRO - Speigel, (não tem rascunho).
+\begin{ex}\exN{ex149}\label{ex149}
+Uma outra curva muito interessante é a \textbf{curva de Agnesi} \index{Curva(s)!Agnesi} (Fig. \ref{figAgnesi}). Seja a reta variável $OA$ que intercepta a reta $y=2r$ no ponto $A$ e intercepta o círculo de raio $r$ e centro $(0,r)$ no ponto $B$. Qualquer ponto $P$ na curva é localizado pela intersecção das retas paralelas aos eixos $x$ e $y$ pelos pontos $B$ e $A$ respectivamente.
+
+Nota: Esta curva não faz parte das curvas cíclicas.
+
+\figGE{figAgnesi}{Curva de Agnesi.}
+
+
+
+Sua equação em coordenadas retangulares é $y = \frac{{8a^3 }}{{x^2  + 4a^2 }}$.
+
+E suas equações paramétricas são
+
+\[
+\left\{ \begin{gathered}
+  x = 2a\cot \theta  \hfill \\
+  y = a\left( {1 - \cos 2\theta } \right) \hfill \\
+\end{gathered}  \right.
+\]
+
+\end{ex}
+
+
+%LIVRO - Speigel, (não tem rascunho).
+\begin{ex}\exN{ex150}\label{ex150}
+A curva \textbf{tractriz} \index{Curva(s)!tractriz} é descrita por um ponto $P$ extremo de um cordão esticado $\overline{PQ}$ de comprimento $r$ cujo o outro extremo $Q$ se move através do eixo $x$.
+
+
+
+
+%\figGE{figTractriz}{Tractriz}
+
+\begin{figure}[!h]
+    \centering
+    \VText{\input{figurasGE/figTractriz}}{figTractriz}
+    \caption{Tractriz}\label{figTractriz}\index{figTractriz}
+\end{figure}
+
+
+
+
+Suas equações paramétricas são
+
+\[
+\left\{ \begin{gathered}
+  a\left( {t - \tanh (t)} \right) \hfill \\
+  a/\cosh (t) \hfill \\
+\end{gathered}  \right.
+\]
+
+O domínio da tractriz é toda a reta real. Visto que o mesmo vale para as funções $\tanh$ e $\cosh$.
+
+\end{ex} 

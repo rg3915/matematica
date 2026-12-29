@@ -1,4 +1,4 @@
-%Limpa p·ginas em branco.
+%Limpa p√°ginas em branco.
 
 \makeatletter
 \def\cleardoublepage{\clearpage\if@twoside \ifodd\c@page\else
@@ -11,7 +11,7 @@
 \makeatother
 
 
-%DefiniÁ„o de \underbracket, braÁo inferior em expressıes matem·ticas.
+%Defini√ß√£o de \underbracket, bra√ßo inferior em express√µes matem√°ticas.
 \makeatletter
 \def\underbracket {%
 \@ifnextchar [{\@underbracket }{\@underbracket [\@bracketheight ]}%
@@ -33,29 +33,29 @@
 \makeatother
 
 
-%DefiniÁ„o de novos comandos.
+%Defini√ß√£o de novos comandos.
 \newcommand{\mysin}{\hspace{2pt}\textrm{sen}}
 \newcommand{\R}{\mathbb{R}}
 \newcommand{\mei}{\leqslant} %menor ou igual
 \newcommand{\mai}{\geqslant} %maior ou igual
 
 %Define uma sequencia de termos de 1 a n.
-%Usar, por exemplo, \seq[n]{a}, onde {n} È opcional, ou seja, pode deixar em branco ou %escrever n+1.
+%Usar, por exemplo, \seq[n]{a}, onde {n} √© opcional, ou seja, pode deixar em branco ou %escrever n+1.
 \newcommand{\seq}[2][n]{#2_1,#2_2,\ldots,\,#2_{#1}}
 
 %Define uma sequencia de elementos matriciais, termos de _11 a _1n.
 %Exemplo, \seqM[n]{a}{1}
 \newcommand{\seqM}[3][n]{#2_{#3 1},#2_{#3 2},\ldots,\,#2_{#3#1}}
 
-%Define uma combinaÁ„o linear de 1 a n.
+%Define uma combina√ß√£o linear de 1 a n.
 %Exemplo, \comb[n]{\alpha}{v}
 \newcommand{\comb}[3][n]{#2_1#3_1 + #2_2#3_2 + \ldots + #2_{#1}#3_{#1}}
 
-%Define uma combinaÁ„o linear escalares matriciais.
+%Define uma combina√ß√£o linear escalares matriciais.
 %Exemplo, \combM[n]{\alpha}{1}{v}
 \newcommand{\combM}[4][n]{#2_{#3 1}#4_1 + #2_{#3 2}#4_2 + \ldots + #2_{#3#1}#4_{#1}}
 
-%DefiniÁ„o de funÁ„o.
+%Defini√ß√£o de fun√ß√£o.
 \newcommand{\myfunc}[5]{%
 \begin{alignat*}{3}
   #1 \hspace{2pt} : \hspace{2pt} & #2 & \hspace{2pt} \to \hspace{2pt}  & #3  \hfill \\
@@ -63,7 +63,7 @@
 \end{alignat*}
 }
 
-%FunÁ„o de duas sentenÁas.
+%Fun√ß√£o de duas senten√ßas.
 \newcommand{\myfuncxy}[3]{%
 \begin{equation*}
 #1(x,y)=\left\{ \begin{array}{cl}\displaystyle
@@ -72,7 +72,7 @@
 \end{equation*}
 }
 
-%Regra da Cadeia para funÁ„o de uma vari·vel e duas parcelas.
+%Regra da Cadeia para fun√ß√£o de uma vari√°vel e duas parcelas.
 \newcommand{\mycadeiaA}[4]{%
 \frac{{d#1}}
 {{d#2}} = \frac{{\partial #1}}
@@ -82,7 +82,7 @@
 {{d#2}}
 }
 
-%Regra da Cadeia para funÁ„o de duas vari·veis e duas parcelas.
+%Regra da Cadeia para fun√ß√£o de duas vari√°veis e duas parcelas.
 \newcommand{\mycadeiaB}[4]{%
 \frac{{\partial #1}}
 {{\partial #2}} = \frac{{\partial #1}}
@@ -92,7 +92,7 @@
 {{\partial #2}}
 }
 
-%Regra da Cadeia para funÁ„o de duas vari·veis e trÍs parcelas.
+%Regra da Cadeia para fun√ß√£o de duas vari√°veis e tr√™s parcelas.
 \newcommand{\mycadeiaC}[5]{%
 \frac{{\partial #1}}
 {{\partial #2}} = \frac{{\partial #1}}

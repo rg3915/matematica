@@ -1,12 +1,12 @@
-%% Coordenadas Esféricas.
-%% Adaptado por Régis da Silva Santos
+%% Coordenadas EsfÃ©ricas.
+%% Adaptado por RÃ©gis da Silva Santos
 %% Stereographic and cylindrical map projections
 %% Author: Tomasz M. Trzeciak
 %% Source: LaTeX-Community.org
 %%         <http://www.latex-community.org/viewtopic.php?f=4&t=2111>
 %%
 %\documentclass{article}
-%\usepackage[latin1]{inputenc}			 %acentuação.
+%\usepackage[utf8]{inputenc}			 %acentuaÃ§Ã£o.
 %\usepackage[brazil]{babel}
 %\usepackage{tikz,pst-eps}
 %\usetikzlibrary{calc,fadings,decorations.pathreplacing}
@@ -73,22 +73,22 @@
 
 %% working planes
 \pgfmathsetmacro\H{\R*cos(\angEl)} % distance to north pole
-\pgfmathsetmacro\Q{\R*cos(\angBeta)} % distância do ponto Q
-\pgfmathsetmacro\angAlpha{-\angPhi-\angEl} % correção de angulo
-\pgfmathsetmacro\Qx{\Q*sin(\angAlpha)} % distância do ponto Qx
-\pgfmathsetmacro\Qy{\Q*cos(\angAlpha)} % distância do ponto Qy
-\pgfmathsetmacro\Pz{\R*sin(\angBeta)} % distância do ponto Pz
+\pgfmathsetmacro\Q{\R*cos(\angBeta)} % distÃ¢ncia do ponto Q
+\pgfmathsetmacro\angAlpha{-\angPhi-\angEl} % correÃ§Ã£o de angulo
+\pgfmathsetmacro\Qx{\Q*sin(\angAlpha)} % distÃ¢ncia do ponto Qx
+\pgfmathsetmacro\Qy{\Q*cos(\angAlpha)} % distÃ¢ncia do ponto Qy
+\pgfmathsetmacro\Pz{\R*sin(\angBeta)} % distÃ¢ncia do ponto Pz
 \tikzset{xyplane/.estyle={cm={cos(\angAz),sin(\angAz)*sin(\angEl),-sin(\angAz),
                               cos(\angAz)*sin(\angEl),(0,0)}}}
 \LongitudePlane[pzplane]{\angEl}{\angPhi}
 
 %% characteristic points
 \coordinate (O) at (0,0);
-\path[pzplane] (\angBeta:\R) coordinate[mark coordinate] (P) node[left,color=blue] {$P$}; % definição do ponto P
-\path[pzplane] (\Q,0) coordinate[mark coordinate] (Q) node[below left,color=blue] {$Q$}; % definição do ponto Q
-\path[xyplane] (\Qx,0) coordinate (Qx); % definição do ponto Qx
-\path[xyplane] (0,\Qy) coordinate (Qy); % definição do ponto Qy
-\path[pzplane] (90:\Pz) coordinate (Pz); % definição do ponto Pz
+\path[pzplane] (\angBeta:\R) coordinate[mark coordinate] (P) node[left,color=blue] {$P$}; % definiÃ§Ã£o do ponto P
+\path[pzplane] (\Q,0) coordinate[mark coordinate] (Q) node[below left,color=blue] {$Q$}; % definiÃ§Ã£o do ponto Q
+\path[xyplane] (\Qx,0) coordinate (Qx); % definiÃ§Ã£o do ponto Qx
+\path[xyplane] (0,\Qy) coordinate (Qy); % definiÃ§Ã£o do ponto Qy
+\path[pzplane] (90:\Pz) coordinate (Pz); % definiÃ§Ã£o do ponto Pz
 
 %% draw meridians and latitude circles
 
@@ -102,11 +102,11 @@
 %% draw lines and put labels
 \draw[pzplane,dashed,->,color=blue] (O) -- (P); % vetor OP
 \draw (P) node[right=10pt] {$\sqrt{8}$};
-\draw[dashed,color=blue] (P) -- (Q); % projeção de P sobre Q
+\draw[dashed,color=blue] (P) -- (Q); % projeÃ§Ã£o de P sobre Q
 \draw[dashed,color=blue] (O) -- (Q);
-\draw[dashed] (Q) -- (Qx) node[below right] {$\sqrt{3}$}; % projeção de Q sobre eixo x
-\draw[dashed] (Q) -- (Qy) node[above] {$-1$}; % projeção de Q sobre eixo y
-\draw[dashed,color=blue] (P) -- (Pz); % projeção de P sobre eixo z
+\draw[dashed] (Q) -- (Qx) node[below right] {$\sqrt{3}$}; % projeÃ§Ã£o de Q sobre eixo x
+\draw[dashed] (Q) -- (Qy) node[above] {$-1$}; % projeÃ§Ã£o de Q sobre eixo y
+\draw[dashed,color=blue] (P) -- (Pz); % projeÃ§Ã£o de P sobre eixo z
 \draw (Pz) node[right] {$2$};
 
 %% draw arcs

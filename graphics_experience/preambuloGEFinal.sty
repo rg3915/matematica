@@ -1,46 +1,46 @@
 %Preambulo
-%Graphics_Experience_Final2009 - 06/09/09 - DISTRIBUI«√O.
-%Estudo de Gr·ficos de FunÁıes - 1™ ediÁ„o - 2009.
+%Graphics_Experience_Final2009 - 06/09/09 - DISTRIBUI√á√ÉO.
+%Estudo de Gr√°ficos de Fun√ß√µes - 1¬™ edi√ß√£o - 2009.
 \usepackage{graphicx,amssymb,newlfont,indentfirst,amsfonts}
 \usepackage{enumerate,cancel,subfigure,makeidx,multicol}
 \usepackage{wrapfig} %figura ao lado de texto.
-\usepackage{calc,rotfloat}  % para texto na vertical. calc, est· dando conflito com [snakes,decorations.pathreplacing]
+\usepackage{calc,rotfloat}  % para texto na vertical. calc, est√° dando conflito com [snakes,decorations.pathreplacing]
 \usepackage[centertags]{amsmath}
-\usepackage[latin1]{inputenc}           %acentuaÁ„o.
+\usepackage[utf8]{inputenc}           %acentua√ß√£o.
 \usepackage[brazil]{babel}
 \usepackage[T1]{fontenc}
 \usepackage[normalem]{ulem} % pacote para texto sublinhado
 \usepackage{pstricks-add,pst-coil,pst-math}
-%\usepackage{pstricks,pst-plot} %n„o s„o mais necess·rios.
+%\usepackage{pstricks,pst-plot} %n√£o s√£o mais necess√°rios.
 \usepackage{pst-func,pst-solides3d,pst-eucl}
 \usepackage{showexpl}
-%\usepackage{pst-3dplot} %Est· dando conflito com geometry.
+%\usepackage{pst-3dplot} %Est√° dando conflito com geometry.
 \usepackage{tikz}
-%\usetikzlibrary{calc,arrows,snakes,fadings,decorations.pathreplacing} %n„o s„o mais necess·rios.
+%\usetikzlibrary{calc,arrows,snakes,fadings,decorations.pathreplacing} %n√£o s√£o mais necess√°rios.
 \usetikzlibrary{calc,arrows,fadings}
 \usepackage{wasysym}    %fontes especiais
 \usepackage[explicit]{titlesec}
-\hyphenation{ou-tras cor-res-pon-dÍn-ci-a e-le-men-ta-res}
+\hyphenation{ou-tras cor-res-pon-d√™n-ci-a e-le-men-ta-res}
 \usepackage{PSTricksMonochrome} %figuras preto e branco
 \usepackage{hyperref}
 \hypersetup{bookmarksopen=true,colorlinks=true,linkcolor=black,pdfcenterwindow=true}
 
 \graphicspath{{figurasGE/figEspeciais2/}}
 
-% Layout da p·gina: Duas colunas
+% Layout da p√°gina: Duas colunas
 \hypersetup{pdfpagelayout=TwoPageLeft}
 
-%ConfiguraÁıes de p·gina.
+%Configura√ß√µes de p√°gina.
 \usepackage[lmargin=2cm,rmargin=2cm,tmargin=3cm,bmargin=1.5cm]{geometry}
 
-%SeÁ„o personalizada
+%Se√ß√£o personalizada
 %\usepackage{sectsty}
 %\sectionfont{\sectionrule{3ex}{2pt}{-1ex}{1pt}}
 
-%ConfiguraÁıes personalizadas.
+%Configura√ß√µes personalizadas.
 \usepackage{headerGE,theoremGE,newcommandGEFinal}
 
-%CapÌtulo personalizado
+%Cap√≠tulo personalizado
 \newcommand*\chapterlabel{}
 \titleformat{\chapter}
   {\gdef\chapterlabel{}\Huge\bfseries}
@@ -58,7 +58,7 @@
       };
     \node[xshift=4cm,yshift=-4.2cm] at (current page.north west)
       {\begin{tikzpicture}[remember picture, overlay]
-%        n„o deletar - deixar guardado.
+%        n√£o deletar - deixar guardado.
 %        \draw[smooth,samples=100,domain=0.0:4.0] plot(\x,{0-(0.2)*0.7*\x*cos(\x r)});
 %        \draw[smooth,samples=100,domain=0.0:3.7] plot(\x,{0.4*0.6*\x*sin(\x r)});
 %        \draw[smooth,samples=100,domain=0.0:4.4] plot(\x,{0-(0.6)*sin(\x r)});

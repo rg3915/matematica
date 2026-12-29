@@ -1,28 +1,28 @@
-%Configurações de cabeçalho personalizado para report.
+%ConfiguraÃ§Ãµes de cabeÃ§alho personalizado para report.
 
 \usepackage{fancyhdr}
 \pagestyle{fancy}
 
-% com isto nós nos certificamos que o cabeçalho dos capítulos e
-% seções estão em minúsculo.
+% com isto nÃ³s nos certificamos que o cabeÃ§alho dos capÃ­tulos e
+% seÃ§Ãµes estÃ£o em minÃºsculo.
 \renewcommand{\chaptermark}[1]{\markboth{#1}{}}
 \renewcommand{\sectionmark}[1]{\markright{\thesection\ #1}}
 
-\fancyhead{} % deleta a configuração atual para cabeçalho.
+\fancyhead{} % deleta a configuraÃ§Ã£o atual para cabeÃ§alho.
 \renewcommand{\chaptermark}[1]{%
- \markboth{\thechapter.\ #1}{}} %redefine para que apareça apenas o nº do capitulo.
+ \markboth{\thechapter.\ #1}{}} %redefine para que apareÃ§a apenas o nÂº do capitulo.
 %evenside - lado par
 %oddside - lado impar
 \fancyhead[LE]{\bfseries\leftmark}   %capitulo do lado esquerdo na pag. par.
-\fancyhead[RO]{\bfseries\rightmark} %seção do lado direito na pag. impar.
-\fancyfoot{} % deleta a configuração atual para rodapé.
-\fancyfoot[LE,RO]{\bfseries\thepage}   %nº da pagina do lado direito e no rodapé.
-\fancyfoot[C]{\scriptsize{Cálculo III}}
-\fancyfoot[LO,RE]{Régis {\Large \smiley} 2008/2010}
+\fancyhead[RO]{\bfseries\rightmark} %seÃ§Ã£o do lado direito na pag. impar.
+\fancyfoot{} % deleta a configuraÃ§Ã£o atual para rodapÃ©.
+\fancyfoot[LE,RO]{\bfseries\thepage}   %nÂº da pagina do lado direito e no rodapÃ©.
+\fancyfoot[C]{\scriptsize{CÃ¡lculo III}}
+\fancyfoot[LO,RE]{RÃ©gis {\Large \smiley} 2008/2010}
 \renewcommand{\headrulewidth}{0.5pt}
 \renewcommand{\footrulewidth}{0.5pt}
-\addtolength{\headheight}{0.5pt} % cria espaço para a linha
+\addtolength{\headheight}{0.5pt} % cria espaÃ§o para a linha
 \fancypagestyle{plain}{%
-\fancyhead{} % exibe o cabeçalho e o rodapé
+\fancyhead{} % exibe o cabeÃ§alho e o rodapÃ©
 \renewcommand{\headrulewidth}{0pt} % e a linha
 }
