@@ -23,17 +23,94 @@ Clique na capa para abrir o PDF.
 
 Compile a partir da pasta do arquivo principal, pois os caminhos das figuras são relativos a ela.
 
-| Disciplina | Arquivo principal |
-|---|---|
-| Álgebra Linear | [`algebra_linear/final11/algebra_linear_3ed_Final11.tex`](algebra_linear/final11/algebra_linear_3ed_Final11.tex) |
-| Análise | [`analise/final12/analise_2ed_final12.tex`](analise/final12/analise_2ed_final12.tex) |
-| Cálculo 3 | [`calculo3/Cad_Calculo3_2010_2ed.tex`](calculo3/Cad_Calculo3_2010_2ed.tex) |
-| Graphics Experience | [`graphics_experience/Graphics_Experience_Final2009.tex`](graphics_experience/Graphics_Experience_Final2009.tex) |
-| Probabilidade e Estatística | [`pe/PE.tex`](pe/PE.tex) |
-| Topologia | [`topologia/Topologia_Final11.tex`](topologia/Topologia_Final11.tex) |
-| Variáveis Complexas | [`vc/vc_2009.tex`](vc/vc_2009.tex) |
+| Disciplina | Arquivo principal | Compilador |
+|---|---|---|
+| Álgebra Linear | [`algebra_linear/final11/algebra_linear_3ed_Final11.tex`](algebra_linear/final11/algebra_linear_3ed_Final11.tex) | `latex` + `dvips` |
+| Análise | [`analise/final12/analise_2ed_final12.tex`](analise/final12/analise_2ed_final12.tex) | `pdflatex` |
+| Cálculo 3 | [`calculo3/Cad_Calculo3_2010_2ed.tex`](calculo3/Cad_Calculo3_2010_2ed.tex) | `latex` + `dvips` |
+| Graphics Experience | [`graphics_experience/Graphics_Experience_Final2009.tex`](graphics_experience/Graphics_Experience_Final2009.tex) | `latex` + `dvips` |
+| Probabilidade e Estatística | [`pe/PE.tex`](pe/PE.tex) | `pdflatex` |
+| Topologia | [`topologia/Topologia_Final11.tex`](topologia/Topologia_Final11.tex) | `pdflatex` |
+| Variáveis Complexas | [`vc/vc_2009.tex`](vc/vc_2009.tex) | `pdflatex` |
 
-Os arquivos são de 2009 a 2012 e estão como foram escritos na época. Em distribuições atuais do LaTeX, podem ser necessários ajustes. Parte deles usa a codificação `latin1`, e não UTF-8, e muitas figuras usam PSTricks.
+Os arquivos são de 2009 a 2012 e foram convertidos para UTF-8. Como são antigos, podem precisar de ajustes nas distribuições atuais do LaTeX.
+
+## Como usar o LaTeX
+
+Você pode compilar os arquivos direto no navegador ou instalar o LaTeX no seu computador.
+
+### Online, sem instalar nada
+
+| Site | Indicado para |
+|---|---|
+| [Overleaf](https://www.overleaf.com/) | A opção mais conhecida, boa para começar. Aceita projetos completos em `.zip`. |
+| [Papeeria](https://papeeria.com/) | Alternativa ao Overleaf, com edição colaborativa. |
+| [CoCalc](https://cocalc.com/features/latex-editor) | Quem também quer usar Jupyter, Python ou SageMath. |
+| [TeXLive.net](https://texlive.net/run) | Testar trechos curtos, sem criar conta. Não serve para os livros completos. |
+
+Para abrir uma disciplina no Overleaf:
+
+1. Nesta página do GitHub, clique em **Code > Download ZIP** e extraia o arquivo.
+2. Compacte em `.zip` somente a pasta da disciplina, por exemplo `vc`.
+3. No Overleaf, crie um projeto novo com a opção de enviar um projeto (*Upload project*) e escolha esse `.zip`.
+4. Nas configurações do projeto, selecione o arquivo principal (*Main document*) e o compilador (*Compiler*) conforme a tabela acima. Para `latex` + `dvips`, escolha **LaTeX**.
+5. Clique em **Recompile**.
+
+O plano gratuito limita o tempo de compilação, e os livros maiores podem ultrapassá-lo. Nesse caso, instale o LaTeX no computador.
+
+### Linux
+
+A instalação completa ocupa vários gigabytes, mas já traz todos os pacotes.
+
+```bash
+# Debian, Ubuntu e derivados
+sudo apt update
+sudo apt install texlive-full
+
+# Fedora
+sudo dnf install texlive-scheme-full
+
+# Arch Linux
+sudo pacman -S texlive texlive-langportuguese
+```
+
+### Windows
+
+1. Na [página do TeX Live para Windows](https://tug.org/texlive/windows.html), baixe e execute o `install-tl-windows.exe`.
+2. Siga o assistente com as opções padrão. O download é grande e pode demorar.
+3. Abra um novo Prompt de Comando para usar os comandos abaixo.
+
+O TeX Live já inclui o editor TeXworks. Uma alternativa menor é o [MiKTeX](https://miktex.org/download), que baixa os pacotes conforme o uso, mas nele o `latexmk` exige instalar o Perl à parte.
+
+### macOS
+
+Com o [Homebrew](https://brew.sh/):
+
+```bash
+brew install --cask mactex-no-gui
+```
+
+Sem o Homebrew, baixe o instalador do [MacTeX](https://tug.org/mactex/), que inclui o editor TeXShop. Depois de instalar, abra um novo terminal.
+
+### Compilando no computador
+
+Confira a instalação com `latexmk --version`. Depois, entre na pasta do arquivo principal e rode o comando correspondente ao compilador da tabela:
+
+```bash
+git clone https://github.com/rg3915/matematica.git
+
+# pdflatex
+cd matematica/vc
+latexmk -pdf vc_2009.tex
+
+# latex + dvips
+cd ../calculo3
+latexmk -pdfps Cad_Calculo3_2010_2ed.tex
+```
+
+O `latexmk` repete a compilação quantas vezes for preciso para montar o sumário, o índice e as referências. Para apagar os arquivos auxiliares, use `latexmk -c`.
+
+Se preferir um editor, o [VS Code](https://code.visualstudio.com/) com a extensão [LaTeX Workshop](https://marketplace.visualstudio.com/items?itemName=James-Yu.latex-workshop) funciona nos três sistemas.
 
 ## Licença
 
